@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "_EWjBRcmfrk",
   "i4NfsGzzY1c",
   "yT-gkHia0oY",
   "LJHuCyX2UtU",
@@ -299,16 +298,10 @@
   "CWGqmlROY5c",
   "zigYhdOrLH4",
   "y6ppVXFhwbQ",
-  "4JJ3wGdfnbU"
+  "4JJ3wGdfnbU",
+  "K2FWqUK6vN0"
  ],
  "sesiones": [
-  {
-   "id": "_EWjBRcmfrk",
-   "titulo": "🔴EN VIVO: Comisión en asuntos de Desarrollo Productivo, Energía y Minas del Senado | 18/09/2026",
-   "tipo": "Comision: Energia Y Minas",
-   "url": "https://www.youtube.com/watch?v=_EWjBRcmfrk",
-   "visto_at": "2026-09-18T16:59:14Z"
-  },
   {
    "id": "i4NfsGzzY1c",
    "titulo": "🔴EN VIVO: Sesión de la Comisión de Procedimientos Especiales del Senado | 21/09/2026",
@@ -2692,6 +2685,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=4JJ3wGdfnbU",
    "visto_at": "2026-11-30T16:19:49Z"
+  },
+  {
+   "id": "K2FWqUK6vN0",
+   "titulo": "🔴EN VIVO: Comisión de Defensa del Consumidor y Regulación de los Servicios Públicos | 30/11/2026",
+   "tipo": "Comision: Defensa Del Consumidor",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=K2FWqUK6vN0",
+   "visto_at": "2026-11-30T16:25:56Z"
   }
  ],
  "avisado": {
