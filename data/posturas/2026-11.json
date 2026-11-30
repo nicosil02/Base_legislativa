@@ -18573,5 +18573,312 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=4JJ3wGdfnbU"
+  },
+  "y6ppVXFhwbQ": {
+    "fecha": "2026-11-30",
+    "organo": "Comisión de Gestión del Estado",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Hernán Jaipén Arestegui",
+        "cargo": "invitado",
+        "sobre": "Situación de obras y contratos de la ANIN",
+        "postura": "comenta",
+        "tema": "Infraestructura",
+        "dijo": "Informó sobre la ejecución de obras de la ANIN.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Albanyel",
+        "cargo": "legislador",
+        "sobre": "Presupuesto para reconstrucción con cambios",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Denunció la falta de presupuesto para la reconstrucción.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Celis Castillo",
+        "cargo": "legislador",
+        "sobre": "Gestión de infraestructura en Piura",
+        "postura": "en contra",
+        "tema": "Infraestructura",
+        "dijo": "Cuestionó la inoperatividad de sistemas en Piura.",
+        "proyecto": "",
+        "id": "diputados:celiz castillo"
+      },
+      {
+        "orador": "Aguirre Ramos",
+        "cargo": "legislador",
+        "sobre": "Inversión pública en la región Junín",
+        "postura": "pregunta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Preguntó por la inversión pública en Junín.",
+        "proyecto": "",
+        "id": "diputados:aguirre ramos"
+      },
+      {
+        "orador": "Dominguez Herrera",
+        "cargo": "legislador",
+        "sobre": "Defensa ribereña en la región Tumbes",
+        "postura": "pregunta",
+        "tema": "Infraestructura",
+        "dijo": "Pidió información sobre la defensa en Tumbes.",
+        "proyecto": "",
+        "id": "diputados:dominguez herrera"
+      },
+      {
+        "orador": "Marcelo Salazar",
+        "cargo": "legislador",
+        "sobre": "Presupuesto del hospital de Caleta",
+        "postura": "en contra",
+        "tema": "Salud",
+        "dijo": "Cuestionó el presupuesto del hospital de Caleta.",
+        "proyecto": "",
+        "id": "diputados:marcelo salazar"
+      },
+      {
+        "orador": "Juana Ticona-Coayla",
+        "cargo": "legislador",
+        "sobre": "Inasistencia de autoridades de Tacna",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso investigar las irregularidades en Tacna.",
+        "proyecto": "",
+        "id": "senado:ticona cohaila"
+      },
+      {
+        "orador": "Representante de los comerciantes del mercado Grau",
+        "cargo": "invitado",
+        "sobre": "Proyecto del mercado de Tacna",
+        "postura": "en contra",
+        "tema": "Comercio",
+        "dijo": "Denunció el desprecio de las autoridades hacia el comercio.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ticona",
+        "cargo": "legislador",
+        "sobre": "Autoridades de la región Tacna",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó el comportamiento de las autoridades de Tacna.",
+        "proyecto": "",
+        "id": "senado:ticona cohaila"
+      },
+      {
+        "orador": "Leóncio Guayllay Taipe",
+        "cargo": "ministro o autoridad",
+        "sobre": "Infraestructura hospitalaria en Huancavelica",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Informó sobre el estado de los hospitales regionales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Leóncio Guayllay Taipe",
+        "cargo": "ministro o autoridad",
+        "sobre": "Institutos de educación superior",
+        "postura": "comenta",
+        "tema": "Educación",
+        "dijo": "Detalló la situación de los institutos tecnológicos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Leóncio Guayllay Taipe",
+        "cargo": "ministro o autoridad",
+        "sobre": "Carretera Huancavelica - Yauli Pucapampa",
+        "postura": "comenta",
+        "tema": "Infraestructura",
+        "dijo": "Reportó el avance físico de la carretera regional.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Leóncio Guayllay Taipe",
+        "cargo": "ministro o autoridad",
+        "sobre": "Gestión del gobierno regional",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Defendió su gestión ante las críticas parlamentarias.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Palomino",
+        "cargo": "legislador",
+        "sobre": "Corrupción en Huancavelica",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció presuntos actos de corrupción en la región.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Palomino",
+        "cargo": "legislador",
+        "sobre": "Gestión del hospital de Angaraes",
+        "postura": "pregunta",
+        "tema": "Salud",
+        "dijo": "Cuestionó la paralización de la obra hospitalaria.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Dominguez",
+        "cargo": "legislador",
+        "sobre": "Capacidad técnica regional",
+        "postura": "con observaciones",
+        "tema": "Política y control político",
+        "dijo": "Pidió un cronograma de ejecución de obras.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Sergio Javier Espinosa Chiroque",
+        "cargo": "invitado",
+        "sobre": "Allanamiento a la SBS y transporte caudales",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Informó sobre el allanamiento a la SBS.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Guillén",
+        "cargo": "legislador",
+        "sobre": "Hospitales en Huancablica",
+        "postura": "en contra",
+        "tema": "Salud",
+        "dijo": "Denunció la falta de atención hospitalaria en Huancablica.",
+        "proyecto": "",
+        "id": "diputados:guillen valencia"
+      },
+      {
+        "orador": "Sergio Javier Espinosa Chiroque",
+        "cargo": "ministro o autoridad",
+        "sobre": "Allanamiento de la SBS y transporte de caudales",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Informó sobre la investigación fiscal y el allanamiento de la SBS.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Roxana Rocha",
+        "cargo": "legislador",
+        "sobre": "Transparencia y gestión de la SBS",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó la transparencia y la imparcialidad de la SBS.",
+        "proyecto": "PL 94-76",
+        "id": "diputados:rocha gallegos"
+      },
+      {
+        "orador": "Sergio Javier Espinosa Chiroque",
+        "cargo": "ministro o autoridad",
+        "sobre": "Respuesta a los cuestionamientos de la comisión",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Respondió las preguntas sobre regulación y transparencia institucional.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=y6ppVXFhwbQ"
+  },
+  "GZVHA_oNka4": {
+    "fecha": "2026-11-30",
+    "organo": "Comisión de Inclusión Social",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Uribe Saenz",
+        "cargo": "legislador",
+        "sobre": "informe de la ministra de la Mujer",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Pidió que la ministra de la Mujer informe sobre restricciones presupuestarias.",
+        "proyecto": "",
+        "id": "diputados:uribe saenz"
+      },
+      {
+        "orador": "Barbarán Reyes",
+        "cargo": "legislador",
+        "sobre": "régimen de visitas de niños y adolescentes",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Advirtió que el texto sustitutorio podría afectar a las mujeres.",
+        "proyecto": "PL 00605",
+        "id": "diputados:barbaran reyes"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=GZVHA_oNka4"
+  },
+  "fb_2598733967295561": {
+    "fecha": "2026-11-30",
+    "organo": "Comisión de Niñez y Adolescencia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Jonathan Rosero",
+        "cargo": "invitado",
+        "sobre": "Informe de fiscalización en Taisha",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Explicó los resultados del proceso de fiscalización sobre la situación sanitaria en Taisha.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Patín",
+        "cargo": "legislador",
+        "sobre": "Informe de fiscalización en Taisha",
+        "postura": "en contra",
+        "tema": "Salud",
+        "dijo": "Denunció el abandono estatal y la falta de medicinas en el cantón Taisha.",
+        "proyecto": "",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Ricardo Patín",
+        "cargo": "legislador",
+        "sobre": "Presupuesto del sector salud",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Cuestionó la falta de inversión en el presupuesto de salud pública.",
+        "proyecto": "",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Ricardo Patiño",
+        "cargo": "legislador",
+        "sobre": "Informe de fiscalización situación sanitaria en Taisha",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Denunció la crisis sanitaria y presentó la resolución 002F.",
+        "proyecto": "Resolución 002F CEPPINNA-2025-2027",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Mónica Palacios",
+        "cargo": "legislador",
+        "sobre": "Privatización del sistema de salud",
+        "postura": "a favor",
+        "tema": "Salud",
+        "dijo": "Criticó la privatización de la salud y respaldó la fiscalización.",
+        "proyecto": "",
+        "id": "EC:palacios zambrano"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=2598733967295561"
   }
 }
