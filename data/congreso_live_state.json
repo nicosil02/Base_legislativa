@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "F4MpBbNtBQg",
   "5O6nUoysRYU",
   "GbF8Pc_j7d8",
   "w3odhH37Y8g",
@@ -299,17 +298,10 @@
   "fb_2172980826942993",
   "XDopNADUSes",
   "fb_1880920643354194",
-  "hZ5yeA0IZLw"
+  "hZ5yeA0IZLw",
+  "fb_1049512158172786"
  ],
  "sesiones": [
-  {
-   "id": "F4MpBbNtBQg",
-   "titulo": "🔴EN VIVO: Comisión en asuntos de Salud, Mujer y Desarrollo Social y Digital del Senado l 28/09/26",
-   "tipo": "Comision: Mujer",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=F4MpBbNtBQg",
-   "visto_at": "2026-09-28T17:01:57Z"
-  },
   {
    "id": "5O6nUoysRYU",
    "titulo": "🔴EN VIVO: Audiencia pública descentralizada de la Comisión de Inclusión Social",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=hZ5yeA0IZLw",
    "visto_at": "2026-12-01T20:01:25Z"
+  },
+  {
+   "id": "fb_1049512158172786",
+   "titulo": "SESIÓN Nro. 182–CEPDSD–2025-2027",
+   "tipo": "Comision: Derecho a la Salud (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1049512158172786",
+   "visto_at": "2026-12-01T20:12:02Z"
   }
  ],
  "avisado": {
