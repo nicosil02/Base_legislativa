@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "DlrnhARfHeE",
   "qJu6SEFNHnw",
   "CLvPcbPMpfs",
   "gS9xqjOi94U",
@@ -299,16 +298,10 @@
   "LuJebtDmWdQ",
   "GZVHA_oNka4",
   "eu0Ztx6qKKk",
-  "1EmxblFarLc"
+  "1EmxblFarLc",
+  "w9wDe1QQy2k"
  ],
  "sesiones": [
-  {
-   "id": "DlrnhARfHeE",
-   "titulo": "🔴EN VIVO: Sesión de la Comisión de Procedimientos Especiales del Senado de la República | 24/09/2026",
-   "tipo": "Comision: Procedimientos Especiales",
-   "url": "https://www.youtube.com/watch?v=DlrnhARfHeE",
-   "visto_at": "2026-09-24T15:01:16Z"
-  },
   {
    "id": "qJu6SEFNHnw",
    "titulo": "🔴EN VIVO: Sesión de la Comisión de Procedimientos Especiales del Senado de la República | 24/09/2026",
@@ -2699,6 +2692,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=1EmxblFarLc",
    "visto_at": "2026-12-01T14:22:47Z"
+  },
+  {
+   "id": "w9wDe1QQy2k",
+   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 01/12/2026",
+   "tipo": "Comision: Presupuesto",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=w9wDe1QQy2k",
+   "visto_at": "2026-12-01T14:43:10Z"
   }
  ],
  "avisado": {
