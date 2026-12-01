@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "CLvPcbPMpfs",
   "gS9xqjOi94U",
   "ANdQ7RryOU4",
   "xFa9V6y8irs",
@@ -299,17 +298,10 @@
   "eu0Ztx6qKKk",
   "1EmxblFarLc",
   "w9wDe1QQy2k",
-  "HADri4YRe3M"
+  "HADri4YRe3M",
+  "fb_1155183253553920"
  ],
  "sesiones": [
-  {
-   "id": "CLvPcbPMpfs",
-   "titulo": "🔴EN VIVO: Comisión de Medio Ambiente y Sostenibilidad de la Cámara de Diputados | 28/09/2026",
-   "tipo": "Comision: Medio Ambiente",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=CLvPcbPMpfs",
-   "visto_at": "2026-09-28T14:04:23Z"
-  },
   {
    "id": "gS9xqjOi94U",
    "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 28/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=HADri4YRe3M",
    "visto_at": "2026-12-01T15:07:40Z"
+  },
+  {
+   "id": "fb_1155183253553920",
+   "titulo": "SESIÓN ORDINARIA Nro. 2025-2027-098 DE LA COMISIÓN ESPECIALIZADA PERMANENTE DE EDUCACIÓN",
+   "tipo": "Comision: Educación (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1155183253553920",
+   "visto_at": "2026-12-01T15:47:02Z"
   }
  ],
  "avisado": {
