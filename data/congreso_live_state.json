@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "gS9xqjOi94U",
   "ANdQ7RryOU4",
   "xFa9V6y8irs",
   "AVQLA8wwh5I",
@@ -299,17 +298,10 @@
   "1EmxblFarLc",
   "w9wDe1QQy2k",
   "HADri4YRe3M",
-  "fb_1155183253553920"
+  "fb_1155183253553920",
+  "fb_2172980826942993"
  ],
  "sesiones": [
-  {
-   "id": "gS9xqjOi94U",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 28/09/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=gS9xqjOi94U",
-   "visto_at": "2026-09-28T14:09:32Z"
-  },
   {
    "id": "ANdQ7RryOU4",
    "titulo": "🔴EN VIVO: Comisión de Inclusión Social de la Cámara de Diputados | 28/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1155183253553920",
    "visto_at": "2026-12-01T15:47:02Z"
+  },
+  {
+   "id": "fb_2172980826942993",
+   "titulo": "Sesión Nro. 145 de la Comisión Especializada Permanente de Justicia y Estructura del Estado. - MODALIDAD VIRTUAL",
+   "tipo": "Comision: Justicia (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=2172980826942993",
+   "visto_at": "2026-12-01T16:13:27Z"
   }
  ],
  "avisado": {
