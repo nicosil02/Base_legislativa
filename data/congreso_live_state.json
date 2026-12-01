@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "GbF8Pc_j7d8",
   "w3odhH37Y8g",
   "vOmL2yLIyBM",
   "zBYMjnaQr5w",
@@ -299,17 +298,10 @@
   "fb_1880920643354194",
   "hZ5yeA0IZLw",
   "fb_1049512158172786",
-  "eW7Vnr3TInc"
+  "eW7Vnr3TInc",
+  "56ZR901NVZo"
  ],
  "sesiones": [
-  {
-   "id": "GbF8Pc_j7d8",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 28/09/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=GbF8Pc_j7d8",
-   "visto_at": "2026-09-28T20:04:53Z"
-  },
   {
    "id": "w3odhH37Y8g",
    "titulo": "🔴EN VIVO: Sesión de la Comisión de Ética Parlamentaria de la Cámara de Diputados | 28/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=eW7Vnr3TInc",
    "visto_at": "2026-12-01T20:21:22Z"
+  },
+  {
+   "id": "56ZR901NVZo",
+   "titulo": "🔴EN VIVO: Comisión de Justicia y Derechos Humanos | 01/11/2026",
+   "tipo": "Comision: Justicia",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=56ZR901NVZo",
+   "visto_at": "2026-12-01T20:41:19Z"
   }
  ],
  "avisado": {
