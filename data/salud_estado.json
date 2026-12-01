@@ -1,8 +1,5 @@
 {
-  "sin_correr:Backfill automatico (sesiones perdidas)": "Backfill automatico (sesiones perdidas): no corre desde 30/11 16:00 (tocaba 30/11 19:20)",
-  "sin_correr:Actualizar Ecuador (CSV + documentos)": "Actualizar Ecuador (CSV + documentos): no corre desde 30/11 08:13 (tocaba 30/11 16:00)",
   "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 30/11 09:18 (tocaba 30/11 19:40)",
   "falla:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): fallo 10 veces seguidas (https://github.com/nicosil02/Base_legislativa/actions/runs/46437565690)",
-  "falla:TV en vivo (RPP, America, Willax, Exitosa)": "TV en vivo (RPP, America, Willax, Exitosa): fallo 10 veces seguidas (https://github.com/nicosil02/Base_legislativa/actions/runs/46560294097)",
-  "sin_correr:Votaciones Pleno bicameral (OCR de escaneados)": "Votaciones Pleno bicameral (OCR de escaneados): no corre desde 29/11 15:47 (tocaba 30/11 07:30)"
+  "falla:TV en vivo (RPP, America, Willax, Exitosa)": "TV en vivo (RPP, America, Willax, Exitosa): fallo 10 veces seguidas (https://github.com/nicosil02/Base_legislativa/actions/runs/46567770978)"
 }
