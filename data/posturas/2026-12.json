@@ -1288,5 +1288,632 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=1049512158172786"
+  },
+  "56ZR901NVZo": {
+    "fecha": "2026-12-01",
+    "organo": "Comisión de Justicia",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Eber López",
+        "cargo": "legislador",
+        "sobre": "Detención preliminar en el Código Procesal Penal",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Defendió la agilización de la detención preliminar judicial.",
+        "proyecto": "Código Procesal Penal",
+        "id": "diputados:lopez letona"
+      },
+      {
+        "orador": "Javier Castro",
+        "cargo": "legislador",
+        "sobre": "Modificación de la detención y flagrancia",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Cuestionó la afectación a la flagrancia y la Constitución.",
+        "proyecto": "Código Procesal Penal",
+        "id": "diputados:castro cruz"
+      },
+      {
+        "orador": "Eber López",
+        "cargo": "legislador",
+        "sobre": "Diferencia entre detención policial y preliminar",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Aclaró la distinción entre detención policial y preliminar.",
+        "proyecto": "Código Procesal Penal",
+        "id": "diputados:lopez letona"
+      },
+      {
+        "orador": "Marina Beteta",
+        "cargo": "legislador",
+        "sobre": "Vicios de inconstitucionalidad en el proyecto",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Observó posibles vicios de inconstitucionalidad en el proyecto.",
+        "proyecto": "Código Procesal Penal",
+        "id": "diputados:beteta rubin"
+      },
+      {
+        "orador": "Uribe Sáenz",
+        "cargo": "legislador",
+        "sobre": "Opinión técnica sobre el dictamen",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Comentó la importancia de la opinión técnica.",
+        "proyecto": "Código Procesal Penal",
+        "id": "diputados:uribe saenz"
+      },
+      {
+        "orador": "Eber López",
+        "cargo": "legislador",
+        "sobre": "Viabilidad constitucional del dictamen",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Aseguró la viabilidad constitucional del dictamen.",
+        "proyecto": "Código Procesal Penal",
+        "id": "diputados:lopez letona"
+      },
+      {
+        "orador": "Caterin Romino",
+        "cargo": "legislador",
+        "sobre": "Violencia digital mediante inteligencia artificial",
+        "postura": "a favor",
+        "tema": "Tecnología",
+        "dijo": "Respaldó la sanción del contenido sexual generado por IA.",
+        "proyecto": "PL 00026-2031-CD",
+        "id": null
+      },
+      {
+        "orador": "Marlene Arminta",
+        "cargo": "legislador",
+        "sobre": "Protección de menores ante la IA",
+        "postura": "a favor",
+        "tema": "Tecnología",
+        "dijo": "Propuso proteger a menores ante la IA.",
+        "proyecto": "PL 00026-2031-CD",
+        "id": "diputados:arminta valencia"
+      },
+      {
+        "orador": "Liza",
+        "cargo": "legislador",
+        "sobre": "Retiro de contenido digital lesivo",
+        "postura": "con observaciones",
+        "tema": "Tecnología",
+        "dijo": "Sugirió incluir mecanismos de retiro de contenido.",
+        "proyecto": "PL 00026-2031-CD",
+        "id": null
+      },
+      {
+        "orador": "Leo de Paz",
+        "cargo": "legislador",
+        "sobre": "Sanción de violencia digital por IA",
+        "postura": "a favor",
+        "tema": "Tecnología",
+        "dijo": "Destacó la importancia de proteger la niñez.",
+        "proyecto": "PL 00026-2031-CD",
+        "id": "diputados:de paz lancho"
+      },
+      {
+        "orador": "Baras",
+        "cargo": "legislador",
+        "sobre": "Delitos cometidos mediante inteligencia artificial",
+        "postura": "a favor",
+        "tema": "Tecnología",
+        "dijo": "Apoyó la respuesta legislativa contra la violencia digital.",
+        "proyecto": "PL 00026-2031-CD",
+        "id": null
+      },
+      {
+        "orador": "Carlos Dominguez",
+        "cargo": "legislador",
+        "sobre": "Proyecto contra la violencia digital",
+        "postura": "a favor",
+        "tema": "Tecnología",
+        "dijo": "Felicitó la propuesta contra la violencia digital.",
+        "proyecto": "PL 00026-2031-CD",
+        "id": "diputados:dominguez herrera"
+      },
+      {
+        "orador": "Baras",
+        "cargo": "legislador",
+        "sobre": "violencia digital con inteligencia artificial",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Respaldó la iniciativa sobre violencia digital mediante inteligencia artificial.",
+        "proyecto": "violencia digital mediante inteligencia artificial",
+        "id": null
+      },
+      {
+        "orador": "Carlos Dominguez",
+        "cargo": "legislador",
+        "sobre": "modificación del Código Procesal Penal",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Apoyó la modificación del Código Procesal Penal para proteger la intimidad.",
+        "proyecto": "Ley que modifica el Código Procesal Penal",
+        "id": "diputados:dominguez herrera"
+      },
+      {
+        "orador": "Indira",
+        "cargo": "legislador",
+        "sobre": "violencia digital contra mujeres y niños",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Defendió el dictamen contra la violencia digital para mujeres y niños.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Javier",
+        "cargo": "legislador",
+        "sobre": "Red Nacional de Videovigilancia",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Informó que la Comisión de Defensa Nacional ya votó el tema.",
+        "proyecto": "PL 00029-2026-2031-CD",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=56ZR901NVZo"
+  },
+  "hZ5yeA0IZLw": {
+    "fecha": "2026-12-01",
+    "organo": "Pleno de Diputados",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Miguel Guamán",
+        "cargo": "legislador",
+        "sobre": "Gestión del fenómeno del Niño",
+        "postura": "en contra",
+        "tema": "Ambiente",
+        "dijo": "Denunció la inacción del Estado ante las inundaciones provocadas por el fenómeno del Niño.",
+        "proyecto": "",
+        "id": "diputados:huaman cornejo"
+      },
+      {
+        "orador": "Alfonso Carlos Espa y Garcés Alvear",
+        "cargo": "ministro o autoridad",
+        "sobre": "Iniciativa Escudo de las Américas",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Informó sobre los alcances de la iniciativa de cooperación Escudo de las Américas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ministro de Relaciones Exteriores",
+        "cargo": "ministro o autoridad",
+        "sobre": "Fallas técnicas de la visita papal",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Explicó las fallas técnicas en la visita papal.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Albanyel",
+        "cargo": "legislador",
+        "sobre": "Crisis de salud en Piura",
+        "postura": "en contra",
+        "tema": "Salud",
+        "dijo": "Denunció la falta de servicios de salud.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Castillo",
+        "cargo": "legislador",
+        "sobre": "Emergencia por fenómeno del Niño",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Propuso adelantar la semana de representación.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Neri Fernández",
+        "cargo": "legislador",
+        "sobre": "El Escudo de las Américas",
+        "postura": "pregunta",
+        "tema": "Política y control político",
+        "dijo": "Preguntó sobre el Escudo de las Américas.",
+        "proyecto": "",
+        "id": "diputados:fernandez nina"
+      },
+      {
+        "orador": "Javier Cipriani",
+        "cargo": "legislador",
+        "sobre": "El Escudo de las Américas",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Respaldó la explicación sobre el Escudo.",
+        "proyecto": "",
+        "id": "diputados:cipriani thorne"
+      },
+      {
+        "orador": "Pierpaolo Figuari Mendoza",
+        "cargo": "legislador",
+        "sobre": "Visita del Papa León XIV",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Defendió la gestión de la visita papal.",
+        "proyecto": "",
+        "id": "diputados:figari mendoza"
+      },
+      {
+        "orador": "Disguli Mendoza Bernedó",
+        "cargo": "legislador",
+        "sobre": "El Escudo de las Américas",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Respaldó la unión mediante el Escudo.",
+        "proyecto": "",
+        "id": "diputados:mendoza bernedo"
+      },
+      {
+        "orador": "Marleni Arminta",
+        "cargo": "legislador",
+        "sobre": "Gestión de la visita papal",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Cuestionó la contratación de empresas defectuosas.",
+        "proyecto": "",
+        "id": "diputados:arminta valencia"
+      },
+      {
+        "orador": "Lina Duarte",
+        "cargo": "legislador",
+        "sobre": "El Escudo de las Américas",
+        "postura": "pregunta",
+        "tema": "Política y control político",
+        "dijo": "Preguntó sobre la estrategia del Escudo.",
+        "proyecto": "",
+        "id": "diputados:duarte"
+      },
+      {
+        "orador": "Esvieta Fernández",
+        "cargo": "legislador",
+        "sobre": "Fallas técnicas de la visita papal",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Denunció la mala organización de la visita papal.",
+        "proyecto": "",
+        "id": "diputados:fernandez gonzalez"
+      },
+      {
+        "orador": "Marco Antonio Pacheco Quispe",
+        "cargo": "legislador",
+        "sobre": "Gestión de la Cancillería",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Respaldó la gestión de la cancillería.",
+        "proyecto": "",
+        "id": "diputados:pacheco quispe"
+      },
+      {
+        "orador": "Indira Wilka",
+        "cargo": "legislador",
+        "sobre": "El Escudo de las Américas",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó la soberanía del Escudo.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Flor de Jesús Mesa Rivera",
+        "cargo": "legislador",
+        "sobre": "Gestión de la Cancillería",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Respaldó la labor del canciller.",
+        "proyecto": "",
+        "id": "diputados:meza rivera"
+      },
+      {
+        "orador": "Andrea Medina",
+        "cargo": "legislador",
+        "sobre": "Visita del Papa León XIV",
+        "postura": "con observaciones",
+        "tema": "Otros",
+        "dijo": "Comentó la gestión de la visita papal.",
+        "proyecto": "",
+        "id": "diputados:medina stein"
+      },
+      {
+        "orador": "Prankerklick",
+        "cargo": "legislador",
+        "sobre": "Control político al ministro",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Defendió el ejercicio del control político.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ernesto Sunini",
+        "cargo": "legislador",
+        "sobre": "Gestión de la Cancillería",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó la gestión de la cancillería.",
+        "proyecto": "",
+        "id": "diputados:zunini yerren"
+      },
+      {
+        "orador": "Raúl Camargo",
+        "cargo": "legislador",
+        "sobre": "Gastos de cancillería y misa papal",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Cuestionó los gastos de viajes y la inversión de la misa.",
+        "proyecto": "",
+        "id": "diputados:camargo porta"
+      },
+      {
+        "orador": "Annali Marquez",
+        "cargo": "legislador",
+        "sobre": "Escudo de las Américas y soberanía",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Rechazó que la seguridad nacional se subordine a intereses extranjeros.",
+        "proyecto": "",
+        "id": "diputados:marquez huanca"
+      },
+      {
+        "orador": "Rosana Liza",
+        "cargo": "legislador",
+        "sobre": "Escudo de las Américas y seguridad papal",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció riesgos de seguridad y gastos en la visita papal.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Irán Geri Daniela Dodero Jóvish",
+        "cargo": "legislador",
+        "sobre": "Escudo de las Américas y visita papal",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Defendió el escudo de las Américas como una iniciativa multilateral.",
+        "proyecto": "",
+        "id": "diputados:dodero jovich"
+      },
+      {
+        "orador": "Edwin Espinoza",
+        "cargo": "legislador",
+        "sobre": "Escudo de las Américas y soberanía",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó la falta de control sobre el tratado de seguridad.",
+        "proyecto": "",
+        "id": "diputados:espinoza huillca"
+      },
+      {
+        "orador": "Alejandro Manay",
+        "cargo": "legislador",
+        "sobre": "Injerencia extranjera y escudo de las Américas",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció la injerencia de Estados Unidos en la soberanía nacional.",
+        "proyecto": "",
+        "id": "diputados:manay pillaca"
+      },
+      {
+        "orador": "Citos Rojas",
+        "cargo": "legislador",
+        "sobre": "Inversión papal y escudo de las Américas",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Rechazó la adhesión al escudo de las Américas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "José Baella",
+        "cargo": "legislador",
+        "sobre": "Visita papal y cooperación internacional",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Respaldó la planificación de la visita del papa.",
+        "proyecto": "",
+        "id": "diputados:baella malca"
+      },
+      {
+        "orador": "Luis Arturo García",
+        "cargo": "legislador",
+        "sobre": "Debates de la sesión parlamentaria",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó la calidad de las intervenciones en la sesión.",
+        "proyecto": "",
+        "id": "diputados:alegria garcia"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=hZ5yeA0IZLw"
+  },
+  "36ZT9Rp5kjw": {
+    "fecha": "2026-12-01",
+    "organo": "Comisión de Constitución",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Maraví Olarte",
+        "cargo": "legislador",
+        "sobre": "modificación del acta de la octava sesión",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Pidió incorporar su solicitud de informe completo al ministro en el acta.",
+        "proyecto": "",
+        "id": "senado:maravi olarte"
+      },
+      {
+        "orador": "Alcorta Suero",
+        "cargo": "legislador",
+        "sobre": "plan de trabajo de la Liga Perú-Turquía",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Informó sobre la aprobación del plan de trabajo de la Liga Parlamentaria.",
+        "proyecto": "",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Alcorta Suero",
+        "cargo": "legislador",
+        "sobre": "desprotección de víctimas de agresiones sexuales",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Denunció la desprotección de víctimas en casos de agresiones sexuales.",
+        "proyecto": "",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Ticona",
+        "cargo": "legislador",
+        "sobre": "incorporación a una Liga Parlamentaria",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Manifestó su intención de incorporarse a la Liga Parlamentaria por escrito.",
+        "proyecto": "",
+        "id": "senado:ticona cohaila"
+      },
+      {
+        "orador": "Marta Chávez",
+        "cargo": "legislador",
+        "sobre": "informe de opinión consultiva sobre urgencias",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Respaldó el fondo de la opinión consultiva sobre el procedimiento de urgencia.",
+        "proyecto": "",
+        "id": "senado:chavez cossio"
+      },
+      {
+        "orador": "Alurez del Corte",
+        "cargo": "legislador",
+        "sobre": "interpretación del procedimiento de urgencia",
+        "postura": "con observaciones",
+        "tema": "Otros",
+        "dijo": "Coincidió con la necesidad de respetar los requisitos para la urgencia.",
+        "proyecto": "",
+        "id": "senado:del aguila cardenas"
+      },
+      {
+        "orador": "Alcorta Suero",
+        "cargo": "legislador",
+        "sobre": "interpretación de la opinión consultiva",
+        "postura": "con observaciones",
+        "tema": "Otros",
+        "dijo": "Cuestionó la interpretación asimétrica del informe sobre las facultades de las cámaras.",
+        "proyecto": "",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Morales",
+        "cargo": "legislador",
+        "sobre": "El procedimiento de urgencia reglamentario",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Explicó el procedimiento de urgencia según el artículo 116 del reglamento.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Chávez",
+        "cargo": "legislador",
+        "sobre": "Acumulación de propuestas con el Ejecutivo",
+        "postura": "pregunta",
+        "tema": "Otros",
+        "dijo": "Consultó sobre la acumulación de propuestas con el Ejecutivo.",
+        "proyecto": "",
+        "id": "senado:chavez cossio"
+      },
+      {
+        "orador": "Morales",
+        "cargo": "legislador",
+        "sobre": "Capacidad revisora del Senado",
+        "postura": "en contra",
+        "tema": "Otros",
+        "dijo": "Rechazó que el Senado pueda anular acuerdos de Diputados.",
+        "proyecto": "PL 023",
+        "id": null
+      },
+      {
+        "orador": "Chávez",
+        "cargo": "legislador",
+        "sobre": "Opinión consultiva sobre la bicameralidad",
+        "postura": "en contra",
+        "tema": "Otros",
+        "dijo": "Discrepó de los argumentos sobre la capacidad revisora del Senado.",
+        "proyecto": "",
+        "id": "senado:chavez cossio"
+      },
+      {
+        "orador": "Juárez",
+        "cargo": "legislador",
+        "sobre": "Urgencia en propuestas legislativas acumuladas",
+        "postura": "con observaciones",
+        "tema": "Otros",
+        "dijo": "Explicó que la urgencia no se transmite por contagio.",
+        "proyecto": "",
+        "id": "senado:juarez gallegos"
+      },
+      {
+        "orador": "Maraví",
+        "cargo": "legislador",
+        "sobre": "Trámite de proyectos con distinta urgencia",
+        "postura": "pregunta",
+        "tema": "Otros",
+        "dijo": "Preguntó qué procedimiento aplicar ante proyectos con distinta urgencia.",
+        "proyecto": "",
+        "id": "senado:maravi olarte"
+      },
+      {
+        "orador": "Cúttipa",
+        "cargo": "legislador",
+        "sobre": "Modificación del reglamento de Diputados",
+        "postura": "en contra",
+        "tema": "Otros",
+        "dijo": "Cuestionó el intento de modificar reglamentos ajenos mediante opiniones.",
+        "proyecto": "",
+        "id": "senado:cutipa ccama"
+      },
+      {
+        "orador": "Alcorta",
+        "cargo": "legislador",
+        "sobre": "Significado de desnaturalizar conceptos",
+        "postura": "pregunta",
+        "tema": "Otros",
+        "dijo": "Preguntó por el significado de desnaturalizar un concepto.",
+        "proyecto": "",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Alcor",
+        "cargo": "legislador",
+        "sobre": "Autonomía reglamentaria del Senado",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó la falta de reglamentos propios que limita la labor de los senadores.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Chavis",
+        "cargo": "legislador",
+        "sobre": "Modificación de reglamentos parlamentarios",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso modificar el reglamento del Senado mediante una resolución legislativa consensuada.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=36ZT9Rp5kjw"
   }
 }
