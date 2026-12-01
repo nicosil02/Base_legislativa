@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "AVQLA8wwh5I",
   "F4MpBbNtBQg",
   "5O6nUoysRYU",
   "GbF8Pc_j7d8",
@@ -299,17 +298,10 @@
   "fb_1155183253553920",
   "fb_2172980826942993",
   "XDopNADUSes",
-  "fb_1880920643354194"
+  "fb_1880920643354194",
+  "hZ5yeA0IZLw"
  ],
  "sesiones": [
-  {
-   "id": "AVQLA8wwh5I",
-   "titulo": "🔴EN VIVO: Comisión en asuntos de Salud, Mujer y Desarrollo Social y Digital del Senado l 28/09/26",
-   "tipo": "Comision: Mujer",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=AVQLA8wwh5I",
-   "visto_at": "2026-09-28T16:08:29Z"
-  },
   {
    "id": "F4MpBbNtBQg",
    "titulo": "🔴EN VIVO: Comisión en asuntos de Salud, Mujer y Desarrollo Social y Digital del Senado l 28/09/26",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1880920643354194",
    "visto_at": "2026-12-01T19:01:47Z"
+  },
+  {
+   "id": "hZ5yeA0IZLw",
+   "titulo": "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados l 01/12/2026",
+   "tipo": "Pleno: Diputados",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=hZ5yeA0IZLw",
+   "visto_at": "2026-12-01T20:01:25Z"
   }
  ],
  "avisado": {
