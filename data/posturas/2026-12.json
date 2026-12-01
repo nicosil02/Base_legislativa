@@ -1,0 +1,219 @@
+{
+  "eu0Ztx6qKKk": {
+    "fecha": "2026-12-01",
+    "organo": "Comisión de Salud",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Marleny Arminta",
+        "cargo": "legislador",
+        "sobre": "Desabastecimiento de medicamentos en hospital Sabogal",
+        "postura": "en contra",
+        "tema": "Salud",
+        "dijo": "Denunció el desabastecimiento de medicamentos en el hospital Sabogal.",
+        "proyecto": "",
+        "id": "diputados:arminta valencia"
+      },
+      {
+        "orador": "Yesica Benítez",
+        "cargo": "legislador",
+        "sobre": "Reestructuración de direcciones del Ministerio de Salud",
+        "postura": "en contra",
+        "tema": "Salud",
+        "dijo": "Cuestionó la eliminación de direcciones ejecutivas en el Ministerio.",
+        "proyecto": "",
+        "id": "diputados:benitez barrionuevo"
+      },
+      {
+        "orador": "Marco Flores Baldezán",
+        "cargo": "legislador",
+        "sobre": "Reestructuración de direcciones del Ministerio de Salud",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Pidió que el Ministerio informe sobre la reestructuración.",
+        "proyecto": "",
+        "id": "diputados:flores valdizan"
+      },
+      {
+        "orador": "Leo de Paz",
+        "cargo": "legislador",
+        "sobre": "Ejecución presupuestal contra el dengue",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Propuso oficiar a los gobiernos regionales por el dengue.",
+        "proyecto": "",
+        "id": "diputados:de paz lancho"
+      },
+      {
+        "orador": "Aldo Valdez",
+        "cargo": "legislador",
+        "sobre": "Reunión del Colegio de Obstetras con el ministro",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Propuso citar al ministro para atender a obstetras.",
+        "proyecto": "",
+        "id": "senado:melgar valdez"
+      },
+      {
+        "orador": "Mary",
+        "cargo": "legislador",
+        "sobre": "Gestión de salud en gobiernos regionales",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Pidió mayor presión a los gobiernos regionales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Marco Flores Baldezán",
+        "cargo": "legislador",
+        "sobre": "Dictámenes de la comisión de salud",
+        "postura": "a favor",
+        "tema": "Salud",
+        "dijo": "Respaldó los dictámenes presentados en la sesión.",
+        "proyecto": "",
+        "id": "diputados:flores valdizan"
+      },
+      {
+        "orador": "Yesica Benítez",
+        "cargo": "legislador",
+        "sobre": "Reforma de la tarifa supletoria",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Informó sobre la tarifa supletoria en la reforma.",
+        "proyecto": "",
+        "id": "diputados:benitez barrionuevo"
+      },
+      {
+        "orador": "Flores Balizán",
+        "cargo": "legislador",
+        "sobre": "Aprobación de tres dictámenes de salud",
+        "postura": "a favor",
+        "tema": "Salud",
+        "dijo": "Respaldó los tres dictámenes presentados durante la sesión.",
+        "proyecto": "",
+        "id": "diputados:flores valdizan"
+      },
+      {
+        "orador": "Yícica Benítez",
+        "cargo": "legislador",
+        "sobre": "Proposición Legislativa 01-2026-2031-CD",
+        "postura": "a favor",
+        "tema": "Salud",
+        "dijo": "Respaldó la propuesta mencionando la importancia de la tarifa supletoria.",
+        "proyecto": "PL 01-2026-2031-CD",
+        "id": "diputados:benitez barrionuevo"
+      },
+      {
+        "orador": "Paula Martínez",
+        "cargo": "legislador",
+        "sobre": "Proposición Legislativa 045-2026-2031-CD",
+        "postura": "con observaciones",
+        "tema": "Salud",
+        "dijo": "Manifestó que la propuesta es justa pero requiere intervención del MEF.",
+        "proyecto": "PL 045-2026-2031-CD",
+        "id": null
+      },
+      {
+        "orador": "Luis William Dyer Fernández",
+        "cargo": "ministro o autoridad",
+        "sobre": "Inasistencia a la sesión ordinaria",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Justificó su ausencia para atender zonas afectadas por El Niño.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=eu0Ztx6qKKk"
+  },
+  "HADri4YRe3M": {
+    "fecha": "2026-12-01",
+    "organo": "Comisión de Defensa Nacional",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Palomino Pacheco Amalia",
+        "cargo": "legislador",
+        "sobre": "fiscalización del presupuesto en el sur",
+        "postura": "propone",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Pidió fiscalizar el presupuesto destinado al sur.",
+        "proyecto": "",
+        "id": "diputados:palomino pacheco"
+      },
+      {
+        "orador": "Javier Castro",
+        "cargo": "legislador",
+        "sobre": "participación de fuerzas armadas en obras",
+        "postura": "a favor",
+        "tema": "Infraestructura",
+        "dijo": "Propuso que las fuerzas armadas ayuden en obras paralizadas.",
+        "proyecto": "PL 00067-2031-CD",
+        "id": "diputados:castro cruz"
+      },
+      {
+        "orador": "Gatica Vega Francisco",
+        "cargo": "legislador",
+        "sobre": "carácter de las opiniones del Ejecutivo",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Explicó que las opiniones del Ejecutivo son referenciales.",
+        "proyecto": "PL 00067-2031-CD",
+        "id": "diputados:gatica vega"
+      },
+      {
+        "orador": "Cochado",
+        "cargo": "legislador",
+        "sobre": "Custodia de pruebas de evaluación policial",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Explicó que la policía garantizará la custodia de las evaluaciones para posibles quejas.",
+        "proyecto": "00067-2031-CD",
+        "id": "diputados:colchado huamani"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=HADri4YRe3M"
+  },
+  "fb_2172980826942993": {
+    "fecha": "2026-12-01",
+    "organo": "Comisión de Justicia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Josebeth Jaramillo",
+        "cargo": "legislador",
+        "sobre": "Régimen de prescripción disciplinaria judicial",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso modificar el régimen de prescripción disciplinaria.",
+        "proyecto": "Reformatoria al Código de la Función Judicial",
+        "id": "EC:jaramillo rodriguez"
+      },
+      {
+        "orador": "Marco Almedo",
+        "cargo": "legislador",
+        "sobre": "Unificación de la reforma judicial",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso unificar la reforma con el proyecto general.",
+        "proyecto": "Reformatoria al Código de la Función Judicial",
+        "id": "EC:olmedo arias"
+      },
+      {
+        "orador": "Estefanía Granda",
+        "cargo": "invitado",
+        "sobre": "Procedimientos para los concursos judiciales",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Pidió ajustes técnicos en los concursos de la judicatura.",
+        "proyecto": "Reformatoria al Código de la Función Judicial",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=2172980826942993"
+  }
+}
