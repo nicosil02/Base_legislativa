@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "ANdQ7RryOU4",
   "xFa9V6y8irs",
   "AVQLA8wwh5I",
   "F4MpBbNtBQg",
@@ -299,17 +298,10 @@
   "w9wDe1QQy2k",
   "HADri4YRe3M",
   "fb_1155183253553920",
-  "fb_2172980826942993"
+  "fb_2172980826942993",
+  "XDopNADUSes"
  ],
  "sesiones": [
-  {
-   "id": "ANdQ7RryOU4",
-   "titulo": "🔴EN VIVO: Comisión de Inclusión Social de la Cámara de Diputados | 28/09/2026",
-   "tipo": "Comision: Inclusion Social",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=ANdQ7RryOU4",
-   "visto_at": "2026-09-28T15:38:01Z"
-  },
   {
    "id": "xFa9V6y8irs",
    "titulo": "🔴EN VIVO: Comisión de Defensa del Consumidor y Regulación de los Servicios Públicos l 28/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=2172980826942993",
    "visto_at": "2026-12-01T16:13:27Z"
+  },
+  {
+   "id": "XDopNADUSes",
+   "titulo": "🔴EN VIVO: Comisión de Infraestructura, Vivienda y Transportes de la Cámara de Diputados | 01/12/2026",
+   "tipo": "Comision: Transportes",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=XDopNADUSes",
+   "visto_at": "2026-12-01T17:12:53Z"
   }
  ],
  "avisado": {
