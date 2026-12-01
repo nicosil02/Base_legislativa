@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "w3odhH37Y8g",
   "vOmL2yLIyBM",
   "zBYMjnaQr5w",
   "VtjEoqHvp0M",
@@ -299,17 +298,10 @@
   "hZ5yeA0IZLw",
   "fb_1049512158172786",
   "eW7Vnr3TInc",
-  "56ZR901NVZo"
+  "56ZR901NVZo",
+  "36ZT9Rp5kjw"
  ],
  "sesiones": [
-  {
-   "id": "w3odhH37Y8g",
-   "titulo": "🔴EN VIVO: Sesión de la Comisión de Ética Parlamentaria de la Cámara de Diputados | 28/09/2026",
-   "tipo": "Comision: Etica Parlamentaria",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=w3odhH37Y8g",
-   "visto_at": "2026-09-28T21:22:57Z"
-  },
   {
    "id": "vOmL2yLIyBM",
    "titulo": "🔴EN VIVO: Sesión de la Comision de Salud de la Cámara de Diputados | 29/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=56ZR901NVZo",
    "visto_at": "2026-12-01T20:41:19Z"
+  },
+  {
+   "id": "36ZT9Rp5kjw",
+   "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores  | 01/12/2026",
+   "tipo": "Comision: Constitucion",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=36ZT9Rp5kjw",
+   "visto_at": "2026-12-01T21:12:48Z"
   }
  ],
  "avisado": {
