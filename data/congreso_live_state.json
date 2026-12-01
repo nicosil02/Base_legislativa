@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "ij0Hio-l_aI",
   "4H1DJbgx1Cw",
   "DlrnhARfHeE",
   "qJu6SEFNHnw",
@@ -299,16 +298,10 @@
   "7b9RY1LOHKc",
   "Q1m0-aLwDG4",
   "LuJebtDmWdQ",
-  "GZVHA_oNka4"
+  "GZVHA_oNka4",
+  "eu0Ztx6qKKk"
  ],
  "sesiones": [
-  {
-   "id": "ij0Hio-l_aI",
-   "titulo": "🔴EN VIVO: Sesión de la Comisión de Procedimientos Especiales del Senado de la República | 23/09/2026",
-   "tipo": "Comision: Procedimientos Especiales",
-   "url": "https://www.youtube.com/watch?v=ij0Hio-l_aI",
-   "visto_at": "2026-09-23T20:01:39Z"
-  },
   {
    "id": "4H1DJbgx1Cw",
    "titulo": "🔴EN VIVO: Sesión de la Comisión de Procedimientos Especiales del Senado de la República | 23/09/2026",
@@ -2697,6 +2690,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=GZVHA_oNka4",
    "visto_at": "2026-11-30T21:20:18Z"
+  },
+  {
+   "id": "eu0Ztx6qKKk",
+   "titulo": "🔴EN VIVO: Sesión de la Comisión de Salud de la Cámara de Diputados | 01/12/2026",
+   "tipo": "Comision: Salud",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=eu0Ztx6qKKk",
+   "visto_at": "2026-12-01T13:38:55Z"
   }
  ],
  "avisado": {
