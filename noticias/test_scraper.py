@@ -164,3 +164,27 @@ def test_parse_asamblea_ec_lee_boletines_con_fecha_y_resumen():
     assert n["url"] == "https://www.asambleanacional.gob.ec/es/noticia/120576-seguridad"
     assert n["fecha_pub"] == "2026-10-31T18:06:00Z"
     assert n["resumen"] == "La Comisión aprobó el informe."
+
+
+def test_gobpe_busqueda_noticias():
+    """La busqueda de gob.pe tambien trae noticias (Fusarium DRA Piura, 28/11/2026)."""
+    from noticias.scraper import fetch_gobpe
+
+    class R:
+        def raise_for_status(self): pass
+        def json(self):
+            return {"data": {"attributes": {"results": [
+                {"url": "<a href='/institucion/regionpiura-dra/noticias/1482237-pip'>PIP Banano evita la dispersion del Fusarium R4T</a>",
+                 "content": "Medidas de bioseguridad", "publication": "28 de noviembre de 2026 - 5:00 p. m.",
+                 "content_sub_title_card": "REGIONPIURA-DRA"},
+                {"url": "<a href='/x'>Feria de cacao</a>", "content": "nada", "publication": "28 de noviembre de 2026"},
+            ]}}}
+
+    class S:
+        def get(self, url, params=None, timeout=None):
+            assert ("contenido[]", "noticias") in params
+            return R()
+
+    out = fetch_gobpe({"busqueda": "Fusarium", "contenido": "noticias", "exige": r"fusarium"}, S())
+    assert [o["titulo"] for o in out] == ["PIP Banano evita la dispersion del Fusarium R4T"]
+    assert out[0]["tags"] == "noticias" and out[0]["fecha_pub"].startswith("2026-11-28")

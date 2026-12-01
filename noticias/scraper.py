@@ -395,7 +395,10 @@ def _gobpe_busqueda(fuente: dict, session: requests.Session, timeout: int) -> li
     Sirve para las prepublicaciones ("disponen la publicacion del proyecto"):
     la norma antes de que salga. `exige` descarta el ruido de municipios cuyo
     texto no tiene la frase de verdad (la busqueda de gob.pe es difusa)."""
-    params = [("contenido[]", "normas"), ("term", fuente["busqueda"]), ("sort_by", "recent")]
+    # contenido="noticias" sirve para temas que solo publica una oficina regional
+    # (ej. Fusarium R4T de la DRA Piura, 28/11/2026), que no seguimos por institucion.
+    contenido = fuente.get("contenido", "normas")
+    params = [("contenido[]", contenido), ("term", fuente["busqueda"]), ("sort_by", "recent")]
     try:
         r = session.get(GOBPE_API, params=params, timeout=timeout)
         r.raise_for_status()
@@ -409,14 +412,15 @@ def _gobpe_busqueda(fuente: dict, session: requests.Session, timeout: int) -> li
         href = re.search(r'href=[\'"]([^\'"]+)', it.get("url", "") or "")
         content = _strip_html(it.get("content") or "")
         fecha = _parse_gobpe_date(it.get("publication"))
-        if not href or not fecha or not exige.search(content):
-            continue
         entidad = _strip_html(it.get("content_sub_title_card") or "")
         nombre = _strip_html(it.get("url") or "")
+        if not href or not fecha or not exige.search(f"{nombre} {content}"):
+            continue
+        noticia = contenido == "noticias"
         out.append({"url": urljoin("https://www.gob.pe", href.group(1)),
-                    "titulo": f"{entidad} — {nombre}: {content}"[:500],
-                    "resumen": content[:500], "fecha_pub": fecha, "autor": None,
-                    "tags": "normas|prepublicacion"})
+                    "titulo": (nombre if noticia else f"{entidad} — {nombre}: {content}")[:500],
+                    "resumen": content[:500], "fecha_pub": fecha, "autor": entidad if noticia else None,
+                    "tags": "noticias" if noticia else "normas|prepublicacion"})
     return out
 
 

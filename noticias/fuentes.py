@@ -285,6 +285,11 @@ FUENTES_PE: list[dict] = [
     {"categoria": "Institucion", "pais": "PE", "nombre": "Prepublicaciones (fichas y reglamentos)",
      "url": "https://www.gob.pe/busquedas?contenido[]=normas", "tipo": "gobpe",
      "busqueda": "prepublicacion", "exige": r"pre-?publicaci[oó]n"},
+    {"categoria": "Temas Agrarios", "pais": "PE", "nombre": "Fusarium R4T (noticias gob.pe)",
+     "url": "https://www.gob.pe/busquedas?contenido[]=noticias", "tipo": "gobpe", "contenido": "noticias",
+     "busqueda": "Fusarium", "exige": r"fusarium|r4t",
+     "notas": "Noticias de cualquier entidad, sobre todo la DRA Piura, que no seguimos por institucion "
+              "(PIP Banano 28/11/2026 se perdio por eso)."},
     {"categoria": "Temas Salud", "pais": "PE", "nombre": "CENARES", "url": "https://www.gob.pe/cenares",
      "tipo": "gobpe", "notas": "Compras centralizadas de medicamentos del MINSA (sus normas)."},
     {"categoria": "Temas Salud", "pais": "PE", "nombre": "EsSalud", "url": "https://www.gob.pe/essalud",
