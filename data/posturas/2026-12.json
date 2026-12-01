@@ -681,5 +681,612 @@
     "v": 4,
     "dichos": [],
     "url": "https://www.facebook.com/watch/?v=1880920643354194"
+  },
+  "LuJebtDmWdQ": {
+    "fecha": "2026-12-01",
+    "organo": "Comisión de Ética Parlamentaria",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Javier",
+        "cargo": "legislador",
+        "sobre": "Críticas de la prensa a la autoridad",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Defendió la integridad del presidente ante las críticas de la prensa.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Catherine Norma Palomino Casavilca",
+        "cargo": "legislador",
+        "sobre": "denuncia por chats de WhatsApp",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Negó su participación en los chats de WhatsApp difundidos.",
+        "proyecto": "",
+        "id": "diputados:palomino casavilca"
+      },
+      {
+        "orador": "Catherine Norma Palomino Casavilca",
+        "cargo": "legislador",
+        "sobre": "mensaje de apoyo económico",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Declaró desconocer el mensaje de apoyo económico de Michel Muguerza.",
+        "proyecto": "",
+        "id": "diputados:palomino casavilca"
+      },
+      {
+        "orador": "Catherine Norma Palomino Casavilca",
+        "cargo": "legislador",
+        "sobre": "cotización de cuadros",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Explicó que solo solicitó una cotización que nunca se concretó.",
+        "proyecto": "",
+        "id": "diputados:palomino casavilca"
+      },
+      {
+        "orador": "Catherine Norma Palomino Casavilca",
+        "cargo": "legislador",
+        "sobre": "encargo a Enver Celada",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Negó haber realizado cualquier tipo de encargo al trabajador Celada.",
+        "proyecto": "",
+        "id": "diputados:palomino casavilca"
+      },
+      {
+        "orador": "Catherine Norma Palomino Casavilca",
+        "cargo": "legislador",
+        "sobre": "financiamiento de bienes por personal",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Aseguró no haber recibido ningún bien financiado por su personal.",
+        "proyecto": "",
+        "id": "diputados:palomino casavilca"
+      },
+      {
+        "orador": "Catherine Norma Palomino Casavilca",
+        "cargo": "legislador",
+        "sobre": "reembolsos de dinero",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Explicó que los reembolsos se debieron a fallas del aplicativo.",
+        "proyecto": "",
+        "id": "diputados:palomino casavilca"
+      },
+      {
+        "orador": "Catherine Norma Palomino Casavilca",
+        "cargo": "legislador",
+        "sobre": "renuncias del personal",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Indicó que las renuncias del equipo fueron de carácter voluntario.",
+        "proyecto": "",
+        "id": "diputados:palomino casavilca"
+      },
+      {
+        "orador": "Catherine Norma Palomino Casavilca",
+        "cargo": "legislador",
+        "sobre": "carta de Enver Celada",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Negó haber solicitado al trabajador que presentara su renuncia.",
+        "proyecto": "",
+        "id": "diputados:palomino casavilca"
+      },
+      {
+        "orador": "Catherine Norma Palomino Casavilca",
+        "cargo": "legislador",
+        "sobre": "esclarecimiento de los hechos",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Informó que se reunió con su equipo para aclarar la situación.",
+        "proyecto": "",
+        "id": "diputados:palomino casavilca"
+      },
+      {
+        "orador": "Catherine Norma Palomino Casavilca",
+        "cargo": "legislador",
+        "sobre": "selección de su personal",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Explicó que selecciona a su personal basándose en la confianza.",
+        "proyecto": "",
+        "id": "diputados:palomino casavilca"
+      },
+      {
+        "orador": "Shuni Michel Muger Samego",
+        "cargo": "invitado",
+        "sobre": "creación del grupo WhatsApp",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Admitió haber creado el grupo de WhatsApp de forma independiente.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Shuni Michel Muger Samego",
+        "cargo": "invitado",
+        "sobre": "gastos internos del despacho",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Explicó que el mensaje se refería a coordinaciones de alimentos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Shuni Michel Muger Samego",
+        "cargo": "invitado",
+        "sobre": "apoyo económico de trabajadores",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Afirmó que la diputada nunca solicitó dinero a los trabajadores.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Shuni Michel Muger Samego",
+        "cargo": "invitado",
+        "sobre": "cotización de cuadros",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Confirmó que la cotización de cuadros nunca se concretó.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Shuni Michel Muger Samego",
+        "cargo": "invitado",
+        "sobre": "reembolsos de la diputada",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Explicó que los reembolsos eran por fallas en el aplicativo.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Shuni Michel Muger Samego",
+        "cargo": "invitado",
+        "sobre": "uso del nombre de la diputada",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Admitió haber usado el nombre de la diputada por error.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Shuni Michel Muger Samego",
+        "cargo": "invitado",
+        "sobre": "devolución de dinero",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Aclaró que no hubo dinero que devolver por los cuadros.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Shuni Michel Muger Samego",
+        "cargo": "invitado",
+        "sobre": "encubrimiento de irregularidades",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Aseguró no estar encubriendo ninguna irregularidad en su declaración.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Catherine Elpidia Quispe Vidalón",
+        "cargo": "invitado",
+        "sobre": "mensajes sobre cuadros",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Reconoció haber escrito mensajes relacionados con la compra de cuadros.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Catherine Elpidia Quispe Vidalón",
+        "cargo": "invitado",
+        "sobre": "pedido de la diputada",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Negó que la diputada indicara quién pagaría los cuadros.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Catherine Elpidia Quispe Vidalón",
+        "cargo": "invitado",
+        "sobre": "aportes económicos",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Afirmó que no realizó ningún aporte económico al despacho.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Catherine Elpidia Quispe Vidalón",
+        "cargo": "invitado",
+        "sobre": "motivo de su renuncia",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Declaró que su renuncia fue una decisión voluntaria.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Quispe Vidalón Catherine Elpidia",
+        "cargo": "invitado",
+        "sobre": "mensajes de WhatsApp sobre compras",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Comentó su identidad en los mensajes de WhatsApp.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Figueredo Muñoz César Roberto",
+        "cargo": "invitado",
+        "sobre": "coordinación de gastos en el despacho",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Comentó que desconocía pedidos de gastos del despacho.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ramos Sánchez Yuli Angélica",
+        "cargo": "invitado",
+        "sobre": "supuestos gastos ordenados por la diputada",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Comentó que no recibió órdenes de compra directas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Celada Rabanal Enver Thomas",
+        "cargo": "invitado",
+        "sobre": "uso del nombre de la diputada",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Comentó que usó el nombre de la diputada.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Bernola Ortiz Ricardo",
+        "cargo": "invitado",
+        "sobre": "coordinación de gastos en el despacho",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Comentó que la diputada no solicitaba aportes.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Silvia Carolina Romoastete",
+        "cargo": "invitado",
+        "sobre": "condiciones laborales en el despacho",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció maltrato laboral en el despacho de la diputada.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Denis Ronillo Richche Zambrano",
+        "cargo": "invitado",
+        "sobre": "mensajes de coordinación de gastos",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Comentó que no recibió mensajes de coordinación de gastos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Paliza Araujo Marco Antonio",
+        "cargo": "invitado",
+        "sobre": "solicitud de dinero para la diputada",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció que se le pedía dinero para la diputada.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Catherine Palomino Gazavilga",
+        "cargo": "legislador",
+        "sobre": "denuncias de solicitud de aportes",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Rechazó las acusaciones de solicitar aportes económicos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ctherine Villalón",
+        "cargo": "legislador",
+        "sobre": "Investigación de su conducta",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Defendió su integridad y solicitó la intervención de su abogado en la sesión.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ctherine Villalón",
+        "cargo": "legislador",
+        "sobre": "Conducta de sus trabajadores",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Explicó que las colectas de sus trabajadores eran para consumo personal.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=LuJebtDmWdQ"
+  },
+  "1EmxblFarLc": {
+    "fecha": "2026-12-01",
+    "organo": "Comisión de Energía y Minas",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Analí Márquez Huanca",
+        "cargo": "legislador",
+        "sobre": "derogación del Decreto Legislativo 1740",
+        "postura": "a favor",
+        "tema": "Energía",
+        "dijo": "Defendió la derogación del Decreto Legislativo 1740 para evitar la doble tarifa.",
+        "proyecto": "PL 755-2026-2031-CD",
+        "id": "diputados:marquez huanca"
+      },
+      {
+        "orador": "Jesús Pérez Alcahuaman",
+        "cargo": "legislador",
+        "sobre": "sustentación de su proposición legislativa",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Pidió sustentar su proposición legislativa antes de continuar con el orden del día.",
+        "proyecto": "PL 786-2026",
+        "id": "diputados:perez alccahuaman"
+      },
+      {
+        "orador": "Omar Coquesa",
+        "cargo": "legislador",
+        "sobre": "consulta de opiniones institucionales",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso solicitar la opinión de instituciones especializadas antes de emitir dictamen.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Jesús Pérez Alcahuaman",
+        "cargo": "legislador",
+        "sobre": "formalización de la pequeña minería",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Sustentó la ampliación del proceso de formalización minera hasta diciembre de 2030.",
+        "proyecto": "PL 786-2026-2031-CD",
+        "id": "diputados:perez alccahuaman"
+      },
+      {
+        "orador": "Analí Márquez Huanca",
+        "cargo": "legislador",
+        "sobre": "continuación de su exposición",
+        "postura": "comenta",
+        "tema": "Energía",
+        "dijo": "Solicitó continuar con su exposición para evitar mayores dilaciones en la sesión.",
+        "proyecto": "",
+        "id": "diputados:marquez huanca"
+      },
+      {
+        "orador": "Jesús Pérez Alcahuaman",
+        "cargo": "legislador",
+        "sobre": "análisis costo beneficio del proyecto",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Informó que su proyecto no generará gastos adicionales al tesoro público.",
+        "proyecto": "PL 786-2026",
+        "id": "diputados:perez alccahuaman"
+      },
+      {
+        "orador": "Analí Márquez Huanca",
+        "cargo": "legislador",
+        "sobre": "Continuación de la exposición de Jesús",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Pidió que se permita concluir la exposición del diputado Jesús.",
+        "proyecto": "",
+        "id": "diputados:marquez huanca"
+      },
+      {
+        "orador": "Jesús",
+        "cargo": "legislador",
+        "sobre": "Proyecto de ley 786-2026",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Defendió el análisis costo beneficio del proyecto 786-2026.",
+        "proyecto": "PL 786-2026",
+        "id": null
+      },
+      {
+        "orador": "Jesús",
+        "cargo": "legislador",
+        "sobre": "Proyecto de ley 608 del Ejecutivo",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Cuestionó la visión fiscalizadora del proyecto de ley 608.",
+        "proyecto": "PL 608",
+        "id": null
+      },
+      {
+        "orador": "Analí Márquez Huanca",
+        "cargo": "legislador",
+        "sobre": "Ley de pequeña minería y minería artesanal",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Sustentó el texto sustitutorio de la pequeña minería.",
+        "proyecto": "PL 254-2026",
+        "id": "diputados:marquez huanca"
+      },
+      {
+        "orador": "Analí Márquez Huanca",
+        "cargo": "legislador",
+        "sobre": "formalización de la minería artesanal",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Propuso la formalización de la minería artesanal mediante el PL 1740.",
+        "proyecto": "PL 1740",
+        "id": "diputados:marquez huanca"
+      },
+      {
+        "orador": "Vladimir Sonco Villanueva",
+        "cargo": "legislador",
+        "sobre": "ley de pequeña minería y ancestral",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Defendió su proyecto PL 254-2031-CD para la formalización minera.",
+        "proyecto": "PL 254-2031-CD",
+        "id": "diputados:sonco villanueva"
+      },
+      {
+        "orador": "Raúl Jesús Camargo",
+        "cargo": "legislador",
+        "sobre": "proyecto de formalización minera",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Respaldó el proyecto de ley tras realizar siete audiencias nacionales.",
+        "proyecto": "PL 254-2031-CD",
+        "id": "diputados:camargo porta"
+      },
+      {
+        "orador": "Raúl Camargo",
+        "cargo": "legislador",
+        "sobre": "Regulación de las concesiones mineras",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Defendió la necesidad de regular las concesiones para proteger al minero artesanal.",
+        "proyecto": "PL 756-2031-CD",
+        "id": "diputados:camargo porta"
+      },
+      {
+        "orador": "Amalia Palomino Pacheco",
+        "cargo": "legislador",
+        "sobre": "Apoyo a mineros artesanales",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Propuso la Proposición Legislativa 00933-2026 para apoyar a los mineros artesanales.",
+        "proyecto": "PL 00933-2026",
+        "id": "diputados:palomino pacheco"
+      },
+      {
+        "orador": "Frank Lecker Torres",
+        "cargo": "legislador",
+        "sobre": "Formalización minera sin burocracia",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Propuso que la formalización minera se realice en ciento veinte días hábiles.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Idés Poma",
+        "cargo": "legislador",
+        "sobre": "Propuestas para minería luvial",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Propuso cinco medidas para mejorar la minería luvial en Madre de Dios.",
+        "proyecto": "",
+        "id": "diputados:poma huamani"
+      },
+      {
+        "orador": "Yanmarco Quezada Castro",
+        "cargo": "legislador",
+        "sobre": "Formalización de la minería",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Cuestionó que el Reinfo fomente la impunidad y la criminalidad minera.",
+        "proyecto": "",
+        "id": "diputados:quezada castro"
+      },
+      {
+        "orador": "Kim",
+        "cargo": "legislador",
+        "sobre": "Revisión del proceso de formalización",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Rechazó la reincorporación de mineros excluidos del Reinfo.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Jaime Abenzur Pinasco",
+        "cargo": "legislador",
+        "sobre": "Inseguridad jurídica del dictamen",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Denunció la inseguridad jurídica y la ampliación de la exención penal.",
+        "proyecto": "",
+        "id": "diputados:abensur pinasco"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=1EmxblFarLc"
+  },
+  "fb_1049512158172786": {
+    "fecha": "2026-12-01",
+    "organo": "Comisión de Derecho a la Salud",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Jorge Fabricio Tamayo Treviño",
+        "cargo": "legislador",
+        "sobre": "Proyecto de Objeción de Conciencia",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Defendió el Proyecto de Objeción de Conciencia para profesionales.",
+        "proyecto": "Proyecto de Objeción de Conciencia",
+        "id": "EC:tamayo trivino"
+      },
+      {
+        "orador": "Maribel Encadenda",
+        "cargo": "autoridad",
+        "sobre": "Unificación de proyectos de ley",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Informó la viabilidad técnica de unificar los proyectos de ley.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Greys Alexandra Suárez Morales",
+        "cargo": "legislador",
+        "sobre": "Unificación de proyectos de ley",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Propuso unificar el Proyecto de Objeción de Conciencia con la eutanasia.",
+        "proyecto": "Proyecto de Objeción de Conciencia",
+        "id": "EC:suarez morales"
+      },
+      {
+        "orador": "Cristina Aco",
+        "cargo": "legislador",
+        "sobre": "Unificación de proyectos de ley",
+        "postura": "en contra",
+        "tema": "Salud",
+        "dijo": "Denunció que la unificación de proyectos busca retrasar el trámite.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1049512158172786"
   }
 }
