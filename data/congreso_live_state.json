@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "5O6nUoysRYU",
   "GbF8Pc_j7d8",
   "w3odhH37Y8g",
   "vOmL2yLIyBM",
@@ -299,17 +298,10 @@
   "XDopNADUSes",
   "fb_1880920643354194",
   "hZ5yeA0IZLw",
-  "fb_1049512158172786"
+  "fb_1049512158172786",
+  "eW7Vnr3TInc"
  ],
  "sesiones": [
-  {
-   "id": "5O6nUoysRYU",
-   "titulo": "🔴EN VIVO: Audiencia pública descentralizada de la Comisión de Inclusión Social",
-   "tipo": "Comision: Inclusion Social",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=5O6nUoysRYU",
-   "visto_at": "2026-09-28T19:46:40Z"
-  },
   {
    "id": "GbF8Pc_j7d8",
    "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 28/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1049512158172786",
    "visto_at": "2026-12-01T20:12:02Z"
+  },
+  {
+   "id": "eW7Vnr3TInc",
+   "titulo": "🔴EN VIVO: Comisión en asuntos de Gestión del Estado y Contraloría  | 01/11/2026",
+   "tipo": "Comision: Gestion Del Estado",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=eW7Vnr3TInc",
+   "visto_at": "2026-12-01T20:21:22Z"
   }
  ],
  "avisado": {
