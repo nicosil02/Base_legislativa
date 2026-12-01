@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "xFa9V6y8irs",
   "AVQLA8wwh5I",
   "F4MpBbNtBQg",
   "5O6nUoysRYU",
@@ -299,17 +298,10 @@
   "HADri4YRe3M",
   "fb_1155183253553920",
   "fb_2172980826942993",
-  "XDopNADUSes"
+  "XDopNADUSes",
+  "fb_1880920643354194"
  ],
  "sesiones": [
-  {
-   "id": "xFa9V6y8irs",
-   "titulo": "🔴EN VIVO: Comisión de Defensa del Consumidor y Regulación de los Servicios Públicos l 28/09/2026",
-   "tipo": "Comision: Defensa Del Consumidor",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=xFa9V6y8irs",
-   "visto_at": "2026-09-28T16:06:28Z"
-  },
   {
    "id": "AVQLA8wwh5I",
    "titulo": "🔴EN VIVO: Comisión en asuntos de Salud, Mujer y Desarrollo Social y Digital del Senado l 28/09/26",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=XDopNADUSes",
    "visto_at": "2026-12-01T17:12:53Z"
+  },
+  {
+   "id": "fb_1880920643354194",
+   "titulo": "Sesión No. 098-CEPDTSS-2025-2027",
+   "tipo": "Comision: Derecho al Trabajo (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1880920643354194",
+   "visto_at": "2026-12-01T19:01:47Z"
   }
  ],
  "avisado": {
