@@ -215,5 +215,471 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=2172980826942993"
+  },
+  "fb_1155183253553920": {
+    "fecha": "2026-12-01",
+    "organo": "Comisión de Educación",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Ana Belén Yelado Arte",
+        "cargo": "legislador",
+        "sobre": "cambio del orden del día",
+        "postura": "propone",
+        "tema": "Educación",
+        "dijo": "Propuso incluir la comparecencia de Rolando Vera en el orden del día.",
+        "proyecto": "",
+        "id": "EC:yela duarte"
+      },
+      {
+        "orador": "Rosa Cecilia Baltazar",
+        "cargo": "legislador",
+        "sobre": "proyecto de inteligencia artificial",
+        "postura": "comenta",
+        "tema": "Tecnología",
+        "dijo": "Presentó los ejes del proyecto de inteligencia artificial.",
+        "proyecto": "Ley de Inteligencia Artificial",
+        "id": "EC:baltazar yucailla"
+      },
+      {
+        "orador": "Cristóbal Montúfar",
+        "cargo": "invitado",
+        "sobre": "regulación de la inteligencia artificial",
+        "postura": "con observaciones",
+        "tema": "Tecnología",
+        "dijo": "Recomendó regular la conducta y no la tecnología.",
+        "proyecto": "Ley de Inteligencia Artificial",
+        "id": null
+      },
+      {
+        "orador": "Alex Tua Panta",
+        "cargo": "legislador",
+        "sobre": "preparación para regular la IA",
+        "postura": "pregunta",
+        "tema": "Tecnología",
+        "dijo": "Preguntó si el país está listo para regular la IA.",
+        "proyecto": "Ley de Inteligencia Artificial",
+        "id": null
+      },
+      {
+        "orador": "Cristóbal Montúfar",
+        "cargo": "invitado",
+        "sobre": "capacidad de regulación de la IA",
+        "postura": "comenta",
+        "tema": "Tecnología",
+        "dijo": "Afirmó que ningún país está preparado para la IA.",
+        "proyecto": "Ley de Inteligencia Artificial",
+        "id": null
+      },
+      {
+        "orador": "Mónica Salazar",
+        "cargo": "legislador",
+        "sobre": "límites de la inteligencia artificial",
+        "postura": "pregunta",
+        "tema": "Tecnología",
+        "dijo": "Preguntó sobre los límites de la inteligencia artificial.",
+        "proyecto": "Ley de Inteligencia Artificial",
+        "id": "EC:salazar hidalgo"
+      },
+      {
+        "orador": "Cristóbal Montúfar",
+        "cargo": "invitado",
+        "sobre": "regulación mínima de la inteligencia artificial",
+        "postura": "propone",
+        "tema": "Tecnología",
+        "dijo": "Propuso una regulación mínima basada en riesgos.",
+        "proyecto": "Ley de Inteligencia Artificial",
+        "id": null
+      },
+      {
+        "orador": "Rosa Cecilia Baltazar",
+        "cargo": "legislador",
+        "sobre": "comparecencia de Rolando Vera",
+        "postura": "comenta",
+        "tema": "Educación",
+        "dijo": "Presentó la comparecencia del docente Rolando Vera.",
+        "proyecto": "",
+        "id": "EC:baltazar yucailla"
+      },
+      {
+        "orador": "Rolando Patricio Vera Rodas",
+        "cargo": "invitado",
+        "sobre": "trámite de su jubilación",
+        "postura": "comenta",
+        "tema": "Educación",
+        "dijo": "Relató su trayectoria deportiva y laboral.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Rolando Patricio Vera Rodas",
+        "cargo": "invitado",
+        "sobre": "trámite de jubilación de Rolando Vera",
+        "postura": "en contra",
+        "tema": "Educación",
+        "dijo": "Denunció la falta de cumplimiento de directrices de jubilación por parte de funcionarios en Cuenca.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ana Belenguel",
+        "cargo": "legislador",
+        "sobre": "trámite de jubilación de Rolando Vera",
+        "postura": "en contra",
+        "tema": "Educación",
+        "dijo": "Denunció que la funcionaria de talento humano no asume su responsabilidad institucional.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Alfredo Serral",
+        "cargo": "legislador",
+        "sobre": "derechos del deportista Rolando Vera",
+        "postura": "en contra",
+        "tema": "Deporte",
+        "dijo": "Exigió que se respeten los derechos legales del deportista frente al maltrato.",
+        "proyecto": "",
+        "id": "EC:serrano valladares"
+      },
+      {
+        "orador": "Moni",
+        "cargo": "legislador",
+        "sobre": "situación de jubilación de Rolando Vera",
+        "postura": "comenta",
+        "tema": "Educación",
+        "dijo": "Expresó su solidaridad ante la situación que atraviesa el invitado.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ana María Rafa",
+        "cargo": "legislador",
+        "sobre": "deuda salarial del magisterio",
+        "postura": "en contra",
+        "tema": "Educación",
+        "dijo": "Denunció la deuda de ciento veinte millones con el magisterio nacional.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "John Polanco",
+        "cargo": "legislador",
+        "sobre": "caso de Rolando Vera",
+        "postura": "en contra",
+        "tema": "Educación",
+        "dijo": "Denunció que la funcionaria actúa de forma personal y no institucional.",
+        "proyecto": "",
+        "id": "EC:polanco lara"
+      },
+      {
+        "orador": "Henry",
+        "cargo": "legislador",
+        "sobre": "derechos de los docentes",
+        "postura": "en contra",
+        "tema": "Educación",
+        "dijo": "Aseguró que la comisión fiscalizará el cumplimiento de los derechos docentes.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1155183253553920"
+  },
+  "w9wDe1QQy2k": {
+    "fecha": "2026-12-01",
+    "organo": "Comisión de Presupuesto",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Erick Wilfredo Laura Serrano",
+        "cargo": "ministro o autoridad",
+        "sobre": "Enfoque de programación presupuestaria top-down",
+        "postura": "comenta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Explicó la metodología del nuevo enfoque presupuestario top-down.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Segundo Tapia",
+        "cargo": "legislador",
+        "sobre": "Implementación del presupuesto top-down",
+        "postura": "con observaciones",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Cuestionó la definición de prioridades para los proyectos regionales.",
+        "proyecto": "",
+        "id": "senado:tapia bernal"
+      },
+      {
+        "orador": "José Moisés Chipana Chipana",
+        "cargo": "legislador",
+        "sobre": "Determinación de prioridades presupuestarias",
+        "postura": "pregunta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Preguntó si el MEF establecerá los techos presupuestarios unilateralmente.",
+        "proyecto": "",
+        "id": "senado:chipana chipana"
+      },
+      {
+        "orador": "Guillén Valencia",
+        "cargo": "legislador",
+        "sobre": "Distribución de recursos públicos",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Denunció que el enfoque podría aumentar las desigualdades territoriales.",
+        "proyecto": "",
+        "id": "diputados:guillen valencia"
+      },
+      {
+        "orador": "Félix Xun Zhang Apui",
+        "cargo": "legislador",
+        "sobre": "Continuidad de obras en Piura",
+        "postura": "pregunta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Preguntó sobre la asignación de recursos para las lluvias en Piura.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Hugo Isa Jahuana del Machoque",
+        "cargo": "legislador",
+        "sobre": "Atención de salud en Madre de Dios",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Propuso buscar cooperación internacional para mejorar la salud.",
+        "proyecto": "",
+        "id": "senado:del aguila cardenas"
+      },
+      {
+        "orador": "Jorge Velázquez",
+        "cargo": "legislador",
+        "sobre": "Control del gasto en planillas",
+        "postura": "con observaciones",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Cuestionó el elevado gasto presupuestario en planillas estatales.",
+        "proyecto": "",
+        "id": "senado:velasquez portocarrero"
+      },
+      {
+        "orador": "Carmela Paucará",
+        "cargo": "legislador",
+        "sobre": "Presupuesto para ollas comunes en Piura",
+        "postura": "propone",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Pidió un presupuesto excepcional para las ollas comunes en Piura.",
+        "proyecto": "",
+        "id": "diputados:paucara paxi"
+      },
+      {
+        "orador": "Absalom Vázquez Villanueva",
+        "cargo": "legislador",
+        "sobre": "Desastres en Piura y Tumbes",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Informó sobre posibles desastres naturales en las regiones del norte.",
+        "proyecto": "",
+        "id": "senado:vasquez villanueva"
+      },
+      {
+        "orador": "Absalom Vázquez Villanueva",
+        "cargo": "legislador",
+        "sobre": "Concesión de fosfatos de Bayovar",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Denunció la concesión de fosfatos de Bayovar a una empresa brasileña.",
+        "proyecto": "",
+        "id": "senado:vasquez villanueva"
+      },
+      {
+        "orador": "Absalom Vázquez Villanueva",
+        "cargo": "legislador",
+        "sobre": "Gestión de la ATU",
+        "postura": "en contra",
+        "tema": "Transporte",
+        "dijo": "Cuestionó la adenda de los corredores viales de la ATU.",
+        "proyecto": "",
+        "id": "senado:vasquez villanueva"
+      },
+      {
+        "orador": "Alfonso López Chavo",
+        "cargo": "legislador",
+        "sobre": "Inversión pública y macroeconomía",
+        "postura": "comenta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Comentó sobre la importancia de la inversión pública alineada.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Verónica Núñez Madi",
+        "cargo": "legislador",
+        "sobre": "Presupuesto 2027 para la región Ica",
+        "postura": "pregunta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Preguntó sobre los criterios del presupuesto para la región Ica.",
+        "proyecto": "",
+        "id": "diputados:yonz nunez"
+      },
+      {
+        "orador": "Hilmer Trujillo Cegarra",
+        "cargo": "legislador",
+        "sobre": "Programación presupuestaria 2027",
+        "postura": "pregunta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Preguntó sobre los criterios para garantizar la sostenibilidad fiscal.",
+        "proyecto": "",
+        "id": "diputados:trujillo zegarra"
+      },
+      {
+        "orador": "César Manuel Revilla-Villanueva",
+        "cargo": "legislador",
+        "sobre": "Apoyo a ollas comunes en Piura",
+        "postura": "a favor",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Respaldó la habilitación de recursos para ollas comunes en Piura.",
+        "proyecto": "",
+        "id": "diputados:revilla villanueva"
+      },
+      {
+        "orador": "Carlos Segarras Sánchez",
+        "cargo": "legislador",
+        "sobre": "Presupuesto para obras en Ica",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Denunció la exclusión de obras importantes en el presupuesto de Ica.",
+        "proyecto": "",
+        "id": "diputados:zegarra sanchez"
+      },
+      {
+        "orador": "Dominguez Abre",
+        "cargo": "legislador",
+        "sobre": "Situación financiera de la ANIN",
+        "postura": "pregunta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Preguntó sobre la situación presupuestal de la ANIN.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Viceministro de Hacienda",
+        "cargo": "ministro o autoridad",
+        "sobre": "Ayuda para las familias de Piura",
+        "postura": "comenta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Informó sobre el decreto de urgencia para atender a Piura.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "César Enrique Aguilar Surichaqui",
+        "cargo": "ministro o autoridad",
+        "sobre": "Resultados del control gubernamental",
+        "postura": "comenta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Informó sobre la ejecución de los programas presupuestales y control.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "César Enrique Aguilar Surichaqui",
+        "cargo": "ministro o autoridad",
+        "sobre": "Resultados de la Ley de Presupuesto",
+        "postura": "comenta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Informó sobre las causas y costos de las obras paralizadas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Carlos Alberto Segara Sánchez",
+        "cargo": "legislador",
+        "sobre": "Obras suspendidas en la región Ica",
+        "postura": "en contra",
+        "tema": "Infraestructura",
+        "dijo": "Denunció la suspensión de diversas obras en la región Ica.",
+        "proyecto": "",
+        "id": "diputados:zegarra sanchez"
+      },
+      {
+        "orador": "Walter Francisco Gago Rodríguez",
+        "cargo": "legislador",
+        "sobre": "Cumplimiento de recomendaciones de control",
+        "postura": "pregunta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Preguntó sobre el cumplimiento de las recomendaciones de control.",
+        "proyecto": "",
+        "id": "senado:gago rodriguez"
+      },
+      {
+        "orador": "Carlos Alberto Domínguez Herrera",
+        "cargo": "legislador",
+        "sobre": "Presencia del Contralor en el Congreso",
+        "postura": "propone",
+        "tema": "Polítca y control político",
+        "dijo": "Pidió la presencia física del Contralor ante las obras paralizadas.",
+        "proyecto": "",
+        "id": "diputados:dominguez herrera"
+      },
+      {
+        "orador": "Jorge Velázquez Portocarrero",
+        "cargo": "legislador",
+        "sobre": "Fraude en hospital de Ucayali",
+        "postura": "en contra",
+        "tema": "Infraestructura",
+        "dijo": "Denunció un fraude por un resonador magnético en Ucayali.",
+        "proyecto": "",
+        "id": "senado:velasquez portocarrero"
+      },
+      {
+        "orador": "Juana Gisela Ticona Coaila",
+        "cargo": "legislador",
+        "sobre": "Supervisión de oficinas de la Contraloría",
+        "postura": "propone",
+        "tema": "Polítca y control político",
+        "dijo": "Solicitó supervisar las oficinas de la Contraloría en las regiones.",
+        "proyecto": "",
+        "id": "senado:ticona cohaila"
+      },
+      {
+        "orador": "Gloria Hirachi Pizarro",
+        "cargo": "legislador",
+        "sobre": "Control de programas contra la anemia",
+        "postura": "pregunta",
+        "tema": "Salud",
+        "dijo": "Preguntó sobre el control de la alimentación en programas de anemia.",
+        "proyecto": "",
+        "id": "diputados:hirache pizarro"
+      },
+      {
+        "orador": "Hector Guillen Valencia",
+        "cargo": "legislador",
+        "sobre": "Obras paralizadas en Huancavelica",
+        "postura": "en contra",
+        "tema": "Infraestructura",
+        "dijo": "Denunció la falta de respuesta ante obras paralizadas en Huancavelica.",
+        "proyecto": "",
+        "id": "diputados:guillen valencia"
+      },
+      {
+        "orador": "Joaquín Yawritunke",
+        "cargo": "legislador",
+        "sobre": "Criterios de priorización del control",
+        "postura": "pregunta",
+        "tema": "Polítca y control político",
+        "dijo": "Consultó sobre los parámetros de priorización de las acciones de control.",
+        "proyecto": "",
+        "id": "senado:yauri tunque"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=w9wDe1QQy2k"
+  },
+  "fb_1880920643354194": {
+    "fecha": "2026-12-01",
+    "organo": "Comisión de Derecho al Trabajo",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [],
+    "url": "https://www.facebook.com/watch/?v=1880920643354194"
   }
 }
