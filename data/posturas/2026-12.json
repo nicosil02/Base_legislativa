@@ -1915,5 +1915,131 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=36ZT9Rp5kjw"
+  },
+  "fb_1505196311710375": {
+    "fecha": "2026-12-02",
+    "organo": "Comisión de Gobiernos Autónomos",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [],
+    "url": "https://www.facebook.com/watch/?v=1505196311710375"
+  },
+  "Azt16m9uVuA": {
+    "fecha": "2026-12-02",
+    "organo": "Comisión de Constitución",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Marco Pacheco",
+        "cargo": "legislador",
+        "sobre": "Comisión Bicameral de Inteligencia",
+        "postura": "propone",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Propuso una comisión de inteligencia bicameral para evitar la duplicidad de controles.",
+        "proyecto": "",
+        "id": "diputados:pacheco quispe"
+      },
+      {
+        "orador": "Ibe",
+        "cargo": "legislador",
+        "sobre": "Iniciativa de inteligencia",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Respaldó la iniciativa ante el flagelo de la criminalidad organizada.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Crecre",
+        "cargo": "legislador",
+        "sobre": "Comisión de Inteligencia bicameral",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Respaldó la creación de una comisión de inteligencia bicameral a futuro.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=Azt16m9uVuA"
+  },
+  "EU-9nlXkqGs": {
+    "fecha": "2026-12-02",
+    "organo": "Comisión de Gestión del Estado",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Fernández González",
+        "cargo": "legislador",
+        "sobre": "modificaciones al texto sustitutorio",
+        "postura": "propone",
+        "tema": "Trabajo",
+        "dijo": "Propuso modificaciones al texto sustitutorio para garantizar la permanencia de bomberos.",
+        "proyecto": "Texto sustitutorio",
+        "id": "diputados:fernandez gonzalez"
+      },
+      {
+        "orador": "Dominguez Herrera",
+        "cargo": "legislador",
+        "sobre": "presencia del ministro de Relaciones Exteriores",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Pidió la presencia inmediata del ministro de Relaciones Exteriores en la comisión.",
+        "proyecto": "",
+        "id": "diputados:dominguez herrera"
+      },
+      {
+        "orador": "Fernández González",
+        "cargo": "legislador",
+        "sobre": "debate sobre beneficios para bomberos",
+        "postura": "propone",
+        "tema": "Trabajo",
+        "dijo": "Pidió un cuarto intermedio para recoger más opiniones sobre el dictamen.",
+        "proyecto": "",
+        "id": "diputados:fernandez gonzalez"
+      },
+      {
+        "orador": "Presidenta",
+        "cargo": "legislador",
+        "sobre": "aclaración sobre incentivos perversos",
+        "postura": "comenta",
+        "tema": "Trabajo",
+        "dijo": "Comentó que la bonificación no generaba un incentivo perverso para los bomberos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Celis Castillo",
+        "cargo": "legislador",
+        "sobre": "urgencia de comparecencia ministerial",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Reiteró la necesidad de recibir al ministro de manera prioritaria.",
+        "proyecto": "",
+        "id": "diputados:celiz castillo"
+      },
+      {
+        "orador": "Presidenta",
+        "cargo": "legislador",
+        "sobre": "fallas en servicios de la misa papal",
+        "postura": "comenta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Informó sobre las fallas técnicas durante la misa presidida por el Papa.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Alfonso Carlos Espada y Garcés Alvear",
+        "cargo": "ministro o autoridad",
+        "sobre": "contrataciones para la misa del Papa",
+        "postura": "comenta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Defendió la legalidad de las contrataciones directas por desabastecimiento.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=EU-9nlXkqGs"
   }
 }
