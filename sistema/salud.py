@@ -35,6 +35,7 @@ MARGEN = timedelta(minutes=90)  # el cron nativo llega a atrasarse ~1 h en horas
 FALLAS_SEGUIDAS = 2
 HORAS_DATOS = 12  # refrescar-pe no corre de 22:00 a 08:00 Lima (10 h)
 CADA = timedelta(minutes=50)  # una revision por hora como mucho
+RECORDAR_HORA = 8  # Lima: desde esta hora, un recordatorio diario de lo que sigue roto
 
 
 def api(ruta: str):
@@ -170,16 +171,22 @@ def revisar(ahora: datetime | None = None, previos: dict | None = None) -> dict[
     return problemas
 
 
-def mensaje(previos: dict[str, str], ahora: dict[str, str]) -> str | None:
+def mensaje(previos: dict[str, str], ahora: dict[str, str], desde: dict[str, str] | None = None,
+            recordar: bool = False) -> str | None:
+    """Avisa lo nuevo y lo recuperado. Con `recordar` (una vez al dia) repite lo
+    que sigue roto con su fecha de inicio: un aviso unico se pierde en el chat
+    (Quien habla estuvo caido del 11/11 al 2/12 y nadie lo vio)."""
     nuevos = [m for k, m in ahora.items() if k not in previos]
     resueltos = [m for k, m in previos.items() if k not in ahora]
-    if not nuevos and not resueltos:
+    siguen = [f"{m} (roto desde {desde[k]})" if desde and k in desde else m
+              for k, m in ahora.items() if k in previos] if recordar else []
+    if not nuevos and not resueltos and not siguen:
         return None
     partes = []
-    if nuevos:
-        partes.append("⚠️ Algo se rompió en el Radar\n\n" + "\n".join(f"• {m}" for m in nuevos))
-    if resueltos:
-        partes.append("✅ Se recuperó\n\n" + "\n".join(f"• {m}" for m in resueltos))
+    for titulo, lista in (("⚠️ Algo se rompió en el Radar", nuevos), ("🔁 Sigue roto", siguen),
+                          ("✅ Se recuperó", resueltos)):
+        if lista:
+            partes.append(titulo + "\n\n" + "\n".join(f"• {m}" for m in lista))
     return "\n\n".join(partes)
 
 
@@ -200,20 +207,27 @@ def main(argv: list[str] | None = None) -> int:
     if not a.forzar and not a.no_enviar and reciente():
         print("[salud] ya se reviso hace menos de una hora")
         return 0
-    previos, _ = store.leer(ESTADO, {})
+    guardado, _ = store.leer(ESTADO, {})
+    meta = {k: guardado.pop(k) for k in ("_desde", "_recordado") if k in guardado}
+    previos = guardado
     ahora = revisar(previos=previos)
     for m in ahora.values():
         print(f"[salud] problema: {m}")
-    texto = mensaje(previos, ahora)
+    hoy_lima = datetime.now(LIMA)
+    desde = {k: meta.get("_desde", {}).get(k, hoy_lima.strftime("%d/%m")) for k in ahora}
+    hoy = hoy_lima.strftime("%Y-%m-%d")
+    recordar = hoy_lima.hour >= RECORDAR_HORA and meta.get("_recordado") != hoy and bool(ahora.keys() & previos.keys())
+    texto = mensaje(previos, ahora, desde, recordar)
     print(f"[salud] mensaje:\n{texto}" if texto else "[salud] sin cambios")
-    if a.no_enviar or ahora.keys() == previos.keys():  # el texto cambia (fechas); los problemas no
+    if a.no_enviar or (ahora.keys() == previos.keys() and not recordar):  # el texto cambia (fechas); los problemas no
         return 0
     if texto:
         from congreso_live.notify import enviar_whatsapp
         if not enviar_whatsapp(texto):
             print("[salud] Telegram fallo; no guardo el estado para reintentar")
             return 1
-    store.actualizar(ESTADO, lambda _: ahora, "salud: estado del vigia", {})
+    nuevo = dict(ahora, _desde=desde, _recordado=hoy if recordar else meta.get("_recordado", ""))
+    store.actualizar(ESTADO, lambda _: nuevo, "salud: estado del vigia", {})
     return 0
 
 

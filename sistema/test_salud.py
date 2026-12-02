@@ -35,3 +35,9 @@ def test_mensaje_avisa_una_vez_y_cuando_se_recupera():
     assert salud.mensaje({"a": "A"}, {"a": "A otra fecha"}) is None
     m = salud.mensaje({"a": "A"}, {"b": "B"})
     assert "B" in m.split("Se recuper")[0] and "A" in m.split("Se recuper")[1]
+
+
+def test_recordatorio_diario_de_lo_que_sigue_roto():
+    m = salud.mensaje({"a": "A"}, {"a": "A"}, {"a": "11/11"}, recordar=True)
+    assert "Sigue roto" in m and "roto desde 11/11" in m
+    assert salud.mensaje({"a": "A"}, {"a": "A"}, {"a": "11/11"}, recordar=False) is None
