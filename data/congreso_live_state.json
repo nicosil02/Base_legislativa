@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "7_6irbY4z1Y",
   "d0xRlt22xk4",
   "rxbXRinvspY",
   "yesokbyiQQ0",
@@ -299,17 +298,10 @@
   "zADAc6GZzgo",
   "DJyD57D7X9A",
   "fb_1463658432000225",
-  "fb_4724935154500151"
+  "fb_4724935154500151",
+  "5359ksypkxo"
  ],
  "sesiones": [
-  {
-   "id": "7_6irbY4z1Y",
-   "titulo": "🔴EN VIVO: Comisión de Acusaciones Constitucionales de la Cámara de Diputados | 30/09/2026",
-   "tipo": "Comision: Constitucion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=7_6irbY4z1Y",
-   "visto_at": "2026-09-30T14:11:35Z"
-  },
   {
    "id": "d0xRlt22xk4",
    "titulo": "Comisión de Constitución, Reglamento y Relaciones Exteriores | 30/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=4724935154500151",
    "visto_at": "2026-12-02T22:22:09Z"
+  },
+  {
+   "id": "5359ksypkxo",
+   "titulo": "🔴EN VIVO: Comisión de Energía y Minas  | 02/11/2026",
+   "tipo": "Comision: Energia Y Minas",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=5359ksypkxo",
+   "visto_at": "2026-12-02T23:03:18Z"
   }
  ],
  "avisado": {
