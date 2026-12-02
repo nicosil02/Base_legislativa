@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "E1FzlT1JdII",
   "7_6irbY4z1Y",
   "d0xRlt22xk4",
   "rxbXRinvspY",
@@ -299,17 +298,10 @@
   "fb_3735786526590954",
   "zADAc6GZzgo",
   "DJyD57D7X9A",
-  "fb_1463658432000225"
+  "fb_1463658432000225",
+  "fb_4724935154500151"
  ],
  "sesiones": [
-  {
-   "id": "E1FzlT1JdII",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 30/09/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=E1FzlT1JdII",
-   "visto_at": "2026-09-30T13:37:56Z"
-  },
   {
    "id": "7_6irbY4z1Y",
    "titulo": "🔴EN VIVO: Comisión de Acusaciones Constitucionales de la Cámara de Diputados | 30/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1463658432000225",
    "visto_at": "2026-12-02T21:34:03Z"
+  },
+  {
+   "id": "fb_4724935154500151",
+   "titulo": "SESIÓN No.144 COMISIÓN ESPECIALIZADA PERMANENTE DE BIODIVERSIDAD Y RECURSOS NATURALES",
+   "tipo": "Comision: Biodiversidad (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=4724935154500151",
+   "visto_at": "2026-12-02T22:22:09Z"
   }
  ],
  "avisado": {
