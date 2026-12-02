@@ -2041,5 +2041,302 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=EU-9nlXkqGs"
+  },
+  "JQZXqXf2JMo": {
+    "fecha": "2026-12-02",
+    "organo": "Comisión de Economía",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Barbarán Reyes",
+        "cargo": "legislador",
+        "sobre": "Aplicación de la cláusula de excepción",
+        "postura": "propone",
+        "tema": "Infraestructura",
+        "dijo": "Pidió que las fuerzas armadas ayuden en la construcción de trochas carrozables.",
+        "proyecto": "PL 801-2031-CD",
+        "id": "diputados:barbaran reyes"
+      },
+      {
+        "orador": "Adía",
+        "cargo": "legislador",
+        "sobre": "Visita de autoridades a Lima Provincias",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Pidió la presencia de ministros para visitar zonas de riesgo en Lima Provincias.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Benzur Pinasco",
+        "cargo": "legislador",
+        "sobre": "Sustentación del proyecto de ley 857",
+        "postura": "propone",
+        "tema": "Energía",
+        "dijo": "Pidió sustentar su proyecto sobre el mercado de combustibles en la Amazonía.",
+        "proyecto": "PL 857",
+        "id": "diputados:abensur pinasco"
+      },
+      {
+        "orador": "Holguín",
+        "cargo": "legislador",
+        "sobre": "Dictamen de la Proposición Legislativa 791",
+        "postura": "con observaciones",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Cuestionó la falta de anticipación del dictamen y los riesgos fiscales.",
+        "proyecto": "PL 791",
+        "id": null
+      },
+      {
+        "orador": "Chacón de Vettori",
+        "cargo": "legislador",
+        "sobre": "Uso de crédito suplementario",
+        "postura": "a favor",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Defendió que el crédito suplementario se priorice para proyectos de infraestructura.",
+        "proyecto": "PL 791",
+        "id": "diputados:chacon de vettori"
+      },
+      {
+        "orador": "Lin",
+        "cargo": "legislador",
+        "sobre": "Discusión de exoneraciones tributarias",
+        "postura": "propone",
+        "tema": "Tributos",
+        "dijo": "Propuso debatir las exoneraciones tributarias paralelamente al espacio fiscal.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Barbarán Reyes",
+        "cargo": "legislador",
+        "sobre": "Funciones parlamentarias",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Comentó la función de los congresistas respecto a las iniciativas legislativas.",
+        "proyecto": "",
+        "id": "diputados:barbaran reyes"
+      },
+      {
+        "orador": "Cabrera Nieto",
+        "cargo": "legislador",
+        "sobre": "Fortalecer el mecanismo de obras por impuestos",
+        "postura": "a favor",
+        "tema": "Infraestructura",
+        "dijo": "Respaldó la ampliación de plazos para la supervisión de obras.",
+        "proyecto": "PL 801-2031-CD",
+        "id": "diputados:cabrera nieto"
+      },
+      {
+        "orador": "Chacón de Vettori",
+        "cargo": "legislador",
+        "sobre": "Mejoras en obras por impuestos",
+        "postura": "a favor",
+        "tema": "Infraestructura",
+        "dijo": "Felicitó la iniciativa para agilizar la ejecución de obras públicas.",
+        "proyecto": "PL 801-2031-CD",
+        "id": "diputados:chacon de vettori"
+      },
+      {
+        "orador": "Cipriani",
+        "cargo": "legislador",
+        "sobre": "Beneficios del mecanismo de obras por impuestos",
+        "postura": "a favor",
+        "tema": "Infraestructura",
+        "dijo": "Destacó que el mecanismo simplifica la operación para la población.",
+        "proyecto": "PL 801-2031-CD",
+        "id": "diputados:cipriani thorne"
+      },
+      {
+        "orador": "César Olguín",
+        "cargo": "legislador",
+        "sobre": "Mejoras técnicas en obras por impuestos",
+        "postura": "con observaciones",
+        "tema": "Infraestructura",
+        "dijo": "Cuestionó la necesidad de evitar vicios en el mecanismo de inversión.",
+        "proyecto": "PL 801-2031-CD",
+        "id": "diputados:holguin loaiza"
+      },
+      {
+        "orador": "Fernández",
+        "cargo": "legislador",
+        "sobre": "Apoyo al texto de obras por impuestos",
+        "postura": "a favor",
+        "tema": "Infraestructura",
+        "dijo": "Apoyó el texto sustitutorio por ser una medida acotada.",
+        "proyecto": "PL 801-2031-CD",
+        "id": null
+      },
+      {
+        "orador": "Sonini",
+        "cargo": "legislador",
+        "sobre": "Atención de emergencia por fenómeno del niño",
+        "postura": "propone",
+        "tema": "Ambiente",
+        "dijo": "Propuso acumular su proyecto para atender el fenómeno del niño.",
+        "proyecto": "PL 415-2026-2031",
+        "id": null
+      },
+      {
+        "orador": "Abenzut",
+        "cargo": "legislador",
+        "sobre": "Sugerencia sobre el proceso de dictámenes",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Sugirió considerar la emisión de dictámenes en futuras sesiones.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Martínez",
+        "cargo": "legislador",
+        "sobre": "Modificaciones al mecanismo de obras por impuestos",
+        "postura": "a favor",
+        "tema": "Infraestructura",
+        "dijo": "Explicó que la propuesta establece límites a la supervisión interna.",
+        "proyecto": "PL 801-2031-CD",
+        "id": null
+      },
+      {
+        "orador": "Aurora",
+        "cargo": "legislador",
+        "sobre": "Beneficios de las obras por impuestos",
+        "postura": "a favor",
+        "tema": "Infraestructura",
+        "dijo": "Resaltó que el mecanismo ayuda a cerrar brechas de infraestructura.",
+        "proyecto": "PL 801-2031-CD",
+        "id": null
+      },
+      {
+        "orador": "Cipriani",
+        "cargo": "legislador",
+        "sobre": "Suspensión de importación de arroz",
+        "postura": "en contra",
+        "tema": "Agricultura",
+        "dijo": "Rechazó la moratoria de importación de arroz por riesgos económicos.",
+        "proyecto": "PL 130",
+        "id": "diputados:cipriani thorne"
+      },
+      {
+        "orador": "Barbera",
+        "cargo": "legislador",
+        "sobre": "Restricción de importación de arroz",
+        "postura": "en contra",
+        "tema": "Comercio",
+        "dijo": "Advirtió sobre posibles riesgos al restringir la importación de arroz.",
+        "proyecto": "PL 130",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=JQZXqXf2JMo"
+  },
+  "fb_1727852572306789": {
+    "fecha": "2026-12-02",
+    "organo": "Comisión de Régimen Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Juan Francisco Díaz Colmachi",
+        "cargo": "invitado",
+        "sobre": "Reforma a la Ley de Contratación Pública",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Cuestionó la necesidad de la reforma sugiriendo que el proyecto podría archivarse.",
+        "proyecto": "Ley de Contratación Pública",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1727852572306789"
+  },
+  "l4QkH0usjhM": {
+    "fecha": "2026-12-02",
+    "organo": "Comisión de Trabajo",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Wilka",
+        "cargo": "legislador",
+        "sobre": "Conflictos laborales en Banco de la Nación y Petro Perú",
+        "postura": "en contra",
+        "tema": "Trabajo",
+        "dijo": "Denunció problemas laborales en el Banco de la Nación y Petro Perú.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Wilka",
+        "cargo": "legislador",
+        "sobre": "Citación del Ministro de Trabajo",
+        "postura": "propone",
+        "tema": "Trabajo",
+        "dijo": "Pidió que el ministro de Trabajo explique las garantías laborales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Yalta",
+        "cargo": "legislador",
+        "sobre": "Desabastecimiento de medicinas y salud",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Solicitó la presencia de la presidenta de EsSalud en la comisión.",
+        "proyecto": "",
+        "id": "diputados:yalta sotelo"
+      },
+      {
+        "orador": "Yalta",
+        "cargo": "legislador",
+        "sobre": "Fortalecimiento de Sunafil",
+        "postura": "propone",
+        "tema": "Trabajo",
+        "dijo": "Propuso fortalecer Sunafil y proteger los derechos de sus inspectores.",
+        "proyecto": "",
+        "id": "diputados:yalta sotelo"
+      },
+      {
+        "orador": "Cantuteño",
+        "cargo": "legislador",
+        "sobre": "Modificación de la Ley del Servicio Civil",
+        "postura": "propone",
+        "tema": "Trabajo",
+        "dijo": "Solicitó que la comisión evalúe la modificación de la Ley del Servicio Civil.",
+        "proyecto": "PL 944",
+        "id": null
+      },
+      {
+        "orador": "Tapuyema",
+        "cargo": "legislador",
+        "sobre": "Ampliación de la licencia por paternidad",
+        "postura": "con observaciones",
+        "tema": "Trabajo",
+        "dijo": "Respaldó la ampliación de la licencia por paternidad con observaciones legales.",
+        "proyecto": "PL 29409",
+        "id": null
+      },
+      {
+        "orador": "Wilka",
+        "cargo": "legislador",
+        "sobre": "Compensación en licencia por paternidad",
+        "postura": "con observaciones",
+        "tema": "Trabajo",
+        "dijo": "Cuestionó la compensación de horas sin el pago de sobretasa.",
+        "proyecto": "PL 29409",
+        "id": null
+      },
+      {
+        "orador": "Castro",
+        "cargo": "legislador",
+        "sobre": "Acceso a la licencia por paternidad",
+        "postura": "pregunta",
+        "tema": "Trabajo",
+        "dijo": "Preguntó si el esposo trabajador del Estado accede a la licencia.",
+        "proyecto": "PL 29409",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=l4QkH0usjhM"
   }
 }
