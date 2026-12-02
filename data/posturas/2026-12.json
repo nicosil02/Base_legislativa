@@ -2338,5 +2338,152 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=l4QkH0usjhM"
+  },
+  "fb_1666933381414594": {
+    "fecha": "2026-12-02",
+    "organo": "Comisión de Soberanía Alimentaria",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Carmita Germania Trujillo Mejía",
+        "cargo": "invitado",
+        "sobre": "Fortalecimiento del INIAP",
+        "postura": "propone",
+        "tema": "Agricultura",
+        "dijo": "Solicitó mayor personal y equipamiento para el INIAP.",
+        "proyecto": "Ley Reformatoria del INIAP",
+        "id": null
+      },
+      {
+        "orador": "Janín Arriso",
+        "cargo": "legislador",
+        "sobre": "Reformas a la ley del INIAP",
+        "postura": "pregunta",
+        "tema": "Agricultura",
+        "dijo": "Preguntó qué aspectos de la ley deben corregirse.",
+        "proyecto": "Ley Reformatoria del INIAP",
+        "id": null
+      },
+      {
+        "orador": "Carmita Germania Trujillo Mejía",
+        "cargo": "invitado",
+        "sobre": "Implementación de reformas pecuarias",
+        "postura": "comenta",
+        "tema": "Agricultura",
+        "dijo": "Mencionó la necesidad de contratar más personal pecuario.",
+        "proyecto": "Ley Reformatoria del INIAP",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1666933381414594"
+  },
+  "fb_1463658432000225": {
+    "fecha": "2026-12-02",
+    "organo": "Comisión de Biodiversidad",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "David Andrés Alasar López",
+        "cargo": "ministro o autoridad",
+        "sobre": "Proyecto de ley de bioeconomía",
+        "postura": "comenta",
+        "tema": "Ambiente",
+        "dijo": "Resaltó las competencias del SENAE frente al COMEX.",
+        "proyecto": "Proyecto de bioeconomía",
+        "id": null
+      },
+      {
+        "orador": "Johan Amauri Sánchez Hidalgo",
+        "cargo": "ministro o autoridad",
+        "sobre": "Ventanilla única de bioeconomía",
+        "postura": "propone",
+        "tema": "Comercio",
+        "dijo": "Sugirió integrar la nueva ventanilla a la ventanilla única ecuatoriana.",
+        "proyecto": "Proyecto de bioeconomía",
+        "id": null
+      },
+      {
+        "orador": "Elisa Bedramiríes",
+        "cargo": "ministro o autoridad",
+        "sobre": "Proyecto de ley de bioeconomía",
+        "postura": "comenta",
+        "tema": "Ambiente",
+        "dijo": "Informó que revisará la concordancia con el Código Ingenio.",
+        "proyecto": "Proyecto de bioeconomía",
+        "id": null
+      },
+      {
+        "orador": "Verónica Sánchez",
+        "cargo": "ministro o autoridad",
+        "sobre": "Acceso a recursos genéticos",
+        "postura": "con observaciones",
+        "tema": "Ambiente",
+        "dijo": "Cuestionó la duplicidad de la ventanilla única con reglamentos existentes.",
+        "proyecto": "Proyecto de bioeconomía",
+        "id": null
+      },
+      {
+        "orador": "David Andrés Alasar López",
+        "cargo": "ministro o autoridad",
+        "sobre": "Autorizaciones para exportación de mercancías",
+        "postura": "comenta",
+        "tema": "Comercio",
+        "dijo": "Aclaró que el COMEX debe determinar la necesidad de documentos.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1463658432000225"
+  },
+  "DJyD57D7X9A": {
+    "fecha": "2026-12-02",
+    "organo": "Comisión de Salud",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Luis William Dyer Fernández",
+        "cargo": "ministro o autoridad",
+        "sobre": "compra de suero fisiológico",
+        "postura": "a favor",
+        "tema": "Farma",
+        "dijo": "Defendió la compra de suero aclarando que el defecto fue la tapa del envase.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Luis William Dyer Fernández",
+        "cargo": "ministro o autoridad",
+        "sobre": "epidemia de dengue",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Informó sobre los 132 mil casos de dengue y el avance de la vacunación.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Luis William Dyer Fernández",
+        "cargo": "ministro o autoridad",
+        "sobre": "disponibilidad de camas UCI",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Informó sobre la ocupación de camas UCI y la crisis en la atención neonatal.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Patricia Suárez-Belloda",
+        "cargo": "ministro o autoridad",
+        "sobre": "Contratación de suero fisiológico y Medifarma",
+        "postura": "comenta",
+        "tema": "Farma",
+        "dijo": "Informó sobre la contratación de suero fisiológico y Medifarma.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=DJyD57D7X9A"
   }
 }
