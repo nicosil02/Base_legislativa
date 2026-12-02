@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "K8BI2XXMRsQ",
   "E1FzlT1JdII",
   "7_6irbY4z1Y",
   "d0xRlt22xk4",
@@ -299,17 +298,10 @@
   "l4QkH0usjhM",
   "fb_3735786526590954",
   "zADAc6GZzgo",
-  "DJyD57D7X9A"
+  "DJyD57D7X9A",
+  "fb_1463658432000225"
  ],
  "sesiones": [
-  {
-   "id": "K8BI2XXMRsQ",
-   "titulo": "🔴EN VIVO: Comisión de Ética Parlamentaria 29/09/2026",
-   "tipo": "Comision: Etica Parlamentaria",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=K8BI2XXMRsQ",
-   "visto_at": "2026-09-29T21:36:45Z"
-  },
   {
    "id": "E1FzlT1JdII",
    "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 30/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=DJyD57D7X9A",
    "visto_at": "2026-12-02T21:15:41Z"
+  },
+  {
+   "id": "fb_1463658432000225",
+   "titulo": "SESIÓN No.143 COMISIÓN ESPECIALIZADA PERMANENTE DE BIODIVERSIDAD Y RECURSOS NATURALES",
+   "tipo": "Comision: Biodiversidad (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1463658432000225",
+   "visto_at": "2026-12-02T21:34:03Z"
   }
  ],
  "avisado": {
