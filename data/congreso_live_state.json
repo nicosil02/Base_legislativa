@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "HC9xy-tY2vY",
   "YD5_VYk_plA",
   "sCHBjXPFuN8",
   "SdVCXptXx5E",
@@ -299,17 +298,10 @@
   "T77ANBIiL7c",
   "RgXs11zU35E",
   "EU-9nlXkqGs",
-  "JQZXqXf2JMo"
+  "JQZXqXf2JMo",
+  "fb_1666933381414594"
  ],
  "sesiones": [
-  {
-   "id": "HC9xy-tY2vY",
-   "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores 29/09/2026",
-   "tipo": "Comision: Constitucion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=HC9xy-tY2vY",
-   "visto_at": "2026-09-29T20:06:40Z"
-  },
   {
    "id": "YD5_VYk_plA",
    "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 29/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=JQZXqXf2JMo",
    "visto_at": "2026-12-02T18:17:06Z"
+  },
+  {
+   "id": "fb_1666933381414594",
+   "titulo": "Sesión No. 136-2025-2027 de la Comisión de Soberanía Alimentaria y Desarrollo del Sector Agropecuario y Pesquero",
+   "tipo": "Comision: Soberanía Alimentaria (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1666933381414594",
+   "visto_at": "2026-12-02T19:03:10Z"
   }
  ],
  "avisado": {
@@ -2840,7 +2840,8 @@
    "El canciller informó que el Perú suscribió un memorando de entendimiento sobre minerales críticos con Japón y Canadá."
   ],
   "JQZXqXf2JMo": [
-   "La Comision de Economia aprobo por unanimidad la Proposicion Legislativa 801 que modifica la deduccion de remuneraciones de directores en la Ley del Impuesto a la Renta."
+   "La Comision de Economia aprobo por unanimidad la Proposicion Legislativa 801 que modifica la deduccion de remuneraciones de directores en la Ley del Impuesto a la Renta.",
+   "La Comisión de Economía debatió la modificación de las reglas fiscales para elevar el techo del déficit fiscal del 1.4% al 2.4% del PBI para el año 2027 debido a gastos extraordinarios por el fenómeno natural."
   ]
  }
 }
