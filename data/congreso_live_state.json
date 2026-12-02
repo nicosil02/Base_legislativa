@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "dJgoU_hXbxg",
   "HC9xy-tY2vY",
   "YD5_VYk_plA",
   "sCHBjXPFuN8",
@@ -299,17 +298,10 @@
   "Azt16m9uVuA",
   "T77ANBIiL7c",
   "RgXs11zU35E",
-  "EU-9nlXkqGs"
+  "EU-9nlXkqGs",
+  "JQZXqXf2JMo"
  ],
  "sesiones": [
-  {
-   "id": "dJgoU_hXbxg",
-   "titulo": "🔴EN VIVO: Comisión de Infraestructura, Vivienda y Transportes de la Cámara de Diputados | 29/09/2026",
-   "tipo": "Comision: Transportes",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=dJgoU_hXbxg",
-   "visto_at": "2026-09-29T17:11:14Z"
-  },
   {
    "id": "HC9xy-tY2vY",
    "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores 29/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=EU-9nlXkqGs",
    "visto_at": "2026-12-02T16:15:46Z"
+  },
+  {
+   "id": "JQZXqXf2JMo",
+   "titulo": "🔴EN VIVO: Comisión de Economía, Banca, Finanzas e Inteligencia Financiera | 02/12/2026",
+   "tipo": "Comision: Economia",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=JQZXqXf2JMo",
+   "visto_at": "2026-12-02T18:17:06Z"
   }
  ],
  "avisado": {
