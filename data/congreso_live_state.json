@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "YD5_VYk_plA",
   "sCHBjXPFuN8",
   "SdVCXptXx5E",
   "fEAZS43fAYs",
@@ -299,17 +298,10 @@
   "RgXs11zU35E",
   "EU-9nlXkqGs",
   "JQZXqXf2JMo",
-  "fb_1666933381414594"
+  "fb_1666933381414594",
+  "fb_1727852572306789"
  ],
  "sesiones": [
-  {
-   "id": "YD5_VYk_plA",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 29/09/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=YD5_VYk_plA",
-   "visto_at": "2026-09-29T20:06:40Z"
-  },
   {
    "id": "sCHBjXPFuN8",
    "titulo": "🔴EN VIVO: Comisión en asuntos de Gestión del Estado y Contraloría del Senado | 29/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1666933381414594",
    "visto_at": "2026-12-02T19:03:10Z"
+  },
+  {
+   "id": "fb_1727852572306789",
+   "titulo": "Sesión Nro. 2025-2027-146 de la Comisión de Régimen Económico y Tributario y su Regulación y Control",
+   "tipo": "Comision: Régimen Económico (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1727852572306789",
+   "visto_at": "2026-12-02T19:55:09Z"
   }
  ],
  "avisado": {
