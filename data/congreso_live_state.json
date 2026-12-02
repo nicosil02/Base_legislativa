@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fEAZS43fAYs",
   "Ya-OokzbluI",
   "K8BI2XXMRsQ",
   "E1FzlT1JdII",
@@ -299,17 +298,10 @@
   "fb_1666933381414594",
   "fb_1727852572306789",
   "l4QkH0usjhM",
-  "fb_3735786526590954"
+  "fb_3735786526590954",
+  "zADAc6GZzgo"
  ],
  "sesiones": [
-  {
-   "id": "fEAZS43fAYs",
-   "titulo": "🔴EN VIVO: Comisión de Justicia y Derechos Humanos de la Cámara de Diputados | 29/09/2026",
-   "tipo": "Comision: Justicia",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=fEAZS43fAYs",
-   "visto_at": "2026-09-29T20:14:42Z"
-  },
   {
    "id": "Ya-OokzbluI",
    "titulo": "🔴EN VIVO: Comisión de Ciencia, Innovación Tecnológica y Sociedad Digital",
@@ -2701,19 +2693,17 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=3735786526590954",
    "visto_at": "2026-12-02T20:03:23Z"
+  },
+  {
+   "id": "zADAc6GZzgo",
+   "titulo": "🔴EN VIVO: Comisión de Educación, Cultura y Deporte | 02/11/2026",
+   "tipo": "Comision: Cultura",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=zADAc6GZzgo",
+   "visto_at": "2026-12-02T20:16:04Z"
   }
  ],
  "avisado": {
-  "yhZhRCsW2gE": [
-   "El ministro de Desarrollo Agrario y Riego acudió a la Comisión de Economía, Medio Ambiente y Defensa del Consumidor para informar sobre las medidas de cumplimiento de la sentencia del Tribunal Constitucional relacionada con la prohibición y suspensión de cinco plaguicidas.",
-   "El titular del MIDAGRI confirmó que se ha dado cumplimiento a la solicitud del Tribunal Constitucional para suspender la venta de los cinco ingredientes activos cuestionados en materia de inocuidad y control de agroquímicos.",
-   "El titular del MIDAGRI informó que el plan interinstitucional de inocuidad para cumplir con la sentencia del Tribunal Constitucional sobre los cinco plaguicidas tiene un plazo máximo de ciento ochenta días hábiles y culminará en abril del año dos mil diecisiete.",
-   "El Ministerio de Desarrollo Agrario y Riego coordina con la PCM, el SENASA y DIGESA la evaluación técnico-científica del posible impacto en la agricultura, el medio ambiente y la salud humana de los cinco ingredientes activos suspendidos.",
-   "El Ministerio de Desarrollo Agrario y Riego realiza capacitaciones para el manejo de la roya en los cafetales y una vigilancia fitosanitaria para evitar el ingreso del Fusarium raza 4 en el banano.",
-   "El ministro de Desarrollo Agrario y Riego informó sobre las acciones de atención ante el déficit hídrico y la entrega de kits suplementarios a productores en regiones de la Amazonía.",
-   "El Ministerio de Desarrollo Agrario y Riego fijo el dos de diciembre del dos mil veintiseis como fecha limite para concluir la revaluacion cientifica y emitir las conclusiones regulatorias sobre los plaguicidas.",
-   "El titular del MIDAGRI informo que se elimino la tasa de evaluacion de riesgo ambiental para el registro de plaguicidas de uso agricola mediante una resolucion ministerial."
-  ],
   "Zu-DNwGkmK4": [
    "La Comisión de Constitución del Senado aprobó por unanimidad la creación de tres nuevas ligas parlamentarias de amistad con Polonia, Portugal y Sudáfrica.",
    "Se presentaron solicitudes de incorporación de legisladores a diversas ligas parlamentarias, incluyendo la Liga Parlamentaria Perú-Estados Unidos."
@@ -2846,6 +2836,9 @@
    "La Comision de Economia puso en debate el predictamen de la Proposicion Legislativa 200 que modifica la Ley 29230 sobre obras por impuestos para fortalecer la supervision y agilizar la emision de CIPREL y CIPGN.",
    "La Comisión de Economía aprobó por mayoría el predictamen de la Proposición Legislativa 200 que modifica la Ley de obras por impuestos para fortalecer la supervisión y agilizar la emisión de certificados.",
    "La Comisión de Economía puso en debate el proyecto que propone suspender por dos años la importación de arroz y dar prioridad al producto nacional."
+  ],
+  "l4QkH0usjhM": [
+   "Se informó en la Comisión de Trabajo sobre problemas de desabastecimiento de medicinas en pacientes de salud."
   ]
  }
 }
