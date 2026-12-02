@@ -1,7 +1,5 @@
 {
  "alertados": [
-  "sCHBjXPFuN8",
-  "SdVCXptXx5E",
   "fEAZS43fAYs",
   "Ya-OokzbluI",
   "K8BI2XXMRsQ",
@@ -299,25 +297,11 @@
   "EU-9nlXkqGs",
   "JQZXqXf2JMo",
   "fb_1666933381414594",
-  "fb_1727852572306789"
+  "fb_1727852572306789",
+  "l4QkH0usjhM",
+  "fb_3735786526590954"
  ],
  "sesiones": [
-  {
-   "id": "sCHBjXPFuN8",
-   "titulo": "🔴EN VIVO: Comisión en asuntos de Gestión del Estado y Contraloría del Senado | 29/09/2026",
-   "tipo": "Comision: Gestion Del Estado",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=sCHBjXPFuN8",
-   "visto_at": "2026-09-29T20:08:41Z"
-  },
-  {
-   "id": "SdVCXptXx5E",
-   "titulo": "🔴EN VIVO: Comisión de Desarrollo Agrario",
-   "tipo": "Comision: Agrario",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=SdVCXptXx5E",
-   "visto_at": "2026-09-29T20:13:41Z"
-  },
   {
    "id": "fEAZS43fAYs",
    "titulo": "🔴EN VIVO: Comisión de Justicia y Derechos Humanos de la Cámara de Diputados | 29/09/2026",
@@ -2701,6 +2685,22 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1727852572306789",
    "visto_at": "2026-12-02T19:55:09Z"
+  },
+  {
+   "id": "l4QkH0usjhM",
+   "titulo": "🔴EN VIVO: Comisión de Trabajo y Seguridad Social | 02/12/2026",
+   "tipo": "Comision: Trabajo",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=l4QkH0usjhM",
+   "visto_at": "2026-12-02T20:03:04Z"
+  },
+  {
+   "id": "fb_3735786526590954",
+   "titulo": "SESIÓN Nro. 158 CEPPINNA-2025-2027",
+   "tipo": "Comision: Niñez y Adolescencia (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=3735786526590954",
+   "visto_at": "2026-12-02T20:03:23Z"
   }
  ],
  "avisado": {
