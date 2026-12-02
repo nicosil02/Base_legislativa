@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "nnFXuYNsQ4M",
   "dJgoU_hXbxg",
   "HC9xy-tY2vY",
   "YD5_VYk_plA",
@@ -299,17 +298,10 @@
   "JDu486VN_Xo",
   "Azt16m9uVuA",
   "T77ANBIiL7c",
-  "RgXs11zU35E"
+  "RgXs11zU35E",
+  "EU-9nlXkqGs"
  ],
  "sesiones": [
-  {
-   "id": "nnFXuYNsQ4M",
-   "titulo": "🔴EN VIVO: Comisión de Producción, Comercio Exterior y Turismo de la Cámara de Diputados | 29/09/2026",
-   "tipo": "Comision: Comercio Exterior",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=nnFXuYNsQ4M",
-   "visto_at": "2026-09-29T17:08:14Z"
-  },
   {
    "id": "dJgoU_hXbxg",
    "titulo": "🔴EN VIVO: Comisión de Infraestructura, Vivienda y Transportes de la Cámara de Diputados | 29/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.youtube.com/watch?v=RgXs11zU35E",
    "visto_at": "2026-12-02T16:03:23Z"
+  },
+  {
+   "id": "EU-9nlXkqGs",
+   "titulo": "🔴EN VIVO: Comisión de Modernización de la Gestión del Estado y Contraloría | 02/12/2026",
+   "tipo": "Comision: Gestion Del Estado",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=EU-9nlXkqGs",
+   "visto_at": "2026-12-02T16:15:46Z"
   }
  ],
  "avisado": {
