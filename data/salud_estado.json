@@ -1,5 +1,6 @@
 {
-  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 01/12 22:25 (tocaba 02/12 04:40)",
+  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 01/12 22:25 (tocaba 02/12 10:40)",
   "falla:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): fallo 10 veces seguidas (https://github.com/nicosil02/Base_legislativa/actions/runs/46802463326)",
-  "falla:TV en vivo (RPP, America, Willax, Exitosa)": "TV en vivo (RPP, America, Willax, Exitosa): fallo 10 veces seguidas (https://github.com/nicosil02/Base_legislativa/actions/runs/46872744308)"
+  "falla:TV en vivo (RPP, America, Willax, Exitosa)": "TV en vivo (RPP, America, Willax, Exitosa): fallo 10 veces seguidas (https://github.com/nicosil02/Base_legislativa/actions/runs/46905474511)",
+  "sin_correr:Votaciones Pleno bicameral (OCR de escaneados)": "Votaciones Pleno bicameral (OCR de escaneados): no corre desde 02/12 06:06 (tocaba 02/12 07:30)"
 }
