@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "VtjEoqHvp0M",
   "OVia5LG6gQM",
   "ipQMvu-3IhA",
   "84YkBjiHZjE",
@@ -299,17 +298,10 @@
   "56ZR901NVZo",
   "36ZT9Rp5kjw",
   "fb_1505196311710375",
-  "jmXuuXKxh-0"
+  "jmXuuXKxh-0",
+  "JDu486VN_Xo"
  ],
  "sesiones": [
-  {
-   "id": "VtjEoqHvp0M",
-   "titulo": "🔴EN VIVO: Sesión de la Comisión de Energía y Minas de la Cámara de Diputados | 29/09/2026",
-   "tipo": "Comision: Energia Y Minas",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=VtjEoqHvp0M",
-   "visto_at": "2026-09-29T14:15:58Z"
-  },
   {
    "id": "OVia5LG6gQM",
    "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado | 29/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=jmXuuXKxh-0",
    "visto_at": "2026-12-02T14:26:38Z"
+  },
+  {
+   "id": "JDu486VN_Xo",
+   "titulo": "Continuación de la Sesión No. 128-AN-2025-2029 del pleno de la Asamblea Nacional",
+   "tipo": "Pleno: Asamblea Nacional (EC)",
+   "pais": "EC",
+   "url": "https://www.youtube.com/watch?v=JDu486VN_Xo",
+   "visto_at": "2026-12-02T15:10:55Z"
   }
  ],
  "avisado": {
