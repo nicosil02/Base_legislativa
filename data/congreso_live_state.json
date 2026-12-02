@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "84YkBjiHZjE",
   "nnFXuYNsQ4M",
   "dJgoU_hXbxg",
   "HC9xy-tY2vY",
@@ -299,17 +298,10 @@
   "jmXuuXKxh-0",
   "JDu486VN_Xo",
   "Azt16m9uVuA",
-  "T77ANBIiL7c"
+  "T77ANBIiL7c",
+  "RgXs11zU35E"
  ],
  "sesiones": [
-  {
-   "id": "84YkBjiHZjE",
-   "titulo": "Sesión No. 127-AN-2025-2029 del pleno de la Asamblea Nacional",
-   "tipo": "Pleno: Asamblea Nacional (EC)",
-   "pais": "EC",
-   "url": "https://www.youtube.com/watch?v=84YkBjiHZjE",
-   "visto_at": "2026-09-29T15:06:59Z"
-  },
   {
    "id": "nnFXuYNsQ4M",
    "titulo": "🔴EN VIVO: Comisión de Producción, Comercio Exterior y Turismo de la Cámara de Diputados | 29/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=T77ANBIiL7c",
    "visto_at": "2026-12-02T15:51:03Z"
+  },
+  {
+   "id": "RgXs11zU35E",
+   "titulo": "Continuación de la Sesión No. 089-AN-2025-2029 del pleno de la Asamblea Nacional",
+   "tipo": "Pleno: Asamblea Nacional (EC)",
+   "pais": "EC",
+   "url": "https://www.youtube.com/watch?v=RgXs11zU35E",
+   "visto_at": "2026-12-02T16:03:23Z"
   }
  ],
  "avisado": {
