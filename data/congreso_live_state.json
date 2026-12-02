@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "ipQMvu-3IhA",
   "84YkBjiHZjE",
   "nnFXuYNsQ4M",
   "dJgoU_hXbxg",
@@ -299,17 +298,10 @@
   "fb_1505196311710375",
   "jmXuuXKxh-0",
   "JDu486VN_Xo",
-  "Azt16m9uVuA"
+  "Azt16m9uVuA",
+  "T77ANBIiL7c"
  ],
  "sesiones": [
-  {
-   "id": "ipQMvu-3IhA",
-   "titulo": "🔴EN VIVO: Comisión de Defensa Nacional y Orden Interno de la Cámara de Diputados | 29/09/2026",
-   "tipo": "Comision: Defensa Nacional",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=ipQMvu-3IhA",
-   "visto_at": "2026-09-29T15:03:59Z"
-  },
   {
    "id": "84YkBjiHZjE",
    "titulo": "Sesión No. 127-AN-2025-2029 del pleno de la Asamblea Nacional",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=Azt16m9uVuA",
    "visto_at": "2026-12-02T15:18:07Z"
+  },
+  {
+   "id": "T77ANBIiL7c",
+   "titulo": "🔴EN VIVO: Sesión del Pleno del Senado de la República | 02/12/2026",
+   "tipo": "Pleno: Senado",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=T77ANBIiL7c",
+   "visto_at": "2026-12-02T15:51:03Z"
   }
  ],
  "avisado": {
