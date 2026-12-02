@@ -1,7 +1,7 @@
 name: Quien habla (transcripciones por turnos)
 
 # Las sesiones transcritas en vivo quedan como un solo texto. Este workflow baja
-# el audio de las sesiones de los ultimos 7 dias que aun no tienen turnos, separa
+# el audio de las sesiones de los ultimos 10 dias que aun no tienen turnos, separa
 # voces y Gemma dice quien habla (congreso_live/oradores.py). Las que se bajan
 # completas (backfill, comisiones EC de Facebook) ya salen con turnos.
 #
@@ -49,7 +49,7 @@ jobs:
       - name: Instalar deps
         run: |
           pip install -c constraints.txt -q yt-dlp requests faster-whisper sherpa-onnx "av<19" imageio-ffmpeg google-genai
-          sudo apt-get install -y -qq ffmpeg
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
       - name: Instalar Cloudflare WARP en modo proxy (SOCKS5 :40000)
         continue-on-error: true

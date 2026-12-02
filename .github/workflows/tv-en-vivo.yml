@@ -60,7 +60,7 @@ jobs:
       - name: Instalar deps
         run: |
           pip install -c constraints.txt -q yt-dlp requests faster-whisper "av<19" imageio-ffmpeg google-genai
-          sudo apt-get install -y -qq ffmpeg
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
       - name: Instalar Cloudflare WARP en modo proxy (SOCKS5 :40000)
         # Si WARP no conecta el paso queda en rojo (lo ve sistema/salud.py)
@@ -72,7 +72,7 @@ jobs:
         run: |
           # Igual que vigilar-congreso.yml: para un directo yt-dlp delega en
           # ffmpeg, que no entiende socks5://.
-          sudo apt-get install -y -qq privoxy
+          sudo apt-get update -qq && sudo apt-get install -y -qq privoxy
           echo "forward-socks5 / 127.0.0.1:40000 ." | sudo tee -a /etc/privoxy/config
           sudo systemctl restart privoxy
           sleep 2

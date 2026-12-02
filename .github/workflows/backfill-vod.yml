@@ -62,7 +62,7 @@ jobs:
         run: |
           pip install -c constraints.txt -q yt-dlp requests faster-whisper sherpa-onnx "av<19" imageio-ffmpeg google-genai
           # ffmpeg de apt: el portable de imageio-ffmpeg crasheaba (SIGSEGV).
-          sudo apt-get install -y -qq ffmpeg
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
       - name: Instalar Cloudflare WARP en modo proxy (SOCKS5 :40000)
         # Si WARP no conecta el paso queda en rojo (lo ve sistema/salud.py)

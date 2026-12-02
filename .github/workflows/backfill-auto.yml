@@ -64,7 +64,7 @@ jobs:
           # (congreso_live/facebook_ec.py - yt-dlp no sabe listar paginas).
           python -m playwright install --with-deps chromium > /dev/null
           # ffmpeg de apt: el portable de imageio-ffmpeg crasheaba (SIGSEGV).
-          sudo apt-get install -y -qq ffmpeg
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
       - name: Instalar Cloudflare WARP en modo proxy (SOCKS5 :40000)
         # Si WARP no conecta el paso queda en rojo (lo ve sistema/salud.py)

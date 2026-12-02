@@ -248,7 +248,7 @@ jobs:
         run: |
           # Los captions se bajan con urllib, que respeta http_proxy pero no
           # habla SOCKS5: privoxy hace de puente.
-          sudo apt-get install -y -qq privoxy
+          sudo apt-get update -qq && sudo apt-get install -y -qq privoxy
           echo "forward-socks5 / 127.0.0.1:40000 ." | sudo tee -a /etc/privoxy/config
           sudo systemctl restart privoxy
           sleep 2
