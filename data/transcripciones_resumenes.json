@@ -8861,13 +8861,17 @@
   },
   {
     "video_id": "w9wDe1QQy2k",
-    "resumen": "El Contralor General de la República, señor Aguilar Surichaqui, expuso ante la comisión los resultados de la verificación del cumplimiento de la Ley 32513. La sesión se centró en informar sobre la situación de la Ley de Presupuesto del Sector Público.",
+    "resumen": "El viceministro de Hacienda expuso el nuevo enfoque de programación presupuestaria 'top-down' y el Contralor General presentó un informe sobre el estado de la inversión pública y las obras paralizadas. Durante la sesión, se debatieron las brechas de financiamiento, el gasto en planillas y el cumplimiento de la Ley de Presupuesto. La comisión aprobó sin oposición la dispensa del trámite de aprobación del acta.",
     "ideas_clave": [
-      "Presentación del señor Aguilar Surichaqui, Contralor General de la República, sobre la verificación de la Ley 32513.",
-      "Ley 32513, Ley de Presupuesto del Sector Público, materia de la información presentada sobre el cumplimiento de sus disposiciones."
+      "El viceministro de Hacienda propuso la definición de prioridades de alcance nacional hasta el 31 de marzo de 2027 y la presentación del proyecto de ley de presupuesto hasta el 30 de agosto de 2027.",
+      "Se debatió el dictamen del proyecto de ley de presupuestos correspondiente a la Ley 32513.",
+      "El Contralor General informó que al cierre de septiembre de 2026 existen 2,238 obras paralizadas en el país, con un costo actualizado de aproximadamente 67,853 millones de soles.",
+      "El Contralor General reportó que 551 obras están paralizadas por incumplimiento contractual, lo que representa un saldo superior a 16,062 millones de soles.",
+      "El Contralor General comunicó que entre julio de 2025 y octubre de 2026 se emitieron 282 informes de control preventivo sobre obras con un costo actualizado de 17,533 millones de soles.",
+      "La comisión aprobó sin oposición la dispensa del trámite de aprobación del acta."
     ],
-    "generated_at": "2026-12-01T14:58:41Z",
-    "duracion_seg": 42,
+    "generated_at": "2026-12-02T04:00:11Z",
+    "duracion_seg": 7010,
     "agenda_cumplida": null
   },
   {
@@ -8938,6 +8942,21 @@
     ],
     "generated_at": "2026-12-02T02:24:31Z",
     "duracion_seg": 15948,
+    "agenda_cumplida": null
+  },
+  {
+    "video_id": "XDopNADUSes",
+    "resumen": "La Comisión de Infraestructura, Vivienda y Transportes aprobó la prórroga de un grupo de trabajo y dictámenes sobre cabotaje marítimo y el acceso a datos de accidentes de tránsito. Asimismo, se decidió el retorno a comisión de una propuesta sobre la adjudicación de mercados y se presentó una iniciativa sobre saneamiento municipal.",
+    "ideas_clave": [
+      "Aprobación de una prórroga de 120 días para el Grupo de Trabajo sobre infraestructura pública con 10 votos a favor.",
+      "Proposición Legislativa 00632-2026-2031-CD, presentada por la diputada Norma Yarro Lumbreras, para facilitar el cabotaje marítimo en situaciones de emergencia; aprobada por unanimidad con 12 votos.",
+      "Proposición Legislativa 00515-2026-2031-CD, sobre el acceso de víctimas de accidentes de tránsito a datos de GPS y tacógrafos; aprobada por unanimidad con 12 votos.",
+      "El Ministerio de Transportes y Comunicaciones dispone de un plazo de 180 días calendario para adecuar la normativa reglamentaria de la Proposición Legislativa 00515-2026-2031-CD.",
+      "Proposición Legislativa 00396-2026-2031-CD, sobre la inclusión de predios en condición de sesión en uso en la adjudicación de mercados; se aprobó su retorno a la comisión con 10 votos a favor y 4 abstenciones.",
+      "Proposición Legislativa 00600-2026-2031-CD, presentada por la diputada Analima Parquez-Juanca, sobre excepciones para la constitución de empresas prestadoras de servicios de saneamiento municipales."
+    ],
+    "generated_at": "2026-12-02T04:05:07Z",
+    "duracion_seg": 4740,
     "agenda_cumplida": null
   }
 ]
