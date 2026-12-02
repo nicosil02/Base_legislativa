@@ -1,7 +1,5 @@
 {
  "alertados": [
-  "vOmL2yLIyBM",
-  "zBYMjnaQr5w",
   "VtjEoqHvp0M",
   "OVia5LG6gQM",
   "ipQMvu-3IhA",
@@ -299,25 +297,11 @@
   "fb_1049512158172786",
   "eW7Vnr3TInc",
   "56ZR901NVZo",
-  "36ZT9Rp5kjw"
+  "36ZT9Rp5kjw",
+  "fb_1505196311710375",
+  "jmXuuXKxh-0"
  ],
  "sesiones": [
-  {
-   "id": "vOmL2yLIyBM",
-   "titulo": "🔴EN VIVO: Sesión de la Comision de Salud de la Cámara de Diputados | 29/09/2026",
-   "tipo": "Comision: Salud",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=vOmL2yLIyBM",
-   "visto_at": "2026-09-29T13:08:02Z"
-  },
-  {
-   "id": "zBYMjnaQr5w",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 29/09/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=zBYMjnaQr5w",
-   "visto_at": "2026-09-29T14:06:57Z"
-  },
   {
    "id": "VtjEoqHvp0M",
    "titulo": "🔴EN VIVO: Sesión de la Comisión de Energía y Minas de la Cámara de Diputados | 29/09/2026",
@@ -2701,6 +2685,22 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=36ZT9Rp5kjw",
    "visto_at": "2026-12-01T21:12:48Z"
+  },
+  {
+   "id": "fb_1505196311710375",
+   "titulo": "Sesión No. 118-CGADCOT-2025-2027",
+   "tipo": "Comision: Gobiernos Autónomos (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1505196311710375",
+   "visto_at": "2026-12-02T14:21:43Z"
+  },
+  {
+   "id": "jmXuuXKxh-0",
+   "titulo": "🔴EN VIVO: Comisión de Acusaciones Constitucionales de la Cámara de Diputados | 02/02/2026",
+   "tipo": "Comision: Constitucion",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=jmXuuXKxh-0",
+   "visto_at": "2026-12-02T14:26:38Z"
   }
  ],
  "avisado": {
