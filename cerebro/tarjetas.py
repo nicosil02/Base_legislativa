@@ -26,6 +26,10 @@ Fuente: [número del documento en que te basas]
 
 Entre 1 y 4 bloques ###, solo con hechos que estén en los documentos."""
 
+# Modelos de cada paso (core/llm.py). Comparados con cerebro/evaluar_chat.py.
+MODELO_EXPANDIR = "gemini-3.5-flash-lite"
+MODELO_RESPUESTA = "gemini-3.5-flash-lite"
+
 ETIQUETA = {"pl": "Proyecto de ley", "noticia": "Noticia", "sesion": "Sesión", "alerta": "Alerta enviada"}
 
 # La pregunta entera diluye la busqueda ("¿Qué proyectos sobre agroquímicos avanzaron...?" traia
@@ -117,7 +121,9 @@ def citar(tarjetas: list[dict], docs: list[dict]) -> list[dict]:
         d = docs[int(m[1]) - 1] if m and 0 < int(m[1]) <= len(docs) else None
         if not d:
             continue
-        t["fuente"] = "" if d.get("url") else (d.get("titulo") or "")
+        # sin enlace: nunca el titulo interno de la alerta ("bayer: ..."), que el front mostraba como "Según bayer: ..."
+        fecha = "/".join(reversed((d.get("fecha") or "")[:10].split("-")))
+        t["fuente"] = "" if d.get("url") else (f"la alerta enviada el {fecha}" if d.get("tipo") == "alerta" else (d.get("titulo") or ""))
         t["doc"] = {k: d.get(k) for k in ("titulo", "url", "tipo", "fecha", "clave")} if d.get("url") else None
         t["clave"] = d.get("clave")
         out.append(t)

@@ -666,7 +666,7 @@ def _preguntar_cerebro(pregunta: str) -> dict:
     if conn is None:
         return {"intro": "El cerebro no está disponible en este momento.", "tarjetas": [], "relacionados": []}
     docs = _docs_cerebro(pregunta, conn)
-    intro, ts = tarjetas.leer(llm.generar(tarjetas.prompt(pregunta, docs, date.today().isoformat()), modelo=llm.LITE))
+    intro, ts = tarjetas.leer(llm.generar(tarjetas.prompt(pregunta, docs, date.today().isoformat()), modelo=tarjetas.MODELO_RESPUESTA))
     relacionados = [{k: d.get(k) for k in ("tipo", "pais", "fecha", "url", "titulo")} for d in docs if d.get("url")]
     return {"intro": intro, "tarjetas": tarjetas.citar(ts, docs), "relacionados": relacionados}
 
@@ -680,7 +680,7 @@ def _docs_cerebro(pregunta: str, conn) -> list[dict]:
     from cerebro.embeddings import buscar
     from core import llm
     try:
-        p = tarjetas.plan(llm.generar(tarjetas.EXPANDIR + pregunta, modelo=llm.LITE, json=True), pregunta)
+        p = tarjetas.plan(llm.generar(tarjetas.EXPANDIR + pregunta, modelo=tarjetas.MODELO_EXPANDIR, json=True), pregunta)
     except Exception as e:
         print(f"[front] expandir pregunta: {e}")
         p = tarjetas.plan("", pregunta)
@@ -732,6 +732,11 @@ def _textos_cerebro(docs: list[dict]) -> dict[str, str]:
             slug, _, n = d["clave"].removeprefix("alerta_").rpartition("_")
             try:
                 out[d["clave"]] = (hist.get(slug) or hist.setdefault(slug, historial.entradas(slug)))[int(n)]["cuerpo"]
+                # el cerebro solo guarda el enlace si la alerta dice "Fuente:"; casi todas lo
+                # llevan suelto al final. Sin esto la tarjeta decia "Según bayer: ..." sin enlace.
+                enlaces = re.findall(r"https?://[^\s)>\]]+", out[d["clave"]])
+                if not d.get("url") and enlaces:
+                    d["url"] = enlaces[-1].rstrip(".,;")
             except Exception as e:
                 print(f"[front] texto alerta {d['clave']}: {e}")
     ids = [d["clave"].removeprefix("noticia_") for d in docs if d["tipo"] == "noticia"]
