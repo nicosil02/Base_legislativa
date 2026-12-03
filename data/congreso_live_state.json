@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "Iaibsvq5w3U",
   "SNjHv207_U4",
   "_g8iB60yKC8",
   "4D9U7qdV0bY",
@@ -299,17 +298,10 @@
   "VxqGedOKhu8",
   "xYtymQD2Ez0",
   "012Kh6Vu2-Q",
-  "cY3oR7kKoM4"
+  "cY3oR7kKoM4",
+  "F-ZXA9OS9V0"
  ],
  "sesiones": [
-  {
-   "id": "Iaibsvq5w3U",
-   "titulo": "🔴EN VIVO: Comisión de Trabajo y Seguridad Social | 30/09/2026",
-   "tipo": "Comision: Trabajo",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=Iaibsvq5w3U",
-   "visto_at": "2026-09-30T20:02:12Z"
-  },
   {
    "id": "SNjHv207_U4",
    "titulo": "🔴EN VIVO: Comisión de Educación, Cultura y Deporte  30/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=cY3oR7kKoM4",
    "visto_at": "2026-12-03T15:06:51Z"
+  },
+  {
+   "id": "F-ZXA9OS9V0",
+   "titulo": "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados l 03/12/2026",
+   "tipo": "Pleno: Diputados",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=F-ZXA9OS9V0",
+   "visto_at": "2026-12-03T15:19:13Z"
   }
  ],
  "avisado": {
