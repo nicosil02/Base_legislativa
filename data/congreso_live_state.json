@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "yesokbyiQQ0",
   "FskzOM2zSBE",
   "Iaibsvq5w3U",
   "SNjHv207_U4",
@@ -299,17 +298,10 @@
   "fb_4724935154500151",
   "5359ksypkxo",
   "VxqGedOKhu8",
-  "xYtymQD2Ez0"
+  "xYtymQD2Ez0",
+  "012Kh6Vu2-Q"
  ],
  "sesiones": [
-  {
-   "id": "yesokbyiQQ0",
-   "titulo": "🔴EN VIVO: Foro “El agro frente a El Niño, prevención, respuesta y recuperación productiva”",
-   "tipo": "Comision: Mesa de trabajo Agro",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=yesokbyiQQ0",
-   "visto_at": "2026-09-30T17:12:01Z"
-  },
   {
    "id": "FskzOM2zSBE",
    "titulo": "🔴EN VIVO: Sesión del Pleno del Senado de la República | 30/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=xYtymQD2Ez0",
    "visto_at": "2026-12-03T14:13:51Z"
+  },
+  {
+   "id": "012Kh6Vu2-Q",
+   "titulo": "🔴EN VIVO: Mesa de trabajo de la Comisión en asuntos de Gestión del Estado y Contraloría l 03/12/2026",
+   "tipo": "Comision: Trabajo",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=012Kh6Vu2-Q",
+   "visto_at": "2026-12-03T14:23:03Z"
   }
  ],
  "avisado": {
