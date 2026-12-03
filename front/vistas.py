@@ -661,33 +661,63 @@ def _preguntar_cerebro(pregunta: str) -> dict:
     """{intro, tarjetas, relacionados}: los documentos mas cercanos de todo el
     cerebro van numerados al modelo y cada tarjeta cita su numero (cerebro/tarjetas.py)."""
     from cerebro import tarjetas
-    from cerebro.embeddings import buscar
     from core import llm
     conn = conexion()
     if conn is None:
         return {"intro": "El cerebro no está disponible en este momento.", "tarjetas": [], "relacionados": []}
-    # La pregunta tal cual no encuentra: "agroquímicos" no trae el PL de inocuidad ni "identidad digital"
-    # la sesion de validacion biometrica (2/12). El modelo la pasa a busquedas con sinonimos e instituciones.
-    try:
-        p = tarjetas.plan(llm.generar(tarjetas.EXPANDIR + pregunta, modelo=llm.LITE, json=True), pregunta)
-    except Exception as e:
-        print(f"[front] expandir pregunta: {e}")
-        p = tarjetas.plan("", pregunta)
-    hoy = date.today()
-    corte = (hoy - timedelta(days=p["dias"])).isoformat() if p["dias"] else None
-    docs = tarjetas.juntar([buscar(b, k=40, pais=p["pais"], conn=conn) for b in p["busquedas"]],
-                           corte, (hoy - timedelta(days=120)).isoformat(), tipo=p["tipo"])
-    textos = _textos_cerebro(docs)
-    for d in docs:
-        d["texto"] = textos.get(d["clave"], "")
+    docs = _docs_cerebro(pregunta, conn)
     intro, ts = tarjetas.leer(llm.generar(tarjetas.prompt(pregunta, docs, date.today().isoformat()), modelo=llm.LITE))
     relacionados = [{k: d.get(k) for k in ("tipo", "pais", "fecha", "url", "titulo")} for d in docs if d.get("url")]
     return {"intro": intro, "tarjetas": tarjetas.citar(ts, docs), "relacionados": relacionados}
 
 
+def _docs_cerebro(pregunta: str, conn) -> list[dict]:
+    """Los ~25 documentos que lee el modelo, con su texto. La pregunta tal cual no
+    encuentra ("agroquímicos" no trae el PL de inocuidad ni "identidad digital" la sesion
+    de validacion biometrica, 2/12): el modelo la pasa a busquedas con sinonimos, y cada
+    una va por significado (vectores) y por raiz de palabra (FTS: "inocui"* "alimen"*)."""
+    from cerebro import tarjetas
+    from cerebro.embeddings import buscar
+    from core import llm
+    try:
+        p = tarjetas.plan(llm.generar(tarjetas.EXPANDIR + pregunta, modelo=llm.LITE, json=True), pregunta)
+    except Exception as e:
+        print(f"[front] expandir pregunta: {e}")
+        p = tarjetas.plan("", pregunta)
+    listas = []
+    # La pregunta misma siempre va: el modelo no arma las mismas busquedas en cada corrida
+    # y una mala tanda perdia el documento (evaluar_chat: 7/9 y despues 6/9 sin cambiar nada).
+    for b in [tarjetas.consulta(pregunta)[0], *p["busquedas"]]:
+        listas.append(buscar(b, k=40, pais=p["pais"], conn=conn))
+        listas.append(_por_raiz(tarjetas.prefijos(b), p["pais"], conn))
+    hoy = date.today()
+    corte = (hoy - timedelta(days=p["dias"])).isoformat() if p["dias"] else None
+    docs = tarjetas.juntar(listas, corte, (hoy - timedelta(days=120)).isoformat(), tipo=p["tipo"])
+    textos = _textos_cerebro(docs)
+    for d in docs:
+        d["texto"] = textos.get(d["clave"], "")
+    return docs
+
+
+def _por_raiz(consulta_fts: str, pais: str | None, conn, k: int = 25) -> list[dict]:
+    """Items cuyo titulo tiene todas las raices, los mas pertinentes primero (por fecha, "contratación
+    pública" llenaba la lista de cualquier cosa reciente). [] si falla."""
+    if not consulta_fts:
+        return []
+    try:
+        return [dict(r) for r in conn.execute(
+            f"""SELECT i.* FROM items_fts f JOIN items i ON i.id = f.rowid
+                WHERE items_fts MATCH ? {"AND i.pais = ?" if pais else ""}
+                ORDER BY bm25(items_fts, 3.0, 1.0) LIMIT ?""", [consulta_fts, *([pais] if pais else []), k])]
+    except Exception as e:
+        print(f"[front] busqueda por raiz: {e}")
+        return []
+
+
 def _textos_cerebro(docs: list[dict]) -> dict[str, str]:
-    """clave -> texto para el modelo: resumen e ideas de la sesion, resumen de la
-    noticia, y para PL y alertas el titulo con su estado (lo que el cerebro embebe)."""
+    """clave -> texto para el modelo: la alerta completa (verificada), resumen e ideas
+    de la sesion, resumen de la noticia y, para los PL, la etapa ACTUAL de la base de
+    proyectos (la del cerebro puede ser vieja)."""
     from congreso_live.resumenes_store import list_resumenes
     out: dict[str, str] = {}
     if any(d["tipo"] == "sesion" for d in docs):
@@ -696,14 +726,33 @@ def _textos_cerebro(docs: list[dict]) -> dict[str, str]:
             if d["tipo"] == "sesion":
                 r = res.get(d["clave"].removeprefix("sesion_")) or {}
                 out[d["clave"]] = " ".join([r.get("resumen", ""), *r.get("ideas_clave", [])]).strip()
+    hist: dict[str, list] = {}  # descifrar el historial una vez por cliente
+    for d in docs:
+        if d["tipo"] == "alerta":  # clave alerta_<cliente>_<n>, n = posicion en el historial
+            slug, _, n = d["clave"].removeprefix("alerta_").rpartition("_")
+            try:
+                out[d["clave"]] = (hist.get(slug) or hist.setdefault(slug, historial.entradas(slug)))[int(n)]["cuerpo"]
+            except Exception as e:
+                print(f"[front] texto alerta {d['clave']}: {e}")
     ids = [d["clave"].removeprefix("noticia_") for d in docs if d["tipo"] == "noticia"]
-    if ids:
-        try:
-            with connect_ro("proyectos.db") as c:
+    pls = {"PE": [d["clave"].removeprefix("pl_PE_") for d in docs if d["clave"].startswith("pl_PE_")],
+           "EC": [d["clave"].removeprefix("pl_EC_") for d in docs if d["clave"].startswith("pl_EC_")]}
+    try:
+        with connect_ro("proyectos.db") as c:
+            if ids:
                 for i, resumen in c.execute(f"SELECT id, resumen FROM noticias WHERE id IN ({','.join('?' * len(ids))})", ids):
                     out[f"noticia_{i}"] = resumen or ""
-        except Exception as e:
-            print(f"[front] textos noticias: {e}")
+            if pls["PE"]:
+                for pl, sumilla, estado, cambio in c.execute(
+                        f"SELECT proyecto_ley, sumilla, estado, last_changed_at FROM proyectos WHERE proyecto_ley IN ({','.join('?' * len(pls['PE']))})", pls["PE"]):
+                    out[f"pl_PE_{pl}"] = f"Estado actual: {estado or 'sin dato'} (último cambio {(cambio or '')[:10] or 'sin dato'}). {sumilla or ''}"
+        if pls["EC"]:
+            with connect_ro("proyectos_ec.db") as c:
+                for n, estado, comision, cambio in c.execute(
+                        f"SELECT n_tramite, estado, comision_asignada, last_changed_at FROM proyectos WHERE n_tramite IN ({','.join('?' * len(pls['EC']))})", pls["EC"]):
+                    out[f"pl_EC_{n}"] = f"Estado actual: {estado or 'sin dato'} (último cambio {(cambio or '')[:10] or 'sin dato'}). Comisión: {comision or '-'}"
+    except Exception as e:
+        print(f"[front] textos del cerebro: {e}")
     for d in docs:
         out.setdefault(d["clave"], d.get("extra") or "")
     return out

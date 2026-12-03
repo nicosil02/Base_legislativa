@@ -83,6 +83,8 @@ def juntar(listas: list[list[dict]], corte: str | None, reciente: str, n: int = 
             puntos[c] *= 2
         if tipo and d.get("tipo") == tipo:
             puntos[c] *= 1.5
+        if d.get("tipo") == "alerta":  # ya verificada frase por frase contra su fuente
+            puntos[c] *= 1.5
     orden = sorted(docs, key=lambda c: -puntos[c])
     if corte:
         orden = [c for c in orden if (docs[c].get("fecha") or "") >= corte] + [c for c in orden if (docs[c].get("fecha") or "") < corte]
@@ -100,19 +102,31 @@ def consulta(pregunta: str) -> tuple[str, str | None]:
 def prompt(pregunta: str, docs: list[dict], hoy: str) -> str:
     """docs: [{tipo, pais, fecha, titulo, texto}] en el orden en que se citan ([1] es el primero)."""
     bloques = [f"[{i}] {ETIQUETA.get(d['tipo'], d['tipo'])} · {d.get('pais') or ''} · {d.get('fecha') or 's/f'} · {d.get('titulo') or ''}\n"
-               f"{(d.get('texto') or '')[:600]}" for i, d in enumerate(docs, 1)]
+               f"{(d.get('texto') or '')[:1200 if d['tipo'] in ('alerta', 'sesion') else 600]}" for i, d in enumerate(docs, 1)]
     return f"{FORMATO}\n\nHoy es {hoy}.\n\nPREGUNTA: {pregunta}\n\nDOCUMENTOS:\n\n" + "\n\n".join(bloques)
 
 
 def citar(tarjetas: list[dict], docs: list[dict]) -> list[dict]:
-    """La tarjeta que cita [n] se enlaza al documento n (si tiene url)."""
+    """Solo quedan las tarjetas que citan un documento [n] que existe: una tarjeta sin
+    fuente verificable no se muestra. El enlace sale del documento citado."""
+    out = []
     for t in tarjetas:
         m = re.search(r"\[(\d+)\]", t["fuente"])
         d = docs[int(m[1]) - 1] if m and 0 < int(m[1]) <= len(docs) else None
-        if d and d.get("url"):
-            t["doc"] = {k: d.get(k) for k in ("titulo", "url", "tipo", "fecha")}
-        t["fuente"] = "" if d else t["fuente"]
-    return tarjetas
+        if not d:
+            continue
+        t["fuente"] = "" if d.get("url") else (d.get("titulo") or "")
+        t["doc"] = {k: d.get(k) for k in ("titulo", "url", "tipo", "fecha", "clave")} if d.get("url") else None
+        t["clave"] = d.get("clave")
+        out.append(t)
+    return out
+
+
+def prefijos(termino: str) -> str:
+    """Consulta FTS5 por raiz: "inocuidad alimentaria" -> "inocui"* "alimen"*, que tambien
+    encuentra "INOCUIDAD DE LOS ALIMENTOS" (la busqueda exacta no). "" si no queda nada."""
+    ws = [w for w in re.findall(r"[\wáéíóúñü]+", termino.lower()) if len(w) >= 4 and w not in VACIAS and w not in PAISES]
+    return " ".join(f'"{w[:6]}"*' for w in ws)
 
 
 def leer(texto: str) -> tuple[str, list[dict]]:
@@ -162,7 +176,8 @@ Fuente: Inclusión Social sesión 1/12
     assert leer("Solo texto suelto.") == ("Solo texto suelto.", [])
     docs = [{"tipo": "sesion", "titulo": "Comisión de Inclusión", "url": "https://x", "fecha": "2026-12-01"}]
     ts = citar([{"titulo": "a", "fuente": "[1]", "puntos": []}, {"titulo": "b", "fuente": "[7]", "puntos": []}], docs)
-    assert ts[0]["doc"]["url"] == "https://x" and "doc" not in ts[1], ts
+    assert len(ts) == 1 and ts[0]["doc"]["url"] == "https://x", ts  # [7] no existe: fuera
+    assert prefijos("inocuidad alimentaria de Perú") == '"inocui"* "alimen"*', prefijos("inocuidad alimentaria de Perú")
     assert "[1] Sesión" in prompt("¿qué pasó?", docs, "2026-12-02")
     assert consulta("¿Qué proyectos sobre agroquímicos avanzaron en Perú y Ecuador?") == ("agroquímicos", None)
     assert consulta("¿Qué pasó esta semana en Ecuador con biometría?") == ("biometría", "EC")
