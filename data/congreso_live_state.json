@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "TuiZAwqngDw",
   "lAWaIH4-PzU",
   "T2HWWS6Xfvk",
   "o6ocvV5iWIk",
@@ -299,17 +298,10 @@
   "F-ZXA9OS9V0",
   "sZMTOUjetPk",
   "fb_4241841262615031",
-  "fb_2399133810922305"
+  "fb_2399133810922305",
+  "fWJjKuVePn8"
  ],
  "sesiones": [
-  {
-   "id": "TuiZAwqngDw",
-   "titulo": "Sesión No. 128-AN-2025-2029 del pleno de la Asamblea Nacional",
-   "tipo": "Pleno: Asamblea Nacional (EC)",
-   "pais": "EC",
-   "url": "https://www.youtube.com/watch?v=TuiZAwqngDw",
-   "visto_at": "2026-10-01T15:59:52Z"
-  },
   {
    "id": "lAWaIH4-PzU",
    "titulo": "🔴EN VIVO: Comisión de Control Político sobre Actos Normativos del Poder Ejecutivo | 01/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=2399133810922305",
    "visto_at": "2026-12-03T19:43:58Z"
+  },
+  {
+   "id": "fWJjKuVePn8",
+   "titulo": "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados l 03/12/2026",
+   "tipo": "Pleno: Diputados",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=fWJjKuVePn8",
+   "visto_at": "2026-12-03T20:02:54Z"
   }
  ],
  "avisado": {
