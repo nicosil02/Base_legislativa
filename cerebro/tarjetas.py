@@ -10,7 +10,9 @@ from __future__ import annotations
 import re
 
 FORMATO = """Responde en español simple y directo, sin saludo. No uses los dos puntos como conector salvo en las
-viñetas. Usa solo los DOCUMENTOS de abajo; si no responden la pregunta, dilo en el resumen en vez de suponer.
+viñetas. Usa solo los DOCUMENTOS de abajo, sin inventar. Si no responden exactamente la pregunta, igual cuenta
+lo más relacionado que sí encontraste (lo más reciente primero) y di en el resumen qué parte no está. Nunca
+hagas una tarjeta para decir que falta información. Prefiere hechos con fecha, etapa, votación o plazo.
 Usa EXACTAMENTE este formato:
 
 RESUMEN: una o dos frases con la respuesta.
@@ -34,6 +36,59 @@ proyecto proyectos ley leyes novedades novedad algo nuevo nueva me nos le les mi
 PAISES = {"peru": "PE", "perú": "PE", "ecuador": "EC"}
 
 
+EXPANDIR = """Vas a buscar en una base de proyectos de ley, sesiones del Congreso, noticias, normas y alertas de
+Perú y Ecuador. Convierte la pregunta en búsquedas cortas. Responde solo JSON:
+{"busquedas": [5 frases de 1 a 3 palabras, como titularía una noticia o un proyecto de ley sobre el tema: el tema,
+sus sinónimos, las tecnologías o figuras legales concretas que abarca y las instituciones que lo regulan.
+Ej. "agroquímicos" -> "plaguicidas", "inocuidad alimentaria", "registro de plaguicidas", "SENASA", "Agrocalidad".
+Ej. "identidad digital" -> "biometría", "validación biométrica", "DNI electrónico", "RENIEC", "suplantación de identidad".
+Nunca palabras genéricas como Congreso, comisiones, ministros, proyectos o noticias: eso va en "tipo"],
+"tipo": "sesion" si pregunta por comisiones, plenos o lo que dijeron autoridades en sesión, "pl" si por proyectos de ley,
+"noticia" si por noticias o normas, si no null,
+"pais": "PE" o "EC" si la pregunta nombra solo uno, si no null,
+"dias": cuántos días hacia atrás mira la pregunta (hoy 1, esta semana 8, este mes 31, recientes 60) o null si no dice}
+
+PREGUNTA: """
+
+
+def plan(respuesta_json: str, pregunta: str) -> dict:
+    """{busquedas, pais, dias} del modelo; si no entrega JSON util, las palabras de la pregunta."""
+    import json
+    try:
+        p = json.loads(respuesta_json)
+        bs = [b for b in p.get("busquedas", []) if isinstance(b, str) and b.strip()][:5]
+        if bs:
+            dias = p.get("dias")
+            return {"busquedas": bs, "pais": p.get("pais") if p.get("pais") in ("PE", "EC") else None,
+                    "tipo": p.get("tipo") if p.get("tipo") in ETIQUETA else None,
+                    "dias": int(dias) if isinstance(dias, (int, float)) and dias > 0 else None}
+    except (ValueError, TypeError, AttributeError):
+        pass
+    tema, pais = consulta(pregunta)
+    return {"busquedas": [tema], "pais": pais, "tipo": None, "dias": None}
+
+
+def juntar(listas: list[list[dict]], corte: str | None, reciente: str, n: int = 25, tipo: str | None = None) -> list[dict]:
+    """Une los resultados de varias busquedas: suma 1/(5+puesto) por lista, x1.5 si es
+    de los ultimos meses (`reciente`) x2 y x1.5 si es del `tipo` pedido. Con `corte` (ventana
+    pedida) va primero lo de la ventana."""
+    puntos: dict[str, float] = {}
+    docs: dict[str, dict] = {}
+    for lista in listas:
+        for i, d in enumerate(lista):
+            docs[d["clave"]] = d
+            puntos[d["clave"]] = puntos.get(d["clave"], 0) + 1 / (5 + i)
+    for c, d in docs.items():
+        if (d.get("fecha") or "") >= reciente:  # "avanzaron", "qué pasó": lo vigente pesa mas que un PL de 2022
+            puntos[c] *= 2
+        if tipo and d.get("tipo") == tipo:
+            puntos[c] *= 1.5
+    orden = sorted(docs, key=lambda c: -puntos[c])
+    if corte:
+        orden = [c for c in orden if (docs[c].get("fecha") or "") >= corte] + [c for c in orden if (docs[c].get("fecha") or "") < corte]
+    return [docs[c] for c in orden[:n]]
+
+
 def consulta(pregunta: str) -> tuple[str, str | None]:
     """(palabras del tema, pais si nombra uno solo). Sin nada util: la pregunta tal cual."""
     ws = re.findall(r"[\wáéíóúñü]+", pregunta.lower())
@@ -45,7 +100,7 @@ def consulta(pregunta: str) -> tuple[str, str | None]:
 def prompt(pregunta: str, docs: list[dict], hoy: str) -> str:
     """docs: [{tipo, pais, fecha, titulo, texto}] en el orden en que se citan ([1] es el primero)."""
     bloques = [f"[{i}] {ETIQUETA.get(d['tipo'], d['tipo'])} · {d.get('pais') or ''} · {d.get('fecha') or 's/f'} · {d.get('titulo') or ''}\n"
-               f"{(d.get('texto') or '')[:900]}" for i, d in enumerate(docs, 1)]
+               f"{(d.get('texto') or '')[:600]}" for i, d in enumerate(docs, 1)]
     return f"{FORMATO}\n\nHoy es {hoy}.\n\nPREGUNTA: {pregunta}\n\nDOCUMENTOS:\n\n" + "\n\n".join(bloques)
 
 
@@ -111,4 +166,9 @@ Fuente: Inclusión Social sesión 1/12
     assert "[1] Sesión" in prompt("¿qué pasó?", docs, "2026-12-02")
     assert consulta("¿Qué proyectos sobre agroquímicos avanzaron en Perú y Ecuador?") == ("agroquímicos", None)
     assert consulta("¿Qué pasó esta semana en Ecuador con biometría?") == ("biometría", "EC")
+    assert plan('{"busquedas": ["plaguicidas", "SENASA"], "pais": "XX", "dias": 8}', "x") == {"busquedas": ["plaguicidas", "SENASA"], "pais": None, "tipo": None, "dias": 8}
+    assert plan("no es json", "¿Qué pasó en Perú con agroquímicos?") == {"busquedas": ["agroquímicos"], "pais": "PE", "tipo": None, "dias": None}
+    a, b, v = ({"clave": k, "fecha": f} for k, f in (("a", "2020-01-01"), ("b", "2026-12-01"), ("v", "2019-01-01")))
+    assert [d["clave"] for d in juntar([[a, b], [a]], None, "2026-09-01")] == ["a", "b"]  # en dos listas gana
+    assert [d["clave"] for d in juntar([[a, v, b]], "2026-11-24", "2026-09-01")][0] == "b"  # ventana pedida primero
     print("ok")

@@ -662,17 +662,21 @@ def _preguntar_cerebro(pregunta: str) -> dict:
     cerebro van numerados al modelo y cada tarjeta cita su numero (cerebro/tarjetas.py)."""
     from cerebro import tarjetas
     from cerebro.embeddings import buscar
-    from cerebro.grafo import PALABRAS_TIEMPO
     from core import llm
     conn = conexion()
     if conn is None:
         return {"intro": "El cerebro no está disponible en este momento.", "tarjetas": [], "relacionados": []}
-    tema, pais = tarjetas.consulta(pregunta)
-    docs = buscar(tema, k=40, pais=pais, conn=conn)
-    if any(p in pregunta.lower() for p in PALABRAS_TIEMPO):  # "esta semana": lo reciente primero
-        corte = (date.today() - timedelta(days=8)).isoformat()
-        docs = [d for d in docs if (d.get("fecha") or "") >= corte] + [d for d in docs if (d.get("fecha") or "") < corte]
-    docs = docs[:12]
+    # La pregunta tal cual no encuentra: "agroquímicos" no trae el PL de inocuidad ni "identidad digital"
+    # la sesion de validacion biometrica (2/12). El modelo la pasa a busquedas con sinonimos e instituciones.
+    try:
+        p = tarjetas.plan(llm.generar(tarjetas.EXPANDIR + pregunta, modelo=llm.LITE, json=True), pregunta)
+    except Exception as e:
+        print(f"[front] expandir pregunta: {e}")
+        p = tarjetas.plan("", pregunta)
+    hoy = date.today()
+    corte = (hoy - timedelta(days=p["dias"])).isoformat() if p["dias"] else None
+    docs = tarjetas.juntar([buscar(b, k=40, pais=p["pais"], conn=conn) for b in p["busquedas"]],
+                           corte, (hoy - timedelta(days=120)).isoformat(), tipo=p["tipo"])
     textos = _textos_cerebro(docs)
     for d in docs:
         d["texto"] = textos.get(d["clave"], "")
