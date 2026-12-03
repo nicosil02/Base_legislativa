@@ -2712,5 +2712,272 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=VxqGedOKhu8"
+  },
+  "JDu486VN_Xo": {
+    "fecha": "2026-12-03",
+    "organo": "Pleno de la Asamblea",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Marco Olmedo",
+        "cargo": "legislador",
+        "sobre": "Proyecto de ley de inquilinato",
+        "postura": "a favor",
+        "tema": "Inmobiliario",
+        "dijo": "Defendió la modernización de la ley de inquilinato.",
+        "proyecto": "Ley de Inquilinato",
+        "id": "EC:olmedo arias"
+      },
+      {
+        "orador": "Milton Aguas",
+        "cargo": "legislador",
+        "sobre": "Ley de inquilinato",
+        "postura": "a favor",
+        "tema": "Inmobiliario",
+        "dijo": "Respaldó la ley de inquilinato para el pueblo.",
+        "proyecto": "Ley de Inquilinato",
+        "id": "EC:aguas flores"
+      },
+      {
+        "orador": "Rosa Torres",
+        "cargo": "legislador",
+        "sobre": "Informe de la ley de inquilinato",
+        "postura": "a favor",
+        "tema": "Inmobiliario",
+        "dijo": "Defendió el informe de la comisión de justicia.",
+        "proyecto": "Ley de Inquilinato",
+        "id": "EC:torres cadena"
+      },
+      {
+        "orador": "Michelle Mancheno-Dabila",
+        "cargo": "legislador",
+        "sobre": "Reforma a la Ley de Inquilinato",
+        "postura": "comenta",
+        "tema": "Inmobiliario",
+        "dijo": "Informó la aprobación de la reforma a la Ley de Inquilinato.",
+        "proyecto": "Ley de Inquilinato",
+        "id": "EC:mancheno davila"
+      },
+      {
+        "orador": "Secretario",
+        "cargo": "ministro o autoridad",
+        "sobre": "Resultado de la votación",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Informó que la moción fue aprobada con 138 votos afirmativos.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=JDu486VN_Xo"
+  },
+  "jmXuuXKxh-0": {
+    "fecha": "2026-12-02",
+    "organo": "Comisión de Constitución",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Miguel Guamano",
+        "cargo": "legislador",
+        "sobre": "corrección del acta de sesión",
+        "postura": "con observaciones",
+        "tema": "Otros",
+        "dijo": "Pidió realizar correcciones técnicas en el acta presentada.",
+        "proyecto": "",
+        "id": "diputados:huaman cornejo"
+      },
+      {
+        "orador": "Lidbex Zelaya",
+        "cargo": "invitado",
+        "sobre": "denuncia contra Dina Boluarte",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso admitir a trámite la denuncia constitucional presentada.",
+        "proyecto": "DC 020-2026-2031",
+        "id": null
+      },
+      {
+        "orador": "Marlene Herminta",
+        "cargo": "legislador",
+        "sobre": "denuncia contra Boluarte y Santibáñez",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Respaldó la aprobación de la denuncia por transparencia.",
+        "proyecto": "DC 020-2026-2031",
+        "id": "diputados:arminta valencia"
+      },
+      {
+        "orador": "Katerina Palomino",
+        "cargo": "legislador",
+        "sobre": "uso de vehículo presidencial",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Exigió respuestas sobre el uso del vehículo oficial.",
+        "proyecto": "DC 020-2026-2031",
+        "id": "diputados:palomino casavilca"
+      },
+      {
+        "orador": "Carolina Beteta",
+        "cargo": "legislador",
+        "sobre": "calificación de las denuncias",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Advirtió no adelantar opiniones para evitar vicios procesales.",
+        "proyecto": "",
+        "id": "diputados:beteta rubin"
+      },
+      {
+        "orador": "Eber López",
+        "cargo": "legislador",
+        "sobre": "denuncia contra Boluarte y Santibáñez",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Afirmó que la denuncia debe ser investigada.",
+        "proyecto": "DC 020-2026-2031",
+        "id": "diputados:lopez letona"
+      },
+      {
+        "orador": "Iván Rojas",
+        "cargo": "invitado",
+        "sobre": "denuncia contra Juan Santibáñez",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso declarar improcedente la denuncia contra el exministro.",
+        "proyecto": "DC 042-2026-2031",
+        "id": null
+      },
+      {
+        "orador": "Richard Santillán",
+        "cargo": "invitado",
+        "sobre": "denuncia contra exministros del interior",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Expuso los hechos de la denuncia constitucional.",
+        "proyecto": "DC 061-2026-685",
+        "id": null
+      },
+      {
+        "orador": "Richard Santillán",
+        "cargo": "invitado",
+        "sobre": "Denuncia contra exministros del Interior",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso admitir la denuncia 0061 contra Vicente Timurso y archivar la de Carlos Malaver.",
+        "proyecto": "0061-2026-2031-X685",
+        "id": null
+      },
+      {
+        "orador": "Sebastián Rojas",
+        "cargo": "invitado",
+        "sobre": "Denuncia contra jefe de la ONP",
+        "postura": "propone",
+        "tema": "Pensiones",
+        "dijo": "Propuso declarar improcedente la denuncia 0073 contra Gastón Roger Remui.",
+        "proyecto": "0073-2026-2031-X724",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=jmXuuXKxh-0"
+  },
+  "fb_3735786526590954": {
+    "fecha": "2026-12-02",
+    "organo": "Comisión de Niñez y Adolescencia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Jonathan Rosero",
+        "cargo": "invitado",
+        "sobre": "Informe de la ley de protección infantil",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Presentó el informe técnico para el primer debate del proyecto de ley.",
+        "proyecto": "Ley de protección de niños en entornos digitales",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Patiño",
+        "cargo": "legislador",
+        "sobre": "Coordinación de competencias en el artículo 8",
+        "postura": "con observaciones",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó la posible superposición de competencias entre las instituciones.",
+        "proyecto": "",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Rosero",
+        "cargo": "ministro o autoridad",
+        "sobre": "Modificaciones al articulado del proyecto",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso separar las funciones para evitar la concentración de poder.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Patiño",
+        "cargo": "legislador",
+        "sobre": "Monetización de menores de quince años",
+        "postura": "en contra",
+        "tema": "Trabajo",
+        "dijo": "Denunció que la monetización de menores constituye trabajo infantil.",
+        "proyecto": "",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Paola Cabezas",
+        "cargo": "legislador",
+        "sobre": "Riesgos de las redes sociales",
+        "postura": "en contra",
+        "tema": "Tecnología",
+        "dijo": "Denunció la peligrosidad de los algoritmos en las redes sociales.",
+        "proyecto": "",
+        "id": "EC:cabezas castillo"
+      },
+      {
+        "orador": "Mónica Palacios",
+        "cargo": "legislador",
+        "sobre": "Gestión de la comisión",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Respaldó la labor responsable de la comisión en favor de la niñez.",
+        "proyecto": "",
+        "id": "EC:palacios zambrano"
+      },
+      {
+        "orador": "Paula Cabezas",
+        "cargo": "legislador",
+        "sobre": "Riesgos de redes sociales en niños",
+        "postura": "comenta",
+        "tema": "Tecnología",
+        "dijo": "Comentó la peligrosidad de las redes sociales para los niños.",
+        "proyecto": "",
+        "id": "EC:cabezas castillo"
+      },
+      {
+        "orador": "Rebeca Viviana Veloz Ramírez",
+        "cargo": "legislador",
+        "sobre": "Análisis del proyecto de regulación",
+        "postura": "comenta",
+        "tema": "Tecnología",
+        "dijo": "Explicó el procedimiento de análisis del proyecto de ley.",
+        "proyecto": "",
+        "id": "EC:veloz ramirez"
+      },
+      {
+        "orador": "Mónica Palacios",
+        "cargo": "legislador",
+        "sobre": "Riesgo de trabajo infantil en regulación",
+        "postura": "en contra",
+        "tema": "Trabajo",
+        "dijo": "Denunció que la regulación podría permitir el trabajo infantil.",
+        "proyecto": "",
+        "id": "EC:palacios zambrano"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=3735786526590954"
   }
 }
