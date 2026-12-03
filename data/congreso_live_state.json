@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "SNjHv207_U4",
   "_g8iB60yKC8",
   "4D9U7qdV0bY",
   "TuiZAwqngDw",
@@ -299,17 +298,10 @@
   "xYtymQD2Ez0",
   "012Kh6Vu2-Q",
   "cY3oR7kKoM4",
-  "F-ZXA9OS9V0"
+  "F-ZXA9OS9V0",
+  "sZMTOUjetPk"
  ],
  "sesiones": [
-  {
-   "id": "SNjHv207_U4",
-   "titulo": "🔴EN VIVO: Comisión de Educación, Cultura y Deporte  30/09/2026",
-   "tipo": "Comision: Cultura",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=SNjHv207_U4",
-   "visto_at": "2026-09-30T20:03:14Z"
-  },
   {
    "id": "_g8iB60yKC8",
    "titulo": "🔴EN VIVO: Comisión de Defensa Nacional y Orden Interno de la Cámara del Senado | 01/09/2025",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=F-ZXA9OS9V0",
    "visto_at": "2026-12-03T15:19:13Z"
+  },
+  {
+   "id": "sZMTOUjetPk",
+   "titulo": "🔴EN VIVO: Comisión de Control Político sobre Actos Normativos del Poder Ejecutivo | 03/12/26",
+   "tipo": "Comision: Control Politico",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=sZMTOUjetPk",
+   "visto_at": "2026-12-03T16:07:12Z"
   }
  ],
  "avisado": {
