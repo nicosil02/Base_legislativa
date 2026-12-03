@@ -4877,5 +4877,252 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=XDopNADUSes"
+  },
+  "cY3oR7kKoM4": {
+    "fecha": "2026-12-03",
+    "organo": "Comisión de Justicia",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Víctor Cúttipa",
+        "cargo": "legislador",
+        "sobre": "elección de la vicepresidencia de la comisión",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso al senador Flavio Figalo para la vicepresidencia.",
+        "proyecto": "",
+        "id": "senado:cutipa ccama"
+      },
+      {
+        "orador": "Mirta Vázquez",
+        "cargo": "legislador",
+        "sobre": "orden del debate del dictamen",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso discutir el dictamen artículo por artículo.",
+        "proyecto": "PL 0023-2026",
+        "id": "senado:vasquez chuquilin"
+      },
+      {
+        "orador": "Quinaga",
+        "cargo": "legislador",
+        "sobre": "efectos de la interrupción de la prescripción",
+        "postura": "pregunta",
+        "tema": "Justicia",
+        "dijo": "Preguntó si la interrupción afecta los plazos de prescripción.",
+        "proyecto": "PL 0023-2026",
+        "id": null
+      },
+      {
+        "orador": "Mirta Vázquez",
+        "cargo": "legislador",
+        "sobre": "modificación del artículo 84 del Código Penal",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Observó la redacción de la propuesta sobre la prescripción.",
+        "proyecto": "PL 0023-2026",
+        "id": "senado:vasquez chuquilin"
+      },
+      {
+        "orador": "Lourdes Alcorta",
+        "cargo": "legislador",
+        "sobre": "gestión de fiscales en casos de corrupción",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Denunció la gestión de los fiscales Sánchez y Castro.",
+        "proyecto": "",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Lourdes Alcorta",
+        "cargo": "legislador",
+        "sobre": "Fuga de fiscales y ministros",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Mencionó la fuga de fiscales y ministros para cuestionar la ley.",
+        "proyecto": "",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Vázquez",
+        "cargo": "legislador",
+        "sobre": "Redacción de la suspensión de la prescripción",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Sugirió la fórmula de la Cámara de Diputados para evitar ambigüedades.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Edgar Mancha",
+        "cargo": "legislador",
+        "sobre": "Caso de Miguel Castro",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Denunció irregularidades en el cierre del caso de Miguel Castro.",
+        "proyecto": "",
+        "id": "senado:mancha pineda"
+      },
+      {
+        "orador": "Fernando Rospiglioso",
+        "cargo": "legislador",
+        "sobre": "Legislación basada en excepciones",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Criticó la intención de legislar basándose en casos de fuga excepcionales.",
+        "proyecto": "",
+        "id": "senado:rospigliosi capurro"
+      },
+      {
+        "orador": "Garmancha",
+        "cargo": "legislador",
+        "sobre": "Claridad en la suspensión de la prescripción",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Explicó la necesidad de claridad para los operadores de justicia.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ampuero",
+        "cargo": "legislador",
+        "sobre": "Modificación de la Ley Soto",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Defendió la modificación urgente de la Ley Soto para evitar impunidad.",
+        "proyecto": "",
+        "id": "senado:ampuero meza"
+      },
+      {
+        "orador": "Lourdes Alcorta",
+        "cargo": "legislador",
+        "sobre": "Naturaleza de la suspensión de la prescripción",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Explicó que la suspensión de la prescripción aplica a supuestos excepcionales.",
+        "proyecto": "",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Iber Maraví",
+        "cargo": "legislador",
+        "sobre": "Redacción del predictamen de prescripción",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso adoptar la fórmula de la Cámara de Diputados para mayor precisión.",
+        "proyecto": "",
+        "id": "senado:maravi olarte"
+      },
+      {
+        "orador": "Fernando Rospiglioso",
+        "cargo": "legislador",
+        "sobre": "Responsabilidad de los operadores de justicia",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Cuestionó la ineptitud de jueces y fiscales en casos de corrupción.",
+        "proyecto": "",
+        "id": "senado:rospigliosi capurro"
+      },
+      {
+        "orador": "Ramos-Wilkens",
+        "cargo": "legislador",
+        "sobre": "Unificación de la redacción del predictamen",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso sanjar las discrepancias del primer artículo del predictamen.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ramos-Wilkens",
+        "cargo": "legislador",
+        "sobre": "La suspensión de la prescripción penal",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Defendió la constitucionalidad de la Ley 31751",
+        "proyecto": "Ley 31751",
+        "id": null
+      },
+      {
+        "orador": "Basquez",
+        "cargo": "legislador",
+        "sobre": "Duración de la suspensión de la prescripción",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Cuestionó el plazo de suspensión de la ley",
+        "proyecto": "Ley 31751",
+        "id": null
+      },
+      {
+        "orador": "Wilkerson",
+        "cargo": "legislador",
+        "sobre": "Reforma de la suspensión de la prescripción",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Pidió una ley clara para evitar la impunidad",
+        "proyecto": "Ley 31751",
+        "id": null
+      },
+      {
+        "orador": "Patricia Juárez",
+        "cargo": "legislador",
+        "sobre": "El predictamen sobre la prescripción penal",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Denunció que el predictamen vulnera la seguridad jurídica",
+        "proyecto": "",
+        "id": "senado:juarez gallegos"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=cY3oR7kKoM4"
+  },
+  "fb_2399133810922305": {
+    "fecha": "2026-12-03",
+    "organo": "Comisión de Justicia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Nátaly Farinango Delgado",
+        "cargo": "legislador",
+        "sobre": "Reforma al Código Orgánico General de Procesos",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Explicó la propuesta de reforma al Código Orgánico General de Procesos.",
+        "proyecto": "Proyecto de Ley Reformatoria del COGEP",
+        "id": "EC:farinango delgado"
+      },
+      {
+        "orador": "Marco Patricio Almedo Arias",
+        "cargo": "legislador",
+        "sobre": "Unificación de proyectos de reforma al COGEP",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso la unificación de las reformas al Código Orgánico General de Procesos.",
+        "proyecto": "Proyecto de Ley Reformatoria del COGEP",
+        "id": "EC:olmedo arias"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=2399133810922305"
+  },
+  "fb_3550352291816440": {
+    "fecha": "2026-12-03",
+    "organo": "Comisión de Biodiversidad",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Natali Alvarez",
+        "cargo": "invitado",
+        "sobre": "Inclusión de la economía popular y solidaria",
+        "postura": "con observaciones",
+        "tema": "Ambiente",
+        "dijo": "Propuso incluir formalmente a los actores de la economía popular y solidaria.",
+        "proyecto": "Ley de Fomento de la Biocomercio Productivo",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=3550352291816440"
   }
 }
