@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "_g8iB60yKC8",
   "4D9U7qdV0bY",
   "TuiZAwqngDw",
   "lAWaIH4-PzU",
@@ -299,17 +298,10 @@
   "012Kh6Vu2-Q",
   "cY3oR7kKoM4",
   "F-ZXA9OS9V0",
-  "sZMTOUjetPk"
+  "sZMTOUjetPk",
+  "fb_4241841262615031"
  ],
  "sesiones": [
-  {
-   "id": "_g8iB60yKC8",
-   "titulo": "🔴EN VIVO: Comisión de Defensa Nacional y Orden Interno de la Cámara del Senado | 01/09/2025",
-   "tipo": "Comision: Defensa Nacional",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=_g8iB60yKC8",
-   "visto_at": "2026-10-01T14:00:29Z"
-  },
   {
    "id": "4D9U7qdV0bY",
    "titulo": "🔴EN VIVO: Comisión de Justicia y Derechos Humanos del Senado de la República | 01/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=sZMTOUjetPk",
    "visto_at": "2026-12-03T16:07:12Z"
+  },
+  {
+   "id": "fb_4241841262615031",
+   "titulo": "SESIÓN No.145 COMISIÓN ESPECIALIZADA PERMANENTE DE BIODIVERSIDAD Y RECURSOS NATURALES",
+   "tipo": "Comision: Biodiversidad (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=4241841262615031",
+   "visto_at": "2026-12-03T19:17:48Z"
   }
  ],
  "avisado": {
