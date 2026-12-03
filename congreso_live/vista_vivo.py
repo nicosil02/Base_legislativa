@@ -11,10 +11,15 @@ import re
 import unicodedata
 from collections import Counter
 
+# "Tiene la palabra la diputada Poma", "cedemos el uso de la palabra al señor embajador Orozco" (Senado, 11/11:
+# antes solo se veia 1 orador en 3 horas), "Senadora Paz, tiene la palabra".
+_VERBO = r"(?:tiene|tienen|le damos|le doy|damos|(?:le\s+)?(?:cedo|cedemos|concedo|concedemos|otorgo|otorgamos))"
+_CARGO = (r"(congresista|diputad[oa]|senador[a]?|asambleísta|ministr[oa]|viceministr[oa]|doctor[a]?|embajador[a]?"
+          r"|superintendente|alcalde(?:sa)?|gobernador[a]?|president[ea])")
+_NOMBRE = r"([A-ZÁÉÍÓÚÑ][\wáéíóúñ]+(?:\s+(?:de\s+)?[A-ZÁÉÍÓÚÑ][\wáéíóúñ]+){0,3})"
 _PALABRA = re.compile(
-    r"(?i)(?:tiene|tienen|le damos|le doy|cedo|concedo|damos)\s+(?:el uso de\s+)?la palabra[,]?\s+(?:a\s+|al\s+|el\s+|la\s+)?"
-    r"(?:señora?\s+|señor\s+)?(congresista|diputad[oa]|senador[a]?|asambleísta|ministr[oa]|viceministr[oa]|doctor[a]?)"
-    r"\s+([A-ZÁÉÍÓÚÑ][\wáéíóúñ]+(?:\s+(?:de\s+)?[A-ZÁÉÍÓÚÑ][\wáéíóúñ]+){0,3})")
+    rf"(?i:{_VERBO}\s+(?:el\s+)?(?:uso\s+de\s+)?la\s+palabra[,]?\s+(?:a\s+|al\s+|el\s+|la\s+)?(?:señora?\s+|señor\s+)?){_CARGO}\s+{_NOMBRE}"
+    rf"|(?i:{_CARGO})\s+{_NOMBRE},?\s+(?i:tiene\s+(?:usted\s+)?(?:el\s+uso\s+de\s+)?la\s+palabra)")
 _INST = re.compile(r"\b((?:Ministerio|Superintendencia|Defensoría|Contraloría|Fiscalía|Procuraduría|Agencia|Instituto|Servicio)"
                    r"(?:\s+(?:de|del|de la|de los|para la|y)?\s*[A-ZÁÉÍÓÚÑ][\wáéíóúñ]+){1,4})")
 _SIGLA = re.compile(r"\b([A-ZÁÉÍÓÚÑ]{3,8})\b")
@@ -45,8 +50,9 @@ def palabra(texto: str, gente: list[dict], tope: int = 10) -> list[dict]:
     """Quienes tomaron la palabra, en orden y sin repetir seguidos; los ultimos `tope`."""
     out: list[dict] = []
     for m in _PALABRA.finditer(texto):
-        cargo, dicho = m[1].lower(), m[2].strip()
-        p = _legislador(dicho, gente) if not cargo.startswith(("ministr", "vice", "doctor")) else None
+        cargo, dicho = (m[1] or m[3]).lower(), (m[2] or m[4]).strip()
+        legislador = cargo.startswith(("congres", "diputad", "senador", "asamble"))
+        p = _legislador(dicho, gente) if legislador else None
         x = {"nombre": p["nombre"] if p else dicho, "bancada": p.get("bancada") if p else None, "cargo": cargo,
              "pos": round(m.start() / max(len(texto), 1), 3)}
         if not out or out[-1]["nombre"] != x["nombre"]:
@@ -83,6 +89,8 @@ if __name__ == "__main__":
     ps = palabra(t, gente)
     assert [p["nombre"] for p in ps] == ["Poma Rojas, Ayde", "Flores", "Pérez"], ps  # "Flores" ambiguo: no se adivina
     assert ps[0]["bancada"] == "Perú Libre" and ps[2]["cargo"] == "ministro"
+    t2 = "Le cedemos el uso de la palabra al señor embajador Orozco Zapata. Diputada Poma, tiene la palabra."
+    assert [p["nombre"] for p in palabra(t2, gente)] == ["Orozco Zapata", "Poma Rojas, Ayde"], palabra(t2, gente)
     nombres = [e["nombre"] for e in entidades(t)]
     assert "SUNAT" in nombres and "Ministerio de Salud" in nombres, nombres
     assert ultimo("Uno. " * 400)[-1].endswith("Uno.")

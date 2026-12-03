@@ -29,7 +29,9 @@ MODELOS = {
     "voz.onnx": _REL + "speaker-recongition-models/nemo_en_titanet_small.onnx",
 }
 UMBRAL = 0.85  # 28 voces en una comision de 68 min (0.6 con otro modelo daba 57)
-POR_LLAMADA = 60  # turnos por lectura de Gemma
+POR_LLAMADA = 30  # turnos por lectura: con 60 (~12k tokens) dos lecturas seguidas pasaban el cupo de Gemma
+# (16.000 tokens por minuto) y el 2/12 quedaba 6% de lo transcrito "pendiente"
+PAUSA = 25  # segundos entre lecturas, por el mismo cupo
 CARGOS = ("presiden", "secretari", "ministr", "viceministr", "director", "gerente", "jefe", "superintendent",
           "defensor", "fiscal", "alcalde", "gobernador", "invitad", "funcionari", "asesor", "representante")
 
@@ -128,15 +130,18 @@ def nombrar(ts: list[dict], tipo: str, generar=None, espera: int = 65) -> list[d
             continue
         desde = max(0, i - 2)  # dos turnos de antes: ahi suelen dar la palabra
         quien = None
-        for intento in (1, 2):  # el cupo de Gemma es por minuto: esperar uno y reintentar
+        if espera and i:
+            time.sleep(PAUSA)
+        for intento in (1, 2, 3):  # el cupo de Gemma es por minuto: esperar uno y reintentar
             try:
+                # raw_decode: a veces Gemma agrega texto despues del JSON ("Extra data")
                 quien = {x["turno"]: str(x.get("quien") or "").strip()
-                         for x in json.loads(generar(_prompt(ts[desde:i + POR_LLAMADA], desde, gente, tipo)))
+                         for x in json.JSONDecoder().raw_decode(generar(_prompt(ts[desde:i + POR_LLAMADA], desde, gente, tipo)).strip())[0]
                          if isinstance(x, dict) and isinstance(x.get("turno"), int) and x["turno"] >= i}
                 break
             except Exception as e:
                 print(f"[oradores] Gemma fallo en turnos {i}+ (intento {intento}): {str(e)[:150]}")
-                if intento == 1 and espera:
+                if intento < 3 and espera:
                     time.sleep(espera)
         for n, t in enumerate(bloque, start=i):
             if quien is None:
