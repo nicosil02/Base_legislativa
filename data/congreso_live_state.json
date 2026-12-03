@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "FskzOM2zSBE",
   "Iaibsvq5w3U",
   "SNjHv207_U4",
   "_g8iB60yKC8",
@@ -299,17 +298,10 @@
   "5359ksypkxo",
   "VxqGedOKhu8",
   "xYtymQD2Ez0",
-  "012Kh6Vu2-Q"
+  "012Kh6Vu2-Q",
+  "cY3oR7kKoM4"
  ],
  "sesiones": [
-  {
-   "id": "FskzOM2zSBE",
-   "titulo": "🔴EN VIVO: Sesión del Pleno del Senado de la República | 30/09/2026",
-   "tipo": "Pleno: Senado",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=FskzOM2zSBE",
-   "visto_at": "2026-09-30T17:31:03Z"
-  },
   {
    "id": "Iaibsvq5w3U",
    "titulo": "🔴EN VIVO: Comisión de Trabajo y Seguridad Social | 30/09/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=012Kh6Vu2-Q",
    "visto_at": "2026-12-03T14:23:03Z"
+  },
+  {
+   "id": "cY3oR7kKoM4",
+   "titulo": "🔴EN VIVO: Sesión de la Comisión de Justicia y Derechos Humanos del Senado | 03/12/2026",
+   "tipo": "Comision: Justicia",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=cY3oR7kKoM4",
+   "visto_at": "2026-12-03T15:06:51Z"
   }
  ],
  "avisado": {
