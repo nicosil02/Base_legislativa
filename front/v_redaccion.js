@@ -265,12 +265,15 @@ VISTAS.buscar = (() => {
   };
 
   async function pintarRespuesta(caja, r) {
+    // el servidor recien desplegado puede seguir con el codigo viejo un rato: ese devolvia texto suelto
+    if (typeof r === "string") r = { intro: r, tarjetas: [], relacionados: [] };
+    r = r ?? {};
     const rel = r.relacionados ?? [];
     const tipos = unicos(rel.map((x) => x.tipo));
     caja.innerHTML = `${rel.length ? `<p class="cz-fuentes"><span class="cz-pila">${tipos.map((x) => `<span class="t-${esc(x)}">${icono(ICO[x] ?? "doc", 12)}</span>`).join("")}</span>
         Consultó ${plural(rel.length, "documento relacionado", "documentos relacionados")}</p>` : ""}
       <p class="cz-intro"></p><div class="cz-tars"></div>`;
-    await escribir(caja.querySelector(".cz-intro"), r.intro || "Sin respuesta.");
+    await escribir(caja.querySelector(".cz-intro"), r.intro || (r.tarjetas?.length ? "" : "El cerebro no encontró una respuesta para esto. Prueba con otras palabras o con un tema más concreto."));
     const tars = caja.querySelector(".cz-tars");
     tars.innerHTML = (r.tarjetas ?? []).map(tarjeta).join("");
     if (rel.length) tars.insertAdjacentHTML("afterend", `<details class="cz-rel"><summary>Ver los ${rel.length} documentos relacionados</summary><ul>${rel.map((x) =>

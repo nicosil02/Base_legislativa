@@ -462,32 +462,32 @@ b.contra { color:#C62828; font-weight:600; }
 
 /* Cerebro Vali: chat con pasos, frase arriba y tarjetas con su fuente */
 .cz { --pl:#9C7A2E; --pl-f:#F7F1E4; --ses:#2F5F98; --ses-f:#E9F0F8; --not:#2F7A55; --not-f:#E8F3EC; --ale:#8A3C7A; --ale-f:#F5EAF3;
-  max-width:980px; background:#fff; border:1px solid var(--line2); border-radius:16px;
+  display:flex; flex-direction:column; background:#fff; border:1px solid var(--line2); border-radius:16px;
   box-shadow:0 1px 2px rgba(10,41,77,.04), 0 12px 32px -12px rgba(10,41,77,.12); overflow:hidden; }
 .cz-cab { display:flex; align-items:center; gap:12px; padding:16px 20px; border-bottom:1px solid var(--line2);
   background:linear-gradient(180deg,#FBFCFD,#fff); }
-.cz-cab h2 { margin:0; font-size:15px; letter-spacing:-.01em; }
-.cz-cab p { margin:1px 0 0; font-size:12.5px; color:var(--ink3); }
+.cz-cab h2 { margin:0; font-size:17px; letter-spacing:-.01em; }
+.cz-cab p { margin:1px 0 0; font-size:13.5px; color:var(--ink3); }
 .cz-cuenta { margin-left:auto; flex:none; font-size:11.5px; font-weight:600; color:var(--ink2); background:var(--hover); padding:4px 10px; border-radius:999px; }
 .cz-cuenta:empty { display:none; }
-.cz-av.logo { width:32px; height:32px; border-radius:9px; flex:none; box-shadow:0 0 0 1px var(--line2); }
-.cz-hilo { display:flex; flex-direction:column; gap:16px; padding:22px 20px; min-height:250px; max-height:68vh; overflow-y:auto;
+.cz-av.logo { width:38px; height:38px; border-radius:9px; flex:none; box-shadow:0 0 0 1px var(--line2); }
+.cz-hilo { display:flex; flex-direction:column; gap:18px; padding:28px clamp(20px,4vw,56px); min-height:calc(100vh - 330px); max-height:calc(100vh - 250px); overflow-y:auto;
   background:radial-gradient(120% 80% at 50% 0%, #F6F8FB 0%, #fff 60%); }
 .cz-vacio { margin:auto 0; text-align:center; }
-.cz-hola { margin:4px 0 18px; font-size:22px; font-weight:700; letter-spacing:-.02em; }
-.cz-sug { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; text-align:left; }
-.cz-s { display:flex; flex-direction:column; align-items:flex-start; text-align:left; gap:6px; padding:14px; border:1px solid var(--line2); border-radius:12px; background:#fff;
-  font-size:13.5px; line-height:1.4; color:var(--ink);
+.cz-hola { margin:4px 0 24px; font-size:clamp(24px,2.2vw,32px); font-weight:700; letter-spacing:-.02em; }
+.cz-sug { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; text-align:left; max-width:1100px; margin:0 auto; }
+.cz-s { display:flex; flex-direction:column; align-items:flex-start; text-align:left; gap:8px; padding:18px; border:1px solid var(--line2); border-radius:14px; background:#fff;
+  font-size:15px; line-height:1.4; color:var(--ink);
   transition:border-color 160ms ease, box-shadow 160ms ease, transform 160ms var(--sale); }
 .cz-s:hover { border-color:var(--line); box-shadow:0 6px 18px -8px rgba(10,41,77,.25); transform:translateY(-2px); }
 .cz-s:active { transform:scale(.98); }
 .cz-s small { font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.05em; color:var(--ink3); }
 .cz-sic { display:grid; place-items:center; width:30px; height:30px; border-radius:8px; background:var(--hover); color:var(--ink); }
-.cz-yo { align-self:flex-end; max-width:78%; padding:10px 15px; border-radius:16px 16px 4px 16px; background:var(--ink); color:#fff; font-size:14px; line-height:1.45; }
+.cz-yo { align-self:flex-end; max-width:70%; padding:12px 18px; border-radius:18px 18px 4px 18px; background:var(--ink); color:#fff; font-size:15.5px; line-height:1.45; }
 .cz-el { display:flex; gap:10px; align-items:flex-start; }
 .cz-el > .cz-av { margin-top:2px; }
 .cz-resp { flex:1; min-width:0; display:flex; flex-direction:column; gap:12px; }
-.cz-pasos { list-style:none; margin:0; padding:12px 14px; display:flex; flex-direction:column; gap:7px; font-size:13px; color:var(--ink3);
+.cz-pasos { list-style:none; margin:0; padding:14px 18px; display:flex; flex-direction:column; gap:9px; font-size:14.5px; color:var(--ink3);
   background:#fff; border:1px solid var(--line2); border-radius:12px; align-self:flex-start; min-width:290px; }
 .cz-pasos li { display:flex; align-items:center; gap:9px; }
 .cz-pasos li.activo { color:var(--ink); font-weight:500; }
@@ -500,9 +500,9 @@ b.contra { color:#C62828; font-weight:600; }
 .cz-pila { display:flex; }
 .cz-pila span, .cz-mini { display:grid; place-items:center; width:20px; height:20px; border-radius:50%; border:2px solid #fff; }
 .cz-pila span + span { margin-left:-6px; }
-.cz-intro { margin:0; font-size:15.5px; line-height:1.6; color:var(--ink); }
+.cz-intro { margin:0; font-size:17px; line-height:1.6; color:var(--ink); }
 .cz-intro.escribiendo::after { content:""; display:inline-block; width:2px; height:1.05em; margin-left:2px; vertical-align:-2px; background:var(--ink); animation:pulso .9s step-end infinite; }
-.cz-tars { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:12px; }
+.cz-tars { display:grid; grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:14px; }
 .cz-tar { --c:var(--ink2); --f:var(--hover); position:relative; display:flex; flex-direction:column; gap:10px; padding:14px 15px 12px;
   background:#fff; border:1px solid var(--line2); border-radius:14px; overflow:hidden;
   transition:box-shadow 180ms ease, transform 180ms var(--sale), border-color 180ms ease; }
@@ -515,10 +515,10 @@ b.contra { color:#C62828; font-weight:600; }
 .cz-tcab { display:flex; align-items:center; gap:8px; }
 .cz-tic { display:grid; place-items:center; width:30px; height:30px; border-radius:9px; background:var(--f); color:var(--c); flex:none; }
 .cz-etq { font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:var(--c); line-height:1.25; }
-.cz-tar h3 { margin:0; font-size:14.5px; line-height:1.35; letter-spacing:-.01em; }
+.cz-tar h3 { margin:0; font-size:16px; line-height:1.35; letter-spacing:-.01em; }
 .cz-tar dl { margin:0; display:flex; flex-direction:column; gap:8px; }
 .cz-tar dt { font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.04em; color:var(--ink3); margin-bottom:1px; }
-.cz-tar dd { margin:0; font-size:13px; line-height:1.45; color:var(--ink2); }
+.cz-tar dd { margin:0; font-size:14px; line-height:1.45; color:var(--ink2); }
 .cz-ver { margin-top:auto; display:flex; align-items:center; justify-content:space-between; gap:10px; padding:9px 11px; border-radius:10px;
   background:var(--f); color:var(--ink); text-decoration:none; transition:filter 140ms ease, transform 140ms var(--sale); }
 .cz-ver:hover { filter:brightness(.97); } .cz-ver:active { transform:scale(.98); }
@@ -532,11 +532,11 @@ b.contra { color:#C62828; font-weight:600; }
 .cz-rel ul { list-style:none; margin:8px 0 0; padding:0; display:flex; flex-direction:column; gap:6px; }
 .cz-rel li { display:flex; align-items:center; gap:8px; }
 .cz-rel li small { margin-left:auto; flex:none; color:var(--ink3); font-size:11.5px; }
-.cz-comp { display:flex; align-items:flex-end; gap:8px; margin:0 16px 16px; padding:8px 8px 8px 16px; border:1px solid var(--line); border-radius:16px; background:#fff;
+.cz-comp { display:flex; align-items:flex-end; gap:8px; margin:0 clamp(16px,4vw,56px) 20px; padding:10px 10px 10px 18px; border:1px solid var(--line); border-radius:16px; background:#fff;
   transition:border-color 140ms ease, box-shadow 140ms ease; }
 .cz-comp:focus-within { border-color:var(--ink2); box-shadow:0 0 0 4px rgba(10,41,77,.07); }
-.cz-comp textarea { flex:1; border:0; outline:0; resize:none; padding:7px 0; font-size:14.5px; line-height:1.45; background:none; max-height:140px; }
-.cz-env { display:grid; place-items:center; width:36px; height:36px; border-radius:11px; background:var(--ink); color:#fff; flex:none;
+.cz-comp textarea { flex:1; border:0; outline:0; resize:none; padding:8px 0; font-size:16px; line-height:1.45; background:none; max-height:140px; }
+.cz-env { display:grid; place-items:center; width:42px; height:42px; border-radius:11px; background:var(--ink); color:#fff; flex:none;
   transition:transform 140ms var(--sale), opacity 140ms ease; }
 .cz-env:hover { transform:translateY(-1px); } .cz-env:active { transform:scale(.94); }
 .cz-comp.ocupado .cz-env { opacity:.35; pointer-events:none; }
