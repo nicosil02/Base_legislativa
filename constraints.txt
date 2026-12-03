@@ -170,3 +170,4 @@ win32-setctime==1.2.0
 xlsxwriter==3.2.9
 yarl==1.25.1
 yt-dlp==2026.8.19
+edge-tts==7.4.2

@@ -598,6 +598,24 @@ def _texto_video(video_id: str) -> str:
     return ""
 
 
+def _vivo_detalle(video_id: str, pais: str) -> dict:
+    """Vista en vivo de una sesion. Los puntos salen del estado que vigilar-congreso
+    sube a main cada ~15 min; el texto (y de ahi quien habla e instituciones) de la
+    base, que la app refresca cada ~30 min."""
+    from congreso_live import vista_vivo
+    from congreso_live.resumenes_store import list_resumenes
+    from consultas.integrantes import integrantes
+    estado = store.cargar("data/congreso_live_state.json", {}, ttl=60)
+    texto = _texto_video(video_id)
+    res = list_resumenes().get(video_id) or {}
+    hora = agenda_pe._estado_transcripcion_vivo(video_id) or {}
+    return {"puntos": (estado.get("avisado") or {}).get(video_id) or [],
+            "resumen": res.get("resumen"), "ideas": res.get("ideas_clave") or [],
+            "palabra": vista_vivo.palabra(texto, [p for p in integrantes() if p["pais"] == pais]),
+            "entidades": vista_vivo.entidades(texto), "ultimo": vista_vivo.ultimo(texto),
+            "segundos": hora.get("duracion_seg"), "hora": hora.get("fetched_at")}
+
+
 def _vivos() -> list[dict]:
     from congreso_live.detector import vivos_de_interes
     from congreso_live.resumenes_store import list_resumenes
@@ -639,11 +657,21 @@ def _buscar(a: dict) -> list[dict]:
     return salida
 
 
-def _preguntar_cerebro(pregunta: str) -> str:
+def _preguntar_cerebro(pregunta: str) -> dict:
+    """{intro, tarjetas, relacionados}: el grafo responde en formato fijo
+    (cerebro/tarjetas.py) y los enlaces salen de documentos reales del cerebro."""
+    from cerebro import tarjetas
+    from cerebro.embeddings import buscar
     from cerebro.grafo import descargar_si_falta, preguntar
     if not descargar_si_falta():
-        return "El grafo todavía no está publicado (lo arma el workflow «Cerebro» en GitHub)."
-    return preguntar(pregunta)
+        return {"intro": "El grafo todavía no está publicado (lo arma el workflow «Cerebro» en GitHub).", "tarjetas": [], "relacionados": []}
+    conn = conexion()
+    intro, ts = tarjetas.leer(preguntar(pregunta, instrucciones=tarjetas.FORMATO))
+    if conn is not None:
+        ts = tarjetas.enlazar(ts, lambda q: buscar(q, k=8, conn=conn))
+    relacionados = [{"tipo": r["tipo"], "pais": r["pais"], "fecha": r["fecha"], "url": r["url"], "titulo": r["titulo"]}
+                    for r in (buscar(pregunta, k=6, conn=conn) if conn is not None else []) if r["url"]]
+    return {"intro": intro, "tarjetas": ts, "relacionados": relacionados}
 
 
 def _traer_en_vivo() -> None:
@@ -749,6 +777,8 @@ def atender(a: dict, usuario: str | None) -> dict | list | str | None:
         return {**hecha, "fuera": sorted(list_descartadas()), "bandeja": bandeja.estados(), "seguidos": sorted(pls_seguidos.lista())}
     if tipo == "texto":
         return _texto_video(a["video_id"])
+    if tipo == "vivo_detalle":
+        return _vivo_detalle(a["video_id"], a.get("pais") or "PE")
     if tipo == "sesion_pe":
         pls = agenda_pe.load_pls_de_sesion(a["id"], fuente=a["fuente"])
         return {"pls": _filas(pls), "puntos": agenda_pe.load_puntos_agenda(a["id"], fuente=a["fuente"])}

@@ -59,7 +59,7 @@ jobs:
         with:
           python-version: '3.13'
 
-      - run: pip install -c constraints.txt -q google-genai sqlite-vec lightrag-hku fastembed openpyxl pymupdf pycryptodome  # pycryptodome: cifrado del release; openpyxl: matrices de PLs en el perfil del cliente; pymupdf: fecha real de los PDF
+      - run: pip install -c constraints.txt -q google-genai sqlite-vec lightrag-hku fastembed openpyxl pymupdf pycryptodome edge-tts  # edge-tts: audio del resumen diario; pycryptodome: cifrado del release; openpyxl: matrices de PLs en el perfil del cliente; pymupdf: fecha real de los PDF
 
       - name: Bajar DBs y el cerebro publicado
         env:

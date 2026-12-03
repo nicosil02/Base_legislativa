@@ -314,7 +314,7 @@ def _sin_plantilla(texto: str) -> str:
     return texto
 
 
-async def _preguntar(pregunta: str, modo: str) -> str:
+async def _preguntar(pregunta: str, modo: str, instrucciones: str | None = None) -> str:
     from lightrag import QueryParam
     rag = await _rag()
     try:
@@ -322,7 +322,7 @@ async def _preguntar(pregunta: str, modo: str) -> str:
             mode=modo,
             enable_rerank=False,  # no hay modelo de rerank configurado (evita el aviso)
             # Mismas reglas de escritura que las alertas; sin esto abría con un saludo.
-            user_prompt=("Responde en español simple y directo, sin saludo ni introducción. "
+            user_prompt=instrucciones or ("Responde en español simple y directo, sin saludo ni introducción. "
                          "Empieza por la respuesta. No uses los dos puntos como conector ni "
                          "frases de relleno. Cita los PL, sesiones y noticias concretos en que "
                          "te basas. Si la información no está, dilo en vez de suponer."),
@@ -336,8 +336,9 @@ async def _preguntar(pregunta: str, modo: str) -> str:
         await rag.finalize_storages()
 
 
-def preguntar(pregunta: str, modo: str = "mix") -> str:
-    return asyncio.run(_preguntar(pregunta, modo))
+def preguntar(pregunta: str, modo: str = "mix", instrucciones: str | None = None) -> str:
+    """instrucciones: reemplaza las reglas de escritura (cerebro/tarjetas.py pide un formato fijo)."""
+    return asyncio.run(_preguntar(pregunta, modo, instrucciones))
 
 
 def empaquetar(destino: Path | None = None) -> Path:

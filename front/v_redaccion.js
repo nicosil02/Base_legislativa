@@ -211,20 +211,95 @@ VISTAS.alertas = (() => {
 
 VISTAS.buscar = (() => {
   const ETIQUETA = { pl: "Proyecto de ley", noticia: "Noticia", sesion: "Sesión", alerta: "Alerta enviada" };
+  const VER = { pl: "Abrir el proyecto", noticia: "Leer la noticia", sesion: "Ver la sesión", alerta: "Ver la alerta" };
+  const ICO = { pl: "doc", noticia: "diario", sesion: "micro", alerta: "pluma" };
+  const EJEMPLOS = [
+    ["micro", "Comisiones", "¿Qué pasó esta semana en las comisiones con temas de identidad digital?"],
+    ["doc", "Proyectos", "¿Qué proyectos sobre agroquímicos avanzaron en Perú y Ecuador?"],
+    ["persona", "Autoridades", "¿Qué dijeron los ministros sobre inteligencia artificial?"]];
+  // Lo que hace el cerebro mientras responde (tarda 30 a 90 s): se ve avanzar en vez de un "Pensando" fijo
+  const PASOS = ["Buscando en proyectos de ley", "Revisando transcripciones de sesiones", "Leyendo noticias y normas",
+    "Cruzando lo encontrado", "Escribiendo la respuesta"];
+  const CHECK = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>';
+  const FLECHA = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>';
+  const avatar = '<span class="cz-av logo" aria-hidden="true"></span>';
+
+  function pasos(ol) {
+    let i = 0;
+    const sumar = () => {
+      const previo = ol.querySelector(".activo");
+      if (previo) { previo.classList.replace("activo", "hecho"); previo.querySelector(".cz-ic").innerHTML = CHECK; }
+      ol.insertAdjacentHTML("beforeend", `<li class="activo"><span class="cz-ic"></span>${esc(PASOS[i])}</li>`);
+      entrar([ol.lastElementChild]);
+      i += 1;
+    };
+    sumar();
+    const reloj = setInterval(() => { if (i < PASOS.length) sumar(); else clearInterval(reloj); }, 7000);
+    return () => clearInterval(reloj);
+  }
+
+  // La frase de arriba aparece letra a letra (rapido; quieta si el sistema pide menos movimiento)
+  function escribir(el, texto) {
+    if (quieto() || texto.length > 600) { el.innerHTML = negrita(texto); return Promise.resolve(); }
+    el.classList.add("escribiendo");
+    return new Promise((listo) => {
+      let n = 0;
+      const paso = Math.max(2, Math.round(texto.length / 90));
+      const t = setInterval(() => {
+        n = Math.min(texto.length, n + paso);
+        el.textContent = texto.slice(0, n);
+        if (n >= texto.length) { clearInterval(t); el.innerHTML = negrita(texto); el.classList.remove("escribiendo"); listo(); }
+      }, 16);
+    });
+  }
+
+  const tarjeta = (t) => {
+    const tipo = t.doc?.tipo ?? "";
+    return `<article class="cz-tar t-${esc(tipo || "nada")}">
+      <div class="cz-tcab"><span class="cz-tic">${icono(ICO[tipo] ?? "estrella", 16)}</span>${t.etiqueta ? `<span class="cz-etq">${esc(t.etiqueta)}</span>` : ""}</div>
+      <h3>${esc(t.titulo)}</h3>
+      <dl>${t.puntos.map((p) => `<div>${p.clave ? `<dt>${esc(p.clave)}</dt>` : ""}<dd>${negrita(p.texto)}</dd></div>`).join("")}</dl>
+      ${t.doc ? `<a class="cz-ver" href="${web(t.doc.url)}" target="_blank" rel="noopener"><span><b>${esc(VER[tipo] ?? "Abrir la fuente")}</b><small>${esc(t.doc.titulo)}${t.doc.fecha ? ` · ${esc(fechaCorta(t.doc.fecha))}` : ""}</small></span>${icono("fuera", 15)}</a>`
+        : `<p class="cz-sin">${t.fuente ? `Según ${esc(t.fuente)}` : "Sin documento enlazado"}</p>`}
+    </article>`;
+  };
+
+  async function pintarRespuesta(caja, r) {
+    const rel = r.relacionados ?? [];
+    const tipos = unicos(rel.map((x) => x.tipo));
+    caja.innerHTML = `${rel.length ? `<p class="cz-fuentes"><span class="cz-pila">${tipos.map((x) => `<span class="t-${esc(x)}">${icono(ICO[x] ?? "doc", 12)}</span>`).join("")}</span>
+        Consultó ${plural(rel.length, "documento relacionado", "documentos relacionados")}</p>` : ""}
+      <p class="cz-intro"></p><div class="cz-tars"></div>`;
+    await escribir(caja.querySelector(".cz-intro"), r.intro || "Sin respuesta.");
+    const tars = caja.querySelector(".cz-tars");
+    tars.innerHTML = (r.tarjetas ?? []).map(tarjeta).join("");
+    if (rel.length) tars.insertAdjacentHTML("afterend", `<details class="cz-rel"><summary>Ver los ${rel.length} documentos relacionados</summary><ul>${rel.map((x) =>
+      `<li><span class="cz-mini t-${esc(x.tipo)}">${icono(ICO[x.tipo] ?? "doc", 12)}</span>${enlace(x.url, x.titulo || "Sin título")}<small>${esc(PAISES[x.pais] ?? x.pais)}${x.fecha ? ` · ${esc(fechaCorta(x.fecha))}` : ""}</small></li>`).join("")}</ul></details>`);
+    entrar(tars.children);
+  }
+
   return {
-    titulo: "Buscar en todo", sub: "Proyectos, noticias y sesiones de Perú y Ecuador. Escribe una idea, no palabras exactas.",
+    titulo: "Buscar en todo", sub: "Pregúntale al cerebro o busca documentos de Perú y Ecuador.",
     async abrir(cuerpo) {
       const f = App.f("buscar", { q: "", pais: "", tipo_doc: "", k: "15" });
-      cuerpo.innerHTML = `<form class="barra filtros b-form">${campoFiltro({ k: "q", t: "Ej.: regulación de plaguicidas, biometría, PL 565 (tecla /)", tipo: "texto" }, f)}
+      cuerpo.innerHTML = `<section class="cz">
+          <header class="cz-cab">${avatar}<div><h2>Cerebro Vali</h2><p>Cruza proyectos, sesiones y noticias, y enlaza cada dato a su fuente. Sabe hasta ayer.</p></div><span class="cz-cuenta"></span></header>
+          <div class="cz-hilo" aria-live="polite">
+            <div class="cz-vacio"><p class="cz-hola">¿Qué quieres saber?</p>
+              <div class="cz-sug">${EJEMPLOS.map(([ic, t, q]) => `<button type="button" class="cz-s" data-q="${esc(q)}"><span class="cz-sic">${icono(ic, 16)}</span><small>${esc(t)}</small><span>${esc(q)}</span></button>`).join("")}</div></div>
+          </div>
+          <form class="cz-comp"><textarea rows="1" aria-label="Pregunta" placeholder="Pregunta lo que quieras, por ejemplo qué se dijo sobre agroquímicos esta semana"></textarea>
+            <button class="cz-env" aria-label="Preguntar">${FLECHA}</button></form>
+        </section>
+        <h2 class="b-tit">O busca documentos</h2>
+        <form class="barra filtros b-form">${campoFiltro({ k: "q", t: "Ej.: regulación de plaguicidas, biometría, PL 565 (tecla /)", tipo: "texto" }, f)}
         ${campoFiltro({ k: "pais", t: "País", todos: "Ambos países", ops: Object.entries(PAISES) }, f)}
         ${campoFiltro({ k: "tipo_doc", t: "Tipo", todos: "Todo tipo", ops: Object.entries({ pl: "Proyectos de ley", noticia: "Noticias", sesion: "Sesiones", alerta: "Alertas enviadas" }) }, f)}
         <select data-f="k" aria-label="Resultados">${["15", "30", "60"].map((n) => `<option${n === f.k ? " selected" : ""}>${n}</option>`).join("")}</select>
         <button class="btn pri">Buscar</button></form>
-        <p class="b-cuenta nota"></p><div class="b-res"></div>
-        <section class="pregunta"><h2>Preguntarle al cerebro</h2><p class="nota">Cruza proyectos, sesiones, noticias y lo que le importa a cada cliente, y cita en qué se basa. Sabe hasta ayer; para lo de hoy usa el Panel.</p>
-        <form class="enviar p-form"><textarea rows="2" aria-label="Pregunta" placeholder="¿Qué se discutió esta semana sobre agroquímicos que le importe a Bayer?"></textarea><button class="btn pri">Preguntar</button></form><div class="p-res"></div></section>`;
+        <div class="b-res"></div>`;
       escucharFiltros(cuerpo.querySelector(".b-form"), f, () => App.recordar("buscar"));
-      App.pedir("total_cerebro").then((n) => { const c = cuerpo.querySelector(".b-cuenta"); if (c && n != null) c.textContent = `${miles(n)} documentos en el cerebro.`; }).catch(() => {});
+      App.pedir("total_cerebro").then((n) => { const c = cuerpo.querySelector(".cz-cuenta"); if (c && n != null) c.textContent = `${miles(n)} documentos`; }).catch(() => {});
       const res = cuerpo.querySelector(".b-res");
       cuerpo.querySelector(".b-form").onsubmit = async (e) => {
         e.preventDefault();
@@ -237,15 +312,33 @@ VISTAS.buscar = (() => {
           entrar(res.querySelectorAll(".fila"));
         } catch (err) { res.innerHTML = `<div class="aviso">No se pudo buscar: ${esc(err.message)}</div>`; }
       };
-      const pres = cuerpo.querySelector(".p-res");
-      const pf = cuerpo.querySelector(".p-form");
-      pf.querySelector("textarea").onkeydown = (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); pf.requestSubmit(); } };
+      const hilo = cuerpo.querySelector(".cz-hilo");
+      const pf = cuerpo.querySelector(".cz-comp");
+      const caja = pf.querySelector("textarea");
+      const crecer = () => { caja.style.height = "auto"; caja.style.height = `${Math.min(caja.scrollHeight, 140)}px`; };
+      caja.oninput = crecer;
+      caja.onkeydown = (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); pf.requestSubmit(); } };
+      hilo.querySelector(".cz-sug").onclick = (e) => {
+        const b = e.target.closest("[data-q]");
+        if (b) { caja.value = b.dataset.q; pf.requestSubmit(); }
+      };
       pf.onsubmit = async (e) => {
         e.preventDefault();
-        const pregunta = pf.querySelector("textarea").value.trim();
-        if (!pregunta) return;
-        pres.innerHTML = `<div class="msg assistant pensando">Pensando…</div>`;
-        try { pres.innerHTML = `<div class="previa">${negrita(await App.pedir("preguntar_cerebro", { pregunta }))}</div>`; } catch (err) { pres.innerHTML = `<div class="aviso">No se pudo responder: ${esc(err.message)}</div>`; }
+        const pregunta = caja.value.trim();
+        if (!pregunta || pf.dataset.ocupado) return;
+        pf.dataset.ocupado = 1;
+        pf.classList.add("ocupado");
+        caja.value = "";
+        crecer();
+        hilo.querySelector(".cz-vacio")?.remove();
+        hilo.insertAdjacentHTML("beforeend", `<div class="cz-yo">${esc(pregunta)}</div><div class="cz-el">${avatar}<div class="cz-resp"><ol class="cz-pasos"></ol></div></div>`);
+        entrar([...hilo.children].slice(-2));
+        const resp = hilo.lastElementChild.querySelector(".cz-resp");
+        resp.scrollIntoView({ block: "nearest", behavior: quieto() ? "auto" : "smooth" });
+        const parar = pasos(resp.querySelector(".cz-pasos"));
+        try { await pintarRespuesta(resp, await App.pedir("preguntar_cerebro", { pregunta })); }
+        catch (err) { resp.innerHTML = `<div class="aviso">No se pudo responder: ${esc(err.message)}</div>`; }
+        finally { parar(); delete pf.dataset.ocupado; pf.classList.remove("ocupado"); }
       };
     },
   };

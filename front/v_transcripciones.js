@@ -42,13 +42,69 @@ VISTAS.transcripciones = (() => {
       <span class="t-ver">Ver transcripción</span></button>`;
   }
 
+  // Vista en vivo (como la de Dapper): quien toma la palabra y lo ultimo dicho a la izquierda,
+  // puntos de interes e instituciones a la derecha. Se refresca cada minuto mientras este abierta.
+  // "Poma Huamaní, Haydee Celinda" -> "Haydee Poma Huamaní" e iniciales "HP"; color estable por bancada
+  const nombrePila = (n) => (n.includes(",") ? `${n.split(",")[1].trim().split(" ")[0]} ${n.split(",")[0].trim()}` : n);
+  const iniciales = (n) => nombrePila(n).split(/\s+/).slice(0, 2).map((w) => w[0] ?? "").join("").toUpperCase();
+  const tono = (t) => [...String(t)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
+  const reloj2 = (seg) => [Math.floor(seg / 3600), Math.floor((seg % 3600) / 60), Math.floor(seg % 60)].map((n) => String(n).padStart(2, "0")).join(":");
+  const haceMin = (iso) => (iso ? Math.max(0, Math.round((Date.now() - Date.parse(String(iso).replace(" ", "T") + (/[zZ+]/.test(iso) ? "" : "Z"))) / 60000)) : null);
+
+  function abrirVivo(v) {
+    const det = App.detalle(`<div class="vv">
+      <header class="vv-cab"><div class="vv-fila"><span class="envivo"><span class="punto"></span>En vivo</span><span class="vv-reloj" aria-label="Tiempo transcrito">--:--:--</span>
+        ${enlace(v.url, "Ver la transmisión", "btn pri vv-tx")}</div>
+        <h2>${esc(v.titulo.replace(/^\W*EN VIVO:?\s*/i, ""))}</h2><p>${esc(v.tipo)}</p></header>
+      <div class="vv-cols">
+        <section><h3>${icono("persona", 14)} Quién tomó la palabra</h3><ol class="vv-pal"></ol>
+          <h3>${icono("micro", 14)} Lo último transcrito <small class="vv-edad"></small></h3><div class="vv-ult"></div></section>
+        <aside><div class="vv-caja"><h3>${icono("estrella", 14)} Puntos de interés</h3><ul class="vv-pts"></ul></div>
+          <div class="vv-caja"><h3>${icono("diario", 14)} Instituciones mencionadas</h3><div class="vv-ent"></div></div>
+          <p class="vv-act"><span class="punto"></span>Se actualiza cada minuto</p></aside>
+      </div></div>`);
+    det.classList.add("ancho");
+    const vv = det.querySelector(".vv");  // si se abre otra cosa en el panel, esta vista se apaga sola
+    const viva = () => vv.isConnected && det.classList.contains("abierto");
+    let vistos = { pal: 0, pts: 0 }, base = null, tic, ciclo;
+    const marcarNuevos = (lista, desde) => entrar([...lista.children].slice(desde));
+    async function traer() {
+      let r;
+      try { r = await App.pedir("vivo_detalle", { video_id: v.id, pais: v.pais }); } catch { return; }
+      if (!viva()) return;
+      const pal = det.querySelector(".vv-pal");
+      pal.innerHTML = r.palabra.length ? r.palabra.map((p, i) => `<li${i === r.palabra.length - 1 ? ' class="ult"' : ""}><span class="vv-ini" style="--h:${tono(p.bancada || p.nombre)}">${esc(iniciales(p.nombre))}</span>
+          <span><b>${esc(nombrePila(p.nombre))}</b><small>${esc([p.cargo, p.bancada].filter(Boolean).join(" · "))}</small></span>${i === r.palabra.length - 1 ? '<em>Último en tomar la palabra</em>' : ""}</li>`).join("")
+        : `<li class="vv-nada">Todavía nadie recibió la palabra por su nombre en lo transcrito.</li>`;
+      if (r.palabra.length > vistos.pal) marcarNuevos(pal, vistos.pal);
+      const pts = det.querySelector(".vv-pts");
+      const lista = r.puntos.length ? r.puntos : (r.ideas ?? []);
+      pts.innerHTML = lista.length ? lista.map((x) => `<li>${esc(x)}</li>`).join("")
+        : `<li class="vv-nada">${esc(r.resumen || "Sin puntos de interés para los clientes por ahora. Se revisa cada 15 minutos.")}</li>`;
+      if (lista.length > vistos.pts) marcarNuevos(pts, vistos.pts);
+      vistos = { pal: r.palabra.length, pts: lista.length };
+      det.querySelector(".vv-ent").innerHTML = r.entidades.map((e) => `<span class="vv-chip">${esc(e.nombre)}<small>${e.n}</small></span>`).join("") || `<span class="vv-nada">Ninguna aún.</span>`;
+      det.querySelector(".vv-ult").innerHTML = r.ultimo.map((x) => `<p>${esc(x)}</p>`).join("") || `<p class="vv-nada">El texto tarda unos 20 a 25 minutos en aparecer.</p>`;
+      const edad = haceMin(r.hora);
+      det.querySelector(".vv-edad").textContent = edad != null ? `hasta hace ${plural(edad, "minuto")}` : "";
+      if (r.segundos != null) base = { seg: r.segundos + (edad ?? 0) * 60, t: Date.now() };
+    }
+    tic = setInterval(() => {
+      if (!viva()) return clearInterval(tic);
+      if (base) det.querySelector(".vv-reloj").textContent = reloj2(base.seg + (Date.now() - base.t) / 1000);
+    }, 1000);
+    ciclo = setInterval(() => { if (viva()) traer(); else clearInterval(ciclo); }, 60000);
+    App.alCerrar = () => { det.classList.remove("ancho"); clearInterval(tic); clearInterval(ciclo); };
+    traer();
+  }
+
   function tarjetaVivo(v) {
-    return `<a class="tarjeta viva" href="${web(v.url) ?? "#"}" target="_blank" rel="noopener">
+    return `<button type="button" class="tarjeta viva" data-vivo="${esc(v.id)}">
       <span class="t-cab"><span class="envivo"><span class="punto"></span>En vivo</span><span class="t-org">${esc(v.tipo)}</span></span>
       <span class="t-tit">${esc(v.titulo)}</span>
       <span class="marcas"><span>${esc(PAISES[v.pais] ?? "")}</span></span>
       <span class="t-res">${esc(v.resumen?.resumen ?? (v.minutos != null ? `Transcribiéndose, unos ${v.minutos} minutos cubiertos.` : "Recién empezada. El texto tarda unos 20 a 25 minutos en aparecer."))}</span>
-      <span class="t-ver">Ver la transmisión</span></a>`;
+      <span class="t-ver">Seguir en vivo</span></button>`;
   }
 
   function pintar(animar = true) {
@@ -65,8 +121,12 @@ VISTAS.transcripciones = (() => {
     raiz.querySelector(".tr-mas").hidden = filas.length <= tope;
     raiz.querySelector(".tr-mas").textContent = `Ver ${miles(Math.min(filas.length - tope, TOPE))} más de ${miles(filas.length - tope)}`;
     lista.onclick = (e) => {
+      const vb = e.target.closest("[data-vivo]");
+      if (vb) { const v = vivos.find((x) => x.id === vb.dataset.vivo); if (v) abrirVivo(v); return; }
       const b = e.target.closest("[data-i]");
       if (!b) return;
+      const enCurso = vivos.find((v) => v.id === filas[b.dataset.i].video_id);
+      if (enCurso) { abrirVivo({ ...enCurso, titulo: filas[b.dataset.i].titulo }); return; }
       lista.querySelectorAll(".activa").forEach((x) => x.classList.remove("activa"));
       b.classList.add("activa");
       const t = filas[b.dataset.i];

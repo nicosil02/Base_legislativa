@@ -51,3 +51,11 @@ def test_titular_norma():
     assert titular_norma("634-2026-OA-CENARES-MINSA — APROBAR la baja de productos") == (
         "Aprobar la baja de productos", "634-2026-OA-CENARES-MINSA")
     assert titular_norma("Sexto Suplemento No. 401") == ("Sexto Suplemento No. 401", None)
+
+
+def test_guion_para_audio_sin_enlaces_ni_formato():
+    from alerts.que_paso_hoy import guion
+    g = guion("*Incode*\n• La SBS [publicó](https://x.pe/a) una norma https://y.pe\n\n" + "relleno " * 900, "2 de diciembre")
+    assert g.startswith("Resumen de Vali del 2 de diciembre.")
+    assert "http" not in g and "*" not in g and "•" not in g and "publicó una norma" in g
+    assert "relleno" not in g  # el parrafo que pasa los ~5 minutos se corta

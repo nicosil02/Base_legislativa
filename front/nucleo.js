@@ -171,6 +171,7 @@ const App = {
   // Detalle lateral
   detalle(html) {
     const det = this.$(".det");
+    det.classList.remove("ancho");  // la vista en vivo lo pone; cualquier otro detalle vuelve al ancho normal
     det.innerHTML = `<button type="button" class="cerrar" aria-label="Cerrar">×</button>${html}`;
     det.classList.add("abierto");
     det.scrollTop = 0;
