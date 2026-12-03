@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "o6ocvV5iWIk",
   "RUaZt2rRNy0",
   "2T6CGbrg-Ec",
   "sb4adhQvgzI",
@@ -299,17 +298,10 @@
   "fb_2399133810922305",
   "fWJjKuVePn8",
   "dUzDuW08Noo",
-  "fb_3550352291816440"
+  "fb_3550352291816440",
+  "fb_912535085219751"
  ],
  "sesiones": [
-  {
-   "id": "o6ocvV5iWIk",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 02/10/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=o6ocvV5iWIk",
-   "visto_at": "2026-10-02T14:03:32Z"
-  },
   {
    "id": "RUaZt2rRNy0",
    "titulo": "🔴EN VIVO: Mesa Técnica de la Comisión de Ordenamiento y Seguimiento Legislativo | 02/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=3550352291816440",
    "visto_at": "2026-12-03T21:18:10Z"
+  },
+  {
+   "id": "fb_912535085219751",
+   "titulo": "SESIÓN No.147 COMISIÓN ESPECIALIZADA PERMANENTE DE BIODIVERSIDAD Y RECURSOS NATURALES",
+   "tipo": "Comision: Biodiversidad (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=912535085219751",
+   "visto_at": "2026-12-03T22:05:12Z"
   }
  ],
  "avisado": {
