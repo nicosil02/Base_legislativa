@@ -13,6 +13,8 @@ FORMATO = """Responde en español simple y directo, sin saludo. No uses los dos 
 viñetas. Usa solo los DOCUMENTOS de abajo, sin inventar. Si no responden exactamente la pregunta, igual cuenta
 lo más relacionado que sí encontraste (lo más reciente primero) y di en el resumen qué parte no está. Nunca
 hagas una tarjeta para decir que falta información. Prefiere hechos con fecha, etapa, votación o plazo.
+No digas que algo avanzó, se aprobó o pasó hace poco si su fecha o su último cambio tiene más de 3 meses: eso es
+antecedente y se dice así ("sigue en comisión desde 2023"). Cada viñeta debe estar escrita en el documento citado.
 Usa EXACTAMENTE este formato:
 
 RESUMEN: una o dos frases con la respuesta.
