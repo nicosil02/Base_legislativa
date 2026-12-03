@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "lAWaIH4-PzU",
   "T2HWWS6Xfvk",
   "o6ocvV5iWIk",
   "RUaZt2rRNy0",
@@ -299,17 +298,10 @@
   "sZMTOUjetPk",
   "fb_4241841262615031",
   "fb_2399133810922305",
-  "fWJjKuVePn8"
+  "fWJjKuVePn8",
+  "dUzDuW08Noo"
  ],
  "sesiones": [
-  {
-   "id": "lAWaIH4-PzU",
-   "titulo": "🔴EN VIVO: Comisión de Control Político sobre Actos Normativos del Poder Ejecutivo | 01/10/2026",
-   "tipo": "Comision: Control Politico",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=lAWaIH4-PzU",
-   "visto_at": "2026-10-01T16:09:56Z"
-  },
   {
    "id": "T2HWWS6Xfvk",
    "titulo": "🔴EN VIVO: Sesión de la Comisión de Constitución, Reglamento y Relaciones Exteriores | 01/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=fWJjKuVePn8",
    "visto_at": "2026-12-03T20:02:54Z"
+  },
+  {
+   "id": "dUzDuW08Noo",
+   "titulo": "🔴EN VIVO: Sesión de la Comisión de Justicia y Derechos Humanos del Senado | 03/12/2026",
+   "tipo": "Comision: Justicia",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=dUzDuW08Noo",
+   "visto_at": "2026-12-03T21:11:47Z"
   }
  ],
  "avisado": {
