@@ -2485,5 +2485,232 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=DJyD57D7X9A"
+  },
+  "fb_4724935154500151": {
+    "fecha": "2026-12-02",
+    "organo": "Comisión de Biodiversidad",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Alex Dumani Luna Florene",
+        "cargo": "invitado",
+        "sobre": "Gestión costera integrada",
+        "postura": "con observaciones",
+        "tema": "Ambiente",
+        "dijo": "Propuso incluir la planificación territorial y las fuentes de contaminación de las zonas altas.",
+        "proyecto": "Proyecto de Ley Orgánica de Gestión Costera Integrada",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=4724935154500151"
+  },
+  "T77ANBIiL7c": {
+    "fecha": "2026-12-02",
+    "organo": "Pleno del Senado",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Jaime Delgado",
+        "cargo": "legislador",
+        "sobre": "Reintegro tributario para editoriales",
+        "postura": "a favor",
+        "tema": "Tributos",
+        "dijo": "Defendió el alivio tributario para fomentar la lectura de libros físicos.",
+        "proyecto": "",
+        "id": "senado:delgado zegarra"
+      },
+      {
+        "orador": "López Chau Nava",
+        "cargo": "legislador",
+        "sobre": "Dictamen de reintegro tributario",
+        "postura": "a favor",
+        "tema": "Tributos",
+        "dijo": "Sustentó el dictamen que propone el reintegro del IGV a editoriales.",
+        "proyecto": "PL 26",
+        "id": "senado:lopez chau nava"
+      },
+      {
+        "orador": "Silvana Robles",
+        "cargo": "legislador",
+        "sobre": "Reintegro tributario para editoriales",
+        "postura": "a favor",
+        "tema": "Tributos",
+        "dijo": "Criticó la gestión de seguridad tras defender la promoción de la lectura.",
+        "proyecto": "PL 26",
+        "id": "senado:robles araujo"
+      },
+      {
+        "orador": "Saúl Armacanqui",
+        "cargo": "legislador",
+        "sobre": "Reintegro tributario para editoriales",
+        "postura": "a favor",
+        "tema": "Tributos",
+        "dijo": "Respaldó la medida ante el descenso de la lectura y piratería.",
+        "proyecto": "PL 26",
+        "id": "senado:armacanqui morales"
+      },
+      {
+        "orador": "Susana Matute",
+        "cargo": "legislador",
+        "sobre": "Reintegro tributario para editoriales",
+        "postura": "a favor",
+        "tema": "Tributos",
+        "dijo": "Defendió la medida para fortalecer el ecosistema de la lectura nacional.",
+        "proyecto": "PL 26",
+        "id": "senado:matute charun"
+      },
+      {
+        "orador": "Mirta Vázquez Chuquilín",
+        "cargo": "legislador",
+        "sobre": "Reintegro tributario para editoriales",
+        "postura": "a favor",
+        "tema": "Tributos",
+        "dijo": "Respaldó el proyecto para garantizar el acceso democrático a la cultura.",
+        "proyecto": "PL 26",
+        "id": "senado:vasquez chuquilin"
+      },
+      {
+        "orador": "Andrés Abelino Ramos Wilcas",
+        "cargo": "legislador",
+        "sobre": "Reintegro tributario para editoriales",
+        "postura": "a favor",
+        "tema": "Tributos",
+        "dijo": "Respaldó el beneficio para estimular la producción literaria en el país.",
+        "proyecto": "PL 26",
+        "id": "senado:ramos huillcas"
+      },
+      {
+        "orador": "Carla Shafer",
+        "cargo": "legislador",
+        "sobre": "Reintegro tributario para editoriales",
+        "postura": "a favor",
+        "tema": "Tributos",
+        "dijo": "Respaldó la iniciativa para fortalecer la educación en las regiones.",
+        "proyecto": "PL 26",
+        "id": "senado:schaefer cuculiza"
+      },
+      {
+        "orador": "Juana Ticona",
+        "cargo": "legislador",
+        "sobre": "Reintegro tributario para editoriales",
+        "postura": "con observaciones",
+        "tema": "Tributos",
+        "dijo": "Pidió evaluar las dificultades de las editoriales regionales para acceder al beneficio.",
+        "proyecto": "PL 26",
+        "id": "senado:ticona cohaila"
+      },
+      {
+        "orador": "Lourdes Alcorta",
+        "cargo": "legislador",
+        "sobre": "Reintegro tributario para editoriales",
+        "postura": "en contra",
+        "tema": "Tributos",
+        "dijo": "Denunció que el beneficio no reduce el alto costo de libros.",
+        "proyecto": "PL 26",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Jack Rodrich",
+        "cargo": "legislador",
+        "sobre": "Reintegro tributario para editoriales",
+        "postura": "propone",
+        "tema": "Tributos",
+        "dijo": "Propuso que el plazo de la exoneración sea de un año.",
+        "proyecto": "PL 26",
+        "id": "senado:rodrich ackerman"
+      },
+      {
+        "orador": "Hugo Cahuala",
+        "cargo": "legislador",
+        "sobre": "Reintegro tributario para editoriales",
+        "postura": "en contra",
+        "tema": "Tributos",
+        "dijo": "Cuestionó que la medida solo beneficie las ganancias de los empresarios.",
+        "proyecto": "PL 26",
+        "id": "senado:ccahuana aymachoque"
+      },
+      {
+        "orador": "Barragán",
+        "cargo": "legislador",
+        "sobre": "Reintegro tributario para editoriales",
+        "postura": "a favor",
+        "tema": "Tributos",
+        "dijo": "Respaldó la norma para facilitar el acceso a menores precios.",
+        "proyecto": "PL 26",
+        "id": "senado:barragan coloma"
+      },
+      {
+        "orador": "Rut Pluke",
+        "cargo": "legislador",
+        "sobre": "Reintegro tributario para editoriales",
+        "postura": "a favor",
+        "tema": "Tributos",
+        "dijo": "Defendió la propuesta citando el respaldo del Ministerio de Economía.",
+        "proyecto": "PL 26",
+        "id": null
+      },
+      {
+        "orador": "Barragán",
+        "cargo": "legislador",
+        "sobre": "Acceso a libros a menores precios",
+        "postura": "a favor",
+        "tema": "Tributos",
+        "dijo": "Propuso que el Estado compre libros para la Biblioteca Nacional.",
+        "proyecto": "",
+        "id": "senado:barragan coloma"
+      },
+      {
+        "orador": "Rut Pluke",
+        "cargo": "legislador",
+        "sobre": "Impacto fiscal de los beneficios tributarios",
+        "postura": "a favor",
+        "tema": "Tributos",
+        "dijo": "Respaldó la medida mencionando el apoyo del Ministerio de Economía.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "López Chauna",
+        "cargo": "legislador",
+        "sobre": "Promoción de la lectura y beneficios",
+        "postura": "a favor",
+        "tema": "Tributos",
+        "dijo": "Solicitó el voto favorable para promover la lectura.",
+        "proyecto": "",
+        "id": "senado:lopez chau nava"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=T77ANBIiL7c"
+  },
+  "VxqGedOKhu8": {
+    "fecha": "2026-12-02",
+    "organo": "Comisión de Energía y Minas",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Iván Leon Ramírez",
+        "cargo": "invitado",
+        "sobre": "Ley de la minería artesanal",
+        "postura": "comenta",
+        "tema": "Minería",
+        "dijo": "Informó sobre el proyecto de minería artesanal.",
+        "proyecto": "Ley de la Minería Artesanal",
+        "id": null
+      },
+      {
+        "orador": "Fran",
+        "cargo": "legislador",
+        "sobre": "Lectura de antecedentes del dictamen",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Cuestionó la lectura de antecedentes del dictamen.",
+        "proyecto": "Ley de la Minería Artesanal",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=VxqGedOKhu8"
   }
 }
