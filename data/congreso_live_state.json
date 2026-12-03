@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "4D9U7qdV0bY",
   "TuiZAwqngDw",
   "lAWaIH4-PzU",
   "T2HWWS6Xfvk",
@@ -299,17 +298,10 @@
   "cY3oR7kKoM4",
   "F-ZXA9OS9V0",
   "sZMTOUjetPk",
-  "fb_4241841262615031"
+  "fb_4241841262615031",
+  "fb_2399133810922305"
  ],
  "sesiones": [
-  {
-   "id": "4D9U7qdV0bY",
-   "titulo": "🔴EN VIVO: Comisión de Justicia y Derechos Humanos del Senado de la República | 01/10/2026",
-   "tipo": "Comision: Justicia",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=4D9U7qdV0bY",
-   "visto_at": "2026-10-01T15:11:12Z"
-  },
   {
    "id": "TuiZAwqngDw",
    "titulo": "Sesión No. 128-AN-2025-2029 del pleno de la Asamblea Nacional",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=4241841262615031",
    "visto_at": "2026-12-03T19:17:48Z"
+  },
+  {
+   "id": "fb_2399133810922305",
+   "titulo": "Sesión Nro. 147 de la Comisión Especializada Permanente de Justicia y Estructura del Estado.  - MODALIDAD VIRTUAL",
+   "tipo": "Comision: Justicia (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=2399133810922305",
+   "visto_at": "2026-12-03T19:43:58Z"
   }
  ],
  "avisado": {
