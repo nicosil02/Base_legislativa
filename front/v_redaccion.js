@@ -337,9 +337,11 @@ VISTAS.buscar = (() => {
         hilo.insertAdjacentHTML("beforeend", `<div class="cz-yo">${esc(pregunta)}</div><div class="cz-el">${avatar}<div class="cz-resp"><ol class="cz-pasos"></ol></div></div>`);
         entrar([...hilo.children].slice(-2));
         const resp = hilo.lastElementChild.querySelector(".cz-resp");
-        resp.scrollIntoView({ block: "nearest", behavior: quieto() ? "auto" : "smooth" });
+        // dentro del hilo y no scrollIntoView: ese movia toda la pagina y la respuesta quedaba fuera de vista
+        const verResp = () => hilo.scrollTo({ top: resp.parentElement.offsetTop - hilo.offsetTop - 70, behavior: quieto() ? "auto" : "smooth" });
+        verResp();
         const parar = pasos(resp.querySelector(".cz-pasos"));
-        try { await pintarRespuesta(resp, await App.pedir("preguntar_cerebro", { pregunta })); }
+        try { const r = await App.pedir("preguntar_cerebro", { pregunta }); verResp(); await pintarRespuesta(resp, r); }
         catch (err) { resp.innerHTML = `<div class="aviso">No se pudo responder: ${esc(err.message)}</div>`; }
         finally { parar(); delete pf.dataset.ocupado; pf.classList.remove("ocupado"); }
       };
