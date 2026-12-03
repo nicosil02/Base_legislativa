@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "rxbXRinvspY",
   "yesokbyiQQ0",
   "FskzOM2zSBE",
   "Iaibsvq5w3U",
@@ -299,17 +298,10 @@
   "fb_1463658432000225",
   "fb_4724935154500151",
   "5359ksypkxo",
-  "VxqGedOKhu8"
+  "VxqGedOKhu8",
+  "xYtymQD2Ez0"
  ],
  "sesiones": [
-  {
-   "id": "rxbXRinvspY",
-   "titulo": "🔴EN VIVO: Comisión de Modernización de la Gestión del Estado de la Cámara de Diputados | 30/09/2026",
-   "tipo": "Comision: Gestion Del Estado",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=rxbXRinvspY",
-   "visto_at": "2026-09-30T16:56:59Z"
-  },
   {
    "id": "yesokbyiQQ0",
    "titulo": "🔴EN VIVO: Foro “El agro frente a El Niño, prevención, respuesta y recuperación productiva”",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=VxqGedOKhu8",
    "visto_at": "2026-12-02T23:35:54Z"
+  },
+  {
+   "id": "xYtymQD2Ez0",
+   "titulo": "🔴EN VIVO: Comisión de Defensa Nacional y Orden Interno del Senado | 03/12/2026",
+   "tipo": "Comision: Defensa Nacional",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=xYtymQD2Ez0",
+   "visto_at": "2026-12-03T14:13:51Z"
   }
  ],
  "avisado": {
