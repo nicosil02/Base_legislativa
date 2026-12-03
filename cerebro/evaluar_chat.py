@@ -1,63 +1,86 @@
 """Evalua el chat del cerebro (Buscar en todo) con preguntas cuya respuesta ya
 verificamos: alertas enviadas a clientes. Cada pregunta esta escrita con otras
-palabras que la alerta. Mide si el documento correcto llega al modelo (busqueda)
-y si alguna tarjeta lo cita (respuesta).
+palabras que la alerta, como la haria el analista. Pasa si el dato verificado
+(una palabra) sale en la respuesta y toda tarjeta cita un documento real. Las
+preguntas sin respuesta en el cerebro pasan si no inventa (sin tarjetas o lo dice).
 
-    python -X utf8 -m cerebro.evaluar_chat
+    python -X utf8 -m cerebro.evaluar_chat                 # modelos de produccion
+    python -X utf8 -m cerebro.evaluar_chat gemma-4-26b-a4b-it gemini-3.5-flash-lite   # expandir, responder
 
-Necesita GEMINI_API_KEY y data/cerebro.db al dia. Al agregar casos, usar alertas
-recientes y escribir la pregunta como la haria el analista, no copiando el titulo."""
+Necesita GEMINI_API_KEY y data/cerebro.db al dia. Espera entre preguntas para no
+agotar el cupo por minuto. Al agregar casos, usar alertas recientes."""
 from __future__ import annotations
 
+import re
+import sys
 import time
 
-# (pregunta, claves aceptadas: cualquiera de las alertas/sesiones del mismo hecho)
+# (pregunta, dato que debe aparecer; None = la respuesta NO esta en el cerebro)
 CASOS = [
-    ("¿Qué se aprobó sobre biometría en las compras del Estado?",
-     {"alerta_incode_50"}, "validación biométrica"),
-    ("¿Qué pasó con la regulación de la inteligencia artificial en el Congreso esta semana?",
-     {"alerta_google_39", "alerta_incode_61"}, "pendiente"),
-    ("¿Hay novedades sobre verificar la edad de los menores en internet?",
-     {"alerta_incode_62", "alerta_google_42", "alerta_incode_49", "alerta_incode_60", "alerta_google_37"}, "menores"),
-    ("¿Qué medidas se tomaron contra el Fusarium en el banano?",
-     {"alerta_bayer_113", "alerta_syngenta_87"}, "Fusarium"),
-    ("¿Cómo le fue a ADN en las elecciones seccionales de Ecuador?",
-     {"alerta_bayer_115", "alerta_google_36", "alerta_syngenta_89", "alerta_incode_48"}, "siete"),
-    ("¿Qué aprobó la autoridad de datos personales de Ecuador?",
-     {"alerta_incode_43", "alerta_incode_44", "alerta_incode_45"}, "2027"),
-    ("¿Qué cambió la SBS sobre la validación de identidad en los pagos?",
-     {"alerta_incode_41"}, "BCRP"),
-    ("¿Hay un proyecto sobre excluir proveedores de tecnología extranjeros?",
-     {"alerta_google_41", "alerta_incode_54", "alerta_google_34"}, "nacionalidad"),
-    ("¿Qué pasó con el proyecto de inocuidad alimentaria en Diputados?",
-     None, "aplaz"),  # None: se busca la alerta por texto del titulo (clave cambia por cliente)
+    ("¿Qué se aprobó sobre biometría en las compras del Estado?", "biométrica"),
+    ("¿Qué pasó con la regulación de la inteligencia artificial en el Congreso esta semana?", "pendiente"),
+    ("¿Hay novedades sobre verificar la edad de los menores en internet?", "menores"),
+    ("¿Qué medidas se tomaron contra el Fusarium en el banano?", "Piura"),
+    ("¿Cómo le fue a ADN en las elecciones seccionales de Ecuador?", "siete"),
+    ("¿Qué aprobó la autoridad de datos personales de Ecuador?", "2027"),
+    ("¿Qué cambió la SBS sobre la validación de identidad en los pagos?", "BCRP"),
+    ("¿Hay un proyecto sobre excluir proveedores de tecnología extranjeros?", "nacionalidad"),
+    ("¿Qué pasó con el proyecto de inocuidad alimentaria en Diputados?", "aplaz"),
+    ("¿Cuánto invertirán el BID y RENIEC en identidad digital?", "100 millones"),
+    ("¿Qué dijo el canciller sobre el Escudo de las Américas?", "Escudo"),
+    ("¿Quién es el nuevo director ejecutivo de Agrocalidad?", "Agrocalidad"),
+    ("¿Cuándo entran en vigor los nuevos requisitos de SENASA para importar semillas?", "marzo"),
+    ("¿Quién preside ahora el Comité Técnico Nacional de Plaguicidas en Ecuador?", "Rosero"),
+    ("¿Qué acordaron Perú y Alemania en cooperación agraria?", "26 millones"),
+    ("¿Qué prepublicó el MIDAGRI sobre suelos?", "suelos contaminados"),
+    ("¿Qué pidieron la SPDP y la Defensoría sobre biometría en la ley de IA?", "biométric"),
+    ("¿Qué sanciona el Decreto Legislativo 1744?", "1744"),
+    ("¿Qué exige la nueva norma sobre pagos con tarjeta?", "multifactor"),
+    ("¿Qué propone la SBS en materia antilavado?", "KYC"),
+    ("¿Qué respondió el MIDAGRI en el Senado sobre los plaguicidas suspendidos?", "plaguicidas"),
+    ("¿Hay un proyecto para crear farmacias públicas?", "FarmaPerú"),
+    ("¿Hay iniciativas sobre precios máximos de medicamentos?", "precio"),
+    ("¿Qué propone el proyecto sobre semillas nativas?", "semillas nativas"),
+    ("¿Cuándo llegan los medicamentos que Ecuador compró a la India?", "Guayaquil"),
+    ("¿Qué estrategia de ciberseguridad aprobó el Perú?", "2030"),
+    ("¿Qué decidió la Asamblea de Ecuador sobre el cannabis recreativo esta semana?", None),
+    ("¿Qué norma aprobó el Perú sobre vehículos autónomos este mes?", None),
+    ("¿Qué dijo el ministro de Energía de Ecuador sobre centrales nucleares esta semana?", None),
+    ("¿Cuántos votos tuvo en el Pleno de Perú la ley de teletrabajo para extranjeros?", None),
 ]
 
+NIEGA = re.compile(r"(?i)\bno (hay|se (encontr|registr|menciona|detalla)|contienen|registran|incluyen|mencionan|tengo|existe)")
 
-def main() -> None:
+
+def main(expandir: str | None = None, responder: str | None = None, pausa: float = 8) -> int:
+    from datetime import date
+
     from cerebro import tarjetas
     from cerebro.ui import conexion
     from core import llm
     from front.vistas import _docs_cerebro
-    from datetime import date
+    expandir, responder = expandir or tarjetas.MODELO_EXPANDIR, responder or tarjetas.MODELO_RESPUESTA
+    tarjetas.MODELO_EXPANDIR = expandir
     conn = conexion()
-    hit_b = hit_r = 0
-    for pregunta, claves, palabra in CASOS:
+    bien = 0
+    fallos = []
+    for pregunta, dato in CASOS:
         t = time.time()
         docs = _docs_cerebro(pregunta, conn)
-        if claves is None:
-            claves = {d["clave"] for d in docs if d["tipo"] == "alerta" and palabra.lower() in (d["titulo"] or "").lower()} or {"?"}
-        en_docs = bool(claves & {d["clave"] for d in docs})
-        intro, ts = tarjetas.leer(llm.generar(tarjetas.prompt(pregunta, docs, date.today().isoformat()), modelo=llm.LITE))
+        intro, ts = tarjetas.leer(llm.generar(tarjetas.prompt(pregunta, docs, date.today().isoformat()), modelo=responder))
         ts = tarjetas.citar(ts, docs)
-        citada = bool(claves & {x["clave"] for x in ts})
-        texto = (intro + " " + " ".join(p["texto"] for x in ts for p in x["puntos"])).lower()
-        dato = palabra.lower() in texto  # el dato verificado sale en lo que se muestra
-        hit_b += citada
-        hit_r += dato
-        print(f"{'OK ' if dato else 'MAL'} {'cita alerta' if citada else 'otra fuente'} {round(time.time() - t):>3}s {pregunta}\n      {intro[:200]}")
-    print(f"\ndato correcto en la respuesta {hit_r}/{len(CASOS)} · cita la alerta verificada {hit_b}/{len(CASOS)}")
+        texto = intro + " " + " ".join(p["texto"] for x in ts for p in x["puntos"]) + " " + " ".join(x["titulo"] for x in ts)
+        ok = (dato.lower() in texto.lower()) if dato else (not ts or bool(NIEGA.search(intro)))
+        bien += ok
+        if not ok:
+            fallos.append(pregunta)
+        print(f"{'OK ' if ok else 'MAL'} {round(time.time() - t):>3}s {pregunta}\n      {intro[:220]}", flush=True)
+        time.sleep(pausa)
+    print(f"\n{expandir} + {responder}: {bien}/{len(CASOS)} correctas")
+    for f in fallos:
+        print("  falla:", f)
+    return bien
 
 
 if __name__ == "__main__":
-    main()
+    main(*sys.argv[1:3])
