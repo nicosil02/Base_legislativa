@@ -61,24 +61,6 @@ def enviar_telegram(mensaje: str, token: str, chat_id: str) -> bool:
     return False
 
 
-def enviar_audio_telegram(mp3: bytes, titulo: str) -> bool:
-    """Un .mp3 al chat de Telegram (sendAudio: se escucha dentro del chat)."""
-    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-    if not token or not chat:
-        log.warning("[notify] sin Telegram; audio no enviado")
-        return False
-    try:
-        r = requests.post(f"https://api.telegram.org/bot{token}/sendAudio", timeout=120,
-                          data={"chat_id": chat, "title": titulo, "performer": "Vali"},
-                          files={"audio": (f"{titulo}.mp3", mp3, "audio/mpeg")})
-        if not r.ok:
-            log.warning("[notify] Telegram rechazo el audio: %s", r.text[:200])
-        return r.ok
-    except Exception as e:
-        log.warning("[notify] fallo envio de audio: %s", e)
-        return False
-
-
 def enviar_whatsapp(mensaje: str) -> bool:
     # Solo el largo: el repo es publico y sus logs de Actions tambien, y el
     # texto dice que se le aviso a que cliente.

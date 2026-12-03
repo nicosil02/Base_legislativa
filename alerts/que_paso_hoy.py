@@ -375,41 +375,6 @@ def partir(texto: str, largo: int = 3500) -> list[str]:
     return out + [actual] if actual else out
 
 
-VOZ = "es-PE-CamilaNeural"
-MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
-         "octubre", "noviembre", "diciembre")
-MAX_AUDIO = 4500  # ~5 minutos leidos
-
-
-def guion(texto: str, fecha: str) -> str:
-    """El resumen escrito, listo para leer en voz alta: sin enlaces, sin
-    marcas de formato y cortado en el parrafo que pase los ~5 minutos."""
-    t = re.sub(r"\[([^\]\n]+)\]\((https?://[^)\s]+)\)", r"\1", texto)
-    t = re.sub(r"\(?https?://\S+\)?", "", t)
-    t = re.sub(r"[*_#>•]+", "", t)
-    t = re.sub(r"^\s*[-–]\s*", "", t, flags=re.M)
-    pars = [p.strip() for p in re.split(r"\n\s*\n", t) if p.strip()]
-    salida = f"Resumen de Vali del {fecha}."
-    for p in pars:
-        if len(salida) + len(p) > MAX_AUDIO:
-            break
-        salida += "\n\n" + re.sub(r"\s*\n\s*", ". ", p).replace("..", ".")
-    return salida
-
-
-def audio(texto: str, fecha: str) -> bytes:
-    """mp3 con la voz de Microsoft Edge (edge-tts: gratis, sin clave)."""
-    import asyncio
-    import tempfile
-    from pathlib import Path
-
-    import edge_tts
-    with tempfile.TemporaryDirectory() as d:
-        ruta = Path(d) / "resumen.mp3"
-        asyncio.run(edge_tts.Communicate(guion(texto, fecha), VOZ).save(str(ruta)))
-        return ruta.read_bytes()
-
-
 def _tabla(cerebro: sqlite3.Connection) -> None:
     cerebro.execute("CREATE TABLE IF NOT EXISTS resumen_dia (fecha TEXT PRIMARY KEY, texto TEXT, "
                     "material TEXT, enviado_at TEXT)")
@@ -437,12 +402,6 @@ def run(forzar: bool = False, enviar: bool = True) -> str | None:
         from congreso_live.notify import enviar_whatsapp
         if all([enviar_whatsapp(x) for x in mensajes]):
             enviado = datetime.now(timezone.utc).isoformat(timespec="seconds")
-        try:  # el audio es un extra: si falla, el texto ya salio
-            from congreso_live.notify import enviar_audio_telegram
-            fecha = f"{ahora.day} de {MESES[ahora.month - 1]}"
-            enviar_audio_telegram(audio(texto, fecha), f"Resumen Vali {ahora:%d-%m}")
-        except Exception as e:
-            print(f"[que_paso_hoy] audio no salio: {e}")
     cerebro.execute("INSERT OR REPLACE INTO resumen_dia VALUES (?,?,?,?)",
                     (hoy, texto, json.dumps(m, ensure_ascii=False), enviado))
     cerebro.commit()
