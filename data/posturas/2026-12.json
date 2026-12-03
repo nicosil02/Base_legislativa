@@ -4480,5 +4480,402 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=4241841262615031"
+  },
+  "fWJjKuVePn8": {
+    "fecha": "2026-12-03",
+    "organo": "Pleno de Diputados",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Paola Martínez Paytán",
+        "cargo": "legislador",
+        "sobre": "Modificar la ley de colaboración policial",
+        "postura": "propone",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Defendió la modificación de la ley 32.712 para fortalecer la seguridad ciudadana.",
+        "proyecto": "PL 535, 706 y 816",
+        "id": "diputados:martinez paitan"
+      },
+      {
+        "orador": "Javier Julio Colchado-Womení",
+        "cargo": "legislador",
+        "sobre": "Inversión en investigación y criminalística",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Pidió permitir la inversión en investigación criminal e inteligencia.",
+        "proyecto": "PL 535, 706 y 816",
+        "id": null
+      },
+      {
+        "orador": "Maddie Verónica Jones",
+        "cargo": "legislador",
+        "sobre": "Fortalecimiento de la investigación policial",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Respaldó la inversión en tecnología para la investigación policial.",
+        "proyecto": "PL 535, 706 y 816",
+        "id": null
+      },
+      {
+        "orador": "Cecilia Chacón de Vetori",
+        "cargo": "legislador",
+        "sobre": "Herramientas para gobiernos regionales y municipales",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Apoyó la norma para facilitar recursos en seguridad regional.",
+        "proyecto": "PL 535, 706 y 816",
+        "id": "diputados:chacon de vettori"
+      },
+      {
+        "orador": "Raúl Camargo",
+        "cargo": "legislador",
+        "sobre": "Unificar criterios de seguridad ciudadana",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Respaldó el proyecto para unificar criterios de seguridad.",
+        "proyecto": "PL 535, 706 y 816",
+        "id": "diputados:camargo porta"
+      },
+      {
+        "orador": "Fernando García",
+        "cargo": "legislador",
+        "sobre": "Inversión de gobiernos en seguridad",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Cuestionó el gasto de los servicios de serenazgo.",
+        "proyecto": "PL 535, 706 y 816",
+        "id": "diputados:garcia huby"
+      },
+      {
+        "orador": "Ángel Meneses",
+        "cargo": "legislador",
+        "sobre": "Seguridad jurídica en convenios policiales",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Defendió el dictamen para otorgar mayor seguridad jurídica.",
+        "proyecto": "PL 535, 706 y 816",
+        "id": "diputados:meneses crispin"
+      },
+      {
+        "orador": "Roxana Rocha",
+        "cargo": "legislador",
+        "sobre": "Coordinación entre municipios y la policía",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Aprobó la propuesta de coordinación entre municipios y policía.",
+        "proyecto": "PL 535, 706 y 816",
+        "id": "diputados:rocha gallegos"
+      },
+      {
+        "orador": "Ernesto Zunini",
+        "cargo": "legislador",
+        "sobre": "Financiamiento para la seguridad ciudadana",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Planteó dar herramientas presupuestales a los gobiernos locales.",
+        "proyecto": "PL 535, 706 y 816",
+        "id": "diputados:zunini yerren"
+      },
+      {
+        "orador": "Paola Martínez Paytán",
+        "cargo": "legislador",
+        "sobre": "Gestión del riesgo de desastres",
+        "postura": "propone",
+        "tema": "Ambiente",
+        "dijo": "Propuso una ley para mejorar la gestión de desastres.",
+        "proyecto": "PL 103, 169 y 208",
+        "id": "diputados:martinez paitan"
+      },
+      {
+        "orador": "Gustavo Segura Figueroa",
+        "cargo": "legislador",
+        "sobre": "Dictamen de gestión de riesgos",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Solicitó el respaldo al dictamen 0129-2026 para profesionalizar la gestión de riesgos.",
+        "proyecto": "PL 0129-2026",
+        "id": "diputados:segura figueroa"
+      },
+      {
+        "orador": "María Luisa Silupú",
+        "cargo": "legislador",
+        "sobre": "Proyecto de ley 103",
+        "postura": "a favor",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Defendió el proyecto 103 para asegurar los recursos de prevención.",
+        "proyecto": "PL 103",
+        "id": "diputados:silupu inga"
+      },
+      {
+        "orador": "Maddie Verónica Jones Núñez",
+        "cargo": "legislador",
+        "sobre": "Capacitación en gestión de riesgos",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Pidió capacitación especializada para los responsables de gestión de riesgos.",
+        "proyecto": "",
+        "id": "diputados:yonz nunez"
+      },
+      {
+        "orador": "Aldo Antonio Bravo",
+        "cargo": "legislador",
+        "sobre": "Gestión de riesgo de desastres",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Denunció la falta de experiencia de los funcionarios en gestión de desastres.",
+        "proyecto": "",
+        "id": "diputados:bravo quispe"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=fWJjKuVePn8"
+  },
+  "dUzDuW08Noo": {
+    "fecha": "2026-12-03",
+    "organo": "Comisión de Justicia",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Secretaria Técnica",
+        "cargo": "autoridad",
+        "sobre": "modificación de la prescripción penal",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Leyó el texto sustitutorio del proyecto de ley 32104.",
+        "proyecto": "PL 32104",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=dUzDuW08Noo"
+  },
+  "XDopNADUSes": {
+    "fecha": "2026-12-01",
+    "organo": "Comisión de Transportes",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Olver Peña Córdoba",
+        "cargo": "legislador",
+        "sobre": "prórroga del grupo de trabajo",
+        "postura": "a favor",
+        "tema": "Infraestructura",
+        "dijo": "Respaldó la extensión del plazo por 120 días.",
+        "proyecto": "",
+        "id": "diputados:pena cordova"
+      },
+      {
+        "orador": "Hilmer Trujillo Segarra",
+        "cargo": "legislador",
+        "sobre": "prórroga del grupo de trabajo",
+        "postura": "a favor",
+        "tema": "Infraestructura",
+        "dijo": "Solicitó que la ampliación fuera por única vez.",
+        "proyecto": "",
+        "id": "diputados:trujillo zegarra"
+      },
+      {
+        "orador": "Gladis Andrade Salguero",
+        "cargo": "legislador",
+        "sobre": "modificación de la ley de cabotaje",
+        "postura": "con observaciones",
+        "tema": "Transporte",
+        "dijo": "Propuso incorporar criterios técnicos para fortalecer el texto.",
+        "proyecto": "PL 00632-2026-2031-CD",
+        "id": "diputados:andrade salguero de alvarez"
+      },
+      {
+        "orador": "Jenny Samanés González Vigil",
+        "cargo": "legislador",
+        "sobre": "el predictamen de cabotaje marítimo",
+        "postura": "a favor",
+        "tema": "Transporte",
+        "dijo": "Pidió precisar la autoridad que determina la insuficiencia.",
+        "proyecto": "PL 00632-2026-2031-CD",
+        "id": "diputados:samanez gonzales vigil"
+      },
+      {
+        "orador": "Secretaría Técnica",
+        "cargo": "ministro o autoridad",
+        "sobre": "aclaración jurídica del texto sustitutorio",
+        "postura": "comenta",
+        "tema": "Transporte",
+        "dijo": "Explicó la viabilidad jurídica de la modificación propuesta.",
+        "proyecto": "PL 00632-2026-2031-CD",
+        "id": null
+      },
+      {
+        "orador": "Norma Yarro Lumbreras",
+        "cargo": "legislador",
+        "sobre": "importancia del cabotaje en emergencias",
+        "postura": "a favor",
+        "tema": "Transporte",
+        "dijo": "Defendió la urgencia de la medida para abastecer.",
+        "proyecto": "PL 00632-2026-2031-CD",
+        "id": "diputados:yarrow lumbreras"
+      },
+      {
+        "orador": "Pilar Zulca Castillo",
+        "cargo": "legislador",
+        "sobre": "apoyo al proyecto de cabotaje",
+        "postura": "a favor",
+        "tema": "Transporte",
+        "dijo": "Felicitó la iniciativa para ayudar a zonas aisladas.",
+        "proyecto": "PL 00632-2026-2031-CD",
+        "id": "diputados:sulca castillo"
+      },
+      {
+        "orador": "Auriestela Ana Ovando Morgan",
+        "cargo": "legislador",
+        "sobre": "rapidez del transporte marítimo",
+        "postura": "a favor",
+        "tema": "Transporte",
+        "dijo": "Instó a aprobar la ley para evitar trabas.",
+        "proyecto": "PL 00632-2026-2031-CD",
+        "id": "diputados:obando morgan"
+      },
+      {
+        "orador": "Santana Vera",
+        "cargo": "legislador",
+        "sobre": "el predictamen de cabotaje marítimo",
+        "postura": "con observaciones",
+        "tema": "Transporte",
+        "dijo": "Exigió establecer criterios objetivos para acreditar los servicios.",
+        "proyecto": "PL 00632-2026-2031-CD",
+        "id": "diputados:santana vera"
+      },
+      {
+        "orador": "James Olguín Aguirre",
+        "cargo": "legislador",
+        "sobre": "inclusión de infraestructura aérea",
+        "postura": "con observaciones",
+        "tema": "Transporte",
+        "dijo": "Sugirió incluir también el transporte por vía aérea.",
+        "proyecto": "PL 00632-2026-2031-CD",
+        "id": "diputados:holguin aguirre"
+      },
+      {
+        "orador": "Norma Yarro Lumbreras",
+        "cargo": "legislador",
+        "sobre": "alcance de la ley de cabotaje",
+        "postura": "comenta",
+        "tema": "Transporte",
+        "dijo": "Aclaró que la norma no implica gasto público.",
+        "proyecto": "PL 00632-2026-2031-CD",
+        "id": "diputados:yarrow lumbreras"
+      },
+      {
+        "orador": "Secretaría Técnica",
+        "cargo": "ministro o autoridad",
+        "sobre": "lectura del texto sustitutorio",
+        "postura": "comenta",
+        "tema": "Transporte",
+        "dijo": "Leyó el contenido final del texto sustitutorio.",
+        "proyecto": "PL 00632-2026-2031-CD",
+        "id": null
+      },
+      {
+        "orador": "Verónica John Núñez",
+        "cargo": "legislador",
+        "sobre": "Acceso a información de accidentes de tránsito",
+        "postura": "propone",
+        "tema": "Transporte",
+        "dijo": "Propuso un texto sustitutorio para proteger registros de accidentes.",
+        "proyecto": "PL 00515",
+        "id": "diputados:yonz nunez"
+      },
+      {
+        "orador": "Milagros Santana Vera",
+        "cargo": "legislador",
+        "sobre": "Formalización de mercados en sesión en uso",
+        "postura": "con observaciones",
+        "tema": "Comercio",
+        "dijo": "Observó que se debe verificar el uso efectivo de mercados.",
+        "proyecto": "PL 00396",
+        "id": "diputados:santana vera"
+      },
+      {
+        "orador": "Gilmer Trujillo Segarra",
+        "cargo": "legislador",
+        "sobre": "Modificación de la ley de mercados",
+        "postura": "en contra",
+        "tema": "Comercio",
+        "dijo": "Denunció la inexistencia de un vacío legal en la ley.",
+        "proyecto": "PL 00396",
+        "id": "diputados:trujillo zegarra"
+      },
+      {
+        "orador": "Analí Marquez Huanca",
+        "cargo": "legislador",
+        "sobre": "Excepciones para desintegración de empresas de agua",
+        "postura": "propone",
+        "tema": "Saneamiento",
+        "dijo": "Propuso excepciones para la desintegración de empresas de agua.",
+        "proyecto": "PL 00600",
+        "id": "diputados:marquez huanca"
+      },
+      {
+        "orador": "Analí Márquez",
+        "cargo": "legislador",
+        "sobre": "Excepción a desintegración de EPS",
+        "postura": "propone",
+        "tema": "Saneamiento",
+        "dijo": "Propuso modificar el decreto legislativo 1280 para permitir la desintegración de empresas prestadoras.",
+        "proyecto": "Modificación del decreto legislativo 1280",
+        "id": "diputados:marquez huanca"
+      },
+      {
+        "orador": "César Augusto Muedas Valviese",
+        "cargo": "legislador",
+        "sobre": "Creación de EPS en Satipo",
+        "postura": "propone",
+        "tema": "Saneamiento",
+        "dijo": "Solicitó acumular una propuesta para establecer una EPS propia en Satipo.",
+        "proyecto": "Propuesta para EPS Satipo",
+        "id": "diputados:muedas balbiese"
+      },
+      {
+        "orador": "Márquez",
+        "cargo": "legislador",
+        "sobre": "Mesa de trabajo para proyectos",
+        "postura": "propone",
+        "tema": "Saneamiento",
+        "dijo": "Propuso crear una mesa de trabajo para consensuar proyectos de ley.",
+        "proyecto": "",
+        "id": "diputados:marquez huanca"
+      },
+      {
+        "orador": "Fernández Nina Neri",
+        "cargo": "legislador",
+        "sobre": "Rentabilidad de nuevas EPS",
+        "postura": "pregunta",
+        "tema": "Saneamiento",
+        "dijo": "Preguntó sobre los mecanismos para asegurar la rentabilidad de las nuevas empresas prestadoras.",
+        "proyecto": "",
+        "id": "diputados:fernandez nina"
+      },
+      {
+        "orador": "Analí Márquez",
+        "cargo": "legislador",
+        "sobre": "Gestión municipal de servicios de agua",
+        "postura": "comenta",
+        "tema": "Saneamiento",
+        "dijo": "Explicó que la población prefiere una EPS administrada directamente por la municipalidad.",
+        "proyecto": "",
+        "id": "diputados:marquez huanca"
+      },
+      {
+        "orador": "Arturo César Eusebio Padilla",
+        "cargo": "legislador",
+        "sobre": "Competencias de OSITRAN",
+        "postura": "propone",
+        "tema": "Transporte",
+        "dijo": "Propuso garantizar las competencias de OSITRAN sobre infraestructura de transporte de uso público.",
+        "proyecto": "PL 00637-2026-2031-CD",
+        "id": "diputados:eusebio padilla"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=XDopNADUSes"
   }
 }
