@@ -658,20 +658,51 @@ def _buscar(a: dict) -> list[dict]:
 
 
 def _preguntar_cerebro(pregunta: str) -> dict:
-    """{intro, tarjetas, relacionados}: el grafo responde en formato fijo
-    (cerebro/tarjetas.py) y los enlaces salen de documentos reales del cerebro."""
+    """{intro, tarjetas, relacionados}: los documentos mas cercanos de todo el
+    cerebro van numerados al modelo y cada tarjeta cita su numero (cerebro/tarjetas.py)."""
     from cerebro import tarjetas
     from cerebro.embeddings import buscar
-    from cerebro.grafo import descargar_si_falta, preguntar
-    if not descargar_si_falta():
-        return {"intro": "El grafo todavía no está publicado (lo arma el workflow «Cerebro» en GitHub).", "tarjetas": [], "relacionados": []}
+    from cerebro.grafo import PALABRAS_TIEMPO
+    from core import llm
     conn = conexion()
-    intro, ts = tarjetas.leer(preguntar(pregunta, instrucciones=tarjetas.FORMATO))
-    if conn is not None:
-        ts = tarjetas.enlazar(ts, lambda q: buscar(q, k=8, conn=conn))
-    relacionados = [{"tipo": r["tipo"], "pais": r["pais"], "fecha": r["fecha"], "url": r["url"], "titulo": r["titulo"]}
-                    for r in (buscar(pregunta, k=6, conn=conn) if conn is not None else []) if r["url"]]
-    return {"intro": intro, "tarjetas": ts, "relacionados": relacionados}
+    if conn is None:
+        return {"intro": "El cerebro no está disponible en este momento.", "tarjetas": [], "relacionados": []}
+    tema, pais = tarjetas.consulta(pregunta)
+    docs = buscar(tema, k=40, pais=pais, conn=conn)
+    if any(p in pregunta.lower() for p in PALABRAS_TIEMPO):  # "esta semana": lo reciente primero
+        corte = (date.today() - timedelta(days=8)).isoformat()
+        docs = [d for d in docs if (d.get("fecha") or "") >= corte] + [d for d in docs if (d.get("fecha") or "") < corte]
+    docs = docs[:12]
+    textos = _textos_cerebro(docs)
+    for d in docs:
+        d["texto"] = textos.get(d["clave"], "")
+    intro, ts = tarjetas.leer(llm.generar(tarjetas.prompt(pregunta, docs, date.today().isoformat()), modelo=llm.LITE))
+    relacionados = [{k: d.get(k) for k in ("tipo", "pais", "fecha", "url", "titulo")} for d in docs if d.get("url")]
+    return {"intro": intro, "tarjetas": tarjetas.citar(ts, docs), "relacionados": relacionados}
+
+
+def _textos_cerebro(docs: list[dict]) -> dict[str, str]:
+    """clave -> texto para el modelo: resumen e ideas de la sesion, resumen de la
+    noticia, y para PL y alertas el titulo con su estado (lo que el cerebro embebe)."""
+    from congreso_live.resumenes_store import list_resumenes
+    out: dict[str, str] = {}
+    if any(d["tipo"] == "sesion" for d in docs):
+        res = list_resumenes()
+        for d in docs:
+            if d["tipo"] == "sesion":
+                r = res.get(d["clave"].removeprefix("sesion_")) or {}
+                out[d["clave"]] = " ".join([r.get("resumen", ""), *r.get("ideas_clave", [])]).strip()
+    ids = [d["clave"].removeprefix("noticia_") for d in docs if d["tipo"] == "noticia"]
+    if ids:
+        try:
+            with connect_ro("proyectos.db") as c:
+                for i, resumen in c.execute(f"SELECT id, resumen FROM noticias WHERE id IN ({','.join('?' * len(ids))})", ids):
+                    out[f"noticia_{i}"] = resumen or ""
+        except Exception as e:
+            print(f"[front] textos noticias: {e}")
+    for d in docs:
+        out.setdefault(d["clave"], d.get("extra") or "")
+    return out
 
 
 def _traer_en_vivo() -> None:
