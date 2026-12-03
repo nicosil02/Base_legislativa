@@ -9058,17 +9058,17 @@
   },
   {
     "video_id": "DJyD57D7X9A",
-    "resumen": "La Comisión de Salud sesionó para abordar la epidemia de dengue, la disponibilidad de camas UCI y la controversia por la calidad del suero fisiológico adquirido. El ministro de Salud, Luis Dyer Fernández, informó sobre las cifras de contagios, la gestión de suministros médicos y los planes para la ampliación de la capacidad hospitalaria y la vacunación.",
+    "resumen": "La sesión se realizó de manera informativa debido a la falta de cuórum reglamentario. El ministro de Salud y la directora de CENARES expusieron sobre la epidemia de dengue, el estado de las camas UCI y las irregularidades en los contratos de suero fisiológico. Al cierre, se aprobó por unanimidad la autorización para ejecutar los acuerdos de la sesión sin esperar la aprobación del acta.",
     "ideas_clave": [
-      "El ministro de Salud informó la inmovilización de 34,422 unidades de suero fisiológico por defectos en los envases y se comprometió a su reposición o canje según contrato.",
-      "El ministro de Salud comunicó la compra de 1,100,000 vacunas adicionales contra el dengue que llegarán en enero.",
-      "Se aprobó el financiamiento para la implementación inmediata de 100 camas UCI adicionales.",
-      "El proceso para la declaración de la emergencia sanitaria nacional se estima que se realizará entre el 8 y 10 de diciembre.",
-      "Proyecto 350185 de ProInvierta, sobre la construcción de un hospital en la provincia de Huánuco, cuestionado por el diputado Marco Flores.",
-      "El ministro de Salud reportó la adquisición de 8,937,000 unidades de suero fisiológico por un valor de más de 939 millones de soles."
+      "El ministro de Salud informó que al 30 de noviembre existen 132,850 casos de dengue y 135 fallecidos en el país.",
+      "Se aprobó el financiamiento para la ampliación inmediata de 100 camas UCI adicionales.",
+      "El ministro de Salud se comprometió a que el proceso para declarar la emergencia sanitaria se cumpla entre el 8 y 10 de diciembre.",
+      "La directora de CENARES informó que la adquisición de suero a un precio de 2.95 soles por unidad representa un ahorro de 750,229 soles para el país.",
+      "El proyecto de inversión 350185, mencionado por el diputado Marco Flores, es destinado a la construcción de un hospital en Huánuco.",
+      "Se aprobó por unanimidad la autorización para ejecutar los acuerdos adoptados en la sesión sin esperar la aprobación del acta."
     ],
-    "generated_at": "2026-12-03T00:10:32Z",
-    "duracion_seg": 8626,
+    "generated_at": "2026-12-03T01:49:39Z",
+    "duracion_seg": 9049,
     "agenda_cumplida": null
   },
   {
@@ -9096,6 +9096,34 @@
     ],
     "generated_at": "2026-12-03T00:20:02Z",
     "duracion_seg": 860,
+    "agenda_cumplida": null
+  },
+  {
+    "video_id": "VxqGedOKhu8",
+    "resumen": "La Comisión de Energía y Minas aprobó por mayoría el dictamen de la 'Ley de la Minería Artesanal, Pequeña Minería y Minería Ancestral' vinculado a las Proposiciones Legislativas 520, 608, 929 y 933-2026-2031-CD. Durante la sesión se debatió la prórroga del REINFO, la implementación de un censo nacional para la formalización y las facultades de las autoridades para distinguir la minería legal de la ilegal. La votación final resultó en 7 votos a favor, 1 abstención y 6 votos en contra.",
+    "ideas_clave": [
+      "Aprobación del dictamen de la 'Ley de la Minería Artesanal, Pequeña Minería y Minería Ancestral' (PL 520, 608, 929 y 933-2026-2031-CD) con 7 votos a favor, 1 abstención y 6 en contra.",
+      "El artículo 15 del dictamen propone prorrogar el proceso de formalización minera en el REINFO hasta el 31 de diciembre de 2026.",
+      "El artículo 16 establece una etapa de censo y sinceramiento hasta el 30 de junio de 2027 y una etapa de regularización hasta el 30 de septiembre de 2027.",
+      "El MINEM debe aprobar el Padrón Senzalma PEA hasta el 1 de septiembre de 2027.",
+      "El Poder Ejecutivo tiene un plazo de 90 días para presentar proyectos sobre minería aluvial y un régimen tributario especial para la pequeña minería."
+    ],
+    "generated_at": "2026-12-03T01:53:36Z",
+    "duracion_seg": 4130,
+    "agenda_cumplida": null
+  },
+  {
+    "video_id": "JQZXqXf2JMo",
+    "resumen": "La Comisión de Economía debatió diversas propuestas legislativas relacionadas con la gestión fiscal ante el fenómeno del Niño, la supervisión de obras por impuestos y el sector agrario. Durante la sesión se aprobaron modificaciones al Impuesto a la Renta y medidas para el mecanismo de obras por impuestos, mientras que se recomendó archivar un proyecto sobre la importación de arroz.",
+    "ideas_clave": [
+      "Proposición Legislativa 801-2031-CD: busca modificar la deducción de remuneraciones de directores en el Impuesto a la Renta; aprobada con 19 votos a favor, 0 en contra y 0 abstenciones.",
+      "Proposición Legislativa 791-2026-2031-CD: propone medidas para afrontar el fenómeno del Niño, incluyendo elevar el déficit máximo de 2027 a 2.4% del PBI; aprobada con 14 votos a favor, 0 en contra y 5 abstenciones.",
+      "Proposición Legislativa 200, del Grupo Parlamentario de Renovación Popular: busca fortalecer la supervisión de inversiones y la predictibilidad en el mecanismo de obras por impuestos; aprobada con 17 votos a favor, 1 en contra y 1 abstención.",
+      "Proposición Legislativa 130: propone la suspensión de importaciones de arroz nacional por dos años; se recomendó su archivo con 16 votos a favor, 1 en contra y 1 abstención.",
+      "El presidente de la comisión propuso acumular el proyecto 415-2026-2031 al predictamen de la Proposición Legislativa 200 en una sesión extraordinaria el lunes."
+    ],
+    "generated_at": "2026-12-03T02:02:04Z",
+    "duracion_seg": 5055,
     "agenda_cumplida": null
   }
 ]
