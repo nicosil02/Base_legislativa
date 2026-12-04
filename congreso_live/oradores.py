@@ -88,13 +88,127 @@ def turnos(frases: list[dict], tramos: list[tuple[float, float, int]]) -> list[d
     return out
 
 
-def _gente(tipo: str) -> list[str]:
+def _gente(tipo: str, camara: str | None = None) -> list[str]:
     from consultas.integrantes import integrantes
     pais = "EC" if tipo.endswith("(EC)") else "PE"
-    return sorted(p["nombre"] for p in integrantes() if p["pais"] == pais)
+    return sorted(p["nombre"] for p in integrantes() if p["pais"] == pais and (not camara or p["camara"] == camara))
 
 
-def _prompt(ts: list[dict], desde: int, gente: list[str], tipo: str) -> str:
+_ASIST = ("https://wb2server.congreso.gob.pe/service-alfresco/alfresko/detalle/preview/file"
+          "?idDocument={}&key=47j6sp1KH2elP2IphiOp78e")
+_CARGO_COMISION = re.compile(r"\b(President[ea]|Vicepresident[ea]|Secretari[oa]|Titular|Accesitari[oa])\b")
+
+
+def miembros(texto_asistencia: str, gente: list[dict]) -> list[tuple[str, str]]:
+    """[(nombre oficial, cargo)] de la constancia de asistencia de una comision PE: cada fila
+    trae "APELLIDOS, NOMBRES Cargo Bancada ...". El nombre se busca en la lista oficial
+    (apellidos y primer nombre en la fila) porque el nombre de la comision se pega delante."""
+    from core.text import norm
+    out = []
+    for fila in texto_asistencia.splitlines():
+        m = _CARGO_COMISION.search(fila)
+        if not m:
+            continue
+        f = norm(fila[:m.start()])
+        for p in gente:
+            ap, _, pila = norm(p["nombre"]).partition(",")
+            if ap.strip() and ap.strip() in f and pila.split()[:1] and pila.split()[0] in f.split():
+                out.append((p["nombre"], m[1].capitalize()))
+                break
+    return list(dict.fromkeys(out))
+
+
+def miembros_acta(texto: str, gente: list[dict]) -> list[tuple[str, str]]:
+    """[(nombre oficial, cargo)] de un acta de comision PE, donde los nombres van como
+    "Svieta Valia Fernández González": primer nombre y apellidos de la lista oficial. Quien
+    figura "bajo la presidencia del diputado X" es el Presidente, el resto "Integrante"."""
+    from core.text import norm
+    t = " ".join(norm(texto).split())
+    m = re.search(r"bajo la presidencia de(?:l| la)? (?:diputad[oa]|senador[a]?|congresista)? ?((?:\S+ ){1,5})", t)
+    preside = m[1] if m else ""
+    out = []
+    for p in gente:
+        ap, _, pila = norm(p["nombre"]).partition(",")
+        if not pila.split():
+            continue
+        rx = rf"\b{re.escape(pila.split()[0])}(?: \S+){{0,3}} {re.escape(' '.join(ap.split()))}\b"
+        if re.search(rx, t):
+            out.append((p["nombre"], "Presidente" if re.search(rx, preside + " ") else "Integrante"))
+    return sorted(out, key=lambda x: x[1] != "Presidente")
+
+
+def _pdf_texto(id_alfresco: str) -> str:
+    """Texto de un PDF del Congreso (constancia o acta), guardado en CACHE."""
+    cache = CACHE / f"asistencia_{id_alfresco}.txt"
+    if not cache.exists():
+        import io
+
+        import pypdf
+
+        from core.http import session
+        pdf = session(reintentos=1).get(_ASIST.format(id_alfresco), timeout=60).content
+        CACHE.mkdir(parents=True, exist_ok=True)
+        cache.write_text("\n".join(pg.extract_text() or "" for pg in pypdf.PdfReader(io.BytesIO(pdf)).pages), encoding="utf-8")
+    return cache.read_text(encoding="utf-8")
+
+
+def contexto(tipo: str, titulo: str | None, fecha: str | None) -> dict:
+    """Lo que se sabe de la sesion antes de oirla: camara, integrantes de la comision con su
+    cargo (constancia de asistencia de esa sesion o, si no hay, la ultima de la comision) e
+    invitados (texto de la agenda). {} si no calza una sesion. Nunca falla."""
+    from datetime import date, timedelta
+
+    from congreso_live import agenda_preview as ap
+    from consultas.integrantes import integrantes
+    from core.db import db_path
+    from core.text import norm
+    ctx: dict = {}
+    try:
+        dias = [d for d in (ap._fecha_del_titulo(titulo), fecha) if d]
+        dias += [(date.fromisoformat(d) - timedelta(days=1)).isoformat() for d in dias]
+        for d in dict.fromkeys(dias):
+            if texto := ap.agenda_texto(tipo, titulo or "", d):
+                ctx["agenda"] = texto[:2500]
+                break
+        if tipo.endswith("(EC)") or not tipo.startswith("Comision:") or not db_path("proyectos.db").exists():
+            return ctx
+        conn = sqlite3.connect(f"file:{db_path('proyectos.db')}?mode=ro", uri=True)
+        try:
+            camara = ap._camara_de_titulo(titulo) or next(
+                (c for d in dias if (c := ap.camara_de_agenda(conn, tipo, titulo, d))), None)
+            if not camara:
+                return ctx
+            ctx["camara"] = camara.lower()
+            kw = norm(tipo.split(":", 1)[1])
+            filas = [(s, f, a) for n, s, f, a in conn.execute(
+                "SELECT nombre_comision, id_sesion, fecha, id_alfresco_asist FROM sesiones WHERE camara = ? "
+                "ORDER BY fecha DESC", (camara,)) if kw in norm(n)]
+        finally:
+            conn.close()
+        gente = [p for p in integrantes() if p["pais"] == "PE" and p["camara"] == ctx["camara"]]
+        # constancia de esa sesion si existe; si no, la mas reciente (la comision no cambia en el año)
+        con_asist = [(f, a) for _, f, a in filas if a]
+        asist = next((a for f, a in con_asist if f in dias), con_asist[0][1] if con_asist else None)
+        if asist:
+            ctx["miembros"] = miembros(_pdf_texto(asist), gente)
+        if not ctx.get("miembros") and filas:
+            # sin constancia (Salud y Energia de Diputados nunca la publican) o escaneada: el acta
+            # anterior que trae la sesion en el portal ("Diputados titulares asistentes: ...")
+            # la de esa sesion primero; muchas no adjuntan acta anterior, se prueban las previas
+            from sesiones import api
+            for sesion in list(dict.fromkeys([s for s, f, _ in filas if f in dias] + [s for s, _, _ in filas]))[:6]:
+                actas = (api.ApiClient().get_sesion(sesion).get("agenda") or {}).get("actasAnteriores") or []
+                doc = re.search(r"idDocument=([\w-]+)", actas[0].get("idAlfresco") or "") if actas else None
+                if doc:
+                    ctx["miembros"] = miembros_acta(_pdf_texto(doc[1]), gente)
+                    if ctx["miembros"]:
+                        break
+    except Exception as e:
+        print(f"[oradores] contexto de {tipo}: {str(e)[:150]}")
+    return ctx
+
+
+def _prompt(ts: list[dict], desde: int, gente: list[str], tipo: str, ctx: dict | None = None) -> str:
     corto = lambda t: t if len(t) < 700 else t[:450] + " [...] " + t[-250:]
     texto = "\n\n".join(f"[{desde + i}] VOZ {t['voz']} {hora(t['ini'])}\n{corto(t['texto'])}" for i, t in enumerate(ts))
     return f"""Transcripcion automatica de una sesion ({tipo}) separada en turnos numerados. La etiqueta de VOZ
@@ -106,24 +220,42 @@ Para CADA turno di quien habla. Quien conduce la sesion es "Presidencia"; quien 
 Un legislador SOLO si hay pista fuerte: le dieron la palabra por su nombre al final del turno anterior, se
 presenta, o le agradecen por su nombre al inicio del turno siguiente. Entonces copia su nombre EXACTO de esta
 lista y ningun otro: {"; ".join(gente)}
-Sin pista fuerte: "desconocido". No adivines por el tema.
+Sin pista fuerte: "desconocido". No adivines por el tema.{_extra(ctx or {}, gente)}
 
 Turnos:
 {texto}"""
+
+
+def _extra(ctx: dict, gente: list[str]) -> str:
+    from consultas.integrantes import integrantes
+    info = {p["nombre"]: p for p in integrantes()}
+    out = ""
+    if ctx.get("miembros"):
+        out += ("\n\nINTEGRANTES DE ESTA COMISION (los legisladores que mas hablan): " + "; ".join(
+            f"{n} ({c}, {info.get(n, {}).get('bancada') or '-'}, {info.get(n, {}).get('region') or '-'})" for n, c in ctx["miembros"])
+            + "\nTambien es pista fuerte que un integrante diga su region o su bancada y solo uno de esta lista calce.")
+    if ctx.get("agenda"):
+        out += ("\n\nAGENDA DE LA SESION (invitados con nombre y cargo):\n" + ctx["agenda"]
+                + "\nSi un invitado de la agenda habla (se presenta o le dan la palabra), escribe \"Nombre Apellido, cargo\" como sale aqui.")
+    return out
 
 
 _ESQ = {"type": "array", "items": {"type": "object", "properties": {
     "turno": {"type": "integer"}, "quien": {"type": "string"}}, "required": ["turno", "quien"]}}
 
 
-def nombrar(ts: list[dict], tipo: str, generar=None, espera: int = 65) -> list[dict]:
+def nombrar(ts: list[dict], tipo: str, generar=None, espera: int = 65, ctx: dict | None = None) -> list[dict]:
     """Agrega "quien" a cada turno ("" = sin identificar). Nunca falla: si Gemma no
     responde, esos turnos quedan con "pendiente" y renombrar() los retoma despues.
     Solo pide los bloques que tienen turnos sin nombre o pendientes."""
     from core import llm
     generar = generar or (lambda p: llm.generar(p, modelo=llm.GEMMA, json=True, schema=_ESQ, respaldo=False))
-    gente = _gente(tipo)
+    from core.text import norm
+    ctx = ctx or {}
+    gente = _gente(tipo, ctx.get("camara"))
     lista = set(gente)
+    agenda = norm(ctx.get("agenda", ""))
+    presidente = next((n for n, c in ctx.get("miembros", []) if c.startswith("President")), None)
     for i in range(0, len(ts), POR_LLAMADA):
         bloque = ts[i:i + POR_LLAMADA]
         if all("quien" in t and not t.get("pendiente") for t in bloque):
@@ -136,7 +268,7 @@ def nombrar(ts: list[dict], tipo: str, generar=None, espera: int = 65) -> list[d
             try:
                 # raw_decode: a veces Gemma agrega texto despues del JSON ("Extra data")
                 quien = {x["turno"]: str(x.get("quien") or "").strip()
-                         for x in json.JSONDecoder().raw_decode(generar(_prompt(ts[desde:i + POR_LLAMADA], desde, gente, tipo)).strip())[0]
+                         for x in json.JSONDecoder().raw_decode(generar(_prompt(ts[desde:i + POR_LLAMADA], desde, gente, tipo, ctx)).strip())[0]
                          if isinstance(x, dict) and isinstance(x.get("turno"), int) and x["turno"] >= i}
                 break
             except Exception as e:
@@ -151,12 +283,19 @@ def nombrar(ts: list[dict], tipo: str, generar=None, espera: int = 65) -> list[d
             t.pop("pendiente", None)
             q = quien.get(n, "")
             legislador = q in lista
-            if q.lower() in ("desconocido", "") or ("," in q and not legislador):
+            # invitado con nombre: vale si su apellido sale en la agenda ("Maritza Canales, ministra de ...")
+            invitado = not legislador and bool(agenda) and any(
+                len(w) >= 5 and w in agenda.split() for w in norm(q.split(",")[0]).split()[1:])
+            if q.lower() in ("desconocido", "") or ("," in q and not legislador and not invitado):
                 q = ""  # vacio o nombre que no esta en la lista: inventado
             elif legislador and len(t["texto"].split()) < 6:
                 q = ""  # "a favor" suelto: el voto ya sale de las actas
-            elif not legislador and not any(c in q.lower() for c in CARGOS):
+            elif not legislador and not invitado and not any(c in q.lower() for c in CARGOS):
                 q = ""  # ni de la lista ni un cargo: no se confia
+            elif presidente and q.lower().startswith("presidencia"):
+                # ponytail: si preside el vicepresidente (titular ausente) queda mal; leer la columna
+                # de asistencia de la constancia si pasa
+                q = presidente
             t["quien"] = q
     return propagar(ts)
 
@@ -186,11 +325,11 @@ def renombrar(conn: sqlite3.Connection) -> int:
     """Nombra los turnos que quedaron pendientes (Gemma sin cupo). No baja audio."""
     init_schema(conn)
     hechas = 0
-    for vid, turnos_json, tipo in conn.execute(
-            """SELECT u.video_id, u.turnos, t.tipo FROM sesiones_turnos u
+    for vid, turnos_json, tipo, titulo, fecha in conn.execute(
+            """SELECT u.video_id, u.turnos, t.tipo, t.titulo, t.fecha FROM sesiones_turnos u
                JOIN sesiones_transcripciones t USING (video_id)
                WHERE u.turnos LIKE '%"pendiente": true%'""").fetchall():
-        ts = nombrar(json.loads(turnos_json), tipo)
+        ts = nombrar(json.loads(turnos_json), tipo, ctx=contexto(tipo, titulo, fecha))
         conn.execute("UPDATE sesiones_turnos SET turnos = ? WHERE video_id = ?",
                      (json.dumps(ts, ensure_ascii=False), vid))
         conn.commit()
@@ -214,7 +353,9 @@ def procesar(conn: sqlite3.Connection, video_id: str, tipo: str, audio, frases: 
     import numpy as np
     if not hasattr(audio, "dtype"):
         audio = _leer_wav(audio)
-    ts = nombrar(turnos(frases, voces(np.asarray(audio, dtype=np.float32))), tipo)
+    titulo, fecha = conn.execute("SELECT titulo, fecha FROM sesiones_transcripciones WHERE video_id = ?",
+                                 (video_id,)).fetchone() or (None, None)
+    ts = nombrar(turnos(frases, voces(np.asarray(audio, dtype=np.float32))), tipo, ctx=contexto(tipo, titulo, fecha))
     init_schema(conn)
     conn.execute("INSERT OR REPLACE INTO sesiones_turnos VALUES (?,?,datetime('now'))",
                  (video_id, json.dumps(ts, ensure_ascii=False)))
@@ -288,4 +429,13 @@ if __name__ == "__main__":
                   generar=lambda p: json.dumps([{"turno": 0, "quien": "PEREZ, JUAN"}]))
     assert ts2[0]["quien"] == "", ts2  # no esta en la lista: inventado
     assert como_texto(ts).startswith("Presidencia (0:00:00)\nTiene la palabra")
+    ci.integrantes = lambda: [{"pais": "PE", "camara": "diputados", "nombre": "Abensur Pinasco, Jaime Americo"}]
+    asis = ("COMISIÓN DE ORDENAMIENTO Y\nSEGUIMIENTO LEGISLATIVO ABENSUR PINASCO, JAIME AMERICO Presidente Fuerza Popular ORDINARIA 2")
+    assert miembros(asis, ci.integrantes()) == [("Abensur Pinasco, Jaime Americo", "Presidente")]
+    ts3 = nombrar([{"voz": 0, "ini": 0, "texto": "uno dos tres cuatro cinco seis siete"},
+                   {"voz": 1, "ini": 9, "texto": "buenos dias soy la ministra de desarrollo e inclusion social"}], "Comision: Salud",
+                  generar=lambda p: json.dumps([{"turno": 0, "quien": "Presidencia"}, {"turno": 1, "quien": "Maritza Canales, ministra"}]),
+                  ctx={"camara": "diputados", "miembros": [("Abensur Pinasco, Jaime Americo", "Presidente")],
+                       "agenda": "Presentación de la señora Maritza Ivonne Canales Martínez, ministra de Desarrollo"})
+    assert [t["quien"] for t in ts3] == ["Abensur Pinasco, Jaime Americo", "Maritza Canales, ministra"], ts3
     print("ok")
