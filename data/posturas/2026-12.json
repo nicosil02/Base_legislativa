@@ -5237,5 +5237,193 @@
     "v": 4,
     "dichos": [],
     "url": "https://www.facebook.com/watch/?v=1703867507821215"
+  },
+  "30XAk0hNHI4": {
+    "fecha": "2026-12-04",
+    "organo": "Pleno de Diputados",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Annali Marques-Juanca",
+        "cargo": "legislador",
+        "sobre": "Interpelación al ministro de Energía y Minas",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Propuso interpelar al ministro de Energía y Minas.",
+        "proyecto": "Moción 1246",
+        "id": "diputados:marquez huanca"
+      },
+      {
+        "orador": "Chacón",
+        "cargo": "legislador",
+        "sobre": "Interpelación al ministro de Energía y Minas",
+        "postura": "en contra",
+        "tema": "Energía",
+        "dijo": "Defendió la gestión del ministro sobre el gas.",
+        "proyecto": "Moción 1246",
+        "id": "diputados:chacon de vettori"
+      },
+      {
+        "orador": "Bazar",
+        "cargo": "legislador",
+        "sobre": "Conflicto de intereses de la diputada Marques",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció un conflicto de intereses de la diputada Marques.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Annali Marques-Juanca",
+        "cargo": "legislador",
+        "sobre": "Acusación de conflicto de intereses",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Rechazó las acusaciones de conflicto de intereses de Bazar.",
+        "proyecto": "",
+        "id": "diputados:marquez huanca"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=30XAk0hNHI4"
+  },
+  "fb_2337780607017921": {
+    "fecha": "2026-12-04",
+    "organo": "Comisión de Niñez y Adolescencia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Jimena del Carmen Coello-Martínez",
+        "cargo": "autoridad",
+        "sobre": "seguimiento a resolución de fiscalización",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Informó sobre la capacitación de servidores en la Fiscalía.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Alejandro Vanegas",
+        "cargo": "legislador",
+        "sobre": "caso de violencia vicaria",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Denunció la falta de protección a una ciudadana.",
+        "proyecto": "",
+        "id": "EC:vanegas cortazar"
+      },
+      {
+        "orador": "Jimena del Carmen Coello-Martínez",
+        "cargo": "autoridad",
+        "sobre": "caso de violencia vicaria",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Prometió el seguimiento del caso ante la Fiscalía.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Patiño",
+        "cargo": "legislador",
+        "sobre": "costo de contratar nuevos fiscales",
+        "postura": "pregunta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Preguntó por el costo de contratar seiscientos fiscales.",
+        "proyecto": "",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Jimena del Carmen Coello-Martínez",
+        "cargo": "autoridad",
+        "sobre": "contratación de nuevos fiscales",
+        "postura": "comenta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Explicó la planificación para contratar fiscales de la Fiscalía.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Mónica Palacios",
+        "cargo": "legislador",
+        "sobre": "presupuesto para la niñez",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Cuestionó la falta de presupuesto en la Fiscalía.",
+        "proyecto": "",
+        "id": "EC:palacios zambrano"
+      },
+      {
+        "orador": "Jimena del Carmen Coello-Martínez",
+        "cargo": "autoridad",
+        "sobre": "fortalecimiento de la Fiscalía",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Resaltó el fortalecimiento técnico en la Fiscalía.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "María Rosa Cabrera",
+        "cargo": "autoridad",
+        "sobre": "cobertura de unidades judiciales",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Informó la cobertura de jueces en la Judicatura.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "María Rosa Cabrera",
+        "cargo": "ministro o autoridad",
+        "sobre": "Gestión del Consejo de la Judicatura",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Informó sobre la distribución de jueces y atención a víctimas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Alejandro Vanegas",
+        "cargo": "legislador",
+        "sobre": "Gestión de la Judicatura",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Respaldó la gestión realizada por el Consejo de la Judicatura.",
+        "proyecto": "",
+        "id": "EC:vanegas cortazar"
+      },
+      {
+        "orador": "Delegada de la Dirección Nacional de Acceso a la Justicia",
+        "cargo": "ministro o autoridad",
+        "sobre": "Acceso a la justicia para víctimas",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Detalló las acciones para garantizar la celeridad procesal.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Delegada del Ministerio de Desarrollo y Talento Humano",
+        "cargo": "ministro o autoridad",
+        "sobre": "Gestión de servicios de acompañamiento familiar",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Reportó los resultados de la atención psicosocial y familiar.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Cristina Ortiz",
+        "cargo": "ministro o autoridad",
+        "sobre": "Prevención de violencia en el sistema educativo",
+        "postura": "comenta",
+        "tema": "Educación",
+        "dijo": "Presentó las estrategias de prevención de la violencia sexual escolar.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=2337780607017921"
   }
 }
