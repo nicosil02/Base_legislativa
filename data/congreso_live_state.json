@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "RUaZt2rRNy0",
   "2T6CGbrg-Ec",
   "sb4adhQvgzI",
   "38iTKgwON5A",
@@ -299,17 +298,10 @@
   "fWJjKuVePn8",
   "dUzDuW08Noo",
   "fb_3550352291816440",
-  "fb_912535085219751"
+  "fb_912535085219751",
+  "DJGxIUGurI0"
  ],
  "sesiones": [
-  {
-   "id": "RUaZt2rRNy0",
-   "titulo": "🔴EN VIVO: Mesa Técnica de la Comisión de Ordenamiento y Seguimiento Legislativo | 02/10/2026",
-   "tipo": "Comision: Seguimiento Legislativo",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=RUaZt2rRNy0",
-   "visto_at": "2026-10-02T15:32:39Z"
-  },
   {
    "id": "2T6CGbrg-Ec",
    "titulo": "🔴EN VIVO: Comisión de Medio Ambiente y Sostenibilidad de la Cámara de Diputados | 05/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=912535085219751",
    "visto_at": "2026-12-03T22:05:12Z"
+  },
+  {
+   "id": "DJGxIUGurI0",
+   "titulo": "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados l 04 DE DICIEMBRE DEL 2026",
+   "tipo": "Pleno: Diputados",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=DJGxIUGurI0",
+   "visto_at": "2026-12-04T14:28:45Z"
   }
  ],
  "avisado": {
