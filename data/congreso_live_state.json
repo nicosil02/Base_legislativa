@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "38iTKgwON5A",
   "D0RiZFWp9QY",
   "O3DZ5ig2H_4",
   "UB1ZjnbIaqU",
@@ -299,17 +298,10 @@
   "fb_912535085219751",
   "DJGxIUGurI0",
   "qhlki9Iau-Y",
-  "fb_1936934497061261"
+  "fb_1936934497061261",
+  "fb_2605973963250240"
  ],
  "sesiones": [
-  {
-   "id": "38iTKgwON5A",
-   "titulo": "🔴EN VIVO: Comisión en asuntos de Salud, Educación, y Desarrollo Social y Digital | 05/10/2026",
-   "tipo": "Comision: Educacion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=38iTKgwON5A",
-   "visto_at": "2026-10-05T16:07:12Z"
-  },
   {
    "id": "D0RiZFWp9QY",
    "titulo": "🔴EN VIVO: Comisión de Defensa del Consumidor y Regulación de los Servicios Públicos | 05/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1936934497061261",
    "visto_at": "2026-12-04T15:15:09Z"
+  },
+  {
+   "id": "fb_2605973963250240",
+   "titulo": "SESIÓN No.149 COMISIÓN ESPECIALIZADA PERMANENTE DE BIODIVERSIDAD Y RECURSOS NATURALES",
+   "tipo": "Comision: Biodiversidad (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=2605973963250240",
+   "visto_at": "2026-12-04T16:12:10Z"
   }
  ],
  "avisado": {
