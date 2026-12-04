@@ -5124,5 +5124,72 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=3550352291816440"
+  },
+  "fb_912535085219751": {
+    "fecha": "2026-12-03",
+    "organo": "Comisión de Biodiversidad",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [],
+    "url": "https://www.facebook.com/watch/?v=912535085219751"
+  },
+  "fb_1786651840137101": {
+    "fecha": "2026-12-03",
+    "organo": "Comisión de Desarrollo Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Diego Planco",
+        "cargo": "legislador",
+        "sobre": "Proyecto de ley de concurso preventivo",
+        "postura": "a favor",
+        "tema": "Mype",
+        "dijo": "Defendió la necesidad de proteger al sector productivo y el empleo.",
+        "proyecto": "Ley de concurso preventivo",
+        "id": null
+      },
+      {
+        "orador": "Cati Tira",
+        "cargo": "invitado",
+        "sobre": "Informe del proyecto de ley de concurso preventivo",
+        "postura": "comenta",
+        "tema": "Mype",
+        "dijo": "Explicó los cambios más relevantes incluidos en el informe técnico.",
+        "proyecto": "Ley de concurso preventivo",
+        "id": null
+      },
+      {
+        "orador": "Diego Salas",
+        "cargo": "legislador",
+        "sobre": "Proyecto de ley de concurso preventivo",
+        "postura": "en contra",
+        "tema": "Mype",
+        "dijo": "Denunció riesgos para los derechos de los trabajadores y proveedores.",
+        "proyecto": "Ley de concurso preventivo",
+        "id": "EC:salas barriga"
+      },
+      {
+        "orador": "Estefania López",
+        "cargo": "legislador",
+        "sobre": "Aprobación del informe para primer debate",
+        "postura": "a favor",
+        "tema": "Mype",
+        "dijo": "Propuso la aprobación del informe para continuar el trámite legislativo.",
+        "proyecto": "Ley de concurso preventivo",
+        "id": "EC:lopez pico"
+      },
+      {
+        "orador": "Estefania López",
+        "cargo": "legislador",
+        "sobre": "Reconsideración de la votación",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Pidió que se realice la reconsideración de la votación del informe.",
+        "proyecto": "",
+        "id": "EC:lopez pico"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1786651840137101"
   }
 }
