@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "O3DZ5ig2H_4",
   "UB1ZjnbIaqU",
   "9iHZnpP-DNg",
   "5c-s423_LwI",
@@ -299,17 +298,10 @@
   "qhlki9Iau-Y",
   "fb_1936934497061261",
   "fb_2605973963250240",
-  "fb_1703867507821215"
+  "fb_1703867507821215",
+  "fb_2337780607017921"
  ],
  "sesiones": [
-  {
-   "id": "O3DZ5ig2H_4",
-   "titulo": "🔴EN VIVO: Comisión de Constitución y Relaciones Exteriores de la Cámara de Diputados | 05/10/2026",
-   "tipo": "Comision: Constitucion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=O3DZ5ig2H_4",
-   "visto_at": "2026-10-05T19:14:05Z"
-  },
   {
    "id": "UB1ZjnbIaqU",
    "titulo": "🔴EN VIVO: Comisión de Economía, Medio Ambiente y Defensa del Consumidor",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1703867507821215",
    "visto_at": "2026-12-04T16:17:27Z"
+  },
+  {
+   "id": "fb_2337780607017921",
+   "titulo": "SESIÓN Nro. 160 CEPPINNA-2025-2027",
+   "tipo": "Comision: Niñez y Adolescencia (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=2337780607017921",
+   "visto_at": "2026-12-04T19:06:21Z"
   }
  ],
  "avisado": {
