@@ -665,25 +665,40 @@ def _preguntar_cerebro(pregunta: str) -> dict:
     conn = conexion()
     if conn is None:
         return {"intro": "El cerebro no está disponible en este momento.", "tarjetas": [], "relacionados": []}
+    clave = (date.today().isoformat(), " ".join(re.findall(r"\w+", pregunta.lower())))
+    if clave in _RESPUESTAS:  # misma pregunta el mismo dia: al instante y sin gastar cupo
+        return _RESPUESTAS[clave]
     docs = _docs_cerebro(pregunta, conn)
     intro, ts = tarjetas.leer(llm.generar(tarjetas.prompt(pregunta, docs, date.today().isoformat()), modelo=tarjetas.MODELO_RESPUESTA))
     relacionados = [{k: d.get(k) for k in ("tipo", "pais", "fecha", "url", "titulo")} for d in docs if d.get("url")]
-    return {"intro": intro, "tarjetas": tarjetas.citar(ts, docs), "relacionados": relacionados}
+    r = {"intro": intro, "tarjetas": tarjetas.citar(ts, docs), "relacionados": relacionados}
+    if r["tarjetas"]:  # una respuesta vacia (cupo, corte) no se guarda: la proxima vez se reintenta
+        if len(_RESPUESTAS) > 300:
+            _RESPUESTAS.clear()
+        _RESPUESTAS[clave] = r
+    return r
+
+
+# ponytail: en memoria del proceso, se pierde al reiniciar la app (pasa a diario); en disco si hiciera falta
+_RESPUESTAS: dict[tuple[str, str], dict] = {}
 
 
 def _docs_cerebro(pregunta: str, conn) -> list[dict]:
-    """Los ~25 documentos que lee el modelo, con su texto. La pregunta tal cual no
+    """Los ~18 documentos que lee el modelo, con su texto. La pregunta tal cual no
     encuentra ("agroquímicos" no trae el PL de inocuidad ni "identidad digital" la sesion
-    de validacion biometrica, 2/12): el modelo la pasa a busquedas con sinonimos, y cada
+    de validacion biometrica, 2/12): se suman busquedas con sinonimos (tarjetas.SINONIMOS), y cada
     una va por significado (vectores) y por raiz de palabra (FTS: "inocui"* "alimen"*)."""
     from cerebro import tarjetas
     from cerebro.embeddings import buscar
     from core import llm
-    try:
-        p = tarjetas.plan(llm.generar(tarjetas.EXPANDIR + pregunta, modelo=tarjetas.MODELO_EXPANDIR, json=True), pregunta)
-    except Exception as e:
-        print(f"[front] expandir pregunta: {e}")
-        p = tarjetas.plan("", pregunta)
+    if tarjetas.MODELO_EXPANDIR is None:  # sinonimos propios: sin llamada al modelo
+        p = tarjetas.plan_local(pregunta)
+    else:
+        try:
+            p = tarjetas.plan(llm.generar(tarjetas.EXPANDIR + pregunta, modelo=tarjetas.MODELO_EXPANDIR, json=True), pregunta)
+        except Exception as e:
+            print(f"[front] expandir pregunta: {e}")
+            p = tarjetas.plan_local(pregunta)
     listas = []
     # La pregunta misma siempre va: el modelo no arma las mismas busquedas en cada corrida
     # y una mala tanda perdia el documento (evaluar_chat: 7/9 y despues 6/9 sin cambiar nada).

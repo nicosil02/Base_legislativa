@@ -27,7 +27,9 @@ Fuente: [número del documento en que te basas]
 Entre 1 y 4 bloques ###, solo con hechos que estén en los documentos."""
 
 # Modelos de cada paso (core/llm.py). Comparados con cerebro/evaluar_chat.py.
-MODELO_EXPANDIR = "gemini-3.5-flash-lite"
+# MODELO_EXPANDIR = None: las busquedas salen de SINONIMOS sin llamar al modelo (una
+# llamada por pregunta en vez de dos: la mitad del cupo y mas rapido).
+MODELO_EXPANDIR = None
 MODELO_RESPUESTA = "gemini-3.5-flash-lite"
 
 ETIQUETA = {"pl": "Proyecto de ley", "noticia": "Noticia", "sesion": "Sesión", "alerta": "Alerta enviada"}
@@ -74,7 +76,70 @@ def plan(respuesta_json: str, pregunta: str) -> dict:
     return {"busquedas": [tema], "pais": pais, "tipo": None, "dias": None}
 
 
-def juntar(listas: list[list[dict]], corte: str | None, reciente: str, n: int = 25, tipo: str | None = None) -> list[dict]:
+# Sinonimos de los temas de los clientes (Google, Incode, Bayer Farma/Crop, Syngenta) para
+# buscar sin gastar una llamada al modelo. Un grupo se activa si la pregunta nombra
+# cualquiera de sus terminos y suma los otros como busquedas. Agregar grupos cuando
+# cerebro/evaluar_chat.py muestre una pregunta que no encuentra.
+SINONIMOS = [
+    # Incode: identidad
+    ["identidad digital", "biometría", "biométrica", "validación biométrica", "verificación de identidad", "RENIEC", "DNI electrónico", "DNI digital", "Registro Civil", "suplantación de identidad"],
+    ["verificación de edad", "menores de edad", "niñas, niños y adolescentes", "redes sociales", "plataformas digitales", "entornos digitales"],
+    ["datos personales", "protección de datos", "SPDP", "ANPD", "portabilidad de datos", "datos crediticios"],
+    ["lavado de activos", "antilavado", "KYC", "debida diligencia", "UIF", "SBS", "Superintendencia de Bancos"],
+    ["pagos", "pagos digitales", "transferencias", "BCRP", "tarjetas", "autenticación", "billeteras digitales"],
+    ["ciberseguridad", "ciberdelitos", "delitos informáticos", "ciberataque", "fraude digital"],
+    # Google
+    ["inteligencia artificial", "IA", "algoritmos", "sistemas de inteligencia artificial", "deepfake"],
+    ["plataformas digitales", "redes sociales", "servicios digitales", "OSIPTEL", "ARCOTEL", "telecomunicaciones", "conectividad", "internet"],
+    ["transformación digital", "gobierno digital", "soberanía digital", "agenda digital", "neutralidad tecnológica", "proveedores tecnológicos"],
+    ["OCDE", "adhesión a la OCDE", "evaluación ambiental"],
+    # Bayer Crop / Syngenta
+    ["agroquímicos", "plaguicidas", "pesticidas", "fitosanitarios", "insumos agrícolas", "glifosato", "registro de plaguicidas", "SENASA", "Agrocalidad"],
+    ["inocuidad", "inocuidad alimentaria", "inocuidad de los alimentos", "residuos de plaguicidas", "sanidad agraria"],
+    ["semillas", "semillas nativas", "Ley de Semillas", "obtentores", "transgénicos", "OGM", "biotecnología"],
+    ["Fusarium", "Fusarium R4T", "banano", "plagas", "cuarentena", "medidas fitosanitarias"],
+    ["El Niño", "fenómeno El Niño", "lluvias", "emergencia agraria", "pérdidas agrícolas", "seguro agrario"],
+    ["agricultura", "agro", "MIDAGRI", "MAG", "agroexportación", "productores agrícolas", "cooperación agraria"],
+    ["suelos", "suelos contaminados", "residuos agrarios", "envases fitosanitarios", "economía circular"],
+    # Bayer Farma
+    ["medicamentos", "fármacos", "genéricos", "patentes", "DIGEMID", "ARCSA", "precios de medicamentos", "farmacias"],
+    ["salud", "MINSA", "MSP", "EsSalud", "IESS", "pacientes", "oncológicos", "enfermedades raras", "SUSALUD"],
+    # Coyuntura
+    ["elecciones", "elecciones seccionales", "CNE", "JNE", "prefecturas", "alcaldías", "votos", "candidatos"],
+    ["presupuesto", "Presupuesto 2027", "proforma", "MEF", "Ministerio de Finanzas"],
+    ["Escudo de las Américas", "canciller", "Cancillería", "relaciones exteriores", "APEC", "Estados Unidos", "China"],
+]
+_TIPO_REGLAS = [("sesion", r"comisi[oó]n|comisiones|sesi[oó]n|pleno|debat|dijo|dijeron|declar|respondi"),
+                ("pl", r"\bproyectos?\b|\bpl\b|iniciativa|propone|propuesta de ley"),
+                ("noticia", r"\bnorma|resoluci[oó]n|decreto|reglamento|publicó|prepublic")]
+_DIAS_REGLAS = [(1, r"\bhoy\b"), (2, r"\bayer\b"), (8, r"\bsemana\b"), (31, r"\bmes\b"), (60, r"reciente|[uú]ltim")]
+
+
+def _sin_tilde(t: str) -> str:
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", t.lower()) if not unicodedata.combining(c))
+
+
+def plan_local(pregunta: str) -> dict:
+    """Lo mismo que plan() del modelo pero sin llamarlo: las palabras de la pregunta,
+    los sinonimos de los grupos que nombra, y tipo, pais y dias por reglas."""
+    tema, pais = consulta(pregunta)
+    p = _sin_tilde(pregunta)
+    busquedas = [tema]
+    for grupo in SINONIMOS:
+        if any(re.search(rf"\b{re.escape(_sin_tilde(t))}\b", p) for t in grupo):
+            busquedas += [t for t in grupo if not re.search(rf"\b{re.escape(_sin_tilde(t))}\b", p)][:5]
+    vistos, unicas = set(), []
+    for b in busquedas:
+        if _sin_tilde(b) not in vistos:
+            vistos.add(_sin_tilde(b))
+            unicas.append(b)
+    tipo = next((t for t, rx in _TIPO_REGLAS if re.search(rx, p)), None)
+    dias = next((d for d, rx in _DIAS_REGLAS if re.search(rx, p)), None)
+    return {"busquedas": unicas[:8], "pais": pais, "tipo": tipo, "dias": dias}
+
+
+def juntar(listas: list[list[dict]], corte: str | None, reciente: str, n: int = 18, tipo: str | None = None) -> list[dict]:
     """Une los resultados de varias busquedas: suma 1/(5+puesto) por lista, x1.5 si es
     de los ultimos meses (`reciente`) x2 y x1.5 si es del `tipo` pedido. Con `corte` (ventana
     pedida) va primero lo de la ventana."""
@@ -108,7 +173,7 @@ def consulta(pregunta: str) -> tuple[str, str | None]:
 def prompt(pregunta: str, docs: list[dict], hoy: str) -> str:
     """docs: [{tipo, pais, fecha, titulo, texto}] en el orden en que se citan ([1] es el primero)."""
     bloques = [f"[{i}] {ETIQUETA.get(d['tipo'], d['tipo'])} · {d.get('pais') or ''} · {d.get('fecha') or 's/f'} · {d.get('titulo') or ''}\n"
-               f"{(d.get('texto') or '')[:1200 if d['tipo'] in ('alerta', 'sesion') else 600]}" for i, d in enumerate(docs, 1)]
+               f"{(d.get('texto') or '')[:900 if d['tipo'] in ('alerta', 'sesion') else 450]}" for i, d in enumerate(docs, 1)]
     return f"{FORMATO}\n\nHoy es {hoy}.\n\nPREGUNTA: {pregunta}\n\nDOCUMENTOS:\n\n" + "\n\n".join(bloques)
 
 
@@ -194,4 +259,8 @@ Fuente: Inclusión Social sesión 1/12
     a, b, v = ({"clave": k, "fecha": f} for k, f in (("a", "2020-01-01"), ("b", "2026-12-01"), ("v", "2019-01-01")))
     assert [d["clave"] for d in juntar([[a, b], [a]], None, "2026-09-01")] == ["a", "b"]  # en dos listas gana
     assert [d["clave"] for d in juntar([[a, v, b]], "2026-11-24", "2026-09-01")][0] == "b"  # ventana pedida primero
+    pl = plan_local("¿Qué proyectos sobre agroquímicos avanzaron en Perú esta semana?")
+    assert "plaguicidas" in pl["busquedas"] and pl["pais"] == "PE" and pl["tipo"] == "pl" and pl["dias"] == 8, pl
+    assert plan_local("¿Qué dijo la comisión sobre biometría?")["tipo"] == "sesion"
+    assert "IA" not in plan_local("¿Qué pasó el día de hoy con el presupuesto?")["busquedas"]
     print("ok")

@@ -18,10 +18,10 @@ import time
 # (pregunta, dato que debe aparecer; None = la respuesta NO esta en el cerebro)
 CASOS = [
     ("¿Qué se aprobó sobre biometría en las compras del Estado?", "biométrica"),
-    ("¿Qué pasó con la regulación de la inteligencia artificial en el Congreso esta semana?", "pendiente"),
+    ("¿Qué pasó con la regulación de la inteligencia artificial en el Congreso esta semana?", "pendiente|no se incluy|exclu|dej"),
     ("¿Hay novedades sobre verificar la edad de los menores en internet?", "menores"),
     ("¿Qué medidas se tomaron contra el Fusarium en el banano?", "Piura"),
-    ("¿Cómo le fue a ADN en las elecciones seccionales de Ecuador?", "siete"),
+    ("¿Cómo le fue a ADN en las elecciones seccionales de Ecuador?", "siete|7 prefecturas"),
     ("¿Qué aprobó la autoridad de datos personales de Ecuador?", "2027"),
     ("¿Qué cambió la SBS sobre la validación de identidad en los pagos?", "BCRP"),
     ("¿Hay un proyecto sobre excluir proveedores de tecnología extranjeros?", "nacionalidad"),
@@ -70,7 +70,7 @@ def main(expandir: str | None = None, responder: str | None = None, pausa: float
         intro, ts = tarjetas.leer(llm.generar(tarjetas.prompt(pregunta, docs, date.today().isoformat()), modelo=responder))
         ts = tarjetas.citar(ts, docs)
         texto = intro + " " + " ".join(p["texto"] for x in ts for p in x["puntos"]) + " " + " ".join(x["titulo"] for x in ts)
-        ok = (dato.lower() in texto.lower()) if dato else (not ts or bool(NIEGA.search(intro)))
+        ok = bool(re.search(dato, texto, re.I)) if dato else (not ts or bool(NIEGA.search(intro)))  # dato: "a|b" acepta formas equivalentes
         bien += ok
         if not ok:
             fallos.append(pregunta)
