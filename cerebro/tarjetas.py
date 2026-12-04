@@ -8,6 +8,7 @@ sirve aqui: el 2/12 tenia 1.336 de 43.964 documentos y no veia la semana."""
 from __future__ import annotations
 
 import re
+from itertools import zip_longest
 
 FORMATO = """Responde en español simple y directo, sin saludo. No uses los dos puntos como conector salvo en las
 viñetas. Usa solo los DOCUMENTOS de abajo, sin inventar. Si no responden exactamente la pregunta, igual cuenta
@@ -126,9 +127,11 @@ def plan_local(pregunta: str) -> dict:
     tema, pais = consulta(pregunta)
     p = _sin_tilde(pregunta)
     busquedas = [tema]
-    for grupo in SINONIMOS:
-        if any(re.search(rf"\b{re.escape(_sin_tilde(t))}\b", p) for t in grupo):
-            busquedas += [t for t in grupo if not re.search(rf"\b{re.escape(_sin_tilde(t))}\b", p)][:5]
+    grupos = [[t for t in g if not re.search(rf"\b{re.escape(_sin_tilde(t))}\b", p)][:5]
+              for g in SINONIMOS if any(re.search(rf"\b{re.escape(_sin_tilde(t))}\b", p) for t in g)]
+    # intercalados: con el tope de 8 cada tema nombrado aporta (antes biometria+datos llenaban
+    # el cupo y "IA" no buscaba "inteligencia artificial", 3/12)
+    busquedas += [t for fila in zip_longest(*grupos) for t in fila if t]
     vistos, unicas = set(), []
     for b in busquedas:
         if _sin_tilde(b) not in vistos:
@@ -170,10 +173,15 @@ def consulta(pregunta: str) -> tuple[str, str | None]:
     return tema or pregunta, paises.pop() if len(paises) == 1 else None
 
 
+# caracteres por documento: la alerta casi entera (verificada; a 900 se cortaba lo que pidio
+# la SPDP y la respuesta solo repetia el titulo, 3/12), sesion 900, el resto 450
+_LARGO = {"alerta": 2500, "sesion": 900}
+
+
 def prompt(pregunta: str, docs: list[dict], hoy: str) -> str:
     """docs: [{tipo, pais, fecha, titulo, texto}] en el orden en que se citan ([1] es el primero)."""
     bloques = [f"[{i}] {ETIQUETA.get(d['tipo'], d['tipo'])} · {d.get('pais') or ''} · {d.get('fecha') or 's/f'} · {d.get('titulo') or ''}\n"
-               f"{(d.get('texto') or '')[:900 if d['tipo'] in ('alerta', 'sesion') else 450]}" for i, d in enumerate(docs, 1)]
+               f"{(d.get('texto') or '')[:_LARGO.get(d['tipo'], 450)]}" for i, d in enumerate(docs, 1)]
     return f"{FORMATO}\n\nHoy es {hoy}.\n\nPREGUNTA: {pregunta}\n\nDOCUMENTOS:\n\n" + "\n\n".join(bloques)
 
 

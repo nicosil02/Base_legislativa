@@ -33,7 +33,7 @@ CASOS = [
     ("¿Quién preside ahora el Comité Técnico Nacional de Plaguicidas en Ecuador?", "Rosero"),
     ("¿Qué acordaron Perú y Alemania en cooperación agraria?", "26 millones"),
     ("¿Qué prepublicó el MIDAGRI sobre suelos?", "suelos contaminados"),
-    ("¿Qué pidieron la SPDP y la Defensoría sobre biometría en la ley de IA?", "biométric"),
+    ("¿Qué pidieron la SPDP y la Defensoría sobre biometría en la ley de IA?", "Norma General|evaluaci[oó]n de impacto|alternativa sin biometr|consentimiento"),
     ("¿Qué sanciona el Decreto Legislativo 1744?", "1744"),
     ("¿Qué exige la nueva norma sobre pagos con tarjeta?", "multifactor"),
     ("¿Qué propone la SBS en materia antilavado?", "KYC"),

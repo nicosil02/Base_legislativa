@@ -720,10 +720,16 @@ def _por_raiz(consulta_fts: str, pais: str | None, conn, k: int = 25) -> list[di
     if not consulta_fts:
         return []
     try:
-        return [dict(r) for r in conn.execute(
-            f"""SELECT i.* FROM items_fts f JOIN items i ON i.id = f.rowid
-                WHERE items_fts MATCH ? {"AND i.pais = ?" if pais else ""}
-                ORDER BY bm25(items_fts, 3.0, 1.0) LIMIT ?""", [consulta_fts, *([pais] if pais else []), k])]
+        # todas las raices; si ninguno las tiene todas, cualquiera (bm25 sube al que tiene mas):
+        # "pidieron spdp defensoria biometria" no traia la alerta que dice "solicitan" (3/12)
+        for q in (consulta_fts, consulta_fts.replace('* "', '* OR "')):
+            filas = [dict(r) for r in conn.execute(
+                f"""SELECT i.* FROM items_fts f JOIN items i ON i.id = f.rowid
+                    WHERE items_fts MATCH ? {"AND i.pais = ?" if pais else ""}
+                    ORDER BY bm25(items_fts, 3.0, 1.0) LIMIT ?""", [q, *([pais] if pais else []), k])]
+            if filas:
+                return filas
+        return []
     except Exception as e:
         print(f"[front] busqueda por raiz: {e}")
         return []
