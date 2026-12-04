@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "D0RiZFWp9QY",
   "O3DZ5ig2H_4",
   "UB1ZjnbIaqU",
   "9iHZnpP-DNg",
@@ -299,17 +298,10 @@
   "DJGxIUGurI0",
   "qhlki9Iau-Y",
   "fb_1936934497061261",
-  "fb_2605973963250240"
+  "fb_2605973963250240",
+  "fb_1703867507821215"
  ],
  "sesiones": [
-  {
-   "id": "D0RiZFWp9QY",
-   "titulo": "🔴EN VIVO: Comisión de Defensa del Consumidor y Regulación de los Servicios Públicos | 05/10/2026",
-   "tipo": "Comision: Defensa Del Consumidor",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=D0RiZFWp9QY",
-   "visto_at": "2026-10-05T16:09:15Z"
-  },
   {
    "id": "O3DZ5ig2H_4",
    "titulo": "🔴EN VIVO: Comisión de Constitución y Relaciones Exteriores de la Cámara de Diputados | 05/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=2605973963250240",
    "visto_at": "2026-12-04T16:12:10Z"
+  },
+  {
+   "id": "fb_1703867507821215",
+   "titulo": "Sesión Nro. 207-2025-2027 Comisión de Desarrollo Económico, Productivo y la Microempresa.",
+   "tipo": "Comision: Desarrollo Económico (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1703867507821215",
+   "visto_at": "2026-12-04T16:17:27Z"
   }
  ],
  "avisado": {
