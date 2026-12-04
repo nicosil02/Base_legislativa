@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "UB1ZjnbIaqU",
   "9iHZnpP-DNg",
   "5c-s423_LwI",
   "zJLB9vf7Ycs",
@@ -299,17 +298,10 @@
   "fb_1936934497061261",
   "fb_2605973963250240",
   "fb_1703867507821215",
-  "fb_2337780607017921"
+  "fb_2337780607017921",
+  "30XAk0hNHI4"
  ],
  "sesiones": [
-  {
-   "id": "UB1ZjnbIaqU",
-   "titulo": "🔴EN VIVO: Comisión de Economía, Medio Ambiente y Defensa del Consumidor",
-   "tipo": "Comision: Defensa Del Consumidor",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=UB1ZjnbIaqU",
-   "visto_at": "2026-10-05T20:06:07Z"
-  },
   {
    "id": "9iHZnpP-DNg",
    "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la Repúblic",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=2337780607017921",
    "visto_at": "2026-12-04T19:06:21Z"
+  },
+  {
+   "id": "30XAk0hNHI4",
+   "titulo": "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados l 04 DE DICIEMBRE DEL 2026",
+   "tipo": "Pleno: Diputados",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=30XAk0hNHI4",
+   "visto_at": "2026-12-04T19:43:04Z"
   }
  ],
  "avisado": {
