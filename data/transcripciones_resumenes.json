@@ -9344,16 +9344,16 @@
   },
   {
     "video_id": "F-ZXA9OS9V0",
-    "resumen": "La sesión de la Cámara de Diputados se centró en el endurecimiento de las penas por extorsión en el transporte público y el debate sobre la gestión de incendios forestales. Se aprobó por unanimidad la modificación del Código Penal para establecer agravantes en delitos de extorsión contra transportistas, mientras que se rechazó una cuestión previa para derivar a comisión la propuesta sobre incendios forestales.",
+    "resumen": "La sesión de la Cámara de Diputados se centró en la aprobación de medidas para combatir la extorsión en el transporte público y fortalecer la gestión de incendios forestales. Asimismo, se realizaron pedidos al Ejecutivo para atender la emergencia sanitaria por dengue en la región de Piura.",
     "ideas_clave": [
-      "Se aprobó con 102 votos a favor la modificación del Código Penal para establecer agravantes específicos en el delito de extorsión vinculado al servicio de transporte público.",
-      "Las proposiciones legislativas 46 y 679 proponen penas de 15 a 35 años por extorsión al transporte y cadena perpetua cuando el uso de armas o explosivos cause muerte o lesiones graves.",
-      "El diputado Raúl Camargo reportó que se registraron 22,371 denuncias por extorsión entre 2020 y 2024, frente a 26,585 denuncias en el año 2025.",
-      "La proposición legislativa 683, sustentada por el diputado Arturo Alegría García, busca fortalecer la gestión de incendios forestales tras reportarse 401 emergencias y 8,600 hectáreas afectadas al 13 de octubre de 2026.",
-      "Se rechazó con 79 votos en contra la cuestión previa para que el dictamen sobre incendios forestales regresara a la comisión para incluir opiniones técnicas y costos."
+      "Proposiciones legislativas 46 y 679 para establecer agravantes en el delito de extorsión vinculado al transporte público, aprobadas con 110 votos a favor, 0 en contra y 0 abstenciones.",
+      "Proposición legislativa 683, sustentada por Arturo Alegría García, para fortalecer la prevención y gestión integral de incendios forestales, aprobada con 74 votos a favor, 25 en contra y 7 abstenciones.",
+      "El diputado César Tito informó que entre agosto de 2024 y mayo de 2026 se registraron más de 214 atentados y un promedio de 152 fallecidos transportistas.",
+      "El diputado Arturo Alegría García reportó que al 13 de octubre de 2026 el COEN registró 401 emergencias por incendios forestales y 12 fallecidos.",
+      "Se solicitaron al ministro de Salud, mediante los oficios 860 y 232, la declaración de emergencia sanitaria y medidas de control vectorial en la región de Piura por el dengue."
     ],
-    "generated_at": "2026-12-03T21:28:33Z",
-    "duracion_seg": 5192,
+    "generated_at": "2026-12-04T21:42:47Z",
+    "duracion_seg": 8360,
     "agenda_cumplida": null
   },
   {
@@ -9520,6 +9520,34 @@
     ],
     "generated_at": "2026-12-04T19:43:06Z",
     "duracion_seg": 652,
+    "agenda_cumplida": null
+  },
+  {
+    "video_id": "30XAk0hNHI4",
+    "resumen": "La sesión de la Cámara de Diputados abordó la aprobación de un dictamen en minoría sobre minería y la admisión de una moción de interpelación contra el ministro de Energía y Minas. Se decidió que el ministro deberá comparecer ante el Pleno para responder un pliego de 54 preguntas.",
+    "ideas_clave": [
+      "Se aprobó el texto sustitutorio de las proposiciones legislativas 520, 608, 929 y 933, presentado por las bancadas de Fuerza Popular, Renovación Popular y el Partido del Buen Gobierno, sobre pequeña minería, minería artesanal y minería ancestral, con 77 votos a favor, 17 en contra y 6 abstenciones.",
+      "Se admitió la moción 1246 para interpelar al ministro de Energía y Minas, Guillermo Shino Guamaní, con 47 votos a favor y 61 en contra.",
+      "El pliego interpelatorio dirigido al ministro de Energía y Minas consta de 54 preguntas.",
+      "Se aprobó, mediante voto dirimente de la presidencia, que el ministro de Energía y Minas concurra al Pleno el viernes 11 de diciembre de 2026 a las 10:00 horas."
+    ],
+    "generated_at": "2026-12-04T21:26:42Z",
+    "duracion_seg": 1417,
+    "agenda_cumplida": null
+  },
+  {
+    "video_id": "fb_2337780607017921",
+    "resumen": "Delegadas de la Fiscalía, el Consejo de la Judicatura y los ministerios de Trabajo y Educación expusieron sobre las acciones de atención y prevención de la violencia sexual. Durante la sesión se analizaron cifras de capacitación, el déficit de personal especializado y el estado de las unidades judiciales. Se establecieron compromisos para el seguimiento de casos específicos y la entrega de planes de mejora tecnológica.",
+    "ideas_clave": [
+      "La delegada de la Fiscalía reportó un déficit de 600 fiscales en la institución.",
+      "El Consejo de la Judicatura aprobó el Plan de Emergencia mediante la resolución 129-2026 el 14 de julio de 2026.",
+      "La delegada de la Fiscalía se comprometió a entregar un plan de mejora para las cámaras de Gesell con obsolescencia tecnológica tras realizar un levantamiento en territorio.",
+      "El Consejo de la Judicatura registró 39,556 causas entre enero de 2020 y agosto de 2026, de las cuales 8,500 involucran a niños y adolescentes.",
+      "La política de erradicación de la violencia sexual fue aprobada mediante el decreto ejecutivo 368.",
+      "El Ministerio de Educación informó la contratación de 4,995 profesionales de DECE entre noviembre de 2024 y noviembre de 2026."
+    ],
+    "generated_at": "2026-12-04T21:33:30Z",
+    "duracion_seg": 4908,
     "agenda_cumplida": null
   }
 ]
