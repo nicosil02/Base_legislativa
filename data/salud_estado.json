@@ -1,7 +1,7 @@
 {
-  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 04/12 10:17 (tocaba 04/12 13:40)",
+  "sin_correr:Backfill automatico (sesiones perdidas)": "Backfill automatico (sesiones perdidas): no corre desde 04/12 15:59 (tocaba 04/12 19:20)",
   "_desde": {
-    "sin_correr:Quien habla (transcripciones por turnos)": "03/12"
+    "sin_correr:Backfill automatico (sesiones perdidas)": "04/12"
   },
   "_recordado": "2026-12-04"
 }
