@@ -49,6 +49,10 @@
       "organo": "Comisión de justicia y derechos humanos"
     },
     {
+      "cargo": "Suplente",
+      "organo": "Comisión de economía, medio ambiente y defensa del consumidor"
+    },
+    {
       "cargo": "Titular",
       "organo": "Comisión en asuntos de gestión del estado y contraloría"
     },
@@ -73,6 +77,10 @@
     {
       "cargo": "Suplente",
       "organo": "Comisión de economía, medio ambiente y defensa del consumidor"
+    },
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión en asuntos de salud, educación, cultura, mujer y desarrollo social y digital"
     },
     {
       "cargo": "Titular",
@@ -361,24 +369,8 @@
       "organo": "Comisión de justicia y derechos humanos"
     },
     {
-      "cargo": "Suplente",
-      "organo": "Comisión de defensa nacional y orden interno"
-    },
-    {
-      "cargo": "Suplente",
-      "organo": "Comisión en asuntos de desarrollo productivo, energía y minas, infraestructura y trabajo"
-    },
-    {
-      "cargo": "Suplente",
-      "organo": "Comisión de economía, medio ambiente y defensa del consumidor"
-    },
-    {
-      "cargo": "Suplente",
-      "organo": "Comisión de procedimientos especiales"
-    },
-    {
-      "cargo": "Suplente",
-      "organo": "Comisión de control político sobre actos normativos del poder ejecutivo y regímenes de excepción"
+      "cargo": "Titular",
+      "organo": "Comisión de justicia y derechos humanos"
     }
   ],
   "senado:aguinaga recuenco": [
@@ -441,8 +433,20 @@
       "organo": "Comisión de constitución, reglamento y relaciones exteriores"
     },
     {
+      "cargo": "Suplente",
+      "organo": "Comisión en asuntos de desarrollo productivo, energía y minas, infraestructura y trabajo"
+    },
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión de economía, medio ambiente y defensa del consumidor"
+    },
+    {
       "cargo": "Titular",
       "organo": "Comisión en asuntos de gestión del estado y contraloría"
+    },
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión de justicia y derechos humanos"
     },
     {
       "cargo": "Suplente",
@@ -539,6 +543,10 @@
       "organo": "Comisión de procedimientos especiales"
     },
     {
+      "cargo": "Suplente",
+      "organo": "Comisión de defensa nacional y orden interno"
+    },
+    {
       "cargo": "Titular",
       "organo": "Comisión en asuntos de desarrollo productivo, energía y minas, infraestructura y trabajo"
     },
@@ -553,6 +561,14 @@
     {
       "cargo": "Suplente",
       "organo": "Comisión en asuntos de gestión del estado y contraloría"
+    },
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión de justicia y derechos humanos"
+    },
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión de control político sobre actos normativos del poder ejecutivo y regímenes de excepción"
     }
   ],
   "senado:moyano delgado": [
@@ -571,10 +587,6 @@
     {
       "cargo": "Suplente",
       "organo": "Comisión en asuntos de salud, educación, cultura, mujer y desarrollo social y digital"
-    },
-    {
-      "cargo": "Titular",
-      "organo": "Comisión de justicia y derechos humanos"
     }
   ],
   "senado:munante barrios": [
@@ -593,6 +605,10 @@
     {
       "cargo": "Suplente",
       "organo": "Comisión en asuntos de desarrollo productivo, energía y minas, infraestructura y trabajo"
+    },
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión en asuntos de salud, educación, cultura, mujer y desarrollo social y digital"
     },
     {
       "cargo": "Titular",
@@ -641,38 +657,10 @@
       "organo": "Comisión bicameral de presupuesto y cuenta general de la república"
     }
   ],
-  "senado:alcorta suero": [
-    {
-      "cargo": "Titular",
-      "organo": "Comisión de constitución, reglamento y relaciones exteriores"
-    },
-    {
-      "cargo": "Titular",
-      "organo": "Comisión de defensa nacional y orden interno"
-    },
-    {
-      "cargo": "Suplente",
-      "organo": "Comisión en asuntos de desarrollo productivo, energía y minas, infraestructura y trabajo"
-    }
-  ],
   "senado:chavez cossio": [
     {
       "cargo": "Titular",
       "organo": "Comisión de constitución, reglamento y relaciones exteriores"
-    },
-    {
-      "cargo": "Titular",
-      "organo": "Comisión de justicia y derechos humanos"
-    }
-  ],
-  "senado:cutipa ccama": [
-    {
-      "cargo": "Titular",
-      "organo": "Comisión de constitución, reglamento y relaciones exteriores"
-    },
-    {
-      "cargo": "Titular",
-      "organo": "Comisión de defensa nacional y orden interno"
     },
     {
       "cargo": "Titular",
@@ -729,6 +717,34 @@
     {
       "cargo": "Titular",
       "organo": "Comisión de justicia y derechos humanos"
+    }
+  ],
+  "senado:cutipa ccama": [
+    {
+      "cargo": "Titular",
+      "organo": "Comisión de constitución, reglamento y relaciones exteriores"
+    },
+    {
+      "cargo": "Titular",
+      "organo": "Comisión de defensa nacional y orden interno"
+    },
+    {
+      "cargo": "Titular",
+      "organo": "Comisión de justicia y derechos humanos"
+    }
+  ],
+  "senado:alcorta suero": [
+    {
+      "cargo": "Titular",
+      "organo": "Comisión de constitución, reglamento y relaciones exteriores"
+    },
+    {
+      "cargo": "Titular",
+      "organo": "Comisión de defensa nacional y orden interno"
+    },
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión en asuntos de desarrollo productivo, energía y minas, infraestructura y trabajo"
     }
   ],
   "senado:luque ibarra": [
@@ -805,20 +821,6 @@
       "organo": "Comisión de control político sobre actos normativos del poder ejecutivo y regímenes de excepción"
     }
   ],
-  "senado:rodrich ackerman": [
-    {
-      "cargo": "Suplente",
-      "organo": "Comisión de constitución, reglamento y relaciones exteriores"
-    },
-    {
-      "cargo": "Suplente",
-      "organo": "Comisión en asuntos de desarrollo productivo, energía y minas, infraestructura y trabajo"
-    },
-    {
-      "cargo": "Titular",
-      "organo": "Comisión de economía, medio ambiente y defensa del consumidor"
-    }
-  ],
   "senado:castillo terrones": [
     {
       "cargo": "Suplente",
@@ -851,28 +853,6 @@
       "organo": "Comisión de procedimientos especiales"
     }
   ],
-  "senado:jauregui martinez de aguayo": [
-    {
-      "cargo": "Suplente",
-      "organo": "Comisión de constitución, reglamento y relaciones exteriores"
-    },
-    {
-      "cargo": "Titular",
-      "organo": "Comisión en asuntos de salud, educación, cultura, mujer y desarrollo social y digital"
-    },
-    {
-      "cargo": "Suplente",
-      "organo": "Comisión de justicia y derechos humanos"
-    },
-    {
-      "cargo": "Titular",
-      "organo": "Comisión de procedimientos especiales"
-    },
-    {
-      "cargo": "Suplente",
-      "organo": "Comisión de control político sobre actos normativos del poder ejecutivo y regímenes de excepción"
-    }
-  ],
   "senado:bonifaz carmona": [
     {
       "cargo": "Suplente",
@@ -892,6 +872,50 @@
     },
     {
       "cargo": "Titular",
+      "organo": "Comisión de control político sobre actos normativos del poder ejecutivo y regímenes de excepción"
+    }
+  ],
+  "senado:rodrich ackerman": [
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión de constitución, reglamento y relaciones exteriores"
+    },
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión en asuntos de desarrollo productivo, energía y minas, infraestructura y trabajo"
+    },
+    {
+      "cargo": "Titular",
+      "organo": "Comisión de economía, medio ambiente y defensa del consumidor"
+    }
+  ],
+  "senado:jauregui martinez de aguayo": [
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión de constitución, reglamento y relaciones exteriores"
+    },
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión de defensa nacional y orden interno"
+    },
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión de economía, medio ambiente y defensa del consumidor"
+    },
+    {
+      "cargo": "Titular",
+      "organo": "Comisión en asuntos de salud, educación, cultura, mujer y desarrollo social y digital"
+    },
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión de justicia y derechos humanos"
+    },
+    {
+      "cargo": "Titular",
+      "organo": "Comisión de procedimientos especiales"
+    },
+    {
+      "cargo": "Suplente",
       "organo": "Comisión de control político sobre actos normativos del poder ejecutivo y regímenes de excepción"
     }
   ],
@@ -1003,6 +1027,20 @@
       "organo": "Comisión en asuntos de gestión del estado y contraloría"
     }
   ],
+  "senado:velasquez portocarrero": [
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión en asuntos de desarrollo productivo, energía y minas, infraestructura y trabajo"
+    },
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión en asuntos de salud, educación, cultura, mujer y desarrollo social y digital"
+    },
+    {
+      "cargo": "Titular",
+      "organo": "Comisión en asuntos de gestión del estado y contraloría"
+    }
+  ],
   "senado:figallo rivadeneyra": [
     {
       "cargo": "Suplente",
@@ -1023,20 +1061,6 @@
     {
       "cargo": "Titular",
       "organo": "Comisión de procedimientos especiales"
-    }
-  ],
-  "senado:velasquez portocarrero": [
-    {
-      "cargo": "Suplente",
-      "organo": "Comisión en asuntos de desarrollo productivo, energía y minas, infraestructura y trabajo"
-    },
-    {
-      "cargo": "Suplente",
-      "organo": "Comisión en asuntos de salud, educación, cultura, mujer y desarrollo social y digital"
-    },
-    {
-      "cargo": "Titular",
-      "organo": "Comisión en asuntos de gestión del estado y contraloría"
     }
   ],
   "senado:chacon trujillo": [
@@ -1087,6 +1111,10 @@
     {
       "cargo": "Suplente",
       "organo": "Comisión de procedimientos especiales"
+    },
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión de control político sobre actos normativos del poder ejecutivo y regímenes de excepción"
     },
     {
       "cargo": "Tercer Vicepresidente",
