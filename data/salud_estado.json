@@ -1,7 +1,13 @@
 {
-  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 05/12 19:30 (tocaba 05/12 19:40)",
+  "sin_correr:Actualizar Ecuador (CSV + documentos)": "Actualizar Ecuador (CSV + documentos): no corre desde 05/12 21:03 (tocaba 05/12 22:00)",
+  "sin_correr:Re-entrenar clasificador ML (weekly)": "Re-entrenar clasificador ML (weekly): no corre desde 29/11 04:33 (tocaba 05/12 21:00)",
+  "sin_correr:Posturas de congresistas (Gemma)": "Posturas de congresistas (Gemma): no corre desde 06/12 02:00 (tocaba 06/12 02:20)",
+  "sin_correr:Actualizar Peru (PLs + snapshot)": "Actualizar Peru (PLs + snapshot): no corre desde 05/12 21:53 (tocaba 05/12 22:00)",
   "_desde": {
-    "sin_correr:Quien habla (transcripciones por turnos)": "05/12"
+    "sin_correr:Actualizar Ecuador (CSV + documentos)": "06/12",
+    "sin_correr:Re-entrenar clasificador ML (weekly)": "06/12",
+    "sin_correr:Posturas de congresistas (Gemma)": "06/12",
+    "sin_correr:Actualizar Peru (PLs + snapshot)": "06/12"
   },
   "_recordado": "2026-12-05"
 }
