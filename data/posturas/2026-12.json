@@ -5425,5 +5425,192 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=2337780607017921"
+  },
+  "Uh4T15f2sL0": {
+    "fecha": "2026-12-07",
+    "organo": "Comisión de Medio Ambiente",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Abendaño Vilca",
+        "cargo": "legislador",
+        "sobre": "Denominación de áreas de conservación comunal",
+        "postura": "propone",
+        "tema": "Ambiente",
+        "dijo": "Propuso que las áreas sean de carácter comunal.",
+        "proyecto": "Áreas de Conservación Voluntaria",
+        "id": "diputados:avendano vilca"
+      },
+      {
+        "orador": "Castrojón",
+        "cargo": "legislador",
+        "sobre": "Invasiones y tala en áreas protegidas",
+        "postura": "pregunta",
+        "tema": "Ambiente",
+        "dijo": "Preguntó cómo la ley abordará las invasiones y tala.",
+        "proyecto": "Áreas de Conservación Voluntaria",
+        "id": "diputados:castrejon fernandez"
+      },
+      {
+        "orador": "Andrade",
+        "cargo": "legislador",
+        "sobre": "Gestión de áreas de conservación privada",
+        "postura": "comenta",
+        "tema": "Ambiente",
+        "dijo": "Informó sobre la autogestión de las áreas de conservación.",
+        "proyecto": "Áreas de Conservación Voluntaria",
+        "id": "diputados:andrade salguero de alvarez"
+      },
+      {
+        "orador": "Rossana Alayza Maccera",
+        "cargo": "invitado",
+        "sobre": "Prohibición de pesca industrial en áreas protegidas",
+        "postura": "a favor",
+        "tema": "Pesca",
+        "dijo": "Sustentó la prohibición de la pesca industrial en áreas protegidas.",
+        "proyecto": "PL 823",
+        "id": null
+      },
+      {
+        "orador": "Cabrera",
+        "cargo": "legislador",
+        "sobre": "Situación de la Reserva Dorsal de Nazca",
+        "postura": "pregunta",
+        "tema": "Pesca",
+        "dijo": "Preguntó sobre la situación de la Reserva Dorsal de Nazca.",
+        "proyecto": "PL 823",
+        "id": "diputados:cabrera nieto"
+      },
+      {
+        "orador": "Iolto",
+        "cargo": "legislador",
+        "sobre": "Fiscalización de la pesca de gran escala",
+        "postura": "propone",
+        "tema": "Pesca",
+        "dijo": "Solicitó información sobre la fiscalización de la pesca industrial.",
+        "proyecto": "PL 823",
+        "id": null
+      },
+      {
+        "orador": "Abendaño Vilca",
+        "cargo": "legislador",
+        "sobre": "Protección de áreas ante el Niño",
+        "postura": "a favor",
+        "tema": "Ambiente",
+        "dijo": "Respaldó la prohibición de pesca para permitir la regeneración.",
+        "proyecto": "PL 823",
+        "id": "diputados:avendano vilca"
+      },
+      {
+        "orador": "Rossana Alayza Maccera",
+        "cargo": "invitado",
+        "sobre": "Impacto de la prohibición en la pesca",
+        "postura": "a favor",
+        "tema": "Pesca",
+        "dijo": "Defendió que el proyecto no afectará la industria pesquera.",
+        "proyecto": "PL 823",
+        "id": null
+      },
+      {
+        "orador": "Yalta Sotelo",
+        "cargo": "legislador",
+        "sobre": "Redacción de la denominación de la ley",
+        "postura": "con observaciones",
+        "tema": "Ambiente",
+        "dijo": "Observó errores de redacción en la propuesta legislativa.",
+        "proyecto": "Áreas de Conservación Voluntaria",
+        "id": "diputados:yalta sotelo"
+      },
+      {
+        "orador": "Abendaño Vilca",
+        "cargo": "legislador",
+        "sobre": "Modificación de la Ley de Impacto Ambiental",
+        "postura": "propone",
+        "tema": "Ambiente",
+        "dijo": "Propuso incluir la valorización económica del impacto en la salud.",
+        "proyecto": "PL 265",
+        "id": "diputados:avendano vilca"
+      },
+      {
+        "orador": "Castrezón Fernández",
+        "cargo": "legislador",
+        "sobre": "Competencia de la OEFA y salud ambiental",
+        "postura": "propone",
+        "tema": "Ambiente",
+        "dijo": "Pidió precisar las competencias de la OEFA y el Minsa.",
+        "proyecto": "PL 265",
+        "id": "diputados:castrejon fernandez"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=Uh4T15f2sL0"
+  },
+  "-pilr8ES1NY": {
+    "fecha": "2026-12-07",
+    "organo": "Comisión de Gestión del Estado",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Secretaria Técnica",
+        "cargo": "ministro o autoridad",
+        "sobre": "informe de la PL 0410",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Informó sobre el contenido y trámite de la PL 0410.",
+        "proyecto": "PL 0410",
+        "id": null
+      },
+      {
+        "orador": "Flormesa",
+        "cargo": "legislador",
+        "sobre": "promoción del trabajo de las mujeres",
+        "postura": "a favor",
+        "tema": "Trabajo",
+        "dijo": "Defendió la aprobación del dictamen de la PL 0410.",
+        "proyecto": "PL 0410",
+        "id": null
+      },
+      {
+        "orador": "Celis Castillo",
+        "cargo": "legislador",
+        "sobre": "mecanismo Tu propia ruta",
+        "postura": "con observaciones",
+        "tema": "Trabajo",
+        "dijo": "Cuestionó la falta de opiniones técnicas en la PL 0410.",
+        "proyecto": "PL 0410",
+        "id": "diputados:celiz castillo"
+      },
+      {
+        "orador": "Trujillo",
+        "cargo": "legislador",
+        "sobre": "nombre del mecanismo de la ley",
+        "postura": "propone",
+        "tema": "Trabajo",
+        "dijo": "Propuso cambiar el nombre del mecanismo en la PL 0410.",
+        "proyecto": "PL 0410",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=-pilr8ES1NY"
+  },
+  "fb_902309936274013": {
+    "fecha": "2026-12-06",
+    "organo": "Comisión de Gobiernos Autónomos",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Samuel Celeri",
+        "cargo": "legislador",
+        "sobre": "Aprobación del informe sobre reforma al COTAD",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso aprobar el informe no vinculante sobre la reforma al COTAD.",
+        "proyecto": "Ley Orgánica Reformatoria al COTAD",
+        "id": "EC:celleri gomez"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=902309936274013"
   }
 }
