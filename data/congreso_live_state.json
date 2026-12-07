@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "9iHZnpP-DNg",
   "5c-s423_LwI",
   "zJLB9vf7Ycs",
   "RLA-kC1bZ38",
@@ -299,17 +298,10 @@
   "fb_2605973963250240",
   "fb_1703867507821215",
   "fb_2337780607017921",
-  "30XAk0hNHI4"
+  "30XAk0hNHI4",
+  "Uh4T15f2sL0"
  ],
  "sesiones": [
-  {
-   "id": "9iHZnpP-DNg",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la Repúblic",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=9iHZnpP-DNg",
-   "visto_at": "2026-10-05T20:10:08Z"
-  },
   {
    "id": "5c-s423_LwI",
    "titulo": "🔴EN VIVO: Comisión de Inclusión Social, Familia, Mujer y Pueblos Andinos, Amazónicos y Afroperuanos",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=30XAk0hNHI4",
    "visto_at": "2026-12-04T19:43:04Z"
+  },
+  {
+   "id": "Uh4T15f2sL0",
+   "titulo": "🔴EN VIVO: Comisión de Medio Ambiente y Sostenibilidad de la Cámara de Diputados | 07/12/2026",
+   "tipo": "Comision: Medio Ambiente",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=Uh4T15f2sL0",
+   "visto_at": "2026-12-07T14:14:42Z"
   }
  ],
  "avisado": {
