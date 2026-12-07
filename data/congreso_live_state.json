@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "l9yfl2bNSnc",
   "cFp-ypDtJAA",
   "-tLlDOgbFw8",
   "J8gei_kQM1Y",
@@ -299,17 +298,10 @@
   "tzTp9o0JmT4",
   "0Z-B6Y8Xhw4",
   "gOgqybOoE2k",
-  "irS200Pjpw0"
+  "irS200Pjpw0",
+  "BAsoki6oQvU"
  ],
  "sesiones": [
-  {
-   "id": "l9yfl2bNSnc",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 07/10/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=l9yfl2bNSnc",
-   "visto_at": "2026-10-07T13:43:01Z"
-  },
   {
    "id": "cFp-ypDtJAA",
    "titulo": "🔴EN VIVO: Comisión de Acusaciones Constitucionales de la Cámara de Diputados | 07/10/2026",
@@ -2701,14 +2693,17 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=irS200Pjpw0",
    "visto_at": "2026-12-07T21:20:51Z"
+  },
+  {
+   "id": "BAsoki6oQvU",
+   "titulo": "🔴EN VIVO: Comisión de Ética Parlamentaria  07/12/2026",
+   "tipo": "Comision: Etica Parlamentaria",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=BAsoki6oQvU",
+   "visto_at": "2026-12-07T21:24:56Z"
   }
  ],
  "avisado": {
-  "pHkI8vW1yIs": [
-   "**Se presentó el balance del proceso de adhesión de Perú a la OCDE**, el cual registra un avance técnico de poco más del 41% (página no disponible).",
-   "**Se anunciaron como próximos hitos la visita del secretario general de la OCDE, Matías Corman**, al Perú y una misión política (página no disponible).",
-   "**Se reportaron avances en la eliminación de barreras burocráticas** mediante un paquete de más de 400 medidas de regulación y simplificación para mejorar la competencia (página no disponible)."
-  ],
   "64sEuAlonj4": [
    "Se debate en la Comisión de Constitución un proyecto de reforma constitucional para reconocer el derecho a la atención prioritaria en salud para personas con enfermedades terminales, oncológicas o catastróficas."
   ],
@@ -2838,6 +2833,11 @@
   ],
   "thn4UOck-wI": [
    "Se debate en la Comisión de Constitución una propuesta de reforma constitucional para incorporar el derecho a la atención prioritaria de personas con enfermedades terminales, oncológicas o catastróficas."
+  ],
+  "gOgqybOoE2k": [
+   "El Ministerio de Desarrollo Agrario evalua prorrogar la declaratoria de emergencia por deficit hidrico en Arequipa.",
+   "El MIDAGRI informo que se esta evaluando una atencion especifica para el sector agricola ante el impacto de crisis y deficit hidrico.",
+   "El viceministerio indico que el Seguro Agrario Catastrofico otorga una indemnizacion actual de mil soles por hectarea afectada."
   ]
  }
 }
