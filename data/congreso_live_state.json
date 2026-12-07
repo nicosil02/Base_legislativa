@@ -1,7 +1,5 @@
 {
  "alertados": [
-  "l1zNB5Gj-a8",
-  "fLpsqihx33U",
   "Eg1EgY1LI20",
   "7uWszM8UMnw",
   "gyPeBm7X_4M",
@@ -299,25 +297,11 @@
   "lXJJUZIO9k8",
   "n1Fk4az0luE",
   "Sw5ZzEcNMHs",
-  "ZXiR6Dx3lm4"
+  "ZXiR6Dx3lm4",
+  "-pilr8ES1NY",
+  "IiQIy0emagA"
  ],
  "sesiones": [
-  {
-   "id": "l1zNB5Gj-a8",
-   "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado l 06/10/2026",
-   "tipo": "Comision: Constitucion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=l1zNB5Gj-a8",
-   "visto_at": "2026-10-06T15:01:44Z"
-  },
-  {
-   "id": "fLpsqihx33U",
-   "titulo": "Continuación de la Sesión No. 126-AN-2025-2029 del pleno de la Asamblea Nacional",
-   "tipo": "Pleno: Asamblea Nacional (EC)",
-   "pais": "EC",
-   "url": "https://www.youtube.com/watch?v=fLpsqihx33U",
-   "visto_at": "2026-10-06T15:15:49Z"
-  },
   {
    "id": "Eg1EgY1LI20",
    "titulo": "Continuación de la Sesión No. 125-AN-2025-2029 del pleno de la Asamblea Nacional",
@@ -2701,6 +2685,22 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=ZXiR6Dx3lm4",
    "visto_at": "2026-12-07T16:08:56Z"
+  },
+  {
+   "id": "-pilr8ES1NY",
+   "titulo": "🔴EN VIVO: Sesión de la Comisión de Modernización de la Gestión del Estado y Contraloría | 07/12/2026",
+   "tipo": "Comision: Gestion Del Estado",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=-pilr8ES1NY",
+   "visto_at": "2026-12-07T16:10:59Z"
+  },
+  {
+   "id": "IiQIy0emagA",
+   "titulo": "🔴EN VIVO: Comisión de Defensa del Consumidor y Regulación de los Servicios Públicos | 07/12/2026",
+   "tipo": "Comision: Defensa Del Consumidor",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=IiQIy0emagA",
+   "visto_at": "2026-12-07T16:14:05Z"
   }
  ],
  "avisado": {
