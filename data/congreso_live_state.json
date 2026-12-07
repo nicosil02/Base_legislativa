@@ -1,7 +1,5 @@
 {
  "alertados": [
-  "gyPeBm7X_4M",
-  "cEnzueyjs5Q",
   "pv-mz5znyFY",
   "KqEnB2t2Kts",
   "l9yfl2bNSnc",
@@ -299,25 +297,11 @@
   "-pilr8ES1NY",
   "IiQIy0emagA",
   "DImu-1JPuds",
-  "thn4UOck-wI"
+  "thn4UOck-wI",
+  "tzTp9o0JmT4",
+  "0Z-B6Y8Xhw4"
  ],
  "sesiones": [
-  {
-   "id": "gyPeBm7X_4M",
-   "titulo": "🔴 EN VIVO: Comisión en asuntos de Desarrollo Productivo, Energía y Minas, Infraestructura y Trabajo",
-   "tipo": "Comision: Energia Y Minas",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=gyPeBm7X_4M",
-   "visto_at": "2026-10-06T21:02:14Z"
-  },
-  {
-   "id": "cEnzueyjs5Q",
-   "titulo": "🔴EN VIVO: Comisión de Ética Parlamentaria 06/10/2026",
-   "tipo": "Comision: Etica Parlamentaria",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=cEnzueyjs5Q",
-   "visto_at": "2026-10-06T21:35:20Z"
-  },
   {
    "id": "pv-mz5znyFY",
    "titulo": "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados l 06 DE OCTUBRE DEL 2026",
@@ -2701,9 +2685,28 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=thn4UOck-wI",
    "visto_at": "2026-12-07T19:13:48Z"
+  },
+  {
+   "id": "tzTp9o0JmT4",
+   "titulo": "🔴EN VIVO: Comisión de Economía, Medio Ambiente y Defensa del Consumidor  07/12/2026",
+   "tipo": "Comision: Defensa Del Consumidor",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=tzTp9o0JmT4",
+   "visto_at": "2026-12-07T20:18:14Z"
+  },
+  {
+   "id": "0Z-B6Y8Xhw4",
+   "titulo": "🔴EN VIVO: Comisión de Economía, Banca, Finanzas e Inteligencia Financiera  07/12/2026",
+   "tipo": "Comision: Economia",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=0Z-B6Y8Xhw4",
+   "visto_at": "2026-12-07T20:18:14Z"
   }
  ],
  "avisado": {
+  "U7hgJHLM9zM": [
+   "La Comisión de Medio Ambiente aprobó por mayorÃ­a el dictamen de la propuesta legislativa 683 que propone la ley que fortalece la prevenciÃ³n y la gestiÃ³n integral de los incendios forestales."
+  ],
   "9veN9zbq7YY": [
    "La Comision de Defensa del Consumidor debate el predictamen del proyecto de ley que modifica el decreto legislativo de inocuidad de los alimentos para fortalecer el control y la vigilancia sanitaria con intervencion de Senasa.",
    "La Comision de Defensa del Consumidor debate el predictamen del proyecto de ley que modifica la ley de productos farmaceuticos para garantizar transparencia y comparabilidad de precios en farmacias y establecimientos de salud privados.",
@@ -2836,9 +2839,6 @@
    "Se informó que se derivó a la comisión la proposición legislativa 36 para modificar la ley 31189 sobre prevención y atención de la salud afectada por contaminación con metales pesados.",
    "Se comunicó sobre las acciones para solicitar al Ministerio de Salud la ampliación de la disponibilidad y distribución de vacunas contra el dengue en la región Junín.",
    "La presidenta ejecutiva de EsSalud informó que el abastecimiento de medicamentos, insumos y dispositivos médicos se encuentra en un 66 por ciento, tras incrementar un 3.2 por ciento a nivel nacional."
-  ],
-  "thn4UOck-wI": [
-   "La Comisión de Constitución de la Cámara de Diputados aprobó por mayoria el dictamen de la Proposicion Legislativa 474-2026-2031-CD que deroga los numerales 8A.3 y 8A.4 del artículo 8A de la Ley Orgánica del Poder Ejecutivo sobre la gestion remota del despacho presidencial."
   ]
  }
 }
