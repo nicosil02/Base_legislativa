@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "-tLlDOgbFw8",
   "J8gei_kQM1Y",
   "dwuTTFEt2jY",
   "uyecbhX7cKo",
@@ -299,17 +298,10 @@
   "gOgqybOoE2k",
   "irS200Pjpw0",
   "BAsoki6oQvU",
-  "xehoozA7nPo"
+  "xehoozA7nPo",
+  "sQoO70S_KVo"
  ],
  "sesiones": [
-  {
-   "id": "-tLlDOgbFw8",
-   "titulo": "Comisión Modernización de la Gestión del Estado y Contraloría",
-   "tipo": "Comision: Gestion Del Estado",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=-tLlDOgbFw8",
-   "visto_at": "2026-10-07T16:40:58Z"
-  },
   {
    "id": "J8gei_kQM1Y",
    "titulo": "🔴EN VIVO: Sesión del Pleno del Senado de la República | 07/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=xehoozA7nPo",
    "visto_at": "2026-12-07T21:31:05Z"
+  },
+  {
+   "id": "sQoO70S_KVo",
+   "titulo": "Comisión de Inclusión Social, Familia, Mujer y Pueblos Andinos, Amazónicos y Afroperuanos",
+   "tipo": "Comision: Inclusion Social",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=sQoO70S_KVo",
+   "visto_at": "2026-12-07T23:47:23Z"
   }
  ],
  "avisado": {
