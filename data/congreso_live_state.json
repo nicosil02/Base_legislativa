@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "pv-mz5znyFY",
   "KqEnB2t2Kts",
   "l9yfl2bNSnc",
   "cFp-ypDtJAA",
@@ -299,17 +298,10 @@
   "DImu-1JPuds",
   "thn4UOck-wI",
   "tzTp9o0JmT4",
-  "0Z-B6Y8Xhw4"
+  "0Z-B6Y8Xhw4",
+  "gOgqybOoE2k"
  ],
  "sesiones": [
-  {
-   "id": "pv-mz5znyFY",
-   "titulo": "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados l 06 DE OCTUBRE DEL 2026",
-   "tipo": "Pleno: Diputados",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=pv-mz5znyFY",
-   "visto_at": "2026-10-07T01:02:48Z"
-  },
   {
    "id": "KqEnB2t2Kts",
    "titulo": "🔴EN VIVO: Comisión de Justicia y Derechos Humanos del Senado de la República | 07/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=0Z-B6Y8Xhw4",
    "visto_at": "2026-12-07T20:18:14Z"
+  },
+  {
+   "id": "gOgqybOoE2k",
+   "titulo": "🔴EN VIVO: Sesión descentralizada Comisión de Desarrollo Agrario  | 07/12/2026",
+   "tipo": "Comision: Agrario",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=gOgqybOoE2k",
+   "visto_at": "2026-12-07T20:40:50Z"
   }
  ],
  "avisado": {
