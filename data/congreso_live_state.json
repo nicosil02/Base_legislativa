@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "7uWszM8UMnw",
   "gyPeBm7X_4M",
   "cEnzueyjs5Q",
   "pv-mz5znyFY",
@@ -299,17 +298,10 @@
   "ZXiR6Dx3lm4",
   "-pilr8ES1NY",
   "IiQIy0emagA",
-  "DImu-1JPuds"
+  "DImu-1JPuds",
+  "thn4UOck-wI"
  ],
  "sesiones": [
-  {
-   "id": "7uWszM8UMnw",
-   "titulo": "🔴EN VIVO: Comisión en asuntos de Gestión del Estado y Contraloría del Senado l 06/10/2026",
-   "tipo": "Comision: Gestion Del Estado",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=7uWszM8UMnw",
-   "visto_at": "2026-10-06T20:15:44Z"
-  },
   {
    "id": "gyPeBm7X_4M",
    "titulo": "🔴 EN VIVO: Comisión en asuntos de Desarrollo Productivo, Energía y Minas, Infraestructura y Trabajo",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=DImu-1JPuds",
    "visto_at": "2026-12-07T16:21:17Z"
+  },
+  {
+   "id": "thn4UOck-wI",
+   "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores l 07/12/2026",
+   "tipo": "Comision: Constitucion",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=thn4UOck-wI",
+   "visto_at": "2026-12-07T19:13:48Z"
   }
  ],
  "avisado": {
