@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "5c-s423_LwI",
   "zJLB9vf7Ycs",
   "RLA-kC1bZ38",
   "IOLK6U45SJQ",
@@ -299,17 +298,10 @@
   "fb_1703867507821215",
   "fb_2337780607017921",
   "30XAk0hNHI4",
-  "Uh4T15f2sL0"
+  "Uh4T15f2sL0",
+  "lXJJUZIO9k8"
  ],
  "sesiones": [
-  {
-   "id": "5c-s423_LwI",
-   "titulo": "🔴EN VIVO: Comisión de Inclusión Social, Familia, Mujer y Pueblos Andinos, Amazónicos y Afroperuanos",
-   "tipo": "Comision: Inclusion Social",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=5c-s423_LwI",
-   "visto_at": "2026-10-05T21:15:09Z"
-  },
   {
    "id": "zJLB9vf7Ycs",
    "titulo": "🔴EN VIVO: Sesión de la Comisión de Salud de la Cámara de Diputados | 06/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=Uh4T15f2sL0",
    "visto_at": "2026-12-07T14:14:42Z"
+  },
+  {
+   "id": "lXJJUZIO9k8",
+   "titulo": "🔴EN VIVO: Sesión de la Comisión de Modernización de la Gestión del Estado y Contraloría | 07/12/2026",
+   "tipo": "Comision: Gestion Del Estado",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=lXJJUZIO9k8",
+   "visto_at": "2026-12-07T14:32:03Z"
   }
  ],
  "avisado": {
