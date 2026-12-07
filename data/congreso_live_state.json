@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "cFp-ypDtJAA",
   "-tLlDOgbFw8",
   "J8gei_kQM1Y",
   "dwuTTFEt2jY",
@@ -299,17 +298,10 @@
   "0Z-B6Y8Xhw4",
   "gOgqybOoE2k",
   "irS200Pjpw0",
-  "BAsoki6oQvU"
+  "BAsoki6oQvU",
+  "xehoozA7nPo"
  ],
  "sesiones": [
-  {
-   "id": "cFp-ypDtJAA",
-   "titulo": "🔴EN VIVO: Comisión de Acusaciones Constitucionales de la Cámara de Diputados | 07/10/2026",
-   "tipo": "Comision: Constitucion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=cFp-ypDtJAA",
-   "visto_at": "2026-10-07T14:13:26Z"
-  },
   {
    "id": "-tLlDOgbFw8",
    "titulo": "Comisión Modernización de la Gestión del Estado y Contraloría",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=BAsoki6oQvU",
    "visto_at": "2026-12-07T21:24:56Z"
+  },
+  {
+   "id": "xehoozA7nPo",
+   "titulo": "🔴EN VIVO: Conferencia de las Comisiones de Salud y de Inclusión Social  07/12/2026",
+   "tipo": "Comision: Inclusion Social",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=xehoozA7nPo",
+   "visto_at": "2026-12-07T21:31:05Z"
   }
  ],
  "avisado": {
