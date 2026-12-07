@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "zJLB9vf7Ycs",
   "RLA-kC1bZ38",
   "IOLK6U45SJQ",
   "l1zNB5Gj-a8",
@@ -299,17 +298,10 @@
   "fb_2337780607017921",
   "30XAk0hNHI4",
   "Uh4T15f2sL0",
-  "lXJJUZIO9k8"
+  "lXJJUZIO9k8",
+  "n1Fk4az0luE"
  ],
  "sesiones": [
-  {
-   "id": "zJLB9vf7Ycs",
-   "titulo": "🔴EN VIVO: Sesión de la Comisión de Salud de la Cámara de Diputados | 06/10/2026",
-   "tipo": "Comision: Salud",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=zJLB9vf7Ycs",
-   "visto_at": "2026-10-06T13:06:24Z"
-  },
   {
    "id": "RLA-kC1bZ38",
    "titulo": "Comisión de Defensa Nacional y Orden Interno Cámara de Diputados",
@@ -2701,15 +2693,17 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=lXJJUZIO9k8",
    "visto_at": "2026-12-07T14:32:03Z"
+  },
+  {
+   "id": "n1Fk4az0luE",
+   "titulo": "🔴EN VIVO: Audiencia pública y sesión de la Comisión de Desarrollo Agrario  | 01/11/2026",
+   "tipo": "Comision: Agrario",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=n1Fk4az0luE",
+   "visto_at": "2026-12-07T15:06:44Z"
   }
  ],
  "avisado": {
-  "jMc-5on5dQE": [
-   "La Cámara de Diputados aprobó con 88 votos a favor la propuesta legislativa que modifica la ley del impuesto a la renta.",
-   "Se aprobó por unanimidad en la Cámara de Diputados la propuesta legislativa que modifica la ley que promueve la donación de alimentos y facilita el transporte de donaciones en situaciones de desastres naturales.",
-   "La iniciativa aprobada fue enviada al Senado de la República para continuar con su procedimiento legislativo.",
-   "Se debate en el pleno de la Cámara de Diputados un dictamen para modificar la ley de extinción de dominio y restituir su autonomía frente al proceso penal."
-  ],
   "I8tDQiZPfT8": [
    "El Senado aprobó el proyecto de resolución legislativa que autoriza la salida del territorio nacional a la presidenta de la República del 15 al 21 de noviembre de 2026 para participar en la reunión APEC.",
    "El Senado debate la solicitud del Ejecutivo para prorrogar el estado de emergencia en los distritos de Pisco y San Andrés de la provincia de Pisco en Ica.",
@@ -2842,6 +2836,10 @@
   "fWJjKuVePn8": [
    "La Cámara de Diputados aprobó la propuesta legislativa que propone la ley de integridad y anti-soborno en las entidades prestadoras de servicio de saneamiento y fue enviada al Senado.",
    "El Pleno de la Cámara de Diputados aprobó la propuesta legislativa 547 para autorizar el aumento de la cuota del Perú en el Fondo Monetario Internacional y pasó al Senado."
+  ],
+  "Uh4T15f2sL0": [
+   "La Comisión de Medio Ambiente aprobó por mayoría el dictamen de la Proposición Legislativa 685, que modifica la Ley 26834 de áreas naturales protegidas e incluye un plazo de 30 días hábiles para que el Poder Ejecutivo adecúe el reglamento y el Sernanp actualice sus disposiciones.",
+   "Se inició el debate de la iniciativa que modifica la Ley 27446 del Sistema Nacional de Evaluación de Impacto Ambiental para exigir que los estudios ambientales incluyan medidas de prevención, mitigación y atención de impactos en la salud de la población."
   ]
  }
 }
