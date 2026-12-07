@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "Eg1EgY1LI20",
   "7uWszM8UMnw",
   "gyPeBm7X_4M",
   "cEnzueyjs5Q",
@@ -299,17 +298,10 @@
   "Sw5ZzEcNMHs",
   "ZXiR6Dx3lm4",
   "-pilr8ES1NY",
-  "IiQIy0emagA"
+  "IiQIy0emagA",
+  "DImu-1JPuds"
  ],
  "sesiones": [
-  {
-   "id": "Eg1EgY1LI20",
-   "titulo": "Continuación de la Sesión No. 125-AN-2025-2029 del pleno de la Asamblea Nacional",
-   "tipo": "Pleno: Asamblea Nacional (EC)",
-   "pais": "EC",
-   "url": "https://www.youtube.com/watch?v=Eg1EgY1LI20",
-   "visto_at": "2026-10-06T16:09:51Z"
-  },
   {
    "id": "7uWszM8UMnw",
    "titulo": "🔴EN VIVO: Comisión en asuntos de Gestión del Estado y Contraloría del Senado l 06/10/2026",
@@ -2701,14 +2693,17 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=IiQIy0emagA",
    "visto_at": "2026-12-07T16:14:05Z"
+  },
+  {
+   "id": "DImu-1JPuds",
+   "titulo": "🔴EN VIVO: Sesión de la Comisión de Salud de la Cámara de diputados | 07/12/2026",
+   "tipo": "Comision: Salud",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=DImu-1JPuds",
+   "visto_at": "2026-12-07T16:21:17Z"
   }
  ],
  "avisado": {
-  "dshnFuVJDtI": [
-   "Se aprobó el acta de la sesión anterior de la Comisión de Salud por unanimidad con once votos.",
-   "El Instituto Nacional de Salud confirmo que cuatro lotes de suero fisiologico importado por la drogueria Alcofarma fallaron en las pruebas de calidad por problemas en el sellado.",
-   "Digemid emitio una alerta de retiro para los lotes defectuosos de suero fisiologico que fueron distribuidos a diversos hospitales del pais."
-  ],
   "ehMRuO8zzls": [
    "Se propuso la creacion a partir del ano fiscal 2027 de dos pliegos presupuestales, incluyendo Pronamarch adscrito al Midagri mediante la fusion por absorcion de Agro Rural."
   ],
@@ -2838,6 +2833,10 @@
   "lXJJUZIO9k8": [
    "Se aprobó por unanimidad el dictamen que busca fortalecer la articulación de las centrales de videovigilancia con la Policía Nacional del Perú",
    "El dictamen aprobado incluye a la Autoridad Nacional de Protección de Datos Personales en la coordinación del protocolo"
+  ],
+  "ZXiR6Dx3lm4": [
+   "Se informó que se derivó a la comisión la proposición legislativa 36 para modificar la ley 31189 sobre prevención y atención de la salud afectada por contaminación con metales pesados.",
+   "Se comunicó sobre las acciones para solicitar al Ministerio de Salud la ampliación de la disponibilidad y distribución de vacunas contra el dengue en la región Junín."
   ]
  }
 }
