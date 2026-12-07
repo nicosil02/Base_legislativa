@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "KqEnB2t2Kts",
   "l9yfl2bNSnc",
   "cFp-ypDtJAA",
   "-tLlDOgbFw8",
@@ -299,17 +298,10 @@
   "thn4UOck-wI",
   "tzTp9o0JmT4",
   "0Z-B6Y8Xhw4",
-  "gOgqybOoE2k"
+  "gOgqybOoE2k",
+  "irS200Pjpw0"
  ],
  "sesiones": [
-  {
-   "id": "KqEnB2t2Kts",
-   "titulo": "🔴EN VIVO: Comisión de Justicia y Derechos Humanos del Senado de la República | 07/10/2026",
-   "tipo": "Comision: Justicia",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=KqEnB2t2Kts",
-   "visto_at": "2026-10-07T13:43:01Z"
-  },
   {
    "id": "l9yfl2bNSnc",
    "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 07/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=gOgqybOoE2k",
    "visto_at": "2026-12-07T20:40:50Z"
+  },
+  {
+   "id": "irS200Pjpw0",
+   "titulo": "🔴EN VIVO: Comisión de Justicia y Derechos Humanos",
+   "tipo": "Comision: Justicia",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=irS200Pjpw0",
+   "visto_at": "2026-12-07T21:20:51Z"
   }
  ],
  "avisado": {
