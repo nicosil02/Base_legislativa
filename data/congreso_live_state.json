@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "IOLK6U45SJQ",
   "l1zNB5Gj-a8",
   "fLpsqihx33U",
   "Eg1EgY1LI20",
@@ -299,17 +298,10 @@
   "Uh4T15f2sL0",
   "lXJJUZIO9k8",
   "n1Fk4az0luE",
-  "Sw5ZzEcNMHs"
+  "Sw5ZzEcNMHs",
+  "ZXiR6Dx3lm4"
  ],
  "sesiones": [
-  {
-   "id": "IOLK6U45SJQ",
-   "titulo": "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados l 06 DE OCTUBRE DEL 2026",
-   "tipo": "Pleno: Diputados",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=IOLK6U45SJQ",
-   "visto_at": "2026-10-06T14:59:41Z"
-  },
   {
    "id": "l1zNB5Gj-a8",
    "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado l 06/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=Sw5ZzEcNMHs",
    "visto_at": "2026-12-07T15:18:57Z"
+  },
+  {
+   "id": "ZXiR6Dx3lm4",
+   "titulo": "🔴EN VIVO: Comisión en asuntos de Salud, Educación, Mujer y Desarrollo Social y Digital | 07/12/2026",
+   "tipo": "Comision: Educacion",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=ZXiR6Dx3lm4",
+   "visto_at": "2026-12-07T16:08:56Z"
   }
  ],
  "avisado": {
