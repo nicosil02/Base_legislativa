@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "9FlcWcokKBc",
   "0ptcJPKAH8U",
   "QwizHuL-mt4",
   "__ikA2OV6n0",
@@ -299,17 +298,10 @@
   "fb_2412255469554261",
   "fb_2223505655182709",
   "fb_1667574684314458",
-  "fb_1192236486713690"
+  "fb_1192236486713690",
+  "-tv20svsAaE"
  ],
  "sesiones": [
-  {
-   "id": "9FlcWcokKBc",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 09/10/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=9FlcWcokKBc",
-   "visto_at": "2026-10-09T14:15:06Z"
-  },
   {
    "id": "0ptcJPKAH8U",
    "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado | 09/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1192236486713690",
    "visto_at": "2026-12-08T17:58:49Z"
+  },
+  {
+   "id": "-tv20svsAaE",
+   "titulo": "Sesión No. 140-AN-2025-2029 del pleno de la Asamblea Nacional",
+   "tipo": "Pleno: Asamblea Nacional (EC)",
+   "pais": "EC",
+   "url": "https://www.youtube.com/watch?v=-tv20svsAaE",
+   "visto_at": "2026-12-08T18:56:29Z"
   }
  ],
  "avisado": {
