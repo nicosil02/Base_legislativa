@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "Yq67qNJ6M_g",
   "9FlcWcokKBc",
   "0ptcJPKAH8U",
   "QwizHuL-mt4",
@@ -299,17 +298,10 @@
   "sQoO70S_KVo",
   "fb_2412255469554261",
   "fb_2223505655182709",
-  "fb_1667574684314458"
+  "fb_1667574684314458",
+  "fb_1192236486713690"
  ],
  "sesiones": [
-  {
-   "id": "Yq67qNJ6M_g",
-   "titulo": "🔴EN VIVO: Comisión Modernización de la Gestión del Estado y Contraloría | 07/10/2026",
-   "tipo": "Comision: Gestion Del Estado",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=Yq67qNJ6M_g",
-   "visto_at": "2026-10-07T23:03:35Z"
-  },
   {
    "id": "9FlcWcokKBc",
    "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 09/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1667574684314458",
    "visto_at": "2026-12-08T16:59:03Z"
+  },
+  {
+   "id": "fb_1192236486713690",
+   "titulo": "Sesión No. 137-2025-2027 de la Comisión de Soberanía Alimentaria y Desarrollo del Sector Agropecuario y Pesquero",
+   "tipo": "Comision: Soberanía Alimentaria (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1192236486713690",
+   "visto_at": "2026-12-08T17:58:49Z"
   }
  ],
  "avisado": {
