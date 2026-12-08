@@ -7437,5 +7437,772 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=1192236486713690"
+  },
+  "-tv20svsAaE": {
+    "fecha": "2026-12-08",
+    "organo": "Pleno de la Asamblea",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Cristian Benavidez",
+        "cargo": "legislador",
+        "sobre": "Objeción parcial al proyecto COTAD",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Defendió el allanamiento a las observaciones del Ejecutivo al COTAD.",
+        "proyecto": "COTAD",
+        "id": "EC:guevara benavidez"
+      },
+      {
+        "orador": "Milton Aguas",
+        "cargo": "legislador",
+        "sobre": "Objeción parcial al proyecto COTAD",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Respaldó la objeción parcial del Ejecutivo sobre las reformas al COTAD.",
+        "proyecto": "COTAD",
+        "id": "EC:aguas flores"
+      },
+      {
+        "orador": "Cristófer Jaramillo",
+        "cargo": "legislador",
+        "sobre": "Gestión de peajes en Santo Domingo",
+        "postura": "propone",
+        "tema": "Infraestructura",
+        "dijo": "Propuso conocer la gestión de los peajes en Santo Domingo.",
+        "proyecto": "",
+        "id": "EC:jaramillo gomez"
+      },
+      {
+        "orador": "Jennifer Guillen",
+        "cargo": "legislador",
+        "sobre": "Objeción parcial al proyecto COTAD",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Apoyó el allanamiento a las observaciones del Ejecutivo al COTAD.",
+        "proyecto": "COTAD",
+        "id": "EC:guillen rodriguez"
+      },
+      {
+        "orador": "Patricia Núñez",
+        "cargo": "legislador",
+        "sobre": "Objeción parcial al proyecto COTAD",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció que el veto presidencial vulnera la democracia y el debido proceso.",
+        "proyecto": "COTAD",
+        "id": "EC:nunez ramos"
+      },
+      {
+        "orador": "Milton Aguas",
+        "cargo": "legislador",
+        "sobre": "Veto parcial al COTAD",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció la vulneración de derechos en la reforma al COTAD.",
+        "proyecto": "COTAD",
+        "id": "EC:aguas flores"
+      },
+      {
+        "orador": "Cristian Benavidez",
+        "cargo": "legislador",
+        "sobre": "Objeción parcial al COTAD",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso allanarse a la objeción parcial del presidente al COTAD.",
+        "proyecto": "COTAD",
+        "id": "EC:guevara benavidez"
+      },
+      {
+        "orador": "Janina Rizzo",
+        "cargo": "legislador",
+        "sobre": "Ley de Tierras Rurales",
+        "postura": "en contra",
+        "tema": "Agricultura",
+        "dijo": "Rechazó el proyecto de tierras rurales por falta de precisión.",
+        "proyecto": "Ley de Tierras Rurales",
+        "id": "EC:rizzo alvear"
+      },
+      {
+        "orador": "Paola Cávezas",
+        "cargo": "legislador",
+        "sobre": "Resultados electorales en Guayaquil",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó la veracidad de las declaraciones de Janina Rizzo.",
+        "proyecto": "",
+        "id": "EC:jaramillo zurita paola"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=-tv20svsAaE"
+  },
+  "IiQIy0emagA": {
+    "fecha": "2026-12-07",
+    "organo": "Comisión de Defensa del Consumidor",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Carlos Jogalto",
+        "cargo": "legislador",
+        "sobre": "Reglamentación de la ley de compras por internet",
+        "postura": "propone",
+        "tema": "Consumo masivo",
+        "dijo": "Pidió a la PCM la reglamentación de la ley 32.497.",
+        "proyecto": "Ley 32.497",
+        "id": null
+      },
+      {
+        "orador": "Bolívio",
+        "cargo": "legislador",
+        "sobre": "Deficiencias en el servicio eléctrico",
+        "postura": "en contra",
+        "tema": "Energía",
+        "dijo": "Denunció la falta de luz y pidió mayor control a Indecopi.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Nora",
+        "cargo": "legislador",
+        "sobre": "Fiscalización de materiales de construcción",
+        "postura": "propone",
+        "tema": "Construcción",
+        "dijo": "Pidió fiscalización de materiales de construcción y operativos de la Fiscalía.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Gladys Andrade",
+        "cargo": "legislador",
+        "sobre": "Mejora del servicio de agua potable",
+        "postura": "a favor",
+        "tema": "Saneamiento",
+        "dijo": "Defendió el proyecto de ley 00620 para mejorar el agua.",
+        "proyecto": "PL 00620",
+        "id": "diputados:andrade salguero de alvarez"
+      },
+      {
+        "orador": "Giménez",
+        "cargo": "legislador",
+        "sobre": "Calidad del servicio de agua",
+        "postura": "con observaciones",
+        "tema": "Saneamiento",
+        "dijo": "Propuso incluir la calidad del agua en la regulación.",
+        "proyecto": "PL 00620",
+        "id": null
+      },
+      {
+        "orador": "Cahuasa",
+        "cargo": "legislador",
+        "sobre": "Gestión de las empresas de agua",
+        "postura": "a favor",
+        "tema": "Saneamiento",
+        "dijo": "Respaldó la propuesta para mejorar la gestión del agua potable.",
+        "proyecto": "PL 00620",
+        "id": "diputados:cahuaza mitivire"
+      },
+      {
+        "orador": "Andrade",
+        "cargo": "legislador",
+        "sobre": "Calidad del agua potable",
+        "postura": "comenta",
+        "tema": "Saneamiento",
+        "dijo": "Respaldó la necesidad de asegurar la calidad del agua potable.",
+        "proyecto": "PL 00620",
+        "id": "diputados:andrade salguero de alvarez"
+      },
+      {
+        "orador": "Luis Masgo",
+        "cargo": "legislador",
+        "sobre": "Compensación automática por cortes de agua",
+        "postura": "a favor",
+        "tema": "Saneamiento",
+        "dijo": "Propuso incorporar la compensación automática en el decreto 1280.",
+        "proyecto": "PL 0067",
+        "id": "diputados:masco caceres"
+      },
+      {
+        "orador": "Ori",
+        "cargo": "legislador",
+        "sobre": "Agua gratuita en espectáculos públicos",
+        "postura": "con observaciones",
+        "tema": "Consumo masivo",
+        "dijo": "Propuso mejorar el dictamen sobre agua en espectáculos públicos.",
+        "proyecto": "PL 116",
+        "id": null
+      },
+      {
+        "orador": "Ori",
+        "cargo": "legislador",
+        "sobre": "Hidratación en espectáculos deportivos",
+        "postura": "con observaciones",
+        "tema": "Consumo masivo",
+        "dijo": "Sugirió que el predictamen sobre hidratación debe ser más preciso.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Juan",
+        "cargo": "ministro o autoridad",
+        "sobre": "Protección de menores en entornos digitales",
+        "postura": "comenta",
+        "tema": "Tecnología",
+        "dijo": "Presentó el predictamen para fortalecer la protección de menores digitales.",
+        "proyecto": "PL 498, 819 y 825",
+        "id": null
+      },
+      {
+        "orador": "Bebé",
+        "cargo": "legislador",
+        "sobre": "Supervisión de servicios digitales",
+        "postura": "con observaciones",
+        "tema": "Tecnología",
+        "dijo": "Cuestionó la supervisión de los proveedores de servicios digitales.",
+        "proyecto": "PL 498, 819 y 825",
+        "id": null
+      },
+      {
+        "orador": "Secretaria de la Iglesia de los Santos de los Últimos días",
+        "cargo": "invitado",
+        "sobre": "Modificaciones al predictamen de protección digital",
+        "postura": "comenta",
+        "tema": "Tecnología",
+        "dijo": "Leyó las modificaciones técnicas propuestas al predictamen.",
+        "proyecto": "PL 498, 819 y 825",
+        "id": null
+      },
+      {
+        "orador": "Juan",
+        "cargo": "ministro o autoridad",
+        "sobre": "Informe de gestión de la comisión",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Informó sobre las actividades realizadas durante la presente legislatura.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=IiQIy0emagA"
+  },
+  "DJGxIUGurI0": {
+    "fecha": "2026-12-04",
+    "organo": "Pleno de Diputados",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "José Bahella",
+        "cargo": "legislador",
+        "sobre": "fallecimiento de un policía nacional",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Pidió un minuto de silencio por el policía asesinado en San Martín de Porres.",
+        "proyecto": "",
+        "id": "diputados:baella malca"
+      },
+      {
+        "orador": "Ernesto Sunini Yerrén",
+        "cargo": "legislador",
+        "sobre": "gestión del ministro de Vivienda",
+        "postura": "propone",
+        "tema": "Saneamiento",
+        "dijo": "Propuso citar al ministro de Vivienda por las fallas en Piura.",
+        "proyecto": "",
+        "id": "diputados:zunini yerren"
+      },
+      {
+        "orador": "Albañil",
+        "cargo": "legislador",
+        "sobre": "moción de citación al ministro",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Se opuso a la moción alegando que los diputados de Piura trabajan.",
+        "proyecto": "",
+        "id": "diputados:albanil carmona"
+      },
+      {
+        "orador": "Cipriani",
+        "cargo": "legislador",
+        "sobre": "moción de citación al ministro",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Rechazó la moción argumentando que el fenómeno del Niño es extraordinario.",
+        "proyecto": "",
+        "id": "diputados:cipriani thorne"
+      },
+      {
+        "orador": "Hamán",
+        "cargo": "legislador",
+        "sobre": "situación de emergencia en Piura",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Afirmó que los congresistas de Piura buscan soluciones para la región.",
+        "proyecto": "",
+        "id": "diputados:huaman cornejo"
+      },
+      {
+        "orador": "Alegría",
+        "cargo": "legislador",
+        "sobre": "moción de citación al ministro",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Criticó al diputado Sunini por no brindar ayuda real a Piura.",
+        "proyecto": "",
+        "id": "diputados:alegria garcia"
+      },
+      {
+        "orador": "Olguín",
+        "cargo": "legislador",
+        "sobre": "crisis por el dengue en Piura",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Instó a la unión parlamentaria ante la crisis del dengue en Piura.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Pocero",
+        "cargo": "legislador",
+        "sobre": "moción de citación al ministro",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció que la izquierda solo busca hablar sin realizar acciones concretas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ernesto Sunini",
+        "cargo": "legislador",
+        "sobre": "Citación al ministro de Vivienda",
+        "postura": "a favor",
+        "tema": "Saneamiento",
+        "dijo": "Defendió la citación del ministro de Vivienda para explicar su gestión.",
+        "proyecto": "Moción 1247",
+        "id": "diputados:zunini yerren"
+      },
+      {
+        "orador": "Alegría",
+        "cargo": "legislador",
+        "sobre": "Retiro de palabras ofensivas",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Retiró las palabras que el colega Sunini consideró agraviantes.",
+        "proyecto": "",
+        "id": "diputados:alegria garcia"
+      },
+      {
+        "orador": "Jennifer Paredes Navarro",
+        "cargo": "legislador",
+        "sobre": "Ley de minería artesanal MAPEA",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Sustentó el dictamen para la formalización de la minería artesanal.",
+        "proyecto": "Ley MAPEA",
+        "id": "diputados:paredes navarro"
+      },
+      {
+        "orador": "Frank Kerklec Torres",
+        "cargo": "legislador",
+        "sobre": "Dictamen en minoría de minería",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Propuso un régimen único para la pequeña minería artesanal.",
+        "proyecto": "Dictamen en minoría",
+        "id": "diputados:krklec torres"
+      },
+      {
+        "orador": "Jaime Abensur Pinasco",
+        "cargo": "legislador",
+        "sobre": "Dictamen en minoría de minería",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Respaldó el dictamen de minoría para ordenar la actividad minera.",
+        "proyecto": "Dictamen en minoría",
+        "id": "diputados:abensur pinasco"
+      },
+      {
+        "orador": "Rosana Laisa Macera",
+        "cargo": "legislador",
+        "sobre": "Dictamen en minoría de minería",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Defendió la propuesta de minoría para combatir la ilegalidad.",
+        "proyecto": "Dictamen en minoría",
+        "id": null
+      },
+      {
+        "orador": "Jesús Pérez Alcahuamán",
+        "cargo": "legislador",
+        "sobre": "contratos de explotación minera",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Cuestionó el modelo de contratos de explotación para la formalización.",
+        "proyecto": "",
+        "id": "diputados:perez alccahuaman"
+      },
+      {
+        "orador": "Jesús Pérez Alcahuamán",
+        "cargo": "legislador",
+        "sobre": "texto sustitutorio de formalización",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Propuso aprobar el texto sustitutorio para la formalización minera.",
+        "proyecto": "Ley MAPE",
+        "id": "diputados:perez alccahuaman"
+      },
+      {
+        "orador": "Raúl Jesús Camargo Porta",
+        "cargo": "legislador",
+        "sobre": "proyecto de ley 520",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Defendió la necesidad de soluciones para los mineros artesanales.",
+        "proyecto": "PL 520",
+        "id": "diputados:camargo porta"
+      },
+      {
+        "orador": "Amalia Emilia Palomino Pacheco",
+        "cargo": "legislador",
+        "sobre": "dictamen de la ley MAPE",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Pidió una cuestión previa para que el dictamen retorne.",
+        "proyecto": "Ley MAPE",
+        "id": "diputados:palomino pacheco"
+      },
+      {
+        "orador": "Gelard Vladimir Sonco Villanueva",
+        "cargo": "legislador",
+        "sobre": "dictamen de la ley MAPE",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Sustentó el dictamen para establecer un nuevo marco jurídico.",
+        "proyecto": "Ley MAPE",
+        "id": "diputados:sonco villanueva"
+      },
+      {
+        "orador": "Juan Cabrera",
+        "cargo": "legislador",
+        "sobre": "formalización mediante la Ley MAPE",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Respaldó la propuesta de ordenamiento y trazabilidad minera.",
+        "proyecto": "Ley MAPE",
+        "id": "diputados:cabrera nieto"
+      },
+      {
+        "orador": "Aldo Bravo",
+        "cargo": "legislador",
+        "sobre": "vigencia del REINFO",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Denunció que el REINFO solo tiene dos por ciento de formalización.",
+        "proyecto": "",
+        "id": "diputados:bravo quispe"
+      },
+      {
+        "orador": "Neri Fernández",
+        "cargo": "legislador",
+        "sobre": "dictamen en minoría de formalización",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Defendió el dictamen en minoría que cierra el REINFO.",
+        "proyecto": "",
+        "id": "diputados:fernandez nina"
+      },
+      {
+        "orador": "Quesada Castro Gianmarco Antonio",
+        "cargo": "legislador",
+        "sobre": "Dictámenes de formalización minera",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Rechazó los dictámenes que avalan la minería ilegal.",
+        "proyecto": "",
+        "id": "diputados:quezada castro"
+      },
+      {
+        "orador": "Segundo Tic Rafael",
+        "cargo": "legislador",
+        "sobre": "Extinción del REINFO",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Respaldó el dictamen de minoría para cerrar el REINFO.",
+        "proyecto": "",
+        "id": "diputados:ticlla rafael"
+      },
+      {
+        "orador": "Gibaja Ramos",
+        "cargo": "legislador",
+        "sobre": "Dictámenes de formalización minera",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Se opuso a los dictámenes por la contaminación ambiental.",
+        "proyecto": "",
+        "id": "diputados:jibaja ramos"
+      },
+      {
+        "orador": "Diego Basán",
+        "cargo": "legislador",
+        "sobre": "Dictamen en mayoría",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Denunció que el dictamen en mayoría fomenta la criminalidad.",
+        "proyecto": "",
+        "id": "diputados:bazan calderon"
+      },
+      {
+        "orador": "Analí Márquez Huanca",
+        "cargo": "legislador",
+        "sobre": "Acceso a concesiones mineras",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Propuso un acuerdo nacional para el desarrollo minero sostenible.",
+        "proyecto": "",
+        "id": "diputados:marquez huanca"
+      },
+      {
+        "orador": "César Manuel Vidaurre Floridas",
+        "cargo": "legislador",
+        "sobre": "Formalización de la minería",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Apoyó la propuesta de regularizar la minería en seis meses.",
+        "proyecto": "",
+        "id": "diputados:vidaurre floridas"
+      },
+      {
+        "orador": "Kim Tami Muñoz Yuribilca",
+        "cargo": "legislador",
+        "sobre": "Dictamen de la Comisión de Energía",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Rechazó el dictamen en mayoría por blindar la ilegalidad.",
+        "proyecto": "",
+        "id": "diputados:munoz yurivilca"
+      },
+      {
+        "orador": "Leo de Paz",
+        "cargo": "legislador",
+        "sobre": "Extinción del REINFO",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Respaldó el dictamen de minoría para extinguir el REINFO.",
+        "proyecto": "",
+        "id": "diputados:de paz lancho"
+      },
+      {
+        "orador": "Gabriel González",
+        "cargo": "legislador",
+        "sobre": "Dictámenes de formalización minera",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Rechazó ambas propuestas por el daño ambiental en Cajamarca.",
+        "proyecto": "",
+        "id": "diputados:fernandez gonzalez"
+      },
+      {
+        "orador": "Luis Arturo Alegría García",
+        "cargo": "legislador",
+        "sobre": "Formalización de la minería",
+        "postura": "comenta",
+        "tema": "Minería",
+        "dijo": "Cuestionó la falta de criterio técnico en el debate.",
+        "proyecto": "",
+        "id": "diputados:alegria garcia"
+      },
+      {
+        "orador": "Lila Prado",
+        "cargo": "legislador",
+        "sobre": "Soluciones a la informalidad minera",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Propuso un plazo de adecuación de seis meses.",
+        "proyecto": "",
+        "id": "diputados:prado vallejos"
+      },
+      {
+        "orador": "Cristian Aranda",
+        "cargo": "legislador",
+        "sobre": "Dictamen en minoría",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Instó a las bancadas a apoyar el dictamen minoritario.",
+        "proyecto": "",
+        "id": "diputados:aranda vasquez"
+      },
+      {
+        "orador": "Rafael Aldo Celis Castillo",
+        "cargo": "legislador",
+        "sobre": "Extinción del REINFO",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Felicitó el dictamen que busca acabar la impunidad.",
+        "proyecto": "",
+        "id": "diputados:celiz castillo"
+      },
+      {
+        "orador": "Alejandro Manay",
+        "cargo": "legislador",
+        "sobre": "Minería en cabeceras de cuenca",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Se opuso a la minería en cabeceras de cuenca.",
+        "proyecto": "",
+        "id": "diputados:manay pillaca"
+      },
+      {
+        "orador": "Alex Segura",
+        "cargo": "legislador",
+        "sobre": "Extinción del REINFO",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Defendió la terminación del REINFO para evitar delitos.",
+        "proyecto": "",
+        "id": "diputados:segura figueroa"
+      },
+      {
+        "orador": "Raúl Camargo",
+        "cargo": "legislador",
+        "sobre": "Formalización mediante la ley MAPEA",
+        "postura": "comenta",
+        "tema": "Minería",
+        "dijo": "Defendió la formalización mediante la ley MAPEA.",
+        "proyecto": "MAPEA",
+        "id": "diputados:camargo porta"
+      },
+      {
+        "orador": "César Manuel Revilla Villanueva",
+        "cargo": "legislador",
+        "sobre": "Dictamen de consenso",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Apoyó el dictamen de consenso contra la minería ilegal.",
+        "proyecto": "",
+        "id": "diputados:revilla villanueva"
+      },
+      {
+        "orador": "César Manuel Revilla Villanueva",
+        "cargo": "legislador",
+        "sobre": "eliminación del REINFO",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Denunció que la minería ilegal es más rentable que el narcotráfico.",
+        "proyecto": "",
+        "id": "diputados:revilla villanueva"
+      },
+      {
+        "orador": "José Marcelo",
+        "cargo": "legislador",
+        "sobre": "consenso sobre la minería",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Propuso trabajar en un consenso entre las propuestas presentadas.",
+        "proyecto": "",
+        "id": "diputados:marcelo salazar"
+      },
+      {
+        "orador": "José Palma Mendoza",
+        "cargo": "legislador",
+        "sobre": "fracaso del modelo REINFO",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Cuestionó la eficacia del REINFO tras diez años de vigencia.",
+        "proyecto": "",
+        "id": "diputados:palma mendoza"
+      },
+      {
+        "orador": "Romina Uribe",
+        "cargo": "legislador",
+        "sobre": "explotación en la minería",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Denunció la explotación sexual de menores en zonas mineras.",
+        "proyecto": "",
+        "id": "diputados:uribe saenz"
+      },
+      {
+        "orador": "Yair Manrique",
+        "cargo": "legislador",
+        "sobre": "transición económica para mineros",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Propuso crear un programa de transición y diversificación económica.",
+        "proyecto": "",
+        "id": "diputados:manrique olivera"
+      },
+      {
+        "orador": "Oswar Cahuaza",
+        "cargo": "legislador",
+        "sobre": "necesidades mineras de Ucayali",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Solicitó un cuarto intermedio para considerar necesidades regionales.",
+        "proyecto": "",
+        "id": "diputados:cahuaza mitivire"
+      },
+      {
+        "orador": "Carlos Domínguez Herrera",
+        "cargo": "legislador",
+        "sobre": "cierre del REINFO",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Defendió el dictamen en minoría para cerrar el REINFO.",
+        "proyecto": "",
+        "id": "diputados:dominguez herrera"
+      },
+      {
+        "orador": "Olguín Aguirre",
+        "cargo": "legislador",
+        "sobre": "plazos de formalización minera",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Pidió otorgar ciento ochenta días adicionales para la formalización.",
+        "proyecto": "",
+        "id": "diputados:holguin aguirre"
+      },
+      {
+        "orador": "Luzmila Gamarra Pita",
+        "cargo": "legislador",
+        "sobre": "uso del REINFO por criminales",
+        "postura": "en contra",
+        "tema": "Minería",
+        "dijo": "Denunció que organizaciones criminales utilizan el registro REINFO.",
+        "proyecto": "",
+        "id": "diputados:gamarra pita"
+      },
+      {
+        "orador": "Cecilia Chacón de Betori",
+        "cargo": "legislador",
+        "sobre": "votación de los dictámenes",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Solicitó someter los dictámenes a votación inmediata.",
+        "proyecto": "",
+        "id": "diputados:chacon de vettori"
+      },
+      {
+        "orador": "Amalia Palomino",
+        "cargo": "legislador",
+        "sobre": "falta de informes técnicos",
+        "postura": "propone",
+        "tema": "Ambiente",
+        "dijo": "Planteó que el dictamen regrese a las comisiones correspondientes.",
+        "proyecto": "",
+        "id": "diputados:palomino pacheco"
+      },
+      {
+        "orador": "Jennifer Paredes Navarro",
+        "cargo": "legislador",
+        "sobre": "solicitud de cuarto intermedio",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Solicitó un cuarto intermedio para buscar un consenso.",
+        "proyecto": "",
+        "id": "diputados:paredes navarro"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=DJGxIUGurI0"
   }
 }
