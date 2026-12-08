@@ -1,7 +1,9 @@
 {
-  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 07/12 18:12 (tocaba 07/12 19:40)",
+  "sin_correr:Backfill automatico (sesiones perdidas)": "Backfill automatico (sesiones perdidas): no corre desde 08/12 03:20 (tocaba 08/12 07:20)",
+  "sin_correr:Votaciones Pleno bicameral (OCR de escaneados)": "Votaciones Pleno bicameral (OCR de escaneados): no corre desde 07/12 21:27 (tocaba 08/12 07:30)",
   "_desde": {
-    "sin_correr:Quien habla (transcripciones por turnos)": "07/12"
+    "sin_correr:Backfill automatico (sesiones perdidas)": "08/12",
+    "sin_correr:Votaciones Pleno bicameral (OCR de escaneados)": "08/12"
   },
   "_recordado": "2026-12-07"
 }
