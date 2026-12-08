@@ -83,6 +83,10 @@
       "organo": "Comisión en asuntos de salud, educación, cultura, mujer y desarrollo social y digital"
     },
     {
+      "cargo": "Suplente",
+      "organo": "Comisión en asuntos de gestión del estado y contraloría"
+    },
+    {
       "cargo": "Titular",
       "organo": "Comisión de inteligencia"
     }
@@ -615,6 +619,10 @@
       "organo": "Comisión de justicia y derechos humanos"
     },
     {
+      "cargo": "Suplente",
+      "organo": "Comisión de procedimientos especiales"
+    },
+    {
       "cargo": "Primer Vicepresidente",
       "organo": "Mesa Directiva del Senado"
     }
@@ -1103,6 +1111,10 @@
     {
       "cargo": "Titular",
       "organo": "Comisión en asuntos de salud, educación, cultura, mujer y desarrollo social y digital"
+    },
+    {
+      "cargo": "Suplente",
+      "organo": "Comisión en asuntos de gestión del estado y contraloría"
     },
     {
       "cargo": "Suplente",
