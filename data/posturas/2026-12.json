@@ -7300,5 +7300,142 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=qhlki9Iau-Y"
+  },
+  "fb_2412255469554261": {
+    "fecha": "2026-12-08",
+    "organo": "Comisión de Seguridad Integral",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Héctor Almeida",
+        "cargo": "invitado",
+        "sobre": "proyecto de ley de activos virtuales",
+        "postura": "con observaciones",
+        "tema": "Tecnología",
+        "dijo": "Cuestionó la falta de distinción técnica y la ambigüedad de los beneficiarios finales.",
+        "proyecto": "Ley de Activos Virtuales",
+        "id": null
+      },
+      {
+        "orador": "René Fabricio Matango y Piales",
+        "cargo": "invitado",
+        "sobre": "proyecto de ley de activos virtuales",
+        "postura": "con observaciones",
+        "tema": "Tecnología",
+        "dijo": "Propuso ajustes en supervisión, monitoreo, interoperabilidad y un sandbox regulatorio.",
+        "proyecto": "Ley de Activos Virtuales",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=2412255469554261"
+  },
+  "fb_1667574684314458": {
+    "fecha": "2026-12-08",
+    "organo": "Comisión de Justicia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Isaac Solano",
+        "cargo": "legislador",
+        "sobre": "Prevención de exaltación de grupos criminales",
+        "postura": "propone",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Propuso reformar el COIP y COTAT para sancionar la exaltación de símbolos criminales.",
+        "proyecto": "Proyecto de reforma al COIP y COTAT",
+        "id": "EC:solano calle"
+      },
+      {
+        "orador": "José Fernando Nantipetchumpi",
+        "cargo": "legislador",
+        "sobre": "Unificación de proyectos de ley",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso la unificación de proyectos de ley sobre crimen organizado para evitar duplicidades.",
+        "proyecto": "",
+        "id": "EC:nantipia chumpi"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1667574684314458"
+  },
+  "fb_1192236486713690": {
+    "fecha": "2026-12-08",
+    "organo": "Comisión de Soberanía Alimentaria",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Carlos Romero",
+        "cargo": "invitado",
+        "sobre": "observaciones de la asambleísta Mendoza",
+        "postura": "comenta",
+        "tema": "Pesca",
+        "dijo": "Explicó que las observaciones de la asambleísta Mendoza se presentaron tras la socialización.",
+        "proyecto": "Ley orgánica reformatoria para una caracterización acuícola pesquera",
+        "id": null
+      },
+      {
+        "orador": "Carlos Javilanes",
+        "cargo": "legislador",
+        "sobre": "aprobación del proyecto de ley acuícola",
+        "postura": "a favor",
+        "tema": "Pesca",
+        "dijo": "Propuso la aprobación del proyecto de ley para proteger al pescador artesanal.",
+        "proyecto": "Ley orgánica reformatoria para una caracterización acuícola pesquera",
+        "id": "EC:gavilanez munoz"
+      },
+      {
+        "orador": "Nubia",
+        "cargo": "legislador",
+        "sobre": "garantías ambientales en la ley",
+        "postura": "con observaciones",
+        "tema": "Ambiente",
+        "dijo": "Señaló la necesidad de establecer límites para la minería submarina y proteger tierras.",
+        "proyecto": "Ley orgánica reformatoria para una caracterización acuícola pesquera",
+        "id": null
+      },
+      {
+        "orador": "Molina",
+        "cargo": "legislador",
+        "sobre": "constitucionalidad del proceso de votación",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Rechazó el proyecto por la falta de un debate deliberativo y democrático.",
+        "proyecto": "Ley orgánica reformatoria para una caracterización acuícola pesquera",
+        "id": null
+      },
+      {
+        "orador": "Carlos Romero",
+        "cargo": "invitado",
+        "sobre": "incorporación de observaciones al memorando",
+        "postura": "comenta",
+        "tema": "Pesca",
+        "dijo": "Aclaró que las observaciones se recibieron a tiempo pero no se incluyeron en el memorando.",
+        "proyecto": "Ley orgánica reformatoria para una caracterización acuícola pesquera",
+        "id": null
+      },
+      {
+        "orador": "Carlos Alberto Gabilanes Muñoz",
+        "cargo": "legislador",
+        "sobre": "aprobación del informe de segundo debate",
+        "postura": "a favor",
+        "tema": "Pesca",
+        "dijo": "Presentó una moción para aprobar el informe de segundo debate.",
+        "proyecto": "Ley orgánica reformatoria para una caracterización acuícola pesquera",
+        "id": "EC:gavilanez munoz"
+      },
+      {
+        "orador": "Manuel Vaz",
+        "cargo": "legislador",
+        "sobre": "apoyo a la moción de aprobación",
+        "postura": "a favor",
+        "tema": "Pesca",
+        "dijo": "Apoyó la moción presentada para agilizar los trámites legislativos.",
+        "proyecto": "Ley orgánica reformatoria para una caracterización acuícola pesquera",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1192236486713690"
   }
 }
