@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "dwuTTFEt2jY",
   "uyecbhX7cKo",
   "Yq67qNJ6M_g",
   "9FlcWcokKBc",
@@ -299,17 +298,10 @@
   "BAsoki6oQvU",
   "xehoozA7nPo",
   "sQoO70S_KVo",
-  "fb_2412255469554261"
+  "fb_2412255469554261",
+  "fb_2223505655182709"
  ],
  "sesiones": [
-  {
-   "id": "dwuTTFEt2jY",
-   "titulo": "🔴EN VIVO:Comisión de Economía, Banca, Finanzas e Inteligencia Financiera | 07/10/2026",
-   "tipo": "Comision: Economia",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=dwuTTFEt2jY",
-   "visto_at": "2026-10-07T18:06:43Z"
-  },
   {
    "id": "uyecbhX7cKo",
    "titulo": "🔴 EN VIVO: Comisión de Trabajo y Seguridad Social de la Cámara de Diputados | 07/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=2412255469554261",
    "visto_at": "2026-12-08T14:10:20Z"
+  },
+  {
+   "id": "fb_2223505655182709",
+   "titulo": "SESIÓN ORDINARIA Nro. 2025-2027-099 DE LA COMISIÓN ESPECIALIZADA PERMANENTE DE EDUCACIÓN",
+   "tipo": "Comision: Educación (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=2223505655182709",
+   "visto_at": "2026-12-08T15:18:11Z"
   }
  ],
  "avisado": {
