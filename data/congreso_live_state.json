@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "J8gei_kQM1Y",
   "dwuTTFEt2jY",
   "uyecbhX7cKo",
   "Yq67qNJ6M_g",
@@ -299,17 +298,10 @@
   "irS200Pjpw0",
   "BAsoki6oQvU",
   "xehoozA7nPo",
-  "sQoO70S_KVo"
+  "sQoO70S_KVo",
+  "fb_2412255469554261"
  ],
  "sesiones": [
-  {
-   "id": "J8gei_kQM1Y",
-   "titulo": "🔴EN VIVO: Sesión del Pleno del Senado de la República | 07/10/2026",
-   "tipo": "Pleno: Senado",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=J8gei_kQM1Y",
-   "visto_at": "2026-10-07T17:02:18Z"
-  },
   {
    "id": "dwuTTFEt2jY",
    "titulo": "🔴EN VIVO:Comisión de Economía, Banca, Finanzas e Inteligencia Financiera | 07/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=sQoO70S_KVo",
    "visto_at": "2026-12-07T23:47:23Z"
+  },
+  {
+   "id": "fb_2412255469554261",
+   "titulo": "Sesión Nro.  2025-2027-179 de la Comisión de Soberanía Integración y Seguridad Integral",
+   "tipo": "Comision: Seguridad Integral (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=2412255469554261",
+   "visto_at": "2026-12-08T14:10:20Z"
   }
  ],
  "avisado": {
