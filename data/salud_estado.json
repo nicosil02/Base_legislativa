@@ -1,9 +1,7 @@
 {
-  "sin_correr:Actualizar Ecuador (CSV + documentos)": "Actualizar Ecuador (CSV + documentos): no corre desde 07/12 07:55 (tocaba 07/12 16:00)",
-  "sin_correr:Votaciones Pleno bicameral (OCR de escaneados)": "Votaciones Pleno bicameral (OCR de escaneados): no corre desde 06/12 15:49 (tocaba 07/12 07:30)",
+  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 07/12 18:12 (tocaba 07/12 19:40)",
   "_desde": {
-    "sin_correr:Actualizar Ecuador (CSV + documentos)": "07/12",
-    "sin_correr:Votaciones Pleno bicameral (OCR de escaneados)": "07/12"
+    "sin_correr:Quien habla (transcripciones por turnos)": "07/12"
   },
   "_recordado": "2026-12-07"
 }
