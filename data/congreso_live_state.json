@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "QwizHuL-mt4",
   "__ikA2OV6n0",
   "s3EGAcpYP4s",
   "pqwft33Sgok",
@@ -299,17 +298,10 @@
   "fb_1667574684314458",
   "fb_1192236486713690",
   "-tv20svsAaE",
-  "fb_1145387465055665"
+  "fb_1145387465055665",
+  "fb_3775232592634625"
  ],
  "sesiones": [
-  {
-   "id": "QwizHuL-mt4",
-   "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado | 10/10/2026",
-   "tipo": "Comision: Constitucion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=QwizHuL-mt4",
-   "visto_at": "2026-10-10T15:16:52Z"
-  },
   {
    "id": "__ikA2OV6n0",
    "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la Republica | 12/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1145387465055665",
    "visto_at": "2026-12-08T21:39:47Z"
+  },
+  {
+   "id": "fb_3775232592634625",
+   "titulo": "Pulse Mayús + F10 o la tecla de menú para obtener más opciones  Sesión Nro. 209-2025-2027 COMISIÓN DESARROLLO ECONÓMICO, PRODUCTIVO Y DE LA MICROEMPRESA",
+   "tipo": "Comision: Desarrollo Económico (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=3775232592634625",
+   "visto_at": "2026-12-08T22:16:31Z"
   }
  ],
  "avisado": {
