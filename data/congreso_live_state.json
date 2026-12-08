@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "0ptcJPKAH8U",
   "QwizHuL-mt4",
   "__ikA2OV6n0",
   "s3EGAcpYP4s",
@@ -299,17 +298,10 @@
   "fb_2223505655182709",
   "fb_1667574684314458",
   "fb_1192236486713690",
-  "-tv20svsAaE"
+  "-tv20svsAaE",
+  "fb_1145387465055665"
  ],
  "sesiones": [
-  {
-   "id": "0ptcJPKAH8U",
-   "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado | 09/10/2026",
-   "tipo": "Comision: Constitucion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=0ptcJPKAH8U",
-   "visto_at": "2026-10-09T15:06:50Z"
-  },
   {
    "id": "QwizHuL-mt4",
    "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado | 10/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.youtube.com/watch?v=-tv20svsAaE",
    "visto_at": "2026-12-08T18:56:29Z"
+  },
+  {
+   "id": "fb_1145387465055665",
+   "titulo": "SESIÓN Nro. 161 CEPPINNA-2025-2027",
+   "tipo": "Comision: Niñez y Adolescencia (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1145387465055665",
+   "visto_at": "2026-12-08T21:39:47Z"
   }
  ],
  "avisado": {
