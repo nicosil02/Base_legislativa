@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "__ikA2OV6n0",
   "s3EGAcpYP4s",
   "pqwft33Sgok",
   "gq_zDWFiiaE",
@@ -299,17 +298,10 @@
   "fb_1192236486713690",
   "-tv20svsAaE",
   "fb_1145387465055665",
-  "fb_3775232592634625"
+  "fb_3775232592634625",
+  "fb_1496141432444020"
  ],
  "sesiones": [
-  {
-   "id": "__ikA2OV6n0",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la Republica | 12/10/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=__ikA2OV6n0",
-   "visto_at": "2026-10-12T14:11:03Z"
-  },
   {
    "id": "s3EGAcpYP4s",
    "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la Republica | 13/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=3775232592634625",
    "visto_at": "2026-12-08T22:16:31Z"
+  },
+  {
+   "id": "fb_1496141432444020",
+   "titulo": "SESIÓN Nro. 183–CEPDSD–2025-2027",
+   "tipo": "Comision: Derecho a la Salud (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1496141432444020",
+   "visto_at": "2026-12-09T13:53:35Z"
   }
  ],
  "avisado": {
