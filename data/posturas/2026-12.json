@@ -9151,5 +9151,522 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=2245283533071617"
+  },
+  "fb_3775232592634625": {
+    "fecha": "2026-12-09",
+    "organo": "Comisión de Desarrollo Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Carla Cárdenas Babamontes",
+        "cargo": "ministro o autoridad",
+        "sobre": "proyecto de alivio financiero",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Defendió el proyecto de alivio financiero para las familias afectadas.",
+        "proyecto": "Proyecto de alivio financiero por fenómeno del niño",
+        "id": null
+      },
+      {
+        "orador": "Aurora Valle el Ciber",
+        "cargo": "ministro o autoridad",
+        "sobre": "extensión de los plazos de alivio",
+        "postura": "con observaciones",
+        "tema": "Otros",
+        "dijo": "Propuso extender los periodos de gracia a seis meses.",
+        "proyecto": "Proyecto de alivio financiero por fenómeno del niño",
+        "id": null
+      },
+      {
+        "orador": "Leonardo Orlando Arteaga",
+        "cargo": "ministro o autoridad",
+        "sobre": "reformas al proyecto de alivio",
+        "postura": "con observaciones",
+        "tema": "Otros",
+        "dijo": "Propuso ampliar la protección de arrendatarios y los plazos de alivio.",
+        "proyecto": "Proyecto de alivio financiero por fenómeno del niño",
+        "id": null
+      },
+      {
+        "orador": "Diego Vélez Mendoza",
+        "cargo": "ministro o autoridad",
+        "sobre": "daños en infraestructura educativa",
+        "postura": "comenta",
+        "tema": "Educación",
+        "dijo": "Denunció los daños en las aulas y la falta de clases.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Diego Franco",
+        "cargo": "legislador",
+        "sobre": "gestión de autoridades locales",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó la falta de gestión de las autoridades locales.",
+        "proyecto": "",
+        "id": "EC:franco hanze"
+      },
+      {
+        "orador": "Valentina Centeno",
+        "cargo": "legislador",
+        "sobre": "Impacto del fenómeno del niño",
+        "postura": "comenta",
+        "tema": "Ambiente",
+        "dijo": "Denunció la falta de coordinación ante el fenómeno del niño.",
+        "proyecto": "",
+        "id": "EC:centeno arteaga"
+      },
+      {
+        "orador": "Alex Morán",
+        "cargo": "legislador",
+        "sobre": "Gestión de planes de contingencia",
+        "postura": "pregunta",
+        "tema": "Otros",
+        "dijo": "Preguntó sobre el cumplimiento de planes de emergencia.",
+        "proyecto": "",
+        "id": "EC:moran galarza"
+      },
+      {
+        "orador": "Mario Amado",
+        "cargo": "legislador",
+        "sobre": "Alivio financiero para los sectores afectados",
+        "postura": "con observaciones",
+        "tema": "Banca",
+        "dijo": "Pidió extender el periodo de gracia financiera.",
+        "proyecto": "Alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Diego Franco Hansen",
+        "cargo": "legislador",
+        "sobre": "Situación del sector camaronero",
+        "postura": "comenta",
+        "tema": "Pesca",
+        "dijo": "Informó la crisis del sector camaronero en Manabí.",
+        "proyecto": "",
+        "id": "EC:franco hanze"
+      },
+      {
+        "orador": "Aurora Valle",
+        "cargo": "ministro o autoridad",
+        "sobre": "Gestión de la gobernación en Manabí",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Informó sobre el trabajo de la gobernación.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "César Coronel",
+        "cargo": "invitado",
+        "sobre": "Propuestas de modificación al alivio financiero",
+        "postura": "propone",
+        "tema": "Banca",
+        "dijo": "Propuso ampliar el plazo de diferimiento de deudas.",
+        "proyecto": "Alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Diego Salas",
+        "cargo": "legislador",
+        "sobre": "Legalidad del proyecto de alivio",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Cuestionó la legalidad del proyecto de alivio.",
+        "proyecto": "Alivio financiero",
+        "id": "EC:salas barriga"
+      },
+      {
+        "orador": "Carla Cárdenas",
+        "cargo": "ministro o autoridad",
+        "sobre": "Defensa técnica del proyecto de ley",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Defendió la unidad de materia del proyecto.",
+        "proyecto": "Alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Diego Vélez",
+        "cargo": "ministro o autoridad",
+        "sobre": "Afectación de las unidades educativas",
+        "postura": "comenta",
+        "tema": "Educación",
+        "dijo": "Informó la suspensión de clases por la emergencia.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "César Coronel",
+        "cargo": "invitado",
+        "sobre": "Ventajas del proyecto de alivio financiero",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Informó las ventajas del nuevo proyecto de alivio.",
+        "proyecto": "Alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Sergio Peña",
+        "cargo": "legislador",
+        "sobre": "Financiamiento y aportes al IESS",
+        "postura": "a favor",
+        "tema": "Pensiones",
+        "dijo": "Defendió la necesidad de proteger los aportes.",
+        "proyecto": "",
+        "id": "EC:pena veloz"
+      },
+      {
+        "orador": "Mabel Méndez",
+        "cargo": "legislador",
+        "sobre": "Conexidad temática del proyecto de ley",
+        "postura": "pregunta",
+        "tema": "Justicia",
+        "dijo": "Preguntó por la conexidad temática del proyecto.",
+        "proyecto": "Alivio financiero",
+        "id": "EC:mendez rojas"
+      },
+      {
+        "orador": "Mabel Méndez",
+        "cargo": "legislador",
+        "sobre": "conexión temática del proyecto de ley",
+        "postura": "pregunta",
+        "tema": "Otros",
+        "dijo": "Preguntó sobre la conexión temática del proyecto de ley.",
+        "proyecto": "",
+        "id": "EC:mendez rojas"
+      },
+      {
+        "orador": "Adrin Gómez Valdivieso",
+        "cargo": "ministro o autoridad",
+        "sobre": "unidad de materia del proyecto",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Defendió la vinculación entre el empleo y la seguridad social.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Pablo Gutiérrez",
+        "cargo": "invitado",
+        "sobre": "beneficios para el sector camaronero",
+        "postura": "propone",
+        "tema": "Pesca",
+        "dijo": "Pidió plazos de pago y créditos para camaroneros.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Oswin Crespo Mera",
+        "cargo": "invitado",
+        "sobre": "omisión del sector camaronero en el diagnóstico",
+        "postura": "en contra",
+        "tema": "Pesca",
+        "dijo": "Denunció la exclusión del sector camaronero en la ley.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Belgómez",
+        "cargo": "invitado",
+        "sobre": "inclusión del transporte en la ley",
+        "postura": "propone",
+        "tema": "Transporte",
+        "dijo": "Propuso la inclusión del sector transporte en la ley.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=3775232592634625"
+  },
+  "tzTp9o0JmT4": {
+    "fecha": "2026-12-08",
+    "organo": "Comisión de Defensa del Consumidor",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Julio Velarde",
+        "cargo": "invitado",
+        "sobre": "Estabilidad macroeconómica y retos de pensiones",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Informó una pérdida del PBI de 2%.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Llamashiro",
+        "cargo": "legislador",
+        "sobre": "Retiro de AFP y crisis energética",
+        "postura": "pregunta",
+        "tema": "Pensiones",
+        "dijo": "Pidió información sobre un nuevo programa Reactiva.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Amao Caqui",
+        "cargo": "legislador",
+        "sobre": "Riesgos de inflación y minería",
+        "postura": "pregunta",
+        "tema": "Minería",
+        "dijo": "Preguntó sobre el crecimiento de la minería.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Arista",
+        "cargo": "legislador",
+        "sobre": "Participación en NGFS y compra de oro",
+        "postura": "pregunta",
+        "tema": "Minería",
+        "dijo": "Preguntó sobre la red NGFS y el oro.",
+        "proyecto": "",
+        "id": "senado:arista arbildo"
+      },
+      {
+        "orador": "Arista",
+        "cargo": "legislador",
+        "sobre": "Crecimiento del crédito empresarial y consumo",
+        "postura": "a favor",
+        "tema": "Banca",
+        "dijo": "Respaldó el crecimiento del crédito de 12%.",
+        "proyecto": "",
+        "id": "senado:arista arbildo"
+      },
+      {
+        "orador": "Osorio",
+        "cargo": "legislador",
+        "sobre": "Impacto del combustible y la inflación",
+        "postura": "pregunta",
+        "tema": "Otros",
+        "dijo": "Preguntó sobre el impacto del combustible en inflación.",
+        "proyecto": "",
+        "id": "senado:osorio palpan"
+      },
+      {
+        "orador": "Vásquez",
+        "cargo": "legislador",
+        "sobre": "Debilitamiento del sistema de pensiones",
+        "postura": "en contra",
+        "tema": "Pensiones",
+        "dijo": "Denunció el desfinanciamiento del sistema de pensiones.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Andrés Avelino Ramos",
+        "cargo": "legislador",
+        "sobre": "Industrialización agrícola y futuro económico",
+        "postura": "pregunta",
+        "tema": "Agricultura",
+        "dijo": "Preguntó por la industrialización de la agricultura nacional.",
+        "proyecto": "",
+        "id": "senado:ramos huillcas"
+      },
+      {
+        "orador": "Julio Velarde",
+        "cargo": "invitado",
+        "sobre": "Necesidad de Reactiva y retiro de AFP",
+        "postura": "en contra",
+        "tema": "Pensiones",
+        "dijo": "Rechazó la necesidad de un nuevo Reactiva.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Julio Velarde",
+        "cargo": "ministro o autoridad",
+        "sobre": "Programa Reactiva",
+        "postura": "en contra",
+        "tema": "Banca",
+        "dijo": "Denunció que no es necesaria una nueva Reactiva.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Julio Velarde",
+        "cargo": "ministro o autoridad",
+        "sobre": "Retiro de las AFP",
+        "postura": "en contra",
+        "tema": "Pensiones",
+        "dijo": "Advirtió que el retiro de fondos debilita las pensiones.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Julio Velarde",
+        "cargo": "ministro o autoridad",
+        "sobre": "Inversiones en hidrocarburos",
+        "postura": "en contra",
+        "tema": "Energía",
+        "dijo": "Indicó que Perú se ha quedado atrás regionalmente.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Julio Velarde",
+        "cargo": "ministro o autoridad",
+        "sobre": "Inflación y recesión",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Afirmó que la economía es fuerte y la inflación controlada.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Julio Velarde",
+        "cargo": "ministro o autoridad",
+        "sobre": "Mercado de metales",
+        "postura": "propone",
+        "tema": "Minería",
+        "dijo": "Propuso fomentar la participación de más actores en el mercado.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Julio Velarde",
+        "cargo": "ministro o autoridad",
+        "sobre": "Educación en el Perú",
+        "postura": "comenta",
+        "tema": "Educación",
+        "dijo": "Mencionó que la educación es clave para la prosperidad.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Julio Velarde",
+        "cargo": "ministro o autoridad",
+        "sobre": "Proyecciones del MEF",
+        "postura": "comenta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Señaló que la recaudación fiscal viene creciendo fuertemente.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Patricia Turriago",
+        "cargo": "legislador",
+        "sobre": "Seguros ambientales para inversión",
+        "postura": "propone",
+        "tema": "Seguros",
+        "dijo": "Pidió evaluar el marco normativo sobre seguros ambientales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Liz Belisa Joro",
+        "cargo": "invitado",
+        "sobre": "Concesión Línea Amarilla",
+        "postura": "en contra",
+        "tema": "Transporte",
+        "dijo": "Denunció el incumplimiento del concesionario en los tiempos de espera.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Cecilia Molinari",
+        "cargo": "invitado",
+        "sobre": "Proyectos de mejora vial",
+        "postura": "comenta",
+        "tema": "Transporte",
+        "dijo": "Explicó que el concesionario no presenta expedientes técnicos completos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Paola Rosa Vidarte",
+        "cargo": "invitado",
+        "sobre": "Supervisión de peajes",
+        "postura": "comenta",
+        "tema": "Transporte",
+        "dijo": "Informó sobre las limitaciones para penalizar al concesionario.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Raúl Lévano",
+        "cargo": "invitado",
+        "sobre": "Medición del tiempo TEC",
+        "postura": "comenta",
+        "tema": "Transporte",
+        "dijo": "Explicó el cálculo matemático para medir el tiempo de espera.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Patricia Turriago",
+        "cargo": "legislador",
+        "sobre": "Gestión de peajes y contingencias",
+        "postura": "pregunta",
+        "tema": "Transporte",
+        "dijo": "Preguntó sobre la deuda municipal y los arbitrajes de peajes.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Arista",
+        "cargo": "legislador",
+        "sobre": "Contrato de peajes de Lima",
+        "postura": "en contra",
+        "tema": "Transporte",
+        "dijo": "Cuestionó la baja penalidad en el contrato de peajes.",
+        "proyecto": "",
+        "id": "senado:arista arbildo"
+      },
+      {
+        "orador": "Orbegoso",
+        "cargo": "legislador",
+        "sobre": "Tráfico en Lima",
+        "postura": "comenta",
+        "tema": "Transporte",
+        "dijo": "Denunció que el tráfico en Lima ya es insostenible.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Orbegoso",
+        "cargo": "legislador",
+        "sobre": "Tráfico y mantenimiento vial",
+        "postura": "en contra",
+        "tema": "Transporte",
+        "dijo": "Cuestionó el mantenimiento de la Panamericana.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Vásquez",
+        "cargo": "legislador",
+        "sobre": "Contratos de la ATU y Metropolitano",
+        "postura": "en contra",
+        "tema": "Transporte",
+        "dijo": "Denunció irregularidades en los contratos de la ATU.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=tzTp9o0JmT4"
+  },
+  "fb_1206439978952258": {
+    "fecha": "2026-12-08",
+    "organo": "Comisión de Soberanía Alimentaria",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Carlos Alberto Gabilanes Muñoz",
+        "cargo": "legislador",
+        "sobre": "Reconsideración de la votación del informe",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Pidió la reconsideración de la votación sobre la aprobación del informe.",
+        "proyecto": "",
+        "id": "EC:gavilanez munoz"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1206439978952258"
   }
 }
