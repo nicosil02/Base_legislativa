@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "pqwft33Sgok",
   "gq_zDWFiiaE",
   "iyEO8b-JAwQ",
   "GTShjieQP9Q",
@@ -299,17 +298,10 @@
   "fb_1145387465055665",
   "fb_3775232592634625",
   "fb_1496141432444020",
-  "fb_1569416731911827"
+  "fb_1569416731911827",
+  "fb_2549812112214060"
  ],
  "sesiones": [
-  {
-   "id": "pqwft33Sgok",
-   "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado | 13/10/2026",
-   "tipo": "Comision: Constitucion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=pqwft33Sgok",
-   "visto_at": "2026-10-13T15:11:59Z"
-  },
   {
    "id": "gq_zDWFiiaE",
    "titulo": "Sesión No. 129-AN-2025-2029 del pleno de la Asamblea Nacional",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1569416731911827",
    "visto_at": "2026-12-09T14:48:12Z"
+  },
+  {
+   "id": "fb_2549812112214060",
+   "titulo": "Sesión Nro. 149 de la Comisión Especializada Permanente de Justicia y Estructura del Estado. - MODALIDAD VIRTUAL",
+   "tipo": "Comision: Justicia (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=2549812112214060",
+   "visto_at": "2026-12-09T15:14:41Z"
   }
  ],
  "avisado": {
