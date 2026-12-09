@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "s3EGAcpYP4s",
   "pqwft33Sgok",
   "gq_zDWFiiaE",
   "iyEO8b-JAwQ",
@@ -299,17 +298,10 @@
   "-tv20svsAaE",
   "fb_1145387465055665",
   "fb_3775232592634625",
-  "fb_1496141432444020"
+  "fb_1496141432444020",
+  "fb_1569416731911827"
  ],
  "sesiones": [
-  {
-   "id": "s3EGAcpYP4s",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la Republica | 13/10/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=s3EGAcpYP4s",
-   "visto_at": "2026-10-13T14:09:04Z"
-  },
   {
    "id": "pqwft33Sgok",
    "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado | 13/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1496141432444020",
    "visto_at": "2026-12-09T13:53:35Z"
+  },
+  {
+   "id": "fb_1569416731911827",
+   "titulo": "Sesión Nro.  2025-2027-180 de la Comisión de Soberanía Integración y Seguridad Integral",
+   "tipo": "Comision: Seguridad Integral (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1569416731911827",
+   "visto_at": "2026-12-09T14:48:12Z"
   }
  ],
  "avisado": {
