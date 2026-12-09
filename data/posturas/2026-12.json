@@ -8204,5 +8204,952 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=DJGxIUGurI0"
+  },
+  "n1Fk4az0luE": {
+    "fecha": "2026-12-08",
+    "organo": "Comisión de Agraria",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Adrián Alvarón de la Cruz",
+        "cargo": "legislador",
+        "sobre": "Desafíos agrarios ante el fenómeno del niño",
+        "postura": "comenta",
+        "tema": "Agricultura",
+        "dijo": "Inauguró la audiencia pública descentralizada en Arequipa.",
+        "proyecto": "",
+        "id": "diputados:alvaron de la cruz"
+      },
+      {
+        "orador": "Cristian Aranda Vázquez",
+        "cargo": "legislador",
+        "sobre": "Sesión descentralizada en Arequipa",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Agradeció el apoyo para realizar la sesión en Arequipa.",
+        "proyecto": "",
+        "id": "diputados:aranda vasquez"
+      },
+      {
+        "orador": "Gloria Irache Pizarro",
+        "cargo": "legislador",
+        "sobre": "Necesidades del sector agrario regional",
+        "postura": "comenta",
+        "tema": "Agricultura",
+        "dijo": "Expresó su intención de priorizar proyectos para Arequipa.",
+        "proyecto": "",
+        "id": "diputados:hirache pizarro"
+      },
+      {
+        "orador": "Demetrio Valqui Calderón",
+        "cargo": "legislador",
+        "sobre": "Gestión de la Comisión Agraria",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Resaltó la importancia de la gestión de Alvarón.",
+        "proyecto": "",
+        "id": "diputados:valqui calderon"
+      },
+      {
+        "orador": "Aldo Bravo Quispe",
+        "cargo": "legislador",
+        "sobre": "Labor de fiscalización del Congreso",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Destacó la capacidad de fiscalización de la Cámara.",
+        "proyecto": "",
+        "id": "diputados:bravo quispe"
+      },
+      {
+        "orador": "Javier Linares",
+        "cargo": "invitado",
+        "sobre": "Colaboración técnica en proyectos agrarios",
+        "postura": "comenta",
+        "tema": "Infraestructura",
+        "dijo": "Ofreció apoyo técnico para resolver conflictos agrarios.",
+        "proyecto": "Majes Siguas",
+        "id": null
+      },
+      {
+        "orador": "Saúl Durán",
+        "cargo": "invitado",
+        "sobre": "Plan de infraestructura y prevención hídrica",
+        "postura": "propone",
+        "tema": "Infraestructura",
+        "dijo": "Propuso crear un plan de afianzamiento hídrico nacional.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Jaime Rodríguez Yonen",
+        "cargo": "invitado",
+        "sobre": "Contaminación de agua en Islay",
+        "postura": "en contra",
+        "tema": "Salud",
+        "dijo": "Denunció la contaminación del agua en la provincia de Islay.",
+        "proyecto": "Represa del Valle Tambo",
+        "id": null
+      },
+      {
+        "orador": "Sixto Pared Chávez",
+        "cargo": "invitado",
+        "sobre": "Estado de infraestructura en Condoroma",
+        "postura": "en contra",
+        "tema": "Infraestructura",
+        "dijo": "Reportó graves problemas en los túneles de Condoroma.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Orlando Wanqui",
+        "cargo": "invitado",
+        "sobre": "Escasez de agua y gestión hídrica",
+        "postura": "en contra",
+        "tema": "Agricultura",
+        "dijo": "Expresó preocupación por la baja disponibilidad hídrica.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "José Ramiro Cano Mota",
+        "cargo": "invitado",
+        "sobre": "resultados de la primera audiencia",
+        "postura": "pregunta",
+        "tema": "Política y control político",
+        "dijo": "Preguntó sobre los resultados de la primera audiencia pública.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "José Ramiro Cano Mota",
+        "cargo": "invitado",
+        "sobre": "apoyo de maquinaria y canales",
+        "postura": "propone",
+        "tema": "Infraestructura",
+        "dijo": "Solicitó apoyo de maquinaria y mantenimiento de canales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Elizabeth Linares Moscoso",
+        "cargo": "invitado",
+        "sobre": "porcentaje del canon minero para agricultores",
+        "postura": "propone",
+        "tema": "Tributos",
+        "dijo": "Pidió destinar un porcentaje del canon minero a agricultores.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Elizabeth Linares Moscoso",
+        "cargo": "invitado",
+        "sobre": "mala gestión de proyectos municipales",
+        "postura": "en contra",
+        "tema": "Infraestructura",
+        "dijo": "Denunció la deficiente gestión técnica de los proyectos municipales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Muño Rosado",
+        "cargo": "invitado",
+        "sobre": "reparación del canal principal",
+        "postura": "en contra",
+        "tema": "Infraestructura",
+        "dijo": "Cuestionó la mala reparación del canal principal con sillar.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Muño Rosado",
+        "cargo": "invitado",
+        "sobre": "convenio entre Cero Colorado y Caima",
+        "postura": "en contra",
+        "tema": "Otros",
+        "dijo": "Criticó la falta de ejecución del convenio tras ocho años.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Persi Puertolas",
+        "cargo": "invitado",
+        "sobre": "estudios de acuíferos para canales",
+        "postura": "propone",
+        "tema": "Infraestructura",
+        "dijo": "Propuso realizar estudios de acuíferos para potenciar canales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Persi Puertolas",
+        "cargo": "invitado",
+        "sobre": "ciencia y tecnología en agricultura",
+        "postura": "propone",
+        "tema": "Tecnología",
+        "dijo": "Sugirió integrar la ciencia y tecnología en leyes agrarias.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Persi Puertolas",
+        "cargo": "invitado",
+        "sobre": "inversión por impuestos en el agro",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Criticó que la inversión por impuestos ignore al agro.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Abelino Paucar Pacheco",
+        "cargo": "invitado",
+        "sobre": "implementación del Plan de Cultivo y Riego",
+        "postura": "propone",
+        "tema": "Agricultura",
+        "dijo": "Propuso implementar el Plan de Cultivo y Riego nacionalmente.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Abelino Paucar Pacheco",
+        "cargo": "invitado",
+        "sobre": "construcción de la represa de Condori",
+        "postura": "propone",
+        "tema": "Infraestructura",
+        "dijo": "Pidió construir la represa de Condori para asegurar agua.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Abelino Paucar Pacheco",
+        "cargo": "invitado",
+        "sobre": "proyectos de irrigación abandonados",
+        "postura": "en contra",
+        "tema": "Infraestructura",
+        "dijo": "Denunció el abandono de ocho proyectos de irrigación históricos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Heradio Supa Marroquín",
+        "cargo": "invitado",
+        "sobre": "destrabe de proyectos de irrigación",
+        "postura": "propone",
+        "tema": "Infraestructura",
+        "dijo": "Solicitó destrabar proyectos de irrigación mediante intervención judicial.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Heradio Supa Marroquín",
+        "cargo": "invitado",
+        "sobre": "nueva audiencia en Cotahuasi",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso realizar una nueva audiencia en la provincia de Cotahuasi.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Pedro Valdivia Góngora",
+        "cargo": "invitado",
+        "sobre": "proyecto de trasvase del río Arma",
+        "postura": "propone",
+        "tema": "Infraestructura",
+        "dijo": "Pidió presupuesto para el proyecto de trasvase del río Arma.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Pedro Valdivia Góngora",
+        "cargo": "invitado",
+        "sobre": "estado de la represa de Atata",
+        "postura": "en contra",
+        "tema": "Infraestructura",
+        "dijo": "Denunció la mala construcción de la represa de Atata.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Antonio",
+        "cargo": "ministro o autoridad",
+        "sobre": "Calidad del agua en Tambo",
+        "postura": "comenta",
+        "tema": "Ambiente",
+        "dijo": "Explicó la problemática de la calidad del agua en la cuenca del río Tambo.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Antonio",
+        "cargo": "ministro o autoridad",
+        "sobre": "Infraestructura en Pampa de Majes",
+        "postura": "comenta",
+        "tema": "Infraestructura",
+        "dijo": "Sugirió una reunión con Autodema por problemas en el túnel nueve.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Antonio",
+        "cargo": "ministro o autoridad",
+        "sobre": "Disponibilidad de agua en embalses",
+        "postura": "comenta",
+        "tema": "Agricultura",
+        "dijo": "Informó sobre los volúmenes disponibles en los embalses de Arequipa.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Antonio",
+        "cargo": "ministro o autoridad",
+        "sobre": "Módulos de riego en La Joya",
+        "postura": "comenta",
+        "tema": "Infraestructura",
+        "dijo": "Propuso conversar con los presidentes sobre los módulos de riego.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Antonio",
+        "cargo": "ministro o autoridad",
+        "sobre": "Reglamentación del canon hídrico",
+        "postura": "comenta",
+        "tema": "Tributos",
+        "dijo": "Informó que la ley del canon hídrico aún no está reglamentada.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Antonio",
+        "cargo": "ministro o autoridad",
+        "sobre": "Perforación de pozos",
+        "postura": "comenta",
+        "tema": "Agricultura",
+        "dijo": "Explicó las facilidades para la perforación de pozos mediante una resolución.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Antonio",
+        "cargo": "ministro o autoridad",
+        "sobre": "Inventario de manantiales en Cotahuasi",
+        "postura": "comenta",
+        "tema": "Agricultura",
+        "dijo": "Informó que realizarán un inventario de manantiales en las cuencas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Antonio",
+        "cargo": "ministro o autoridad",
+        "sobre": "Proyectos de irrigación judicializados",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Señaló que ciertos proyectos de irrigación se encuentran actualmente judicializados.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Antonio",
+        "cargo": "ministro o autoridad",
+        "sobre": "Construcción de la presa Arata",
+        "postura": "comenta",
+        "tema": "Infraestructura",
+        "dijo": "Indicó que la presa Arata fue construida sin las autorizaciones necesarias.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Antonio",
+        "cargo": "ministro o autoridad",
+        "sobre": "Delimitación de fajas marginales",
+        "postura": "propone",
+        "tema": "Ambiente",
+        "dijo": "Propuso realizar un plan para delimitar las fajas marginales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Juan Parreño",
+        "cargo": "invitado",
+        "sobre": "Anemia infantil en Arequipa",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Expuso la alta incidencia de anemia infantil en la región Arequipa.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Juan Parreño",
+        "cargo": "invitado",
+        "sobre": "Rol de zootecnistas en nutrición",
+        "postura": "propone",
+        "tema": "Agricultura",
+        "dijo": "Propuso integrar a los zootecnistas en proyectos de seguridad alimentaria.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Juan Parreño",
+        "cargo": "invitado",
+        "sobre": "Inversión en la actividad ganadera",
+        "postura": "comenta",
+        "tema": "Agricultura",
+        "dijo": "Denunció la baja ejecución de inversiones en la actividad ganadera.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Abelardo Mesa",
+        "cargo": "ministro o autoridad",
+        "sobre": "Decretos de urgencia por Fen",
+        "postura": "comenta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Informó sobre los decretos de urgencia para atender el Fen.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Abelardo Mesa",
+        "cargo": "ministro o autoridad",
+        "sobre": "Atención de puntos críticos",
+        "postura": "comenta",
+        "tema": "Infraestructura",
+        "dijo": "Reportó la culminación de la mayoría de puntos críticos en Arequipa.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Abelardo Mesa",
+        "cargo": "ministro o autoridad",
+        "sobre": "Estado de Majes Siguas",
+        "postura": "comenta",
+        "tema": "Infraestructura",
+        "dijo": "Informó sobre el proceso de selección del PMO para Majes Siguas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Abelardo Mesa",
+        "cargo": "ministro o autoridad",
+        "sobre": "Proyecto de la presa Arapacota",
+        "postura": "comenta",
+        "tema": "Infraestructura",
+        "dijo": "Detalló el proyecto integral de la presa Arapacota para el Valle de Tambo.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Abelardo Mesa",
+        "cargo": "ministro o autoridad",
+        "sobre": "Avance de la presa Irata",
+        "postura": "comenta",
+        "tema": "Infraestructura",
+        "dijo": "Informó que la ejecución de la presa superó el sesenta por ciento.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Renato Talavera",
+        "cargo": "ministro o autoridad",
+        "sobre": "Puntos críticos en río Chili",
+        "postura": "comenta",
+        "tema": "Infraestructura",
+        "dijo": "Complementó la información sobre la atención de puntos críticos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Renato Talavera",
+        "cargo": "ministro o autoridad",
+        "sobre": "Ejecución de puntos críticos y déficit hídrico",
+        "postura": "comenta",
+        "tema": "Agricultura",
+        "dijo": "Informó sobre la ejecución de puntos críticos y atención hídrica.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Rafael Dueñas Quispe",
+        "cargo": "invitado",
+        "sobre": "Problema de la plaga pícola",
+        "postura": "propone",
+        "tema": "Agricultura",
+        "dijo": "Pidió una reunión técnica para abordar la plaga pícola.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Cristian Aranda Vázquez",
+        "cargo": "legislador",
+        "sobre": "Mesa de trabajo sobre el fenómeno del niño",
+        "postura": "propone",
+        "tema": "Ambiente",
+        "dijo": "Convocó a una mesa de trabajo sobre el fenómeno del niño.",
+        "proyecto": "",
+        "id": "diputados:aranda vasquez"
+      },
+      {
+        "orador": "Gloria Irachi Pizarro",
+        "cargo": "legislador",
+        "sobre": "Coordinación de mesas de trabajo",
+        "postura": "comenta",
+        "tema": "Agricultura",
+        "dijo": "Manifestó su intención de coordinar nuevas mesas de trabajo.",
+        "proyecto": "",
+        "id": "diputados:hirache pizarro"
+      },
+      {
+        "orador": "Demetrio Valqui Calderón",
+        "cargo": "legislador",
+        "sobre": "Apoyo regional a proyectos agrarios",
+        "postura": "propone",
+        "tema": "Agricultura",
+        "dijo": "Ofreció apoyo regional para los proyectos de Arequipa.",
+        "proyecto": "",
+        "id": "diputados:valqui calderon"
+      },
+      {
+        "orador": "Aldo Bravo Quispe",
+        "cargo": "legislador",
+        "sobre": "Uso del ejército en obras municipales",
+        "postura": "propone",
+        "tema": "Infraestructura",
+        "dijo": "Propuso que los alcaldes realicen convenios con el ejército.",
+        "proyecto": "",
+        "id": "diputados:bravo quispe"
+      },
+      {
+        "orador": "Adrián Alvarón",
+        "cargo": "legislador",
+        "sobre": "Clausura de la audiencia pública",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Felicitó a los productores y clausuró la audiencia pública.",
+        "proyecto": "",
+        "id": "diputados:alvaron de la cruz"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=n1Fk4az0luE"
+  },
+  "fb_1145387465055665": {
+    "fecha": "2026-12-08",
+    "organo": "Comisión de Niñez y Adolescencia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Ionaterno Cero",
+        "cargo": "invitado",
+        "sobre": "Informe de fiscalización de protección de menores",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Explicó las conclusiones y recomendaciones del informe de fiscalización de la comisión.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Viviana Vellos",
+        "cargo": "legislador",
+        "sobre": "Aprobación del informe de fiscalización",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso aprobar el informe semestral de seguimiento de la resolución de fiscalización.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Patiño",
+        "cargo": "legislador",
+        "sobre": "Protección de derechos de la niñez",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Denunció las graves deficiencias del Estado en la protección de menores.",
+        "proyecto": "",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Mónica Palacios",
+        "cargo": "legislador",
+        "sobre": "Caso de los niños de las Malvinas",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Exigió un juicio político contra el ministro de Defensa por el caso Malvinas.",
+        "proyecto": "",
+        "id": "EC:palacios zambrano"
+      },
+      {
+        "orador": "Mónica Palacios",
+        "cargo": "legislador",
+        "sobre": "violencia contra niños y adolescentes",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Denunció la falta de respuesta estatal ante la violencia infantil.",
+        "proyecto": "",
+        "id": "EC:palacios zambrano"
+      },
+      {
+        "orador": "Paula Cabezas",
+        "cargo": "legislador",
+        "sobre": "caso de los cuatro chicos de las malvinas",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Relató el acoso que sufren las familias de las víctimas.",
+        "proyecto": "",
+        "id": "EC:cabezas castillo"
+      },
+      {
+        "orador": "Paula Cabezas",
+        "cargo": "legislador",
+        "sobre": "aprobación del informe semestral",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Agradeció el trabajo de los asesores técnicos en el informe.",
+        "proyecto": "",
+        "id": "EC:cabezas castillo"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1145387465055665"
+  },
+  "fb_2245283533071617": {
+    "fecha": "2026-12-07",
+    "organo": "Comisión de Desarrollo Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Carolina Alejandra Lozano Aro",
+        "cargo": "ministro o autoridad",
+        "sobre": "Impacto del fenómeno del niño",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Informó sobre las cifras de personas afectadas por la emergencia.",
+        "proyecto": "Ley de alivio financiero para el fenómeno del niño",
+        "id": null
+      },
+      {
+        "orador": "Daniel Estelmir",
+        "cargo": "ministro o autoridad",
+        "sobre": "Propuestas de infraestructura y vivienda",
+        "postura": "propone",
+        "tema": "Infraestructura",
+        "dijo": "Planteó reformas para agilizar permisos y trámites de vivienda.",
+        "proyecto": "Ley de alivio financiero para el fenómeno del niño",
+        "id": null
+      },
+      {
+        "orador": "Estefanía López",
+        "cargo": "legislador",
+        "sobre": "Complementación de incentivos de vivienda",
+        "postura": "pregunta",
+        "tema": "Construcción",
+        "dijo": "Preguntó cómo complementar los incentivos de vivienda social.",
+        "proyecto": "Ley de alivio financiero para el fenómeno del niño",
+        "id": "EC:lopez pico"
+      },
+      {
+        "orador": "Daniel Estelmir",
+        "cargo": "ministro o autoridad",
+        "sobre": "Metas de entrega de viviendas",
+        "postura": "comenta",
+        "tema": "Construcción",
+        "dijo": "Explicó la meta de entregar mil quinientas viviendas nuevas.",
+        "proyecto": "Ley de alivio financiero para el fenómeno del niño",
+        "id": null
+      },
+      {
+        "orador": "David Arias",
+        "cargo": "legislador",
+        "sobre": "Situación de Galápagos",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Pidió la reapertura de canteras y ajustes crediticios.",
+        "proyecto": "Ley de alivio financiero para el fenómeno del niño",
+        "id": "EC:arias montalvo"
+      },
+      {
+        "orador": "Valentina Santanorteaga",
+        "cargo": "legislador",
+        "sobre": "Sanciones para alcaldes",
+        "postura": "pregunta",
+        "tema": "Política y control político",
+        "dijo": "Preguntó sobre mecanismos para sancionar a autoridades locales.",
+        "proyecto": "Ley de alivio financiero para el fenómeno del niño",
+        "id": null
+      },
+      {
+        "orador": "Carolina Alejandra Lozano Aro",
+        "cargo": "ministro o autoridad",
+        "sobre": "Gestión de riesgos y sanciones",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Propuso establecer plazos y sanciones para gobiernos autónomos.",
+        "proyecto": "Ley de alivio financiero para el fenómeno del niño",
+        "id": null
+      },
+      {
+        "orador": "Mabel Méndez",
+        "cargo": "legislador",
+        "sobre": "Reformas de seguridad social",
+        "postura": "en contra",
+        "tema": "Pensiones",
+        "dijo": "Rechazó la inclusión de reformas de seguridad social.",
+        "proyecto": "Ley de alivio financiero para el fenómeno del niño",
+        "id": "EC:mendez rojas"
+      },
+      {
+        "orador": "Mabel Mendez",
+        "cargo": "legislador",
+        "sobre": "proyecto de alivio financiero",
+        "postura": "en contra",
+        "tema": "Pensiones",
+        "dijo": "Cuestionó las reformas al IESS en el proyecto de alivio financiero.",
+        "proyecto": "Alivio financiero",
+        "id": "EC:mendez rojas"
+      },
+      {
+        "orador": "Carolina Alejandra Lozano Aro",
+        "cargo": "ministro o autoridad",
+        "sobre": "cifras de la gestión de riesgos",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Defendió las cifras de la Secretaría de Gestión de Riesgos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Mabel Mendez",
+        "cargo": "legislador",
+        "sobre": "gestión en San Vicente",
+        "postura": "en contra",
+        "tema": "Otros",
+        "dijo": "Denunció el incumplimiento de alcaldes en San Vicente.",
+        "proyecto": "",
+        "id": "EC:mendez rojas"
+      },
+      {
+        "orador": "Diego Franco",
+        "cargo": "legislador",
+        "sobre": "ausencia de oposición en Manabí",
+        "postura": "en contra",
+        "tema": "Otros",
+        "dijo": "Denunció la ausencia de legisladores de oposición en Manabí.",
+        "proyecto": "",
+        "id": "EC:franco hanze"
+      },
+      {
+        "orador": "Manuel Tapia",
+        "cargo": "legislador",
+        "sobre": "alivio para productores de El Oro",
+        "postura": "con observaciones",
+        "tema": "Agricultura",
+        "dijo": "Propuso créditos para los productores de El Oro.",
+        "proyecto": "",
+        "id": "EC:quintana tapia"
+      },
+      {
+        "orador": "Daniel Elmir",
+        "cargo": "ministro o autoridad",
+        "sobre": "vivienda en Galápagos",
+        "postura": "comenta",
+        "tema": "Construcción",
+        "dijo": "Respaldó las soluciones habitacionales en Galápagos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Diego Salas",
+        "cargo": "legislador",
+        "sobre": "recursos del COE nacional",
+        "postura": "pregunta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Preguntó sobre los recursos del COE nacional.",
+        "proyecto": "",
+        "id": "EC:salas barriga"
+      },
+      {
+        "orador": "Carolina Alejandra Lozano Aro",
+        "cargo": "ministro o autoridad",
+        "sobre": "presupuesto de la Secretaría de Riesgos",
+        "postura": "comenta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Defendió la gestión de la Secretaría de Gestión de Riesgos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Mónica Alemán",
+        "cargo": "legislador",
+        "sobre": "carga tributaria y subsidiaridad",
+        "postura": "en contra",
+        "tema": "Tributos",
+        "dijo": "Cuestionó la carga tributaria y la subsidiaridad estatal.",
+        "proyecto": "",
+        "id": "EC:aleman marmol"
+      },
+      {
+        "orador": "Carolina Alejandra Lozano Aro",
+        "cargo": "ministro o autoridad",
+        "sobre": "aplicación de la subsidiaridad",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Defendió la actuación del gobierno mediante la subsidiaridad.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Representante del Ministerio de Desarrollo Económico y Productivo",
+        "cargo": "ministro o autoridad",
+        "sobre": "impacto en el sector productivo",
+        "postura": "comenta",
+        "tema": "Agricultura",
+        "dijo": "Respaldó la atención al sector productivo ecuatoriano.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Representante del Ministerio de Desarrollo Económico y Productivo",
+        "cargo": "ministro o autoridad",
+        "sobre": "Ley de alivio financiero por el Niño",
+        "postura": "a favor",
+        "tema": "Banca",
+        "dijo": "Defendió la aprobación de la ley de alivio financiero.",
+        "proyecto": "Ley de alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Representante del Ministerio de Salud Pública",
+        "cargo": "ministro o autoridad",
+        "sobre": "Modificación del artículo 7 de la ley",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Propuso incluir el servicio de agua potable en la ley.",
+        "proyecto": "Ley de alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Representante del Ministerio de Trabajo y Desarrollo Humano",
+        "cargo": "ministro o autoridad",
+        "sobre": "Atención de afectaciones por fenómeno del Niño",
+        "postura": "comenta",
+        "tema": "Trabajo",
+        "dijo": "Respaldó la atención de los damnificados en territorio.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Milton Aguas",
+        "cargo": "legislador",
+        "sobre": "Alivio financiero y necesidades de Galápagos",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Pidió considerar el alto costo de vida en Galápagos.",
+        "proyecto": "Ley de alivio financiero",
+        "id": "EC:aguas flores"
+      },
+      {
+        "orador": "Luis Fernando Molina",
+        "cargo": "legislador",
+        "sobre": "Evaluación agropecuaria y deuda con el IESS",
+        "postura": "pregunta",
+        "tema": "Agricultura",
+        "dijo": "Preguntó sobre la deuda del gobierno con el IESS.",
+        "proyecto": "",
+        "id": "EC:molina onofa"
+      },
+      {
+        "orador": "Representante del Ministerio de Desarrollo Económico y Productivo",
+        "cargo": "ministro o autoridad",
+        "sobre": "Medidas de mitigación para el sector agropecuario",
+        "postura": "comenta",
+        "tema": "Agricultura",
+        "dijo": "Respaldó el uso de subsidios y seguros agrícolas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Autoridad del Ministerio de Desarrollo Económico y Productivo",
+        "cargo": "ministro o autoridad",
+        "sobre": "Medidas ante el fenómeno del niño",
+        "postura": "comenta",
+        "tema": "Agricultura",
+        "dijo": "Informó sobre la entrega de subsidios y kits agrícolas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Autoridad del Ministerio de Salud Pública",
+        "cargo": "ministro o autoridad",
+        "sobre": "Atención ante el fenómeno del niño",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Aseguró la distribución de suministros en zonas afectadas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Autoridad del Ministerio de Salud Pública",
+        "cargo": "ministro o autoridad",
+        "sobre": "Compromiso sanitario en el territorio",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Ratificó el compromiso de garantizar la salud pública.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Estefanía López",
+        "cargo": "legislador",
+        "sobre": "Ley de alivio financiero",
+        "postura": "pregunta",
+        "tema": "Banca",
+        "dijo": "Preguntó cómo la ley ayuda sin arriesgar finanzas.",
+        "proyecto": "",
+        "id": "EC:lopez pico"
+      },
+      {
+        "orador": "Autoridad del Ministerio de Desarrollo Económico y Productivo",
+        "cargo": "ministro o autoridad",
+        "sobre": "Funcionamiento del diferimiento crediticio",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Explicó que el diferimiento crediticio es una medida preventiva.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Cristian Arias",
+        "cargo": "ministro o autoridad",
+        "sobre": "Plan de contingencia por lluvias",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Presentó el plan de contingencia para la salud.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Asambleísta Jalarcón",
+        "cargo": "legislador",
+        "sobre": "Gestión ante el fenómeno del niño",
+        "postura": "en contra",
+        "tema": "Otros",
+        "dijo": "Criticó la falta de planes en gobiernos locales.",
+        "proyecto": "",
+        "id": "EC:alarcon bueno"
+      },
+      {
+        "orador": "Presidenta de la Comisión",
+        "cargo": "legislador",
+        "sobre": "Conclusiones de la sesión",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Resumió las conclusiones de la comisión sobre la emergencia.",
+        "proyecto": "",
+        "id": "EC:de la"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=2245283533071617"
   }
 }
