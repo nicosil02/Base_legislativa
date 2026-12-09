@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "iyEO8b-JAwQ",
   "GTShjieQP9Q",
   "e27sj3LJjQ0",
   "kuM7UI39IxA",
@@ -299,17 +298,10 @@
   "fb_1496141432444020",
   "fb_1569416731911827",
   "fb_2549812112214060",
-  "o_ed86eoVCQ"
+  "o_ed86eoVCQ",
+  "rM8j845yOKY"
  ],
  "sesiones": [
-  {
-   "id": "iyEO8b-JAwQ",
-   "titulo": "🔴EN VIVO:Audiencia pública descentralizada de la Comisión de Energía y minas (Diputados) | 13/10/26",
-   "tipo": "Comision: Energia Y Minas",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=iyEO8b-JAwQ",
-   "visto_at": "2026-10-13T16:20:50Z"
-  },
   {
    "id": "GTShjieQP9Q",
    "titulo": "Sesión No. 129-AN-2025-2029 del pleno de la Asamblea Nacional",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=o_ed86eoVCQ",
    "visto_at": "2026-12-09T15:23:06Z"
+  },
+  {
+   "id": "rM8j845yOKY",
+   "titulo": "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados l 09 DE DICIEMBRE DEL 2026",
+   "tipo": "Pleno: Diputados",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=rM8j845yOKY",
+   "visto_at": "2026-12-09T20:06:54Z"
   }
  ],
  "avisado": {
