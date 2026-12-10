@@ -1,7 +1,5 @@
 {
  "alertados": [
-  "oRd4w7fIewo",
-  "Gj8Xusw0Vnc",
   "v9GiYDQ1Nw8",
   "xYH34kbaFJ8",
   "eyTg_e4hbjA",
@@ -299,25 +297,11 @@
   "adxFiQbxA_g",
   "fb_1961448471505833",
   "vhMgDJ34EG8",
-  "cWmF6o_BxGM"
+  "cWmF6o_BxGM",
+  "fb_1470050477957322",
+  "yXuhlvbx_Pw"
  ],
  "sesiones": [
-  {
-   "id": "oRd4w7fIewo",
-   "titulo": "🔴EN VIVO: Mesa de trabajo: Enfermedades raras y de alto costo  | 15/10/2026",
-   "tipo": "Comision: Mesa de trabajo Salud",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=oRd4w7fIewo",
-   "visto_at": "2026-10-15T19:16:32Z"
-  },
-  {
-   "id": "Gj8Xusw0Vnc",
-   "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado | 15/10/2026",
-   "tipo": "Comision: Constitucion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=Gj8Xusw0Vnc",
-   "visto_at": "2026-10-15T22:08:50Z"
-  },
   {
    "id": "v9GiYDQ1Nw8",
    "titulo": "🔴EN VIVO: Comisión de Presupuesto y Cuenta General de la República | 16/10/2026",
@@ -2701,6 +2685,22 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=cWmF6o_BxGM",
    "visto_at": "2026-12-10T15:01:05Z"
+  },
+  {
+   "id": "fb_1470050477957322",
+   "titulo": "SESIÓN ORDINARIA NRO. 2025-2027-100 DE LA COMISIÓN ESPECIALIZADA PERMANENTE DE EDUCACIÓN - MODALIDAD VIRTUAL",
+   "tipo": "Comision: Educación (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1470050477957322",
+   "visto_at": "2026-12-10T15:17:57Z"
+  },
+  {
+   "id": "yXuhlvbx_Pw",
+   "titulo": "🔴EN VIVO: Sesión de la Comisión de Justicia y Derechos Humanos del Senado de la República | 10/12/26",
+   "tipo": "Comision: Justicia",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=yXuhlvbx_Pw",
+   "visto_at": "2026-12-10T15:18:59Z"
   }
  ],
  "avisado": {
