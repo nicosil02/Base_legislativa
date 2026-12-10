@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "8kasJA2x5GQ",
   "Gk2Nok9Chtw",
   "uAeYokHjLzA",
   "vl4EjrTtzIQ",
@@ -299,17 +298,10 @@
   "fb_3081642485515983",
   "fb_2300528050679394",
   "fb_1219084917112645",
-  "fb_4168078900163468"
+  "fb_4168078900163468",
+  "LwgnUZ638uQ"
  ],
  "sesiones": [
-  {
-   "id": "8kasJA2x5GQ",
-   "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado | 19/10/2026",
-   "tipo": "Comision: Constitucion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=8kasJA2x5GQ",
-   "visto_at": "2026-10-19T16:07:39Z"
-  },
   {
    "id": "Gk2Nok9Chtw",
    "titulo": "🔴EN VIVO: Comisión de Defensa del Consumidor y Regulación de los Servicios Públicos | 19/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=4168078900163468",
    "visto_at": "2026-12-10T18:05:41Z"
+  },
+  {
+   "id": "LwgnUZ638uQ",
+   "titulo": "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados l 10 DE DICIEMBRE DEL 2026",
+   "tipo": "Pleno: Diputados",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=LwgnUZ638uQ",
+   "visto_at": "2026-12-10T20:13:06Z"
   }
  ],
  "avisado": {
