@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "e27sj3LJjQ0",
   "kuM7UI39IxA",
   "R5cUYC-e7dk",
   "F_GAByuRCYY",
@@ -299,17 +298,10 @@
   "fb_2549812112214060",
   "o_ed86eoVCQ",
   "rM8j845yOKY",
-  "fb_1583936226874381"
+  "fb_1583936226874381",
+  "WcmSdjWThk4"
  ],
  "sesiones": [
-  {
-   "id": "e27sj3LJjQ0",
-   "titulo": "🔴EN VIVO: Mesa de trabajo sobre “Mejoras en la atención, de los servicios de salud de Essalud”",
-   "tipo": "Comision: Mesa de trabajo Salud",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=e27sj3LJjQ0",
-   "visto_at": "2026-10-14T16:31:04Z"
-  },
   {
    "id": "kuM7UI39IxA",
    "titulo": "Sesiòn descentralizada de la Comisiòn de Desarrollo Agrario de la Cámara de Diputados l 15/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1583936226874381",
    "visto_at": "2026-12-09T21:27:05Z"
+  },
+  {
+   "id": "WcmSdjWThk4",
+   "titulo": "Comisión de Economía, Banca, Finanzas e Inteligencia Financiera l 10/12/2026",
+   "tipo": "Comision: Economia",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=WcmSdjWThk4",
+   "visto_at": "2026-12-10T13:30:05Z"
   }
  ],
  "avisado": {
