@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "kuM7UI39IxA",
   "R5cUYC-e7dk",
   "F_GAByuRCYY",
   "1Xnv6hHYipQ",
@@ -299,17 +298,10 @@
   "o_ed86eoVCQ",
   "rM8j845yOKY",
   "fb_1583936226874381",
-  "WcmSdjWThk4"
+  "WcmSdjWThk4",
+  "adxFiQbxA_g"
  ],
  "sesiones": [
-  {
-   "id": "kuM7UI39IxA",
-   "titulo": "Sesiòn descentralizada de la Comisiòn de Desarrollo Agrario de la Cámara de Diputados l 15/10/2026",
-   "tipo": "Comision: Agrario",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=kuM7UI39IxA",
-   "visto_at": "2026-10-15T14:41:36Z"
-  },
   {
    "id": "R5cUYC-e7dk",
    "titulo": "Sesión No. 130-AN-2025-2029 del pleno de la Asamblea Nacional",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=WcmSdjWThk4",
    "visto_at": "2026-12-10T13:30:05Z"
+  },
+  {
+   "id": "adxFiQbxA_g",
+   "titulo": "Comisión de Educación, Cultura Y Deporte | 10/12/2026",
+   "tipo": "Comision: Cultura",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=adxFiQbxA_g",
+   "visto_at": "2026-12-10T13:35:17Z"
   }
  ],
  "avisado": {
