@@ -10729,5 +10729,102 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=vhMgDJ34EG8"
+  },
+  "fb_1470050477957322": {
+    "fecha": "2026-12-10",
+    "organo": "Comisión de Educación",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Naila Victoria Quintana Tapia",
+        "cargo": "legislador",
+        "sobre": "Uso de infraestructura educativa pública",
+        "postura": "propone",
+        "tema": "Educación",
+        "dijo": "Propuso reformar la LOEI para el aprovechamiento de infraestructura educativa.",
+        "proyecto": "48-7800",
+        "id": "EC:quintana tapia"
+      },
+      {
+        "orador": "Cecilia Baltazar",
+        "cargo": "legislador",
+        "sobre": "Unificación de proyectos de reforma a la LOEI",
+        "postura": "propone",
+        "tema": "Educación",
+        "dijo": "Propuso unificar los proyectos de reforma de la LOEI.",
+        "proyecto": "",
+        "id": "EC:baltazar yucailla"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1470050477957322"
+  },
+  "fb_3081642485515983": {
+    "fecha": "2026-12-10",
+    "organo": "Comisión de Justicia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Diego Martínez Godoy",
+        "cargo": "invitado",
+        "sobre": "Proyecto de Ley de Recuperación Productiva y Territorial",
+        "postura": "propone",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Propuso incluir el enfoque territorial en la Ley de Recuperación Productiva y Territorial.",
+        "proyecto": "Ley de Recuperación Productiva y Territorial",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=3081642485515983"
+  },
+  "fb_1496141432444020": {
+    "fecha": "2026-12-09",
+    "organo": "Comisión de Derecho a la Salud",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Jesús Vinicio Garamina",
+        "cargo": "invitado",
+        "sobre": "proyecto de ley de la eutanasia",
+        "postura": "con observaciones",
+        "tema": "Salud",
+        "dijo": "Propuso limitar la objeción de conciencia al personal médico directo.",
+        "proyecto": "Proyecto de Ley Orgánica de la Eutanasia",
+        "id": null
+      },
+      {
+        "orador": "Daisy Patricia Tenelanda Kishpi",
+        "cargo": "invitado",
+        "sobre": "proyecto de ley de la eutanasia",
+        "postura": "con observaciones",
+        "tema": "Salud",
+        "dijo": "Sugirió crear un registro nacional de profesionales para la eutanasia.",
+        "proyecto": "Proyecto de Ley Orgánica de la Eutanasia",
+        "id": null
+      },
+      {
+        "orador": "Fabricio Tamayo",
+        "cargo": "legislador",
+        "sobre": "solución técnica para la eutanasia",
+        "postura": "pregunta",
+        "tema": "Salud",
+        "dijo": "Preguntó a los expertos cuál es la solución técnica.",
+        "proyecto": "Proyecto de Ley Orgánica de la Eutanasia",
+        "id": "EC:tamayo trivino"
+      },
+      {
+        "orador": "Asambleísta de la Cricina",
+        "cargo": "legislador",
+        "sobre": "objeción de conciencia y tiempos médicos",
+        "postura": "pregunta",
+        "tema": "Salud",
+        "dijo": "Consultó sobre la ambigüedad de la objeción de conciencia.",
+        "proyecto": "Proyecto de Ley Orgánica de la Eutanasia",
+        "id": "EC:de la"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1496141432444020"
   }
 }
