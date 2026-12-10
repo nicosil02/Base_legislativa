@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "1Xnv6hHYipQ",
   "oRd4w7fIewo",
   "Gj8Xusw0Vnc",
   "v9GiYDQ1Nw8",
@@ -299,17 +298,10 @@
   "WcmSdjWThk4",
   "adxFiQbxA_g",
   "fb_1961448471505833",
-  "vhMgDJ34EG8"
+  "vhMgDJ34EG8",
+  "cWmF6o_BxGM"
  ],
  "sesiones": [
-  {
-   "id": "1Xnv6hHYipQ",
-   "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado | 15/10/2026",
-   "tipo": "Comision: Constitucion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=1Xnv6hHYipQ",
-   "visto_at": "2026-10-15T16:20:38Z"
-  },
   {
    "id": "oRd4w7fIewo",
    "titulo": "🔴EN VIVO: Mesa de trabajo: Enfermedades raras y de alto costo  | 15/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=vhMgDJ34EG8",
    "visto_at": "2026-12-10T14:12:16Z"
+  },
+  {
+   "id": "cWmF6o_BxGM",
+   "titulo": "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados l 10 DE DICIEMBRE DEL 2026",
+   "tipo": "Pleno: Diputados",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=cWmF6o_BxGM",
+   "visto_at": "2026-12-10T15:01:05Z"
   }
  ],
  "avisado": {
