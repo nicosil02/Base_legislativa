@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "xYH34kbaFJ8",
   "eyTg_e4hbjA",
   "wvYF_OCf-8M",
   "8kasJA2x5GQ",
@@ -299,17 +298,10 @@
   "cWmF6o_BxGM",
   "fb_1470050477957322",
   "yXuhlvbx_Pw",
-  "fb_3081642485515983"
+  "fb_3081642485515983",
+  "fb_2300528050679394"
  ],
  "sesiones": [
-  {
-   "id": "xYH34kbaFJ8",
-   "titulo": "🔴EN VIVO: Comisión de Medio Ambiente y Sostenibilidad de la Cámara de Diputados | 19/10/2026",
-   "tipo": "Comision: Medio Ambiente",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=xYH34kbaFJ8",
-   "visto_at": "2026-10-19T14:04:00Z"
-  },
   {
    "id": "eyTg_e4hbjA",
    "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 19/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=3081642485515983",
    "visto_at": "2026-12-10T16:05:11Z"
+  },
+  {
+   "id": "fb_2300528050679394",
+   "titulo": "SESIÓN ORDINARIA NRO. 2025-2027-101 DE LA COMISIÓN ESPECIALIZADA PERMANENTE DE EDUCACIÓN - MODALIDAD VIRTUAL",
+   "tipo": "Comision: Educación (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=2300528050679394",
+   "visto_at": "2026-12-10T16:45:50Z"
   }
  ],
  "avisado": {
