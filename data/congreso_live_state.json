@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "wvYF_OCf-8M",
   "8kasJA2x5GQ",
   "Gk2Nok9Chtw",
   "uAeYokHjLzA",
@@ -299,17 +298,10 @@
   "yXuhlvbx_Pw",
   "fb_3081642485515983",
   "fb_2300528050679394",
-  "fb_1219084917112645"
+  "fb_1219084917112645",
+  "fb_4168078900163468"
  ],
  "sesiones": [
-  {
-   "id": "wvYF_OCf-8M",
-   "titulo": "Continuación de la Sesión No. 131-AN-2025-2029 del pleno de la Asamblea Nacional",
-   "tipo": "Pleno: Asamblea Nacional (EC)",
-   "pais": "EC",
-   "url": "https://www.youtube.com/watch?v=wvYF_OCf-8M",
-   "visto_at": "2026-10-19T14:48:56Z"
-  },
   {
    "id": "8kasJA2x5GQ",
    "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado | 19/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1219084917112645",
    "visto_at": "2026-12-10T17:17:54Z"
+  },
+  {
+   "id": "fb_4168078900163468",
+   "titulo": "CONTINUACIÓN DE LA SESIÓN Nro. 158 CEPPINNA-2025-2027",
+   "tipo": "Comision: Niñez y Adolescencia (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=4168078900163468",
+   "visto_at": "2026-12-10T18:05:41Z"
   }
  ],
  "avisado": {
