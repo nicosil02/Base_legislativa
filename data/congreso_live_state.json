@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "eyTg_e4hbjA",
   "wvYF_OCf-8M",
   "8kasJA2x5GQ",
   "Gk2Nok9Chtw",
@@ -299,17 +298,10 @@
   "fb_1470050477957322",
   "yXuhlvbx_Pw",
   "fb_3081642485515983",
-  "fb_2300528050679394"
+  "fb_2300528050679394",
+  "fb_1219084917112645"
  ],
  "sesiones": [
-  {
-   "id": "eyTg_e4hbjA",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 19/10/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=eyTg_e4hbjA",
-   "visto_at": "2026-10-19T14:07:05Z"
-  },
   {
    "id": "wvYF_OCf-8M",
    "titulo": "Continuación de la Sesión No. 131-AN-2025-2029 del pleno de la Asamblea Nacional",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=2300528050679394",
    "visto_at": "2026-12-10T16:45:50Z"
+  },
+  {
+   "id": "fb_1219084917112645",
+   "titulo": "Sesión Nº130",
+   "tipo": "Comision: Transparencia y Participación Ciudadana (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1219084917112645",
+   "visto_at": "2026-12-10T17:17:54Z"
   }
  ],
  "avisado": {
