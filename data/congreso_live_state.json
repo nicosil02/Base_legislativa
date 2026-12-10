@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "F_GAByuRCYY",
   "1Xnv6hHYipQ",
   "oRd4w7fIewo",
   "Gj8Xusw0Vnc",
@@ -299,17 +298,10 @@
   "fb_1583936226874381",
   "WcmSdjWThk4",
   "adxFiQbxA_g",
-  "fb_1961448471505833"
+  "fb_1961448471505833",
+  "vhMgDJ34EG8"
  ],
  "sesiones": [
-  {
-   "id": "F_GAByuRCYY",
-   "titulo": "🔴EN VIVO: Comisión de Desarrollo Agrario de la Cámara de Diputados l 15/10/2026",
-   "tipo": "Comision: Agrario",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=F_GAByuRCYY",
-   "visto_at": "2026-10-15T15:17:44Z"
-  },
   {
    "id": "1Xnv6hHYipQ",
    "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado | 15/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1961448471505833",
    "visto_at": "2026-12-10T14:10:14Z"
+  },
+  {
+   "id": "vhMgDJ34EG8",
+   "titulo": "🔴EN VIVO: Comisión de Defensa Nacional y Orden Interno de la Cámara de Diputados | 10/12/2026",
+   "tipo": "Comision: Defensa Nacional",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=vhMgDJ34EG8",
+   "visto_at": "2026-12-10T14:12:16Z"
   }
  ],
  "avisado": {
