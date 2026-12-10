@@ -1,13 +1,4 @@
 {
-  "sin_correr:Backfill automatico (sesiones perdidas)": "Backfill automatico (sesiones perdidas): no corre desde 09/12 12:50 (tocaba 09/12 13:20)",
-  "sin_correr:Actualizar Ecuador (CSV + documentos)": "Actualizar Ecuador (CSV + documentos): no corre desde 09/12 11:13 (tocaba 09/12 16:00)",
-  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 09/12 06:54 (tocaba 09/12 16:40)",
-  "sin_correr:Votaciones Pleno bicameral (OCR de escaneados)": "Votaciones Pleno bicameral (OCR de escaneados): no corre desde 08/12 18:42 (tocaba 09/12 07:30)",
-  "_desde": {
-    "sin_correr:Backfill automatico (sesiones perdidas)": "09/12",
-    "sin_correr:Actualizar Ecuador (CSV + documentos)": "09/12",
-    "sin_correr:Quien habla (transcripciones por turnos)": "09/12",
-    "sin_correr:Votaciones Pleno bicameral (OCR de escaneados)": "09/12"
-  },
+  "_desde": {},
   "_recordado": "2026-12-08"
 }
