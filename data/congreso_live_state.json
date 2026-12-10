@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "R5cUYC-e7dk",
   "F_GAByuRCYY",
   "1Xnv6hHYipQ",
   "oRd4w7fIewo",
@@ -299,17 +298,10 @@
   "rM8j845yOKY",
   "fb_1583936226874381",
   "WcmSdjWThk4",
-  "adxFiQbxA_g"
+  "adxFiQbxA_g",
+  "fb_1961448471505833"
  ],
  "sesiones": [
-  {
-   "id": "R5cUYC-e7dk",
-   "titulo": "Sesión No. 130-AN-2025-2029 del pleno de la Asamblea Nacional",
-   "tipo": "Pleno: Asamblea Nacional (EC)",
-   "pais": "EC",
-   "url": "https://www.youtube.com/watch?v=R5cUYC-e7dk",
-   "visto_at": "2026-10-15T15:15:42Z"
-  },
   {
    "id": "F_GAByuRCYY",
    "titulo": "🔴EN VIVO: Comisión de Desarrollo Agrario de la Cámara de Diputados l 15/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=adxFiQbxA_g",
    "visto_at": "2026-12-10T13:35:17Z"
+  },
+  {
+   "id": "fb_1961448471505833",
+   "titulo": "Sesión Nro. 2025-2027-147 de la Comisión de Régimen Económico y Tributario y su Regulación y Control",
+   "tipo": "Comision: Régimen Económico (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1961448471505833",
+   "visto_at": "2026-12-10T14:10:14Z"
   }
  ],
  "avisado": {
