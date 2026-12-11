@@ -12224,5 +12224,142 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=1z5x6j2wuKg"
+  },
+  "fb_1113838278334237": {
+    "fecha": "2026-12-11",
+    "organo": "Comisión de Justicia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Camila León",
+        "cargo": "legislador",
+        "sobre": "reforma al Código Orgánico General de Procesos",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso reformas al Código Orgánico General de Procesos para mejorar la tutela judicial.",
+        "proyecto": "Reforma al COGEP",
+        "id": "EC:leon cueva"
+      },
+      {
+        "orador": "Marco Olmedo Arias",
+        "cargo": "legislador",
+        "sobre": "unificación de proyectos de reforma al COGEP",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso unificar los proyectos de reforma al Código Orgánico General de Procesos.",
+        "proyecto": "Reforma al COGEP",
+        "id": "EC:olmedo arias"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1113838278334237"
+  },
+  "JWYoGz1ikNE": {
+    "fecha": "2026-12-11",
+    "organo": "Comisión de Justicia",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Figuaro Riva de Neira",
+        "cargo": "legislador",
+        "sobre": "modificación de la extinción de dominio",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Defendió la autonomía relativa del proceso de extinción de dominio.",
+        "proyecto": "PL 24-2026-2031",
+        "id": null
+      },
+      {
+        "orador": "Alejandro Aguinaga",
+        "cargo": "legislador",
+        "sobre": "modificaciones al predictamen de extinción de dominio",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Solicitó debatir las modificaciones antes de la votación.",
+        "proyecto": "PL 24-2026-2031",
+        "id": "senado:aguinaga recuenco"
+      },
+      {
+        "orador": "Alejandro Aguinaga",
+        "cargo": "legislador",
+        "sobre": "prohibición de venta de bienes incautados",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso prohibir la venta de bienes incautados.",
+        "proyecto": "PL 24-2026-2031",
+        "id": "senado:aguinaga recuenco"
+      },
+      {
+        "orador": "Iber Maraví",
+        "cargo": "legislador",
+        "sobre": "autonomía y prescripción del proceso",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Cuestionó la autonomía relativa y la prescripción.",
+        "proyecto": "PL 24-2026-2031",
+        "id": "senado:maravi olarte"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=JWYoGz1ikNE"
+  },
+  "fb_28564070726599607": {
+    "fecha": "2026-12-11",
+    "organo": "Comisión de Régimen Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Estefanía Paola Ordóñez Coronel",
+        "cargo": "invitado",
+        "sobre": "Proyecto de Ley Reformatoria Ley 047",
+        "postura": "con observaciones",
+        "tema": "Energía",
+        "dijo": "Pidió ajustes a la reforma para incluir más hidroeléctricas y reducir informes.",
+        "proyecto": "Ley 047",
+        "id": null
+      },
+      {
+        "orador": "Rodrigo Vicente López",
+        "cargo": "invitado",
+        "sobre": "Proyecto de Ley Reformatoria Ley 047",
+        "postura": "a favor",
+        "tema": "Energía",
+        "dijo": "Propuso ampliar la base de cálculo incluyendo las centrales Masar y Sopladora.",
+        "proyecto": "Ley 047",
+        "id": null
+      },
+      {
+        "orador": "San Luis Teacocas",
+        "cargo": "legislador",
+        "sobre": "Proyecto de Ley Reformatoria Ley 047",
+        "postura": "a favor",
+        "tema": "Energía",
+        "dijo": "Respaldó el proyecto de ley para las provincias.",
+        "proyecto": "Ley 047",
+        "id": null
+      },
+      {
+        "orador": "David Rigoberto Romero Valdez",
+        "cargo": "invitado",
+        "sobre": "Proyecto de Ley Reformatoria Ley 047",
+        "postura": "a favor",
+        "tema": "Energía",
+        "dijo": "Pidió la inclusión de las centrales Masar y Sopladora en la ley.",
+        "proyecto": "Ley 047",
+        "id": null
+      },
+      {
+        "orador": "Fernando Salazar",
+        "cargo": "invitado",
+        "sobre": "Proyecto de Ley Reformatoria Ley 047",
+        "postura": "a favor",
+        "tema": "Energía",
+        "dijo": "Respaldó la participación de los representantes de los territorios.",
+        "proyecto": "Ley 047",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=28564070726599607"
   }
 }
