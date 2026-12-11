@@ -20443,5 +20443,802 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=zIgPORESkkQ"
+  },
+  "zax-bNR90D0": {
+    "fecha": "2026-10-20",
+    "organo": "Comisión de Salud",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Auton Rosas",
+        "cargo": "ministro o autoridad",
+        "sobre": "Articulación del sistema de gestión de riesgos",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Explicó la articulación entre el MINSA e INDECI.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Luis Dayer Fernández",
+        "cargo": "ministro o autoridad",
+        "sobre": "Riesgos del fenómeno El Niño",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Informó sobre un fenómeno de magnitud extraordinaria.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Luis Dayer Fernández",
+        "cargo": "ministro o autoridad",
+        "sobre": "Situación epidemiológica del dengue",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Informó sobre los 62,000 casos de dengue.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Luis Dayer Fernández",
+        "cargo": "ministro o autoridad",
+        "sobre": "Presupuesto adicional para contingencias",
+        "postura": "propone",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Pidió 163 millones de soles para contingencias.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Gustavo Sarriales",
+        "cargo": "invitado",
+        "sobre": "Preparación de la red asistencial",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Informó la magnitud inédita del fenómeno.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Gustavo Sarria",
+        "cargo": "invitado",
+        "sobre": "Respuesta sanitaria ante el fenómeno del niño",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Informó sobre las estrategias de mantenimiento y articulación ante el fenómeno del niño.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Johnny Manuel Ueta Núñez",
+        "cargo": "ministro o autoridad",
+        "sobre": "Gestión de salud y prevención en Lambayeque",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Detalló la implementación de centros modulares y la gestión del dengue en Lambayeque.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "José Nisama Elías",
+        "cargo": "ministro o autoridad",
+        "sobre": "Situación epidemiológica y plan en Piura",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Presentó el estado epidemiológico y el plan de respuesta en Piura.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Pascual Nisama",
+        "cargo": "autoridad",
+        "sobre": "Situación sanitaria de la región Piura",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Informó sobre los casos de dengue y sarampión en la región Piura.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "María de los Ángeles Choquehuaco",
+        "cargo": "autoridad",
+        "sobre": "Brote de sarampión en Arequipa",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Detalló las medidas de control y vacunación contra el sarampión en Arequipa.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Omar Neira",
+        "cargo": "invitado",
+        "sobre": "Riesgos sanitarios por el fenómeno del Niño",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Propuso fortalecer la atención primaria y la gestión del agua.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Magali Blas",
+        "cargo": "invitado",
+        "sobre": "acciones del Colegio Médico ante el Niño",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Informó sobre las acciones del Colegio Médico ante el fenómeno.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Aníbal Velázquez",
+        "cargo": "invitado",
+        "sobre": "recomendaciones ante el fenómeno del Niño",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Propuso que el Ministerio de Salud gestione la emergencia.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Eduardo Ortiz",
+        "cargo": "invitado",
+        "sobre": "continuidad de los servicios de salud",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Propuso medidas para garantizar la continuidad de la salud.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Jane J. Torres",
+        "cargo": "invitado",
+        "sobre": "difusión sobre el fenómeno del Niño",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Informó sobre la disponibilidad de canales de difusión pública.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Miguel Huamán",
+        "cargo": "legislador",
+        "sobre": "compromisos ante el fenómeno del Niño",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Pidió establecer una matriz de medidas con plazos.",
+        "proyecto": "",
+        "id": "diputados:huaman cornejo"
+      },
+      {
+        "orador": "Susana Matute",
+        "cargo": "legislador",
+        "sobre": "cierre de la conferencia sobre salud",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Propuso articular todos los sistemas de salud del Estado.",
+        "proyecto": "",
+        "id": "senado:matute charun"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=zax-bNR90D0"
+  },
+  "Gk2Nok9Chtw": {
+    "fecha": "2026-10-20",
+    "organo": "Comisión de Defensa del Consumidor",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Carlos Yalta",
+        "cargo": "legislador",
+        "sobre": "El estado del puente Chancay",
+        "postura": "propone",
+        "tema": "Infraestructura",
+        "dijo": "Denunció el mal estado del puente Chancay y pidió información al MTC.",
+        "proyecto": "",
+        "id": "diputados:yalta sotelo"
+      },
+      {
+        "orador": "Oswar",
+        "cargo": "legislador",
+        "sobre": "Situación del Hospital Amazónico",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Denunció el desabastecimiento de medicinas y pidió citar al director regional.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Luis Quispe",
+        "cargo": "legislador",
+        "sobre": "Riesgo de puentes concesionados",
+        "postura": "comenta",
+        "tema": "Transporte",
+        "dijo": "Informó sobre el riesgo de los puentes en las carreteras concesionadas.",
+        "proyecto": "",
+        "id": "diputados:quispe candia"
+      },
+      {
+        "orador": "Columbus",
+        "cargo": "legislador",
+        "sobre": "Proyecto de medicamentos justos",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Solicitó que el proyecto de medicamentos justos sea derivado a su comisión.",
+        "proyecto": "Medicamentos Justos",
+        "id": "diputados:columbus murata"
+      },
+      {
+        "orador": "Gladis",
+        "cargo": "legislador",
+        "sobre": "Agua en comisaría de Jicamarca",
+        "postura": "propone",
+        "tema": "Saneamiento",
+        "dijo": "Pidió el seguimiento de la conexión de agua para la comisaría de Jicamarca.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ángel Bodilla",
+        "cargo": "legislador",
+        "sobre": "Gestión de quejas en Sedapal",
+        "postura": "propone",
+        "tema": "Saneamiento",
+        "dijo": "Sugirió solicitar a Sedapal información sobre la resolución de quejas.",
+        "proyecto": "",
+        "id": "senado:ventura angel"
+      },
+      {
+        "orador": "Barbán",
+        "cargo": "legislador",
+        "sobre": "Tasas en aeropuerto Jorge Chávez",
+        "postura": "propone",
+        "tema": "Transporte",
+        "dijo": "Solicitó fiscalizar el cobro de tasas en el aeropuerto Jorge Chávez.",
+        "proyecto": "",
+        "id": "diputados:barbaran reyes"
+      },
+      {
+        "orador": "Gladis",
+        "cargo": "legislador",
+        "sobre": "Cobros de Mapaguaral al hospital",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Requirió información sobre los cobros de Mapaguaral y solicitó una mesa técnica.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Orá",
+        "cargo": "legislador",
+        "sobre": "Citación de ministros",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Sugirió solicitar información por escrito antes de citar a los ministros.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Oswar",
+        "cargo": "legislador",
+        "sobre": "Escasez de medicinas en Ucayali",
+        "postura": "propone",
+        "tema": "Salud",
+        "dijo": "Pidió citar al director de salud de Ucayali por la crisis hospitalaria.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "R",
+        "cargo": "legislador",
+        "sobre": "Infraestructura del colegio Champañán",
+        "postura": "comenta",
+        "tema": "Educación",
+        "dijo": "Informó que se realizaron trabajos tras la visita al colegio Champañán.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Gladis",
+        "cargo": "legislador",
+        "sobre": "Responsabilidad de gobernadores regionales",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso citar a gobernadores regionales para abordar temas de salud y educación.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Albañil",
+        "cargo": "legislador",
+        "sobre": "Registro satelital para pescadores",
+        "postura": "pregunta",
+        "tema": "Pesca",
+        "dijo": "Consultó sobre los criterios de sanción del registro satelital para pescadores.",
+        "proyecto": "",
+        "id": "diputados:albanil carmona"
+      },
+      {
+        "orador": "César Golgisa",
+        "cargo": "legislador",
+        "sobre": "Inocuidad de los alimentos",
+        "postura": "propone",
+        "tema": "Consumo masivo",
+        "dijo": "Presentó la proposición legislativa para fortalecer la inocuidad de los alimentos.",
+        "proyecto": "PL 001126-2031",
+        "id": null
+      },
+      {
+        "orador": "César Olguín",
+        "cargo": "legislador",
+        "sobre": "inocuidad de los alimentos",
+        "postura": "a favor",
+        "tema": "Salud",
+        "dijo": "Defendió el proyecto de inocuidad de alimentos PL 001126-2031.",
+        "proyecto": "PL 001126-2031",
+        "id": "diputados:holguin loaiza"
+      },
+      {
+        "orador": "Columbus",
+        "cargo": "legislador",
+        "sobre": "proyecto de inocuidad alimentaria",
+        "postura": "con observaciones",
+        "tema": "Salud",
+        "dijo": "Propuso ajustar la implementación para evitar restricciones de gasto.",
+        "proyecto": "inocuidad de los alimentos",
+        "id": "diputados:columbus murata"
+      },
+      {
+        "orador": "Gladis",
+        "cargo": "legislador",
+        "sobre": "proyecto de inocuidad alimentaria",
+        "postura": "con observaciones",
+        "tema": "Salud",
+        "dijo": "Cuestionó la falta de gradualidad para los pequeños productores.",
+        "proyecto": "inocuidad de los alimentos",
+        "id": null
+      },
+      {
+        "orador": "Aguirre",
+        "cargo": "legislador",
+        "sobre": "proyecto de inocuidad alimentaria",
+        "postura": "con observaciones",
+        "tema": "Salud",
+        "dijo": "Denunció deficiencias técnicas en trazabilidad y laboratorios regionales.",
+        "proyecto": "inocuidad de los alimentos",
+        "id": null
+      },
+      {
+        "orador": "César Olguín",
+        "cargo": "legislador",
+        "sobre": "inocuidad de los alimentos",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Defendió la articulación institucional del proyecto de inocuidad.",
+        "proyecto": "inocuidad de los alimentos",
+        "id": "diputados:holguin loaiza"
+      },
+      {
+        "orador": "Rafael Eduardo Mueschaz",
+        "cargo": "invitado",
+        "sobre": "plan de trabajo de OSIPTEL",
+        "postura": "comenta",
+        "tema": "Telecomunicaciones",
+        "dijo": "Informó sobre el crecimiento del acceso a internet y competencia.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ovarias",
+        "cargo": "ministro o autoridad",
+        "sobre": "Venta ambulatoria de chips",
+        "postura": "en contra",
+        "tema": "Telecomunicaciones",
+        "dijo": "Denunció los ataques de las operadoras contra la institucionalidad de OSIPTEL.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ovarias",
+        "cargo": "ministro o autoridad",
+        "sobre": "Impacto del fenómeno del Niño",
+        "postura": "comenta",
+        "tema": "Telecomunicaciones",
+        "dijo": "Expuso las acciones para asegurar la comunicación durante el fenómeno del Niño.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Aguirre",
+        "cargo": "legislador",
+        "sobre": "Cobertura en la región Junín",
+        "postura": "pregunta",
+        "tema": "Telecomunicaciones",
+        "dijo": "Solicitó información sobre la cobertura y calidad del internet en Junín.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Luis Quispe",
+        "cargo": "legislador",
+        "sobre": "Venta de chips y presencia de Meta",
+        "postura": "pregunta",
+        "tema": "Telecomunicaciones",
+        "dijo": "Preguntó sobre la penalización de la venta de chips y la presencia de Meta.",
+        "proyecto": "",
+        "id": "diputados:quispe candia"
+      },
+      {
+        "orador": "Rafael Muez",
+        "cargo": "legislador",
+        "sobre": "Calidad de los servicios de telecomunicaciones",
+        "postura": "comenta",
+        "tema": "Telecomunicaciones",
+        "dijo": "Explicó que la inversión depende de la rentabilidad y el abastecimiento eléctrico.",
+        "proyecto": "",
+        "id": "diputados:ticlla rafael"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=Gk2Nok9Chtw"
+  },
+  "xYH34kbaFJ8": {
+    "fecha": "2026-10-20",
+    "organo": "Comisión de Medio Ambiente",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Poma Huamaní",
+        "cargo": "legislador",
+        "sobre": "Quema de residuos en hospital de Puerto Maldonado",
+        "postura": "en contra",
+        "tema": "Salud",
+        "dijo": "Denunció la quema de residuos biocontaminados en un hospital de Puerto Maldonado.",
+        "proyecto": "",
+        "id": "diputados:poma huamani"
+      },
+      {
+        "orador": "Poma Huamaní",
+        "cargo": "legislador",
+        "sobre": "Reconocimiento a joven conservacionista en Madre de Dios",
+        "postura": "comenta",
+        "tema": "Ambiente",
+        "dijo": "Destacó la labor de una joven por la conservación de la biodiversidad.",
+        "proyecto": "",
+        "id": "diputados:poma huamani"
+      },
+      {
+        "orador": "Silupú Inga",
+        "cargo": "legislador",
+        "sobre": "Incendios forestales en la región de Cusco",
+        "postura": "comenta",
+        "tema": "Ambiente",
+        "dijo": "Informó sobre los incendios forestales que afectaron miles de hectáreas en Cusco.",
+        "proyecto": "",
+        "id": "diputados:silupu inga"
+      },
+      {
+        "orador": "Silupú Inga",
+        "cargo": "legislador",
+        "sobre": "Seguimiento ambiental al canal Vía de Suyana",
+        "postura": "comenta",
+        "tema": "Ambiente",
+        "dijo": "Mencionó la visita de OEFA para atender la problemática en Vía de Suyana.",
+        "proyecto": "",
+        "id": "diputados:silupu inga"
+      },
+      {
+        "orador": "Silupú Inga",
+        "cargo": "legislador",
+        "sobre": "Instalación de base del IGP en Piura",
+        "postura": "propone",
+        "tema": "Ambiente",
+        "dijo": "Gestionó un terreno para la instalación de una base del IGP.",
+        "proyecto": "",
+        "id": "diputados:silupu inga"
+      },
+      {
+        "orador": "Silupú Inga",
+        "cargo": "legislador",
+        "sobre": "Uso de radar meteorológico en Piura",
+        "postura": "comenta",
+        "tema": "Tecnología",
+        "dijo": "Resaltó la importancia del radar meteorológico para el sistema de alertas.",
+        "proyecto": "",
+        "id": "diputados:silupu inga"
+      },
+      {
+        "orador": "Castro Cruz",
+        "cargo": "legislador",
+        "sobre": "Contaminación por desagües en la provincia de Chiclayo",
+        "postura": "en contra",
+        "tema": "Saneamiento",
+        "dijo": "Denunció la contaminación ambiental provocada por el alcantarillado en Chiclayo.",
+        "proyecto": "",
+        "id": "diputados:castro cruz"
+      },
+      {
+        "orador": "Zulca Castillo",
+        "cargo": "legislador",
+        "sobre": "Incendios forestales en la región de Ayacucho",
+        "postura": "en contra",
+        "tema": "Ambiente",
+        "dijo": "Denunció la falta de respuesta estatal ante los incendios en Ayacucho.",
+        "proyecto": "",
+        "id": "diputados:sulca castillo"
+      },
+      {
+        "orador": "Gladis Andrade",
+        "cargo": "legislador",
+        "sobre": "Pesca ilegal en Cerro Azul",
+        "postura": "en contra",
+        "tema": "Pesca",
+        "dijo": "Denunció la pesca ilegal y con explosivos en Cerro Azul.",
+        "proyecto": "",
+        "id": "diputados:andrade salguero de alvarez"
+      },
+      {
+        "orador": "Gladis Andrade",
+        "cargo": "legislador",
+        "sobre": "Bloqueo de accesos a playas de Cerro Azul",
+        "postura": "en contra",
+        "tema": "Otros",
+        "dijo": "Denunció que construcciones bloquean el acceso público a las playas.",
+        "proyecto": "",
+        "id": "diputados:andrade salguero de alvarez"
+      },
+      {
+        "orador": "Gladis Andrade",
+        "cargo": "legislador",
+        "sobre": "Gestión de desembarcadero pesquero para Cerro Azul",
+        "postura": "propone",
+        "tema": "Pesca",
+        "dijo": "Se comprometió a gestionar un desembarcadero para los pescadores locales.",
+        "proyecto": "",
+        "id": "diputados:andrade salguero de alvarez"
+      },
+      {
+        "orador": "Gladis Andrade",
+        "cargo": "legislador",
+        "sobre": "Riesgo sanitario por pozo en Jicamarca",
+        "postura": "en contra",
+        "tema": "Salud",
+        "dijo": "Alertó sobre el peligro que representa un pozo en un colegio.",
+        "proyecto": "",
+        "id": "diputados:andrade salguero de alvarez"
+      },
+      {
+        "orador": "Pérez Alcahuamán",
+        "cargo": "legislador",
+        "sobre": "Emergencia por incendios forestales en el sur",
+        "postura": "en contra",
+        "tema": "Ambiente",
+        "dijo": "Denunció la falta de atención del Ejecutivo ante los incendios.",
+        "proyecto": "",
+        "id": "diputados:perez alccahuaman"
+      },
+      {
+        "orador": "Guevara Ramírez",
+        "cargo": "legislador",
+        "sobre": "Descolmatación del río en la provincia de Cutervo",
+        "postura": "propone",
+        "tema": "Saneamiento",
+        "dijo": "Solicitó la limpieza y descolmatación del río en Cutervo.",
+        "proyecto": "",
+        "id": "diputados:guevara ramirez"
+      },
+      {
+        "orador": "Guevara Ramírez",
+        "cargo": "legislador",
+        "sobre": "Informes de OEFA en la provincia de Cutervo",
+        "postura": "pregunta",
+        "tema": "Ambiente",
+        "dijo": "Esperó la pronta emisión de informes de OEFA sobre Cutervo.",
+        "proyecto": "",
+        "id": "diputados:guevara ramirez"
+      },
+      {
+        "orador": "Yalta Sotelo",
+        "cargo": "legislador",
+        "sobre": "Protección de los humedales de Puerto Viejo",
+        "postura": "propone",
+        "tema": "Ambiente",
+        "dijo": "Pidió oficiar a SERFOR para proteger los humedales de Puerto Viejo.",
+        "proyecto": "",
+        "id": "diputados:yalta sotelo"
+      },
+      {
+        "orador": "Silupú Inga",
+        "cargo": "legislador",
+        "sobre": "Importancia del radar Sofi para prevención",
+        "postura": "propone",
+        "tema": "Tecnología",
+        "dijo": "Solicitó invitar al presidente del IGP para explicar el radar Sofi.",
+        "proyecto": "",
+        "id": "diputados:silupu inga"
+      },
+      {
+        "orador": "Nora",
+        "cargo": "legislador",
+        "sobre": "Potencial de gas en la Reserva Vaqueriza",
+        "postura": "propone",
+        "tema": "Energía",
+        "dijo": "Reiteró el pedido de invitar a ministros sobre el gas natural.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Nora",
+        "cargo": "legislador",
+        "sobre": "Contaminación por actividad carbonífera en La Libertad",
+        "postura": "propone",
+        "tema": "Ambiente",
+        "dijo": "Pidió citar al Ministerio del Ambiente por la actividad en Salaverry.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Nora",
+        "cargo": "legislador",
+        "sobre": "Monitoreo ambiental en el terminal de Salaverry",
+        "postura": "propone",
+        "tema": "Transporte",
+        "dijo": "Solicitó información sobre el monitoreo ambiental realizado en Salaverry.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Sanés",
+        "cargo": "legislador",
+        "sobre": "protección de barrancos en San Martín",
+        "postura": "propone",
+        "tema": "Ambiente",
+        "dijo": "Solicitó apoyo para proteger los barrancos de Moyobamba.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "PAS",
+        "cargo": "legislador",
+        "sobre": "información regional y reconocimiento ambiental",
+        "postura": "propone",
+        "tema": "Ambiente",
+        "dijo": "Pidió información al Gobierno Regional de Madre de Dios.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Zulka",
+        "cargo": "legislador",
+        "sobre": "prevención de incendios forestales",
+        "postura": "propone",
+        "tema": "Ambiente",
+        "dijo": "Solicitó la citación del ministro por incendios forestales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Elio Tarazona",
+        "cargo": "invitado",
+        "sobre": "sostenibilidad ambiental en el transporte",
+        "postura": "comenta",
+        "tema": "Transporte",
+        "dijo": "Expuso pérdidas de 20.000 millones por congestión vehicular.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Saman",
+        "cargo": "legislador",
+        "sobre": "implementación de buses eléctricos y chatarreo",
+        "postura": "comenta",
+        "tema": "Transporte",
+        "dijo": "Resaltó la baja cantidad de buses eléctricos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ayaque",
+        "cargo": "legislador",
+        "sobre": "gestión del chatarreo y costos eléctricos",
+        "postura": "pregunta",
+        "tema": "Transporte",
+        "dijo": "Preguntó sobre la viabilidad del chatarreo vehicular.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Cabrero",
+        "cargo": "legislador",
+        "sobre": "monopolio en la importación de vehículos",
+        "postura": "en contra",
+        "tema": "Transporte",
+        "dijo": "Denunció la existencia de monopolios de importación.",
+        "proyecto": "",
+        "id": "diputados:cabrera nieto"
+      },
+      {
+        "orador": "Semanes",
+        "cargo": "legislador",
+        "sobre": "uso de presupuesto para chatarreo",
+        "postura": "propone",
+        "tema": "Transporte",
+        "dijo": "Pidió que se tramite el retorno de fondos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Semanes",
+        "cargo": "legislador",
+        "sobre": "Monopolio en la importación de vehículos",
+        "postura": "en contra",
+        "tema": "Transporte",
+        "dijo": "Denunció la existencia de monopolios en importación vehicular.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Pérez",
+        "cargo": "legislador",
+        "sobre": "Renovación del parque automotor",
+        "postura": "pregunta",
+        "tema": "Transporte",
+        "dijo": "Preguntó por la propuesta para renovar el parque automotor.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Elio Tarazón",
+        "cargo": "invitado",
+        "sobre": "Medidas para la renovación vehicular",
+        "postura": "comenta",
+        "tema": "Transporte",
+        "dijo": "Propuso combustibles limpios y mejores inspecciones técnicas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Marlena Arminta Valencia",
+        "cargo": "legislador",
+        "sobre": "Ley de destrave de proyectos",
+        "postura": "propone",
+        "tema": "Infraestructura",
+        "dijo": "Propuso regularizar obras concluidas sin certificación ambiental.",
+        "proyecto": "PL 584-2026-2031-CD",
+        "id": "diputados:arminta valencia"
+      },
+      {
+        "orador": "P",
+        "cargo": "legislador",
+        "sobre": "Remediación de zonas por minería ilegal",
+        "postura": "pregunta",
+        "tema": "Ambiente",
+        "dijo": "Preguntó sobre la remediación de minería ilegal.",
+        "proyecto": "PL 584-2026-2031-CD",
+        "id": null
+      },
+      {
+        "orador": "Andrade",
+        "cargo": "legislador",
+        "sobre": "Reglas para la regularización de obras",
+        "postura": "con observaciones",
+        "tema": "Infraestructura",
+        "dijo": "Pidió establecer plazos y criterios de regularización.",
+        "proyecto": "PL 584-2026-2031-CD",
+        "id": "diputados:andrade salguero de alvarez"
+      },
+      {
+        "orador": "Marlena Arminta Valencia",
+        "cargo": "legislador",
+        "sobre": "Excepcionalidad de la regularización de obras",
+        "postura": "comenta",
+        "tema": "Infraestructura",
+        "dijo": "Defendió que la medida es excepcional y social.",
+        "proyecto": "PL 584-2026-2031-CD",
+        "id": "diputados:arminta valencia"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=xYH34kbaFJ8"
   }
 }
