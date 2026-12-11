@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "pFd4J9ugLUc",
   "2EIYKlqJBT8",
   "fb_1443944621019762",
   "ZwP8c58jmHE",
@@ -299,17 +298,10 @@
   "fb_28564070726599607",
   "JWYoGz1ikNE",
   "fb_1113838278334237",
-  "fb_1179163637842338"
+  "fb_1179163637842338",
+  "J9dc9q5J4YM"
  ],
  "sesiones": [
-  {
-   "id": "pFd4J9ugLUc",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la Republica | 20/10/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=pFd4J9ugLUc",
-   "visto_at": "2026-10-20T14:06:16Z"
-  },
   {
    "id": "2EIYKlqJBT8",
    "titulo": "🔴EN VIVO: Sesión de la Comisión de Energía y Minas | 20/1072026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1179163637842338",
    "visto_at": "2026-12-11T20:40:08Z"
+  },
+  {
+   "id": "J9dc9q5J4YM",
+   "titulo": "🔴EN VIVO: Mesa de trabajo “Diálogo con dirigentes indígenas, campesinas y asalariadas” | 11/12/2026",
+   "tipo": "Comision: Mesa de trabajo Agro",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=J9dc9q5J4YM",
+   "visto_at": "2026-12-11T20:47:32Z"
   }
  ],
  "avisado": {
