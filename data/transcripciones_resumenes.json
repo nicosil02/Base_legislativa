@@ -10282,15 +10282,17 @@
   },
   {
     "video_id": "1z5x6j2wuKg",
-    "resumen": "En la sesión, el gobernador de Piura informó sobre la ejecución de recursos regionales y se debatieron proyectos de ley para la mejora educativa y el cabotaje marítimo. El Pleno decidió aprobar la modificación de la Ley General de Educación y la suspensión del diputado Julián Luis Eperes Malqui por 120 días.",
+    "resumen": "La sesión de la Cámara de Diputados incluyó el debate de proyectos de ley sobre educación y cabotaje marítimo, además de la aprobación de la suspensión de un diputado. Asimismo, el ministro de Energía y Minas respondió interpelaciones relacionadas con la novena adenda al contrato de la empresa Cálida y la gestión de proyectos mineros.",
     "ideas_clave": [
-      "Proyectos de ley 092-2026-31-CD y 0413-2026-31-CD, autores Ángel Meneses y Romina Uribe Sainz, para garantizar la continuidad y nivelación de estudiantes en situación de extraedad (aprobados con 107 votos a favor, 0 en contra y 1 abstención).",
-      "Suspensión del diputado Julián Luis Eperes Malqui por 120 días de legislatura (70 votos a favor, 29 en contra y 13 abstenciones).",
-      "Proposición legislativa 632, autor Luis Quispecandia, para modificar la Ley 30580 y facilitar el cabotaje marítimo en situaciones de emergencia.",
-      "El gobernador regional de Piura informó que el programa presupuestal 068 tiene una ejecución de 45.5% y que 29 proyectos presentan un 0% de avance financiero."
+      "Aprobación de la propuesta para modificar la Ley 28044 a fin de garantizar la continuidad educativa y nivelación de niños en situación de extraedad con 107 votos a favor, 0 en contra y 1 abstención.",
+      "Suspensión del diputado Julián Luis Eperes Malqui en el ejercicio de su cargo por 120 días de legislatura con 70 votos a favor, 29 en contra y 13 abstenciones.",
+      "Debate de los proyectos de ley 092-2026-31-CD y 0413-2026-31-CD para modificar la Ley General de Educación y asegurar la permanencia de estudiantes en situación de atraso escolar.",
+      "Presentación de la proposición legislativa 063-2 para modificar la ley 30580 y facilitar el cabotaje marítimo en situaciones de emergencia.",
+      "El ministro de Energía y Minas se comprometió a coordinar con la PCM una mesa de diálogo en Cusco para atender demandas sociales ante la movilización del 3 de diciembre.",
+      "El ministro de Energía y Minas informó que la novena adenda al contrato de Cálida fue aprobada mediante la Resolución Ministerial 497-2026-MINEM, extendiendo la concesión 10 años adicionales hasta el año 2043."
     ],
-    "generated_at": "2026-12-11T20:29:33Z",
-    "duracion_seg": 8118,
+    "generated_at": "2026-12-11T22:22:04Z",
+    "duracion_seg": 13095,
     "agenda_cumplida": null
   },
   {
@@ -10347,6 +10349,35 @@
     ],
     "generated_at": "2026-12-11T17:01:45Z",
     "duracion_seg": 1109,
+    "agenda_cumplida": null
+  },
+  {
+    "video_id": "fb_1179163637842338",
+    "resumen": "El asesor de la comisión, doctor Jonathan Rosero, expuso los artículos y disposiciones transitorias del proyecto de ley de protección de niños, niñas y adolescentes. Durante la sesión, los asambleístas debatieron sobre las sanciones, la protección contra la explotación de la imagen de menores y la implementación de plazos para la regulación. La presidenta de la comisión estableció el domingo como fecha límite para que los asambleístas presenten sus observaciones por escrito.",
+    "ideas_clave": [
+      "Proyecto de ley de protección de niños, niñas y adolescentes: regula medidas administrativas, régimen sancionador y disposiciones transitorias para la protección de menores.",
+      "Artículo 55: establece multas de hasta el 1% o 4% de los ingresos por volumen de negocios para personas jurídicas de alto nivel económico.",
+      "Disposición transitoria: establece un plazo de 180 días para que el Regulador de Telecomunicaciones y el de Educación elaboren la estrategia nacional de Ciudadanía y Seguridad Digital.",
+      "Disposición transitoria: otorga un plazo de 90 días al Organismo Competente de Regulación Financiera para emitir la normativa sobre cuentas de ahorro protegidas.",
+      "Disposición transitoria: fija un plazo de 24 meses para alcanzar la interoperabilidad total.",
+      "Reforma al COIP: el proyecto propone sancionar el uso de inteligencia artificial o técnicas de alteración audiovisual para la monetización de la imagen o voz de menores."
+    ],
+    "generated_at": "2026-12-11T22:06:06Z",
+    "duracion_seg": 2573,
+    "agenda_cumplida": null
+  },
+  {
+    "video_id": "J9dc9q5J4YM",
+    "resumen": "En esta mesa de trabajo, dirigentes indígenas, campesinas y asalariadas dialogaron con una senadora sobre demandas de infraestructura, salud, educación y seguridad alimentaria. Las representantes plantearon la necesidad de proteger los derechos de la mujer rural y garantizar mecanismos de consulta previa en las decisiones legislativas.",
+    "ideas_clave": [
+      "María Solujo denunció que el presupuesto para el empoderamiento de la mujer rural indígena se redujo de 30 millones a 10 millones de soles.",
+      "Una senadora sustentó un proyecto de modificación del reglamento del Senado para incorporar la consulta previa en las decisiones legislativas.",
+      "Gladys Lucanas exigió la aplicación del artículo 6 de la Ley Agraria 31105 para proteger a mujeres embarazadas de la pérdida de contratos laborales.",
+      "Una dirigente invitó a senadoras y diputadas a una escuela de formación política que se realizará del 10 de febrero al 10 de marzo.",
+      "Una dirigente propuso realizar una audiencia con senadoras y diputadas en el mes de marzo."
+    ],
+    "generated_at": "2026-12-11T22:09:49Z",
+    "duracion_seg": 3061,
     "agenda_cumplida": null
   }
 ]
