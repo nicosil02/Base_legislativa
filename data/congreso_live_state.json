@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fBVip0i0wiY",
   "5xxUrBBfdCY",
   "pFd4J9ugLUc",
   "2EIYKlqJBT8",
@@ -299,17 +298,10 @@
   "1z5x6j2wuKg",
   "wpE-qJPLXd4",
   "fb_28564070726599607",
-  "JWYoGz1ikNE"
+  "JWYoGz1ikNE",
+  "fb_1113838278334237"
  ],
  "sesiones": [
-  {
-   "id": "fBVip0i0wiY",
-   "titulo": "🔴EN VIVO: Comisión de Inclusión Social y Pueblos Andinos, Amazónicos y Afroperuanos l 19/10/2026",
-   "tipo": "Comision: Inclusion Social",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=fBVip0i0wiY",
-   "visto_at": "2026-10-19T21:19:01Z"
-  },
   {
    "id": "5xxUrBBfdCY",
    "titulo": "🔴EN VIVO: Comisión de Salud de la Cámara de Diputados | 20/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=JWYoGz1ikNE",
    "visto_at": "2026-12-11T15:18:57Z"
+  },
+  {
+   "id": "fb_1113838278334237",
+   "titulo": "Sesión Nro. 151 de la Comisión Especializada Permanente de Justicia y Estructura del Estado. - MODALIDAD VIRTUAL",
+   "tipo": "Comision: Justicia (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1113838278334237",
+   "visto_at": "2026-12-11T15:38:07Z"
   }
  ],
  "avisado": {
