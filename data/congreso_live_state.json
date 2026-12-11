@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "Nh1WjPVTzjE",
   "fBVip0i0wiY",
   "5xxUrBBfdCY",
   "pFd4J9ugLUc",
@@ -299,17 +298,10 @@
   "e1ZAIUJS_kQ",
   "1z5x6j2wuKg",
   "wpE-qJPLXd4",
-  "fb_28564070726599607"
+  "fb_28564070726599607",
+  "JWYoGz1ikNE"
  ],
  "sesiones": [
-  {
-   "id": "Nh1WjPVTzjE",
-   "titulo": "🔴EN VIVO: Sesión de la Comisión de Ética Parlamentaria de la Cámara de Diputados l 19/10/2026",
-   "tipo": "Comision: Etica Parlamentaria",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=Nh1WjPVTzjE",
-   "visto_at": "2026-10-19T21:10:47Z"
-  },
   {
    "id": "fBVip0i0wiY",
    "titulo": "🔴EN VIVO: Comisión de Inclusión Social y Pueblos Andinos, Amazónicos y Afroperuanos l 19/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=28564070726599607",
    "visto_at": "2026-12-11T15:11:34Z"
+  },
+  {
+   "id": "JWYoGz1ikNE",
+   "titulo": "🔴EN VIVO: Comisión de Justicia y Derechos Humanos del Senado de la República | 11/12/2026",
+   "tipo": "Comision: Justicia",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=JWYoGz1ikNE",
+   "visto_at": "2026-12-11T15:18:57Z"
   }
  ],
  "avisado": {
