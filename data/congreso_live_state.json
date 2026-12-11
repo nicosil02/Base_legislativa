@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "2EIYKlqJBT8",
   "fb_1443944621019762",
   "ZwP8c58jmHE",
   "EBD0GhqBXhg",
@@ -299,17 +298,10 @@
   "JWYoGz1ikNE",
   "fb_1113838278334237",
   "fb_1179163637842338",
-  "J9dc9q5J4YM"
+  "J9dc9q5J4YM",
+  "fb_1461537542277399"
  ],
  "sesiones": [
-  {
-   "id": "2EIYKlqJBT8",
-   "titulo": "🔴EN VIVO: Sesión de la Comisión de Energía y Minas | 20/1072026",
-   "tipo": "Comision: Energia Y Minas",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=2EIYKlqJBT8",
-   "visto_at": "2026-10-20T14:12:30Z"
-  },
   {
    "id": "fb_1443944621019762",
    "titulo": "Sesión Nro. 2025-2027-163 de la Comisión de Soberanía, Integración y Seguridad Integral",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=J9dc9q5J4YM",
    "visto_at": "2026-12-11T20:47:32Z"
+  },
+  {
+   "id": "fb_1461537542277399",
+   "titulo": "SESIÓN Nro. 162 CEPPINNA-2025-2027",
+   "tipo": "Comision: Niñez y Adolescencia (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1461537542277399",
+   "visto_at": "2026-12-11T22:08:38Z"
   }
  ],
  "avisado": {
