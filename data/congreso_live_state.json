@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "zIgPORESkkQ",
   "zax-bNR90D0",
   "Nh1WjPVTzjE",
   "fBVip0i0wiY",
@@ -299,17 +298,10 @@
   "LwgnUZ638uQ",
   "RbHR4V7qqE0",
   "e1ZAIUJS_kQ",
-  "1z5x6j2wuKg"
+  "1z5x6j2wuKg",
+  "wpE-qJPLXd4"
  ],
  "sesiones": [
-  {
-   "id": "zIgPORESkkQ",
-   "titulo": "🔴EN VIVO: Comisión de Economía, Medio Ambiente y Defensa Nacional",
-   "tipo": "Comision: Defensa Nacional",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=zIgPORESkkQ",
-   "visto_at": "2026-10-19T20:16:31Z"
-  },
   {
    "id": "zax-bNR90D0",
    "titulo": "Sesión de la Comisión en asuntos de Salud | 19/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=1z5x6j2wuKg",
    "visto_at": "2026-12-11T14:10:04Z"
+  },
+  {
+   "id": "wpE-qJPLXd4",
+   "titulo": "🔴EN VIVO: Comisión de Ordenamiento y Seguimiento Legislativo de la Cámara de Diputados | 11/12/2026",
+   "tipo": "Comision: Seguimiento Legislativo",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=wpE-qJPLXd4",
+   "visto_at": "2026-12-11T15:09:26Z"
   }
  ],
  "avisado": {
