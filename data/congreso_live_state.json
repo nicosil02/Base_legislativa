@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_1443944621019762",
   "ZwP8c58jmHE",
   "EBD0GhqBXhg",
   "9noKK1K5ybU",
@@ -299,17 +298,10 @@
   "fb_1113838278334237",
   "fb_1179163637842338",
   "J9dc9q5J4YM",
-  "fb_1461537542277399"
+  "fb_1461537542277399",
+  "3cVeB9TzUhE"
  ],
  "sesiones": [
-  {
-   "id": "fb_1443944621019762",
-   "titulo": "Sesión Nro. 2025-2027-163 de la Comisión de Soberanía, Integración y Seguridad Integral",
-   "tipo": "Comision: Seguridad Integral (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=1443944621019762",
-   "visto_at": "2026-10-20T14:26:13Z"
-  },
   {
    "id": "ZwP8c58jmHE",
    "titulo": "🔴EN VIVO: Comisión de Defensa Nacional y Orden Interno de la Cámara de Diputados | 20/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1461537542277399",
    "visto_at": "2026-12-11T22:08:38Z"
+  },
+  {
+   "id": "3cVeB9TzUhE",
+   "titulo": "🔴EN VIVO: Sesión del Pleno del Congreso  11/12/2026",
+   "tipo": "Pleno: Congreso",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=3cVeB9TzUhE",
+   "visto_at": "2026-12-11T23:37:07Z"
   }
  ],
  "avisado": {
