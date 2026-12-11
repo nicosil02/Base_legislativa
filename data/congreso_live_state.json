@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "uAeYokHjLzA",
   "vl4EjrTtzIQ",
   "zIgPORESkkQ",
   "zax-bNR90D0",
@@ -299,17 +298,10 @@
   "fb_1219084917112645",
   "fb_4168078900163468",
   "LwgnUZ638uQ",
-  "RbHR4V7qqE0"
+  "RbHR4V7qqE0",
+  "e1ZAIUJS_kQ"
  ],
  "sesiones": [
-  {
-   "id": "uAeYokHjLzA",
-   "titulo": "🔴EN VIVO: Comisión en asuntos de Salud, Educación, Mujer y Desarrollo Social y Digital l 19/10/2026",
-   "tipo": "Comision: Educacion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=uAeYokHjLzA",
-   "visto_at": "2026-10-19T16:13:48Z"
-  },
   {
    "id": "vl4EjrTtzIQ",
    "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores (Diputados) | 19/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.youtube.com/watch?v=RbHR4V7qqE0",
    "visto_at": "2026-12-11T01:36:04Z"
+  },
+  {
+   "id": "e1ZAIUJS_kQ",
+   "titulo": "🔴EN VIVO: Comisión de Infraestructura, Vivienda y Transportes de la Cámara de Diputados | 11/12/2026",
+   "tipo": "Comision: Transportes",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=e1ZAIUJS_kQ",
+   "visto_at": "2026-12-11T13:29:15Z"
   }
  ],
  "avisado": {
