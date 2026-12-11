@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "5xxUrBBfdCY",
   "pFd4J9ugLUc",
   "2EIYKlqJBT8",
   "fb_1443944621019762",
@@ -299,17 +298,10 @@
   "wpE-qJPLXd4",
   "fb_28564070726599607",
   "JWYoGz1ikNE",
-  "fb_1113838278334237"
+  "fb_1113838278334237",
+  "fb_1179163637842338"
  ],
  "sesiones": [
-  {
-   "id": "5xxUrBBfdCY",
-   "titulo": "🔴EN VIVO: Comisión de Salud de la Cámara de Diputados | 20/10/2026",
-   "tipo": "Comision: Salud",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=5xxUrBBfdCY",
-   "visto_at": "2026-10-20T13:18:52Z"
-  },
   {
    "id": "pFd4J9ugLUc",
    "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la Republica | 20/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1113838278334237",
    "visto_at": "2026-12-11T15:38:07Z"
+  },
+  {
+   "id": "fb_1179163637842338",
+   "titulo": "CONTINUACIÓN DE LA SESIÓN Nro. 158 CEPPINNA-2025-2027",
+   "tipo": "Comision: Niñez y Adolescencia (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1179163637842338",
+   "visto_at": "2026-12-11T20:40:08Z"
   }
  ],
  "avisado": {
