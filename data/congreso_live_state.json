@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "vl4EjrTtzIQ",
   "zIgPORESkkQ",
   "zax-bNR90D0",
   "Nh1WjPVTzjE",
@@ -299,17 +298,10 @@
   "fb_4168078900163468",
   "LwgnUZ638uQ",
   "RbHR4V7qqE0",
-  "e1ZAIUJS_kQ"
+  "e1ZAIUJS_kQ",
+  "1z5x6j2wuKg"
  ],
  "sesiones": [
-  {
-   "id": "vl4EjrTtzIQ",
-   "titulo": "🔴EN VIVO: Comisión de Constitución, Reglamento y Relaciones Exteriores (Diputados) | 19/10/2026",
-   "tipo": "Comision: Constitucion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=vl4EjrTtzIQ",
-   "visto_at": "2026-10-19T19:20:11Z"
-  },
   {
    "id": "zIgPORESkkQ",
    "titulo": "🔴EN VIVO: Comisión de Economía, Medio Ambiente y Defensa Nacional",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=e1ZAIUJS_kQ",
    "visto_at": "2026-12-11T13:29:15Z"
+  },
+  {
+   "id": "1z5x6j2wuKg",
+   "titulo": "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados l 11 DE DICIEMBRE DEL 2026",
+   "tipo": "Pleno: Diputados",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=1z5x6j2wuKg",
+   "visto_at": "2026-12-11T14:10:04Z"
   }
  ],
  "avisado": {
