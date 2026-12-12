@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "EBD0GhqBXhg",
   "9noKK1K5ybU",
   "nG7VW9Mgmss",
   "R1E7WGTStac",
@@ -299,17 +298,10 @@
   "J9dc9q5J4YM",
   "fb_1461537542277399",
   "3cVeB9TzUhE",
-  "eaYx15UnGLM"
+  "eaYx15UnGLM",
+  "gjkdJA6Gero"
  ],
  "sesiones": [
-  {
-   "id": "EBD0GhqBXhg",
-   "titulo": "Sesión No. 132-AN-2025-2029 del pleno de la Asamblea Nacional",
-   "tipo": "Pleno: Asamblea Nacional (EC)",
-   "pais": "EC",
-   "url": "https://www.youtube.com/watch?v=EBD0GhqBXhg",
-   "visto_at": "2026-10-20T15:26:15Z"
-  },
   {
    "id": "9noKK1K5ybU",
    "titulo": "🔴EN VIVO: Comisión de Producción, Comercio Exterior y Turismo de la Cámara de Diputados | 20/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=eaYx15UnGLM",
    "visto_at": "2026-12-12T00:08:05Z"
+  },
+  {
+   "id": "gjkdJA6Gero",
+   "titulo": "🔴EN VIVO: Comisión de Economía, MedioAmbiente y Defensa del Consumidor",
+   "tipo": "Comision: Defensa Del Consumidor",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=gjkdJA6Gero",
+   "visto_at": "2026-12-12T14:37:28Z"
   }
  ],
  "avisado": {
