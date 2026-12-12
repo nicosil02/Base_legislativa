@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "ZwP8c58jmHE",
   "EBD0GhqBXhg",
   "9noKK1K5ybU",
   "nG7VW9Mgmss",
@@ -299,17 +298,10 @@
   "fb_1179163637842338",
   "J9dc9q5J4YM",
   "fb_1461537542277399",
-  "3cVeB9TzUhE"
+  "3cVeB9TzUhE",
+  "eaYx15UnGLM"
  ],
  "sesiones": [
-  {
-   "id": "ZwP8c58jmHE",
-   "titulo": "🔴EN VIVO: Comisión de Defensa Nacional y Orden Interno de la Cámara de Diputados | 20/10/2026",
-   "tipo": "Comision: Defensa Nacional",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=ZwP8c58jmHE",
-   "visto_at": "2026-10-20T15:09:24Z"
-  },
   {
    "id": "EBD0GhqBXhg",
    "titulo": "Sesión No. 132-AN-2025-2029 del pleno de la Asamblea Nacional",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=3cVeB9TzUhE",
    "visto_at": "2026-12-11T23:37:07Z"
+  },
+  {
+   "id": "eaYx15UnGLM",
+   "titulo": "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados l 11 DE DICIEMBRE DEL 2026",
+   "tipo": "Pleno: Diputados",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=eaYx15UnGLM",
+   "visto_at": "2026-12-12T00:08:05Z"
   }
  ],
  "avisado": {
