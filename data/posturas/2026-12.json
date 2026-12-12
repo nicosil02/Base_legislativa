@@ -12361,5 +12361,732 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=28564070726599607"
+  },
+  "LwgnUZ638uQ": {
+    "fecha": "2026-12-11",
+    "organo": "Pleno de Diputados",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Henry Antonio Albañil Carmona",
+        "cargo": "legislador",
+        "sobre": "informe contra Julián Luis Pérez Malqui",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Sustentó la recomendación de suspender al diputado por vulnerar principios éticos.",
+        "proyecto": "",
+        "id": "diputados:albanil carmona"
+      },
+      {
+        "orador": "Julián Luis Pérez Malqui",
+        "cargo": "legislador",
+        "sobre": "denuncia de ética en su contra",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Rechazó las acusaciones de violencia y afirmó que los hechos fueron tergiversados.",
+        "proyecto": "",
+        "id": "diputados:perez mallqui"
+      },
+      {
+        "orador": "Roberto Carlos Robles Zabaleta",
+        "cargo": "invitado",
+        "sobre": "defensa legal de Julián Pérez Malqui",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Argumentó que la fiscalía archivó el caso por falta de pruebas materiales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ángel Meneses",
+        "cargo": "legislador",
+        "sobre": "responsabilidad ética parlamentaria",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Explicó la diferencia entre el ámbito político y el proceso legal.",
+        "proyecto": "",
+        "id": "diputados:meneses crispin"
+      },
+      {
+        "orador": "Frank Kerklec",
+        "cargo": "legislador",
+        "sobre": "sanción por violencia contra la mujer",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Exigió la aplicación de la máxima sanción disciplinaria contra el diputado.",
+        "proyecto": "",
+        "id": "diputados:krklec torres"
+      },
+      {
+        "orador": "Jeever López",
+        "cargo": "legislador",
+        "sobre": "informe de la Comisión de Ética",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Cuestionó la sanción debido al archivo de la investigación por parte de la fiscalía.",
+        "proyecto": "",
+        "id": "diputados:lopez letona"
+      },
+      {
+        "orador": "Jeever López",
+        "cargo": "legislador",
+        "sobre": "Archivamiento de denuncia contra Pérez Malqui",
+        "postura": "con observaciones",
+        "tema": "Política y control político",
+        "dijo": "Defendió la inocencia del diputado basándose en el archivo fiscal.",
+        "proyecto": "",
+        "id": "diputados:lopez letona"
+      },
+      {
+        "orador": "Aldo Bravo",
+        "cargo": "legislador",
+        "sobre": "Sanción contra el diputado Pérez Malqui",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Pidió la suspensión de 120 días para el diputado Pérez Malqui.",
+        "proyecto": "",
+        "id": "diputados:bravo quispe"
+      },
+      {
+        "orador": "Mary Eliana Infantes Castañeda",
+        "cargo": "legislador",
+        "sobre": "Conducta del diputado Pérez Malqui",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció la conducta violenta del diputado hacia una mujer.",
+        "proyecto": "",
+        "id": "diputados:infantes castaneda"
+      },
+      {
+        "orador": "Oliver Peña",
+        "cargo": "legislador",
+        "sobre": "Sanción al diputado Pérez Malqui",
+        "postura": "con observaciones",
+        "tema": "Política y control político",
+        "dijo": "Pidió una sanción justa basada en hechos probados.",
+        "proyecto": "",
+        "id": "diputados:pena cordova"
+      },
+      {
+        "orador": "Romina Uribe",
+        "cargo": "legislador",
+        "sobre": "Sanción al diputado Pérez Malqui",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Respaldó la sanción contra el diputado por violencia de género.",
+        "proyecto": "",
+        "id": "diputados:uribe saenz"
+      },
+      {
+        "orador": "Arminta Marlenia Arminta",
+        "cargo": "legislador",
+        "sobre": "Respeto hacia la mujer",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció la falta de respeto hacia las mujeres.",
+        "proyecto": "",
+        "id": "diputados:arminta valencia"
+      },
+      {
+        "orador": "César Tito Rojas",
+        "cargo": "legislador",
+        "sobre": "Sanción al diputado Pérez Malqui",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó la sanción por considerar que los hechos fueron manipulados.",
+        "proyecto": "",
+        "id": "diputados:tito rojas"
+      },
+      {
+        "orador": "Roxana Rocha",
+        "cargo": "legislador",
+        "sobre": "Sanción al diputado Pérez Malqui",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Pidió la sanción máxima de 120 días para el diputado.",
+        "proyecto": "",
+        "id": "diputados:rocha gallegos"
+      },
+      {
+        "orador": "Luis Quispecandia",
+        "cargo": "legislador",
+        "sobre": "Diferencia entre ética y ley",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Defendió la distinción entre la responsabilidad ética y la penal.",
+        "proyecto": "",
+        "id": "diputados:quispe candia"
+      },
+      {
+        "orador": "Flor de Jesús Mesa Rivera",
+        "cargo": "legislador",
+        "sobre": "Sanción al diputado Pérez Malqui",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Denunció el acoso del diputado Pérez Malqui.",
+        "proyecto": "",
+        "id": "diputados:meza rivera"
+      },
+      {
+        "orador": "Luz Mérida Soto",
+        "cargo": "legislador",
+        "sobre": "Sanción al diputado Pérez Malqui",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó la sanción de 120 días aplicada.",
+        "proyecto": "",
+        "id": "diputados:soto ferrari"
+      },
+      {
+        "orador": "James Olguín",
+        "cargo": "legislador",
+        "sobre": "Unidad en el Congreso",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Propuso buscar la unidad y el perdón entre colegas.",
+        "proyecto": "",
+        "id": "diputados:holguin aguirre"
+      },
+      {
+        "orador": "Fernando García",
+        "cargo": "legislador",
+        "sobre": "Uso de denuncias de violencia",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Cuestionó el uso de las denuncias de violencia.",
+        "proyecto": "",
+        "id": "diputados:garcia huby"
+      },
+      {
+        "orador": "Karina Santana",
+        "cargo": "legislador",
+        "sobre": "Violencia contra la mujer",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Pidió que se sancione al diputado por su conducta.",
+        "proyecto": "",
+        "id": "diputados:santana vera"
+      },
+      {
+        "orador": "Henry Antonio Albañil Carbona",
+        "cargo": "legislador",
+        "sobre": "Informe de la Comisión de Ética",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Defendió la sanción ética basada en la dignidad del cargo.",
+        "proyecto": "",
+        "id": "diputados:albanil carmona"
+      },
+      {
+        "orador": "Luis Ernesto Neira León",
+        "cargo": "ministro o autoridad",
+        "sobre": "Inasistencias a la Comisión de Modernización",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Defendió su inasistencia a la Comisión de Modernización por lluvias y salud.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Luis Ernesto Neira León",
+        "cargo": "ministro o autoridad",
+        "sobre": "Presupuesto para el fenómeno El Niño",
+        "postura": "comenta",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Informó la inversión de 773 millones para el fenómeno El Niño.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Luis Ernesto Neira León",
+        "cargo": "ministro o autoridad",
+        "sobre": "Gestión presupuestal para el dengue",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Comentó la asignación de recursos para combatir el dengue en Piura.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Luis Ernesto Neira León",
+        "cargo": "ministro o autoridad",
+        "sobre": "Compra de maquinaria pesada",
+        "postura": "a favor",
+        "tema": "Infraestructura",
+        "dijo": "Defendió la compra de 127 máquinas para evitar la corrupción.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Luis Ernesto Neira León",
+        "cargo": "ministro o autoridad",
+        "sobre": "Abastecimiento de ayuda humanitaria",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Comentó que los almacenes de ayuda humanitaria están totalmente abastecidos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Luis Ernesto Neira León",
+        "cargo": "ministro o autoridad",
+        "sobre": "Falta de presupuesto del gobierno central",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Denunció la falta de transferencias del gobierno central a la región.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Luis Ernesto Neira León",
+        "cargo": "ministro o autoridad",
+        "sobre": "Responsabilidad del drenaje pluvial",
+        "postura": "en contra",
+        "tema": "Infraestructura",
+        "dijo": "Cuestionó la responsabilidad de la ANIN sobre el drenaje pluvial.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Gobernador Regional de Piura",
+        "cargo": "ministro o autoridad",
+        "sobre": "Gestión de prevención en Piura",
+        "postura": "a favor",
+        "tema": "Infraestructura",
+        "dijo": "Defendió la ejecución de inversiones en la región Piura.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Paola Martínez",
+        "cargo": "legislador",
+        "sobre": "Prevención y presupuesto en Piura",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Cuestionó la ejecución mínima del programa de prevención.",
+        "proyecto": "",
+        "id": "diputados:martinez paitan"
+      },
+      {
+        "orador": "Henry Albañil",
+        "cargo": "legislador",
+        "sobre": "Obras paralizadas en Piura",
+        "postura": "en contra",
+        "tema": "Infraestructura",
+        "dijo": "Denunció la paralización de obras en la región Piura.",
+        "proyecto": "",
+        "id": "diputados:albanil carmona"
+      },
+      {
+        "orador": "Eduardo Enrique Castillo Rivas",
+        "cargo": "legislador",
+        "sobre": "Veracidad de la gestión regional",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció mentiras sobre la prevención de inundaciones en Piura.",
+        "proyecto": "",
+        "id": "diputados:castillo rivas"
+      },
+      {
+        "orador": "Leopaz",
+        "cargo": "legislador",
+        "sobre": "Emergencia sanitaria en Piura",
+        "postura": "en contra",
+        "tema": "Salud",
+        "dijo": "Cuestionó la baja ejecución del programa de vulnerabilidad.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Javier Cipriani",
+        "cargo": "legislador",
+        "sobre": "Resultados de la gestión piurana",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó la falta de resultados efectivos en Piura.",
+        "proyecto": "",
+        "id": "diputados:cipriani thorne"
+      },
+      {
+        "orador": "Gabriel González",
+        "cargo": "legislador",
+        "sobre": "Ejecución presupuestal en Piura",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Denunció la existencia de 22 millones sin ejecutar.",
+        "proyecto": "",
+        "id": "diputados:fernandez gonzalez"
+      },
+      {
+        "orador": "Aldo Bravo",
+        "cargo": "legislador",
+        "sobre": "Ineptitud del gobierno regional",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció la ineptitud del gobierno regional de Piura.",
+        "proyecto": "",
+        "id": "diputados:bravo quispe"
+      },
+      {
+        "orador": "Jessica Benítez",
+        "cargo": "legislador",
+        "sobre": "Informes de control en Piura",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Denunció la baja ejecución del programa presupuestal 068.",
+        "proyecto": "",
+        "id": "diputados:benitez barrionuevo"
+      },
+      {
+        "orador": "César Manuel Ravilla Villanueva",
+        "cargo": "legislador",
+        "sobre": "Investigación de la gestión regional",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso una comisión investigadora sobre la gestión regional.",
+        "proyecto": "",
+        "id": "diputados:revilla villanueva"
+      },
+      {
+        "orador": "Castillo",
+        "cargo": "legislador",
+        "sobre": "Comisión investigadora para Piura",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Pidió una comisión investigadora sobre la gestión en Piura.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Marleni Arminta",
+        "cargo": "legislador",
+        "sobre": "Hospitales paralizados en Piura",
+        "postura": "en contra",
+        "tema": "Salud",
+        "dijo": "Denunció la paralización de hospitales en la región de Piura.",
+        "proyecto": "",
+        "id": "diputados:arminta valencia"
+      },
+      {
+        "orador": "Amalia Palomino",
+        "cargo": "legislador",
+        "sobre": "Gestión del gobierno regional de Piura",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Cuestionó la falta de obras preventivas en Piura.",
+        "proyecto": "",
+        "id": "diputados:palomino pacheco"
+      },
+      {
+        "orador": "Gina Duarte",
+        "cargo": "legislador",
+        "sobre": "Emergencia en Querecotillo",
+        "postura": "en contra",
+        "tema": "Otros",
+        "dijo": "Denunció la situación de emergencia en el centro de Querecotillo.",
+        "proyecto": "",
+        "id": "diputados:duarte"
+      },
+      {
+        "orador": "Edgar Alvarón de la Cruz",
+        "cargo": "legislador",
+        "sobre": "Gestión de obras y salud en Piura",
+        "postura": "en contra",
+        "tema": "Infraestructura",
+        "dijo": "Cuestionó la falta de obras y la gestión del dengue.",
+        "proyecto": "",
+        "id": "diputados:alvaron de la cruz"
+      },
+      {
+        "orador": "Luis Arturo Alegría García",
+        "cargo": "legislador",
+        "sobre": "Modelo de descentralización",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció el fracaso del modelo de descentralización en Perú.",
+        "proyecto": "",
+        "id": "diputados:alegria garcia"
+      },
+      {
+        "orador": "Luis Quispecandia",
+        "cargo": "legislador",
+        "sobre": "Gestión de gobernadores regionales",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció la incapacidad de los gobernadores regionales.",
+        "proyecto": "",
+        "id": "diputados:quispe candia"
+      },
+      {
+        "orador": "Miguel Hamán",
+        "cargo": "legislador",
+        "sobre": "Fenómeno del niño en Piura",
+        "postura": "en contra",
+        "tema": "Otros",
+        "dijo": "Denunció el abandono de la población ante el fenómeno del niño.",
+        "proyecto": "",
+        "id": "diputados:huaman cornejo"
+      },
+      {
+        "orador": "Luis Ernesto Neira León",
+        "cargo": "ministro o autoridad",
+        "sobre": "Gestión del Gobierno Regional de Piura",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Defendió la gestión regional y las competencias de las autoridades.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Paola Martínez",
+        "cargo": "legislador",
+        "sobre": "ejecución presupuestal en Piura",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Cuestionó la ejecución presupuestal para la prevención de desastres en Piura.",
+        "proyecto": "",
+        "id": "diputados:martinez paitan"
+      },
+      {
+        "orador": "Caterín Palomino Cazabelca",
+        "cargo": "legislador",
+        "sobre": "texto sustitutorio contra captación de menores",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Propuso la aprobación de un texto sustitutorio sobre la captación de menores.",
+        "proyecto": "PL 94, 480 y 559",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=LwgnUZ638uQ"
+  },
+  "fb_1179163637842338": {
+    "fecha": "2026-12-11",
+    "organo": "Comisión de Niñez y Adolescencia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Jonathan Rosero",
+        "cargo": "invitado",
+        "sobre": "análisis de artículos del proyecto",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Informó sobre el análisis de los artículos del proyecto.",
+        "proyecto": "CEPPINNA-2025-2027",
+        "id": null
+      },
+      {
+        "orador": "Patiño",
+        "cargo": "legislador",
+        "sobre": "infracciones por contenidos sensibles",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Cuestionó la calificación de infracción grave por una publicación.",
+        "proyecto": "CEPPINNA-2025-2027",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Jonathan Rosero",
+        "cargo": "invitado",
+        "sobre": "observación de asambleísta Patiño",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Tomó nota de la observación presentada por el asambleísta.",
+        "proyecto": "CEPPINNA-2025-2027",
+        "id": null
+      },
+      {
+        "orador": "Patiño",
+        "cargo": "legislador",
+        "sobre": "sanciones a plataformas extranjeras",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Propuso exigir un representante legal para las plataformas transnacionales.",
+        "proyecto": "CEPPINNA-2025-2027",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Patiño",
+        "cargo": "legislador",
+        "sobre": "prescripción de infracciones administrativas",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Denunció que la prescripción podría vulnerar derechos de menores.",
+        "proyecto": "CEPPINNA-2025-2027",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Jonathan Rosero",
+        "cargo": "invitado",
+        "sobre": "lectura de artículos técnicos",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Continuó con la lectura de los artículos del proyecto.",
+        "proyecto": "CEPPINNA-2025-2027",
+        "id": null
+      },
+      {
+        "orador": "Patiño",
+        "cargo": "legislador",
+        "sobre": "coordinación entre autoridades",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso incorporar una regla general de coordinación interinstitucional.",
+        "proyecto": "CEPPINNA-2025-2027",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Jonathan Rosero",
+        "cargo": "invitado",
+        "sobre": "restitución y reparación integral",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Informó sobre los mecanismos de reparación para los niños.",
+        "proyecto": "CEPPINNA-2025-2027",
+        "id": null
+      },
+      {
+        "orador": "Patiño",
+        "cargo": "legislador",
+        "sobre": "legitimación del trabajo infantil",
+        "postura": "en contra",
+        "tema": "Trabajo",
+        "dijo": "Rechazó que la propuesta legitime el trabajo infantil.",
+        "proyecto": "CEPPINNA-2025-2027",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Presidenta",
+        "cargo": "legislador",
+        "sobre": "aclaración sobre edad laboral",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Aclaró que no se busca modificar la edad laboral.",
+        "proyecto": "CEPPINNA-2025-2027",
+        "id": null
+      },
+      {
+        "orador": "Jonathan Rosero",
+        "cargo": "invitado",
+        "sobre": "disposiciones transitorias del proyecto",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Explicó las diversas disposiciones transitorias de la ley.",
+        "proyecto": "CEPPINNA-2025-2027",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Patiño",
+        "cargo": "legislador",
+        "sobre": "observaciones al proyecto de ley",
+        "postura": "con observaciones",
+        "tema": "Otros",
+        "dijo": "Propuso enviar sus observaciones al proyecto de ley por escrito.",
+        "proyecto": "",
+        "id": "EC:patino aroca"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1179163637842338"
+  },
+  "J9dc9q5J4YM": {
+    "fecha": "2026-12-11",
+    "organo": "Mesa de trabajo Agro",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Aurora Tenazoa",
+        "cargo": "invitado",
+        "sobre": "violencia contra la mujer",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Solicitó normas estrictas para intervenir ante la violencia de género.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "María Solujo",
+        "cargo": "invitado",
+        "sobre": "crisis climática y reactivo agrario",
+        "postura": "propone",
+        "tema": "Agricultura",
+        "dijo": "Reclamó un reactivo agrario y refinanciamiento de deudas por inundaciones.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Iblez Ortega Chiquillau",
+        "cargo": "invitado",
+        "sobre": "soberanía alimentaria en Huánuco",
+        "postura": "propone",
+        "tema": "Agricultura",
+        "dijo": "Pidió implementar huertos de hortalizas para combatir la desnutrición.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Yaqueline",
+        "cargo": "invitado",
+        "sobre": "educación en zonas rurales",
+        "postura": "propone",
+        "tema": "Educación",
+        "dijo": "Propuso la creación de institutos tecnológicos en zonas rurales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Carla Guirre",
+        "cargo": "invitado",
+        "sobre": "seguridad y presupuesto municipal",
+        "postura": "propone",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Solicitó más comisarías y mayor presupuesto para municipios rurales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Rosita Yauriz",
+        "cargo": "invitado",
+        "sobre": "empleabilidad de la juventud indígena",
+        "postura": "propone",
+        "tema": "Trabajo",
+        "dijo": "Exigió igualdad de oportunidades y acceso a la personería jurídica.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Gladis Lucanas",
+        "cargo": "invitado",
+        "sobre": "derechos laborales de mujeres rurales",
+        "postura": "propone",
+        "tema": "Trabajo",
+        "dijo": "Demandó respeto a la maternidad y estabilidad para trabajadoras rurales.",
+        "proyecto": "Ley Agraria 31105",
+        "id": null
+      },
+      {
+        "orador": "Aurora Coronado",
+        "cargo": "invitado",
+        "sobre": "política de pueblos indígenas",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Pidió la aplicación efectiva de la política para pueblos indígenas.",
+        "proyecto": "PNPI",
+        "id": null
+      },
+      {
+        "orador": "Mirta Vázquez",
+        "cargo": "legislador",
+        "sobre": "derechos de los pueblos indígenas",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Resaltó que los derechos indígenas son obligaciones del Estado.",
+        "proyecto": "",
+        "id": "senado:vasquez chuquilin"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=J9dc9q5J4YM"
   }
 }
