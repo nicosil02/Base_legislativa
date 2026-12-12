@@ -1,7 +1,11 @@
 {
-  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 10/12 13:50 (tocaba 10/12 22:40)",
+  "sin_correr:Actualizar Ecuador (CSV + documentos)": "Actualizar Ecuador (CSV + documentos): no corre desde 11/12 14:12 (tocaba 11/12 16:00)",
+  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 11/12 06:06 (tocaba 11/12 16:40)",
+  "sin_correr:Votaciones Pleno bicameral (OCR de escaneados)": "Votaciones Pleno bicameral (OCR de escaneados): no corre desde 11/12 01:04 (tocaba 11/12 07:30)",
   "_desde": {
-    "sin_correr:Quien habla (transcripciones por turnos)": "10/12"
+    "sin_correr:Actualizar Ecuador (CSV + documentos)": "11/12",
+    "sin_correr:Quien habla (transcripciones por turnos)": "10/12",
+    "sin_correr:Votaciones Pleno bicameral (OCR de escaneados)": "11/12"
   },
-  "_recordado": "2026-12-08"
+  "_recordado": "2026-12-11"
 }
