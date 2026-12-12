@@ -13088,5 +13088,92 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=J9dc9q5J4YM"
+  },
+  "3cVeB9TzUhE": {
+    "fecha": "2026-12-12",
+    "organo": "Pleno del Congreso",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Oscar de Jesús Reto Otero",
+        "cargo": "legislador",
+        "sobre": "Delegación de facultades legislativas",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso delegar facultades legislativas a la Comisión Permanente durante el receso parlamentario.",
+        "proyecto": "Proyecto de resolución legislativa",
+        "id": "diputados:reto otero"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=3cVeB9TzUhE"
+  },
+  "eaYx15UnGLM": {
+    "fecha": "2026-12-12",
+    "organo": "Pleno de Diputados",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Paola Martínez Paytán",
+        "cargo": "legislador",
+        "sobre": "Modificación de la ley 31.952",
+        "postura": "a favor",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Recomendó la aprobación del dictamen para la gestión de desastres.",
+        "proyecto": "PL 824",
+        "id": "diputados:martinez paitan"
+      },
+      {
+        "orador": "Armita",
+        "cargo": "legislador",
+        "sobre": "Modificaciones al dictamen de la PL 824",
+        "postura": "con observaciones",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Solicitó retirar disposiciones sobre modificaciones presupuestarias del dictamen.",
+        "proyecto": "PL 824",
+        "id": "diputados:arminta valencia"
+      },
+      {
+        "orador": "Gianmarco Quezada Castro",
+        "cargo": "legislador",
+        "sobre": "Sustentación de la proposición legislativa 824",
+        "postura": "a favor",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Sustentó la ampliación de plazos para la adquisición de maquinaria.",
+        "proyecto": "PL 824",
+        "id": "diputados:quezada castro"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=eaYx15UnGLM"
+  },
+  "fb_1461537542277399": {
+    "fecha": "2026-12-11",
+    "organo": "Comisión de Niñez y Adolescencia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Jonathan Rosero",
+        "cargo": "invitado",
+        "sobre": "Borrador de informe para primer debate",
+        "postura": "comenta",
+        "tema": "Educación",
+        "dijo": "Informó sobre las reformas al Código de la Niñez y la educación.",
+        "proyecto": "Ley Orgánica Reformatoria al Código de la Niñez y Adolescencia",
+        "id": null
+      },
+      {
+        "orador": "Viviana Veloz",
+        "cargo": "legislador",
+        "sobre": "Aprobación del informe para primer debate",
+        "postura": "propone",
+        "tema": "Educación",
+        "dijo": "Propuso la aprobación del informe para proteger a la niñez ecuatoriana.",
+        "proyecto": "Ley Orgánica Reformatoria al Código de la Niñez y Adolescencia",
+        "id": "EC:veloz ramirez"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1461537542277399"
   }
 }
