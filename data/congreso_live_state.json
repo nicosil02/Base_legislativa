@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "9noKK1K5ybU",
   "nG7VW9Mgmss",
   "R1E7WGTStac",
   "SHSVUEeVePs",
@@ -299,17 +298,10 @@
   "fb_1461537542277399",
   "3cVeB9TzUhE",
   "eaYx15UnGLM",
-  "gjkdJA6Gero"
+  "gjkdJA6Gero",
+  "MNSUP_3oJ-A"
  ],
  "sesiones": [
-  {
-   "id": "9noKK1K5ybU",
-   "titulo": "🔴EN VIVO: Comisión de Producción, Comercio Exterior y Turismo de la Cámara de Diputados | 20/10/2026",
-   "tipo": "Comision: Comercio Exterior",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=9noKK1K5ybU",
-   "visto_at": "2026-10-20T17:19:06Z"
-  },
   {
    "id": "nG7VW9Mgmss",
    "titulo": "Continuación de la sesión No. 130-AN-2025-2029 del pleno de la Asamblea Nacional",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=gjkdJA6Gero",
    "visto_at": "2026-12-12T14:37:28Z"
+  },
+  {
+   "id": "MNSUP_3oJ-A",
+   "titulo": "🔴EN VIVO: Sesión del Pleno del Senado de la República | 12/12/2026",
+   "tipo": "Pleno: Senado",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=MNSUP_3oJ-A",
+   "visto_at": "2026-12-12T14:57:53Z"
   }
  ],
  "avisado": {
