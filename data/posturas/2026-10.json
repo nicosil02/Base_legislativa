@@ -24201,5 +24201,112 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=1574915893938900"
+  },
+  "fb_3685108901655945": {
+    "fecha": "2026-10-15",
+    "organo": "Comisión de Derecho al Trabajo",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Enrique Recalde Alava",
+        "cargo": "legislador",
+        "sobre": "Envío de informes a la Corte Constitucional",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Informó que los informes serán remitidos a la Corte Constitucional según el cronograma.",
+        "proyecto": "",
+        "id": "EC:recalde alava"
+      },
+      {
+        "orador": "Gris Maricela Cadena Vilca-Uano",
+        "cargo": "invitado",
+        "sobre": "Participación ciudadana en la comisión",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Respaldó la importancia de conocer la labor legislativa mediante la participación ciudadana.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=3685108901655945"
+  },
+  "fb_2159320081324367": {
+    "fecha": "2026-10-15",
+    "organo": "Comisión de Justicia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Víctor Andrés Doquendo Torres",
+        "cargo": "ministro o autoridad",
+        "sobre": "Reforma de la Ley de Identidad",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Propuso adecuar las competencias para evitar duplicidad normativa.",
+        "proyecto": "Ley de Gestión de Identidad",
+        "id": null
+      },
+      {
+        "orador": "Cristian Rueda",
+        "cargo": "ministro o autoridad",
+        "sobre": "Emisión de cédulas físicas",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Informó sobre las cifras de emisión de cédulas nacionales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Daniel Garzón",
+        "cargo": "ministro o autoridad",
+        "sobre": "Emisión de cédulas digitales",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Informó sobre la cantidad de cédulas digitales emitidas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Andrea Tamirano",
+        "cargo": "ministro o autoridad",
+        "sobre": "Validez de la cédula digital",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Informó sobre la posible redundancia de la reforma.",
+        "proyecto": "Ley de Gestión de Identidad",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=2159320081324367"
+  },
+  "fb_1668464268128474": {
+    "fecha": "2026-10-14",
+    "organo": "Comisión de Transparencia y Participación Ciudadana",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Sebastián Sandovide Magullón",
+        "cargo": "invitado",
+        "sobre": "reforma de la ley de garantías jurisdiccionales",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso cambios para fortalecer la ley de garantías jurisdiccionales.",
+        "proyecto": "Ley de Garantías Jurisdiccionales",
+        "id": null
+      },
+      {
+        "orador": "Diana J. Comisilva",
+        "cargo": "legislador",
+        "sobre": "observaciones al proyecto de ley",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Respaldó las críticas sobre la injerencia de la Corte Constitucional.",
+        "proyecto": "Ley de Garantías Jurisdiccionales",
+        "id": "EC:jacome silva"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1668464268128474"
   }
 }
