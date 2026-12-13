@@ -1,9 +1,11 @@
 {
-  "sin_correr:Re-entrenar clasificador ML (weekly)": "Re-entrenar clasificador ML (weekly): no corre desde 06/12 04:33 (tocaba 12/12 21:00)",
-  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 12/12 17:39 (tocaba 12/12 19:40)",
+  "sin_correr:Actualizar Ecuador (CSV + documentos)": "Actualizar Ecuador (CSV + documentos): no corre desde 13/12 12:14 (tocaba 13/12 16:00)",
+  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 13/12 08:47 (tocaba 13/12 13:40)",
+  "sin_correr:Votaciones Pleno bicameral (OCR de escaneados)": "Votaciones Pleno bicameral (OCR de escaneados): no corre desde 12/12 23:48 (tocaba 13/12 07:30)",
   "_desde": {
-    "sin_correr:Re-entrenar clasificador ML (weekly)": "13/12",
-    "sin_correr:Quien habla (transcripciones por turnos)": "12/12"
+    "sin_correr:Actualizar Ecuador (CSV + documentos)": "13/12",
+    "sin_correr:Quien habla (transcripciones por turnos)": "12/12",
+    "sin_correr:Votaciones Pleno bicameral (OCR de escaneados)": "13/12"
   },
-  "_recordado": "2026-12-11"
+  "_recordado": "2026-12-13"
 }
