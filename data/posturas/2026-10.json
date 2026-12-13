@@ -24517,5 +24517,142 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=EBD0GhqBXhg"
+  },
+  "fb_1659924448836040": {
+    "fecha": "2026-10-15",
+    "organo": "Comisión de Gobiernos Autónomos",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "William Daniel Elmir García",
+        "cargo": "ministro o autoridad",
+        "sobre": "Proyecto de vivienda de interés social",
+        "postura": "a favor",
+        "tema": "Inmobiliario",
+        "dijo": "Propuso digitalizar procesos y crear una ventanilla única para la vivienda.",
+        "proyecto": "Ley de vivienda de interés social",
+        "id": null
+      },
+      {
+        "orador": "Milton Aguas",
+        "cargo": "legislador",
+        "sobre": "Vivienda en Galápagos y la Amazonía",
+        "postura": "propone",
+        "tema": "Inmobiliario",
+        "dijo": "Solicitó regímenes especiales para la vivienda en Galápagos y la Amazonía.",
+        "proyecto": "",
+        "id": "EC:aguas flores"
+      },
+      {
+        "orador": "Milton Aguas",
+        "cargo": "legislador",
+        "sobre": "Vivienda social en Galápagos",
+        "postura": "propone",
+        "tema": "Construcción",
+        "dijo": "Propuso regímenes especiales para la vivienda en Galápagos.",
+        "proyecto": "Ley de Vivienda de Interés Social",
+        "id": "EC:aguas flores"
+      },
+      {
+        "orador": "Hermario David Cantos Salazar",
+        "cargo": "ministro o autoridad",
+        "sobre": "Sistema nacional de catastro",
+        "postura": "propone",
+        "tema": "Tecnología",
+        "dijo": "Propuso crear un sistema nacional de catastro centralizado.",
+        "proyecto": "Ley de Vivienda de Interés Social",
+        "id": null
+      },
+      {
+        "orador": "Javier Lazo",
+        "cargo": "legislador",
+        "sobre": "Enfoque social de la vivienda",
+        "postura": "en contra",
+        "tema": "Construcción",
+        "dijo": "Cuestionó el enfoque económico de la vivienda social.",
+        "proyecto": "Ley de Vivienda de Interés Social",
+        "id": null
+      },
+      {
+        "orador": "Pablo Jurado",
+        "cargo": "legislador",
+        "sobre": "Construcción vertical y trámites",
+        "postura": "propone",
+        "tema": "Construcción",
+        "dijo": "Propuso fomentar la construcción de edificios en altura.",
+        "proyecto": "",
+        "id": "EC:jurado moreno"
+      },
+      {
+        "orador": "Noelia Guillén",
+        "cargo": "legislador",
+        "sobre": "Reformas a la ley de vivienda",
+        "postura": "a favor",
+        "tema": "Construcción",
+        "dijo": "Respaldó las reformas a la ley de vivienda.",
+        "proyecto": "Ley de Vivienda de Interés Social",
+        "id": "EC:guillen rodriguez"
+      },
+      {
+        "orador": "Hermario David Cantos Salazar",
+        "cargo": "ministro o autoridad",
+        "sobre": "Incentivos para la vivienda privada",
+        "postura": "a favor",
+        "tema": "Construcción",
+        "dijo": "Defendió la inversión privada para solucionar el déficit habitacional.",
+        "proyecto": "Ley de Vivienda de Interés Social",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1659924448836040"
+  },
+  "fb_1090068767140113": {
+    "fecha": "2026-10-15",
+    "organo": "Comisión de Régimen Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Natalia Estefanía Farinango Delgado",
+        "cargo": "legislador",
+        "sobre": "objeción parcial al código tributario",
+        "postura": "comenta",
+        "tema": "Tributos",
+        "dijo": "Informó que el equipo técnico elabora el informe borrador del veto.",
+        "proyecto": "Proyecto de Ley Orgánica Reformatoria al Código Tributario",
+        "id": "EC:farinango delgado"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1090068767140113"
+  },
+  "fb_1791866098759820": {
+    "fecha": "2026-10-14",
+    "organo": "Comisión de Desarrollo Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Cindy Fernanda Bolanios Villacis",
+        "cargo": "invitado",
+        "sobre": "Proyecto de Ley de concurso preventivo",
+        "postura": "con observaciones",
+        "tema": "Trabajo",
+        "dijo": "Respaldó el proyecto pero sugirió cambios de forma en la redacción.",
+        "proyecto": "Proyecto de Ley de concurso preventivo",
+        "id": null
+      },
+      {
+        "orador": "Jennifer Rodas",
+        "cargo": "invitado",
+        "sobre": "Proyecto de Ley de concurso preventivo",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Propuso ajustes técnicos sobre la temporalidad y numeración del proyecto.",
+        "proyecto": "Proyecto de Ley de concurso preventivo",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1791866098759820"
   }
 }
