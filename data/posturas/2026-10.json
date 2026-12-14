@@ -25308,5 +25308,152 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=1453664753622406"
+  },
+  "fb_1639935074184937": {
+    "fecha": "2026-10-14",
+    "organo": "Comisión de Biodiversidad",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Santiago Gamboa",
+        "cargo": "invitado",
+        "sobre": "la historia de su empresa de biocombustibles",
+        "postura": "comenta",
+        "tema": "Energía",
+        "dijo": "Explicó la historia y la rentabilidad de su empresa de pellets.",
+        "proyecto": "Ley de Fomento de la Biocomercio Productivo",
+        "id": null
+      },
+      {
+        "orador": "Andrés Gamboa",
+        "cargo": "invitado",
+        "sobre": "el proceso de producción de pellets",
+        "postura": "comenta",
+        "tema": "Energía",
+        "dijo": "Detalló el proceso de secado y tratamiento del aserrín.",
+        "proyecto": "Ley de Fomento de la Biocomercio Productivo",
+        "id": null
+      },
+      {
+        "orador": "Cuesta",
+        "cargo": "legislador",
+        "sobre": "la expansión del emprendimiento en otras provincias",
+        "postura": "pregunta",
+        "tema": "Mype",
+        "dijo": "Preguntó cómo replicar este modelo de negocio en otras comunidades.",
+        "proyecto": "Ley de Fomento de la Biocomercio Productivo",
+        "id": "EC:cuesta alvarez"
+      },
+      {
+        "orador": "Santiago Gamboa",
+        "cargo": "invitado",
+        "sobre": "la expansión nacional de su empresa",
+        "postura": "comenta",
+        "tema": "Energía",
+        "dijo": "Informó sobre la futura apertura de plantas en Cuenca y Quevedo.",
+        "proyecto": "Ley de Fomento de la Biocomercio Productivo",
+        "id": null
+      },
+      {
+        "orador": "Samaniec",
+        "cargo": "legislador",
+        "sobre": "la certificación de cumplimiento bioeconómico",
+        "postura": "pregunta",
+        "tema": "Ambiente",
+        "dijo": "Cuestionó la validez de la certificación frente a estándares internacionales.",
+        "proyecto": "Ley de Fomento de la Biocomercio Productivo",
+        "id": null
+      },
+      {
+        "orador": "Santiago Gamboa",
+        "cargo": "invitado",
+        "sobre": "la certificación y la reforestación",
+        "postura": "comenta",
+        "tema": "Ambiente",
+        "dijo": "Defendió su modelo de negocio destacando la reforestación nacional.",
+        "proyecto": "Ley de Fomento de la Biocomercio Productivo",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1639935074184937"
+  },
+  "fb_1615415227048928": {
+    "fecha": "2026-10-14",
+    "organo": "Comisión de Desarrollo Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Alejandra Molina Santillán",
+        "cargo": "invitado",
+        "sobre": "Proyecto de ley de concurso preventivo",
+        "postura": "con observaciones",
+        "tema": "Banca",
+        "dijo": "Presentó observaciones para proteger la disciplina crediticia y los derechos de los acreedores financieros.",
+        "proyecto": "Proyecto de ley de concurso preventivo",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1615415227048928"
+  },
+  "fb_1784101032637253": {
+    "fecha": "2026-10-14",
+    "organo": "Comisión de Derecho al Trabajo",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Jorge Luis Silva Espín",
+        "cargo": "invitado",
+        "sobre": "Reforma de la LOSEP para primer empleo",
+        "postura": "con observaciones",
+        "tema": "Trabajo",
+        "dijo": "Cuestionó la inconsistencia técnica del proyecto de inserción laboral juvenil.",
+        "proyecto": "Proyecto de ley LOSEP",
+        "id": null
+      },
+      {
+        "orador": "Roberto Puer",
+        "cargo": "legislador",
+        "sobre": "Medidas de acción afirmativa",
+        "postura": "con observaciones",
+        "tema": "Trabajo",
+        "dijo": "Pidió implementar controles y sanciones para garantizar el cumplimiento normativo.",
+        "proyecto": "Proyecto de ley LOSEP",
+        "id": null
+      },
+      {
+        "orador": "Carmen C. Tipul",
+        "cargo": "legislador",
+        "sobre": "Articulación con Ley de Juventudes",
+        "postura": "pregunta",
+        "tema": "Trabajo",
+        "dijo": "Preguntó cómo integrar la reforma con la normativa de juventudes vigente.",
+        "proyecto": "Proyecto de ley LOSEP",
+        "id": "EC:tiupul urquizo"
+      },
+      {
+        "orador": "Alvarado",
+        "cargo": "legislador",
+        "sobre": "Alcance territorial del empleo juvenil",
+        "postura": "con observaciones",
+        "tema": "Trabajo",
+        "dijo": "Propuso crear cuotas de empleo para jóvenes en provincias pequeñas.",
+        "proyecto": "Proyecto de ley LOSEP",
+        "id": "EC:alvarado espinel"
+      },
+      {
+        "orador": "Marina",
+        "cargo": "legislador",
+        "sobre": "Inclusión de jóvenes con alto rendimiento",
+        "postura": "propone",
+        "tema": "Trabajo",
+        "dijo": "Propuso contratar jóvenes basándose en sus calificaciones académicas.",
+        "proyecto": "Proyecto de ley LOSEP",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1784101032637253"
   }
 }
