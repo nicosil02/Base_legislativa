@@ -348,7 +348,7 @@ tr[aria-selected=true] td { background:var(--hover); }
 .p-cam.activa span, .p-cam.activa small { color:#C9D6E2; }
 .p-busca { flex:1 1 380px; align-self:center; }
 .p-busca label:first-child { flex:1 1 220px; }
-.p-busca .p-q { width:100%; max-width:none; flex:none; min-height:34px; }
+.p-busca .p-q, .p-busca .p-vq { width:100%; max-width:none; flex:none; min-height:34px; }
 .fx { display:flex; flex-wrap:wrap; gap:10px 12px; align-items:flex-end; margin-bottom:12px; }
 .fx label { display:flex; flex-direction:column; gap:3px; min-width:140px; flex:0 1 auto; }
 .fx label span { font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.04em; color:var(--ink3); }
@@ -390,6 +390,12 @@ b.contra { color:#C62828; font-weight:600; }
 .p-vot.activa { border-color:var(--ink); box-shadow:inset 0 0 0 1px var(--ink); }
 .p-voto-ley { list-style:none; padding:0; margin:4px 0 0; display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; }
 .p-voto-ley i { margin-right:6px; }
+.p-div { display:block; font-size:11.5px; color:var(--ink3); font-weight:400; }
+.p-vb { width:100%; border-collapse:collapse; font-size:12.5px; margin:10px 0 4px; }
+.p-vb th { font-weight:500; color:var(--ink3); text-align:right; padding:2px 4px; }
+.p-vb td { padding:3px 4px; text-align:right; border-top:1px solid var(--line2); font-variant-numeric:tabular-nums; }
+.p-vb td:first-child { text-align:left; }
+.p-contra { font-size:12.5px; line-height:1.5; margin:6px 0 0; }
 .p-ej { font-size:12.5px; margin:0 0 7px; line-height:1.4; }
 .p-ej small { color:var(--ink3); }
 .p-grupo { margin-top:18px; }

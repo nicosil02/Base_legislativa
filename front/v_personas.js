@@ -87,10 +87,12 @@ VISTAS.personas = (() => {
     const gs = miembros();
     if (tema) return ladoTema(raiz, caja);
     const { cuenta, bancadas } = orden(gs);
+    const div = Object.fromEntries(gs.filter((p) => p.div_bancada).map((p) => [p.bancada, p.div_bancada]));
+    const linea = (b) => (div[b] ? `<small class="p-div">Se dividió en ${div[b].divididas} de ${div[b].votaciones} votaciones · no votó el ${div[b].pct_no_vota}%</small>` : "");
     caja.innerHTML = `<h3>Bancadas</h3><ul class="p-bancadas">${bancadas.map((b) => `<li><button type="button" data-b="${esc(b)}" class="${f().bancada === b ? "activa" : ""}">
-        <i style="background:${color(b)}"></i><span>${esc(b)}</span><b>${cuenta[b]}</b>
+        <i style="background:${color(b)}"></i><span>${esc(b)}${linea(b)}</span><b>${cuenta[b]}</b>
         <s style="--w:${(100 * cuenta[b]) / gs.length}%;--c:${color(b)}"></s></button></li>`).join("")}</ul>
-      <p class="nota">De izquierda a derecha según su orientación. Clic en una bancada para ver a sus miembros.</p>`;
+      <p class="nota">De izquierda a derecha según su orientación. Clic en una bancada para ver a sus miembros.${Object.keys(div).length ? " Se divide cuando al menos uno vota distinto a la mayoría de su bancada en el Pleno; las licencias no cuentan como falta." : ""}</p>`;
     caja.querySelectorAll("[data-b]").forEach((x) => { x.onclick = () => { f().bancada = f().bancada === x.dataset.b ? "" : x.dataset.b; pintar(raiz); }; });
   }
 
@@ -103,7 +105,8 @@ VISTAS.personas = (() => {
         ${r.votaciones.map((v, i) => `<button type="button" class="p-vot ${tema.v === i ? "activa" : ""}" data-v="${i}"><small>${esc(fechaCorta(v.fecha))}</small>${esc(oracion(v.asunto))}</button>`).join("")}</div>` : ""}
       ${tema.v != null ? leyendaVoto(r.votaciones[tema.v]) : `<p class="nota">El color fuerte marca a quien presentó o firmó proyectos sobre el tema.</p>`}
       ${r.ejemplos.length ? `<h3 class="p-sub">Proyectos recientes</h3>${r.ejemplos.slice(0, 5).map((x) => `<p class="p-ej"><small>${esc(fechaCorta(x.fecha))}</small> ${esc(oracion(x.titulo ?? ""))}</p>`).join("")}` : ""}`;
-    caja.querySelector(".p-quitar").onclick = () => { tema = null; f().q = ""; raiz.querySelector(".p-tema").value = ""; pintar(raiz); };
+    caja.querySelector(".p-quitar").onclick = () => { tema = null; f().q = ""; raiz.querySelector(".p-tema").value = ""; raiz.querySelector(".p-vq").value = ""; pintar(raiz); };
+    caja.querySelectorAll(".p-contra [data-p]").forEach((x) => { x.onclick = () => abrir(raiz, porClave.get(x.dataset.p)); });
     caja.querySelectorAll("[data-v]").forEach((x) => { x.onclick = () => { tema.v = x.dataset.v === "" ? null : Number(x.dataset.v); pintar(raiz); }; });
   }
 
@@ -112,7 +115,25 @@ VISTAS.personas = (() => {
     const n = {};
     Object.entries(v.votos).forEach(([k, x]) => { if (ids.has(k)) { const t = VOTO[x] ? x : "nv"; n[t] = (n[t] ?? 0) + 1; } });
     return `<ul class="p-voto-ley">${["SI", "NO", "ABST", "BLANCO", "nv"].filter((k) => n[k]).map((k) =>
-      `<li><i style="background:${VCOLOR[k]}"></i>${VOTO[k] ?? "No votó"} <b>${n[k]}</b></li>`).join("")}</ul>`;
+      `<li><i style="background:${VCOLOR[k]}"></i>${VOTO[k] ?? "No votó"} <b>${n[k]}</b></li>`).join("")}</ul>${votoBancadas(v)}`;
+  }
+
+  // como voto cada bancada y quienes se apartaron de la mayoria de la suya
+  function votoBancadas(v) {
+    const g = {};
+    miembros().forEach((p) => { const x = v.votos[clave(p)]; (g[p.bancada] ??= []).push([p, VOTO[x] ? x : "nv"]); });
+    const contra = [];
+    const filas = Object.keys(g).sort((a, b) => lugar(a) - lugar(b)).map((b) => {
+      const n = {};
+      g[b].forEach(([, x]) => { n[x] = (n[x] ?? 0) + 1; });
+      const top = Object.entries(n).filter(([x]) => x !== "nv").sort((a, c) => c[1] - a[1]);
+      if (top.length && (top.length === 1 || top[0][1] > top[1][1])) {
+        g[b].forEach(([p, x]) => { if (x !== "nv" && x !== top[0][0]) contra.push([p, x]); });
+      }
+      return `<tr><td>${bancada(b)}</td>${["SI", "NO", "ABST", "nv"].map((k) => `<td>${n[k] ?? ""}</td>`).join("")}</tr>`;
+    });
+    return `<table class="p-vb"><thead><tr><th></th><th>A favor</th><th>En contra</th><th>Abst.</th><th>No votó</th></tr></thead><tbody>${filas.join("")}</tbody></table>
+      ${contra.length ? `<p class="p-contra"><b>Votaron distinto a su bancada:</b> ${contra.map(([p, x]) => `<button type="button" class="enlace" data-p="${esc(clave(p))}">${esc(nombre(p))}</button> (${esc(p.bancada)}, ${VOTO[x].toLowerCase()})`).join(", ")}</p>` : ""}`;
   }
 
   // ---- asientos y lista de abajo segun lo elegido ----
@@ -282,9 +303,10 @@ VISTAS.personas = (() => {
     const panel = raiz.querySelector(".cajon-p");
     const enlace = p.url ? `<a class="nota" href="${esc(p.url)}" target="_blank" rel="noopener">${p.url.includes("observatorio") ? "Perfil en el Observatorio Legislativo" : "Perfil oficial"}</a>` : "";
     panel.innerHTML = `<div class="cp-cab">${foto(p, "cp-foto")}<div class="cp-tit"><h2>${esc(nombre(p))}</h2>
-        <p>${bancada(p.bancada)} · ${esc(NOMBRE_CAMARA[p.camara])}${p.region ? ` · ${esc(p.region)}` : ""}${p.condicion && p.condicion !== "en ejercicio" ? ` · ${esc(p.condicion)}` : ""}</p>
+        <p>${bancada(p.bancada)}${p.orientacion ? ` <span class="nota">(${esc(p.orientacion)})</span>` : ""} · ${esc(NOMBRE_CAMARA[p.camara])}${p.region ? ` · ${esc(p.region)}` : ""}${p.condicion && p.condicion !== "en ejercicio" ? ` · ${esc(p.condicion)}` : ""}</p>
         ${(p.cargos ?? []).filter((c) => !MIEMBRO.test(c.cargo)).map((c) => `<p class="cp-cargo"><b>${esc(c.cargo)}</b> ${esc(c.organo)}</p>`).join("")}
         ${integra(p)}
+        ${p.previo?.length ? `<p class="cp-cargo">Fue congresista en ${p.previo.length === 1 ? "el periodo" : "los periodos"} ${p.previo.join(", ").replace(/, ([^,]*)$/, " y $1")}</p>` : ""}
         ${enlace}</div>
         <button type="button" class="cp-x" aria-label="Cerrar">${icono("x", 18)}</button></div>
       <div class="cp-resena">${p.resena ? `<p>${esc(p.resena)}</p>` : ""}</div>
@@ -390,6 +412,7 @@ VISTAS.personas = (() => {
     async abrir(cuerpo) {
       cuerpo.innerHTML = `<div class="personas"><div class="p-arriba"><div class="p-camaras"></div>
           <form class="p-busca fx"><label><span>Persona</span><input type="search" class="buscar p-q" list="p-lista" placeholder="Escribe un nombre y elige" aria-label="Persona"></label>
+          <label><span>Votación</span><input type="search" class="buscar p-vq" placeholder="censura, Reinfo…" aria-label="Buscar votación por palabra"></label>
           <label><span>Tema</span><select class="p-tema"><option value="">Ninguno</option>${TEMAS.map((t) => `<option${f().q === t ? " selected" : ""}>${t}</option>`).join("")}</select></label></form></div>
           <datalist id="p-lista"></datalist>
         <div class="p-escena"><div class="p-hemi">${espera(2)}</div><aside class="p-lado"></aside></div>
@@ -408,6 +431,9 @@ VISTAS.personas = (() => {
       const persona = () => miembros().find((x) => nombre(x) === q.value.trim()) ?? miembros().find((x) => plano(nombre(x)).includes(plano(q.value.trim())));
       q.oninput = () => { if (miembros().some((x) => nombre(x) === q.value)) { abrir(raiz, persona()); q.value = ""; } };
       raiz.querySelector(".p-busca").onsubmit = (e) => { e.preventDefault(); const p = q.value.trim() && persona(); if (p) { abrir(raiz, p); q.value = ""; } };
+      // con dos campos el formulario ya no se envia con Enter: la votacion escucha su propia tecla
+      const vq = raiz.querySelector(".p-vq");
+      vq.onkeydown = (e) => { if (e.key === "Enter") { e.preventDefault(); if (vq.value.trim()) buscarTema(raiz, vq.value.trim()); } };
       const selTema = raiz.querySelector(".p-tema");
       selTema.onchange = () => { if (selTema.value) buscarTema(raiz, selTema.value); else { tema = null; f().q = ""; pintar(raiz); } };
       const abrirDe = (e) => { const s = e.target.closest("[data-p]"); if (s) { raiz.querySelector(".p-tip").hidden = true; abrir(raiz, porClave.get(s.dataset.p)); } };

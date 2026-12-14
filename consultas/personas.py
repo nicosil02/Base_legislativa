@@ -40,6 +40,32 @@ def id_ec(nombre: str) -> str:
     return "EC:" + (" ".join(norm(nombre).split()[:3]) if ap in _HOMONIMOS_EC else ap)
 
 
+def excongresistas(pe: sqlite3.Connection) -> dict[str, list[str]]:
+    """{apellidos: periodos} de quienes fueron congresistas desde 2000: firmantes de
+    proyectos 2021-2026 y lo bajado de Wikipedia (scripts/excongresistas_wiki.py)."""
+    import json
+    from pathlib import Path
+    out: dict[str, set[str]] = {}
+    for (raw,) in pe.execute("SELECT autores_raw FROM proyectos WHERE per_par_id = 2021 AND autores_raw <> ''"):
+        for a in raw.split(";"):
+            if a.strip():
+                out.setdefault(apellidos("PE", a), set()).add("2021-2026")
+    wiki = Path(__file__).resolve().parent.parent / "data" / "excongresistas_pe.json"
+    # Wikipedia da "Nombre Apellido Apellido": cada par de palabras seguidas sirve de clave.
+    # ponytail: un par de nombres de pila que coincida con los apellidos de alguien lo marcaria
+    for x in json.loads(wiki.read_text(encoding="utf-8")) if wiki.exists() else []:
+        if x["periodo"] != "2026-2031":
+            w = norm(x["nombre"]).split()
+            for i in range(len(w) - 1):
+                out.setdefault(f"{w[i]} {w[i + 1]}", set()).add(x["periodo"])
+    return {k: sorted(v) for k, v in out.items()}
+
+
+def periodos_previos(previos: dict[str, list[str]], ident: str) -> list[str]:
+    ap = ident.split(":", 1)[1]
+    return previos.get(ap) or previos.get(" ".join(ap.split()[:2])) or []
+
+
 def _patron(ap: str) -> re.Pattern:
     primero = re.escape(ap.split()[0])
     return re.compile(rf"\b{re.escape(ap)}\b|\b{_TITULO}\s+(?:\w+\s+){{0,3}}?{primero}\b")
@@ -203,7 +229,8 @@ def por_tema(pe: sqlite3.Connection, ec: sqlite3.Connection, pais: str, camara: 
     """Que se voto y quien presento proyectos sobre `q` (palabras o un tema de
     scraper/categorias) en una camara. miembros: los de integrantes() de esa camara.
     votaciones[i].votos va por id de persona ('senado:matute charun') para pintar el hemiciclo."""
-    palabras = norm(q).split()
+    # sin la ultima letra: "censura" encuentra la mocion que "propone que la Camara censure"
+    palabras = [w[:-1] if len(w) > 4 else w for w in norm(q).split()]
     def toca(texto: str | None, tema: str | None = None) -> bool:
         return bool(palabras) and (tema == q or all(w in norm(texto or "") for w in palabras))
     votaciones = []

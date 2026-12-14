@@ -914,8 +914,15 @@ def atender(a: dict, usuario: str | None) -> dict | list | str | None:
     elif tipo == "personas":
         from consultas.cargos import cargos
         from consultas.integrantes import integrantes
-        c = cargos()
-        return [{**p, "cargos": c.get(p["id"], [])} for p in integrantes()]
+        from consultas.personas import excongresistas, periodos_previos
+        from consultas.votaciones import ORIENTACION_PE, bancadas
+        pe = connect_ro("proyectos.db")
+        c, previos = cargos(), excongresistas(pe)
+        # cuanto se divide y falta cada bancada en el Pleno: va en cada persona para no pedirlo aparte
+        div = {(cam, x["bancada"]): x for cam in ("senado", "diputados") for x in bancadas(pe, cam)}
+        return [{**p, "cargos": c.get(p["id"], []), "orientacion": ORIENTACION_PE.get(p["bancada"]) if p["pais"] == "PE" else None,
+                 "previo": periodos_previos(previos, p["id"]) if p["pais"] == "PE" else [],
+                 "div_bancada": div.get((p["camara"], p["bancada"]))} for p in integrantes()]
     elif tipo == "dijo_persona":
         from consultas import posturas
         from consultas.integrantes import integrantes

@@ -37,6 +37,44 @@ def votos_de_pl(conn: sqlite3.Connection, pley_num: int, cod_tipo_parl: str | No
     return _votos(conn, "AND v.pley_num = ?", (pley_num,))
 
 
+_LICENCIAS = ("LO", "LE", "LV", "LP")
+# los PDF usan siglas; algunas hojas ponen PCO y otras OBRAS para la misma bancada
+SIGLAS_PE = {"FP": "Fuerza Popular", "RP": "Renovación Popular", "JP": "Juntos por el Perú", "AN": "Ahora Nación",
+             "PBG": "Partido del Buen Gobierno", "PCO": "Partido Cívico Obras", "OBRAS": "Partido Cívico Obras"}
+# como se nombra a cada bancada en los informes: "(Fuerza Popular / derecha / oficialismo)"
+ORIENTACION_PE = {"Fuerza Popular": "derecha / oficialismo", "Renovación Popular": "derecha / oficialismo",
+                  "Juntos por el Perú": "izquierda / oposición", "Ahora Nación": "centro-izquierda / oposición",
+                  "Partido del Buen Gobierno": "centro / oposición", "Partido Cívico Obras": "centro / oposición"}
+
+
+def etiqueta(bancada: str) -> str:
+    b = SIGLAS_PE.get(bancada, bancada)
+    return f"{b} / {ORIENTACION_PE[b]}" if b in ORIENTACION_PE else b
+
+
+def bancadas(conn: sqlite3.Connection, camara: str) -> list[dict]:
+    """Por bancada: en cuantas votaciones se dividio (alguien voto distinto a la
+    mayoria de su bancada), % de votos con la mayoria y % de veces que no voto
+    estando habilitado (ausente o sin responder; las licencias no cuentan)."""
+    por = collections.defaultdict(lambda: collections.defaultdict(list))
+    for v in _votos(conn, "AND v.camara = ?", (camara,)):
+        por[SIGLAS_PE.get(v["bancada"], v["bancada"])][v["id"]].append(v["voto"])
+    out = []
+    for b, vots in por.items():
+        con = postura = divididas = no_voto = habil = 0
+        for vs in vots.values():
+            em = [x for x in vs if x in _POSTURAS]
+            if em:
+                top = collections.Counter(em).most_common(1)[0][1]
+                con, postura, divididas = con + top, postura + len(em), divididas + (top < len(em))
+            no_voto += sum(x in ("AUS", "SINRESP") for x in vs)
+            habil += sum(x not in _LICENCIAS for x in vs)
+        out.append({"bancada": b, "etiqueta": etiqueta(b), "votaciones": len(vots), "divididas": divididas,
+                    "pct_unidad": round(100 * con / postura, 1) if postura else None,
+                    "pct_no_vota": round(100 * no_voto / habil, 1) if habil else None})
+    return sorted(out, key=lambda x: -x["divididas"])
+
+
 def disciplina(conn: sqlite3.Connection, camara: str | None = None) -> list[dict]:
     """Por congresista: votaciones con postura (SI/NO/ABST) y % en que voto
     igual que la mayoria de su bancada en esa votacion. Si la bancada empata
