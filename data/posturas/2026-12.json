@@ -13633,5 +13633,84 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=MNSUP_3oJ-A"
+  },
+  "fb_1650390449626200": {
+    "fecha": "2026-12-13",
+    "organo": "Comisión de Desarrollo Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Jimmy Blasio",
+        "cargo": "legislador",
+        "sobre": "Proyecto de alivio financiero",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Respaldó el proyecto de ley para el alivio financiero.",
+        "proyecto": "Ley de Alivio Financiero",
+        "id": "EC:blacio ochoa"
+      },
+      {
+        "orador": "Mabel Mendes",
+        "cargo": "legislador",
+        "sobre": "Reformas a la seguridad social",
+        "postura": "en contra",
+        "tema": "Pensiones",
+        "dijo": "Rechazó las reformas a la seguridad social del proyecto.",
+        "proyecto": "Ley de Alivio Financiero",
+        "id": "EC:mendez rojas"
+      },
+      {
+        "orador": "Manuel Tapia",
+        "cargo": "legislador",
+        "sobre": "Proyecto de alivio financiero",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Apoyó el proyecto de alivio financiero para familias damnificadas.",
+        "proyecto": "Ley de Alivio Financiero",
+        "id": "EC:quintana tapia"
+      },
+      {
+        "orador": "Diego Salas",
+        "cargo": "legislador",
+        "sobre": "Proyecto de alivio financiero",
+        "postura": "en contra",
+        "tema": "Pensiones",
+        "dijo": "Denunció la inclusión de reformas al IESS en la ley.",
+        "proyecto": "Ley de Alivio Financiero",
+        "id": "EC:salas barriga"
+      },
+      {
+        "orador": "Sergio Peña",
+        "cargo": "legislador",
+        "sobre": "Proyecto de alivio financiero",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Defendió las medidas positivas del proyecto de ley.",
+        "proyecto": "Ley de Alivio Financiero",
+        "id": "EC:pena veloz"
+      },
+      {
+        "orador": "Alex Morago",
+        "cargo": "legislador",
+        "sobre": "Comportamiento político de los asambleístas",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Pidió a los asambleístas legislar sin banderas partidistas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Estefanía López",
+        "cargo": "legislador",
+        "sobre": "Informe para primer debate",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Propuso la aprobación del informe de la comisión.",
+        "proyecto": "Ley de Alivio Financiero",
+        "id": "EC:lopez pico"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1650390449626200"
   }
 }
