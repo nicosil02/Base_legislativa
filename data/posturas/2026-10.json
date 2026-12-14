@@ -24871,5 +24871,442 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=2183612953037001"
+  },
+  "R5cUYC-e7dk": {
+    "fecha": "2026-10-15",
+    "organo": "Pleno de la Asamblea",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Jorge Chamba",
+        "cargo": "legislador",
+        "sobre": "Proyecto de protección infantil",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Respaldó el proyecto de protección infantil tras siete sesiones.",
+        "proyecto": "Ley infancia segura",
+        "id": "EC:chamba cabanilla"
+      },
+      {
+        "orador": "Luis García",
+        "cargo": "legislador",
+        "sobre": "Proyecto de construcción Quito Pía",
+        "postura": "en contra",
+        "tema": "Construcción",
+        "dijo": "Cuestionó la falta de transparencia en el proyecto Quito Pía.",
+        "proyecto": "",
+        "id": "EC:garcia velasquez"
+      },
+      {
+        "orador": "Nataly Farinango",
+        "cargo": "legislador",
+        "sobre": "Programas de ayuda económica",
+        "postura": "propone",
+        "tema": "Educación",
+        "dijo": "Propuso analizar los resultados de los programas de ayuda económica.",
+        "proyecto": "",
+        "id": "EC:farinango delgado"
+      },
+      {
+        "orador": "Milton Aguas",
+        "cargo": "legislador",
+        "sobre": "Programa de crédito 7 por 7",
+        "postura": "propone",
+        "tema": "Agricultura",
+        "dijo": "Propuso conocer las acciones del programa de crédito 7 por 7.",
+        "proyecto": "",
+        "id": "EC:aguas flores"
+      },
+      {
+        "orador": "Rosa Cisalima",
+        "cargo": "invitado",
+        "sobre": "Reconocimiento a mujeres rurales",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Respaldó el trabajo de las mujeres rurales en el país.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "José Betjaramillo",
+        "cargo": "legislador",
+        "sobre": "Condecoración Vicente Rocafuerte",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Defendió el reconocimiento de la condecoración Vicente Rocafuerte.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Gerardo Machado",
+        "cargo": "legislador",
+        "sobre": "Día Nacional de la Literatura",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Propuso declarar el 26 de febrero como Día de la Literatura.",
+        "proyecto": "",
+        "id": "EC:machado clavijo"
+      },
+      {
+        "orador": "Gerardo Machado",
+        "cargo": "legislador",
+        "sobre": "Día Nacional de la Literatura",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Propuso que la declaratoria sea mediante una ley.",
+        "proyecto": "",
+        "id": "EC:machado clavijo"
+      },
+      {
+        "orador": "Yozave Jaramillo",
+        "cargo": "legislador",
+        "sobre": "Día Nacional de la Literatura",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Respaldó el proyecto de resolución de la literatura.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Miguel Salazar",
+        "cargo": "invitado",
+        "sobre": "Ley de infancia segura",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Denunció el uso de inteligencia artificial en abusos.",
+        "proyecto": "Ley de infancia segura",
+        "id": null
+      },
+      {
+        "orador": "Diana Hakome",
+        "cargo": "legislador",
+        "sobre": "Ley de infancia segura",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Defendió la aprobación de la ley de infancia segura.",
+        "proyecto": "Ley de infancia segura",
+        "id": null
+      },
+      {
+        "orador": "Jorge Chamba",
+        "cargo": "legislador",
+        "sobre": "Ley de infancia segura",
+        "postura": "con observaciones",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Pidió fortalecer la prevención de delitos sexuales.",
+        "proyecto": "Ley de infancia segura",
+        "id": "EC:chamba cabanilla"
+      },
+      {
+        "orador": "Noemí Cabrera",
+        "cargo": "legislador",
+        "sobre": "Ley Infancia Segura",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Propuso que el articulado establezca indicadores verificables y mecanismos de corrección.",
+        "proyecto": "Ley Infancia Segura",
+        "id": "EC:cabrera chacon"
+      },
+      {
+        "orador": "Diana Hakome",
+        "cargo": "legislador",
+        "sobre": "Ley Infancia Segura",
+        "postura": "comenta",
+        "tema": "Justicia",
+        "dijo": "Recordó que la normativa debe proteger a los niños y sancionar delitos.",
+        "proyecto": "Ley Infancia Segura",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Patiño",
+        "cargo": "legislador",
+        "sobre": "Ley Infancia Segura",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Denunció vacíos sustantivos en el proyecto de la Ley Infancia Segura.",
+        "proyecto": "Ley Infancia Segura",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Dina Farinango",
+        "cargo": "legislador",
+        "sobre": "Ley Infancia Segura",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Señaló contradicciones entre el proyecto y el Código Orgánico Integral Penal.",
+        "proyecto": "Ley Infancia Segura",
+        "id": "EC:farinango quilumbaquin"
+      },
+      {
+        "orador": "Luigye García",
+        "cargo": "legislador",
+        "sobre": "Proyecto Quito Pía",
+        "postura": "propone",
+        "tema": "Infraestructura",
+        "dijo": "Presentó un proyecto de resolución para investigar el proyecto Quito Pía.",
+        "proyecto": "Quito Pía",
+        "id": "EC:garcia velasquez"
+      },
+      {
+        "orador": "Javier Ordoñez",
+        "cargo": "legislador",
+        "sobre": "Proyecto Quito Pía",
+        "postura": "en contra",
+        "tema": "Infraestructura",
+        "dijo": "Cuestionó la transparencia en la adjudicación de contratos del proyecto Quito Pía.",
+        "proyecto": "Quito Pía",
+        "id": "EC:ordonez fuentes"
+      },
+      {
+        "orador": "Andrés Castillo",
+        "cargo": "legislador",
+        "sobre": "Gestión de servicios en Quito",
+        "postura": "en contra",
+        "tema": "Otros",
+        "dijo": "Criticó la gestión municipal y el declive de la ciudad de Quito.",
+        "proyecto": "",
+        "id": "EC:castillo maldonado"
+      },
+      {
+        "orador": "Jorge Chamba",
+        "cargo": "legislador",
+        "sobre": "Proyecto de Ley Infancia Segura",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Defendió la Ley Infancia Segura señalando que el ochenta por ciento de abusos ocurre en hogares.",
+        "proyecto": "Ley Infancia Segura",
+        "id": "EC:chamba cabanilla"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=R5cUYC-e7dk"
+  },
+  "Gj8Xusw0Vnc": {
+    "fecha": "2026-10-15",
+    "organo": "Comisión de Constitución",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Carlos Mecia",
+        "cargo": "legislador",
+        "sobre": "Las facultades delegadas",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Defendió la aprobación de las facultades delegadas para el Ejecutivo.",
+        "proyecto": "Facultades delegadas",
+        "id": "senado:mesia ramirez"
+      },
+      {
+        "orador": "Juárez",
+        "cargo": "legislador",
+        "sobre": "El sabotaje a la comisión",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Denunció el sabotaje de la oposición al debate legislativo.",
+        "proyecto": "Facultades delegadas",
+        "id": "senado:juarez gallegos"
+      },
+      {
+        "orador": "Aguayo",
+        "cargo": "legislador",
+        "sobre": "La división en el Senado",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció la división causada por una senadora en la sesión.",
+        "proyecto": "Facultades delegadas",
+        "id": "senado:jauregui martinez de aguayo"
+      },
+      {
+        "orador": "Lourdes Alcorta",
+        "cargo": "legislador",
+        "sobre": "La actitud de la oposición",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció la actitud de los parlamentarios contra el país.",
+        "proyecto": "Facultades delegadas",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Flores",
+        "cargo": "legislador",
+        "sobre": "El dictamen de diputados",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Rechazó la aprobación del dictamen sin modificaciones.",
+        "proyecto": "Facultades delegadas",
+        "id": null
+      },
+      {
+        "orador": "Ventura",
+        "cargo": "legislador",
+        "sobre": "El procedimiento de la comisión",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó las acciones para entorpecer el desarrollo de la comisión.",
+        "proyecto": "Facultades delegadas",
+        "id": "senado:ventura angel"
+      },
+      {
+        "orador": "Carlos Mecia",
+        "cargo": "legislador",
+        "sobre": "La agenda de la sesión",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Informó que la agenda de la sesión era única.",
+        "proyecto": "Facultades delegadas",
+        "id": "senado:mesia ramirez"
+      },
+      {
+        "orador": "Marta Moyano",
+        "cargo": "legislador",
+        "sobre": "Delegación de facultades legislativas",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Defendió la entrega de facultades al Ejecutivo.",
+        "proyecto": "",
+        "id": "senado:moyano delgado"
+      },
+      {
+        "orador": "Lourdes Alcorta",
+        "cargo": "legislador",
+        "sobre": "Facultades para seguridad y fenómeno del Niño",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Defendió la ampliación de las facultades policiales.",
+        "proyecto": "",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Vito Flores",
+        "cargo": "legislador",
+        "sobre": "Dictamen de la Cámara de Diputados",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Rechazó el dictamen de la Cámara de Diputados.",
+        "proyecto": "",
+        "id": "senado:flores ruiz"
+      },
+      {
+        "orador": "Ventura",
+        "cargo": "legislador",
+        "sobre": "Delegación de facultades legislativas",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Respaldó las facultades para proteger a la ciudadanía.",
+        "proyecto": "",
+        "id": "senado:ventura angel"
+      },
+      {
+        "orador": "Carlos Mecia",
+        "cargo": "legislador",
+        "sobre": "Agenda de la sesión",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Denunció el caos causado por problemas técnicos.",
+        "proyecto": "",
+        "id": "senado:mesia ramirez"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=Gj8Xusw0Vnc"
+  },
+  "fb_1453664753622406": {
+    "fecha": "2026-10-14",
+    "organo": "Comisión de Niñez y Adolescencia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Daniela Paulina Puyas Moreno",
+        "cargo": "invitado",
+        "sobre": "Protección de derechos en contextos políticos",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Explicó la vulneración de derechos en contextos políticos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Paola Cabezas",
+        "cargo": "legislador",
+        "sobre": "Agenda de igualdad en Esmeraldas",
+        "postura": "pregunta",
+        "tema": "Otros",
+        "dijo": "Solicitó detalles sobre la agenda de igualdad de Esmeraldas.",
+        "proyecto": "",
+        "id": "EC:cabezas castillo"
+      },
+      {
+        "orador": "Daniela Paulina Puyas Moreno",
+        "cargo": "invitado",
+        "sobre": "Ejes de las agendas locales",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Informó sobre los ejes de las agendas locales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Rodrigo Fernando Varela Torres",
+        "cargo": "invitado",
+        "sobre": "Acciones preventivas de la Defensoría",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Detalló las acciones preventivas de la Defensoría del Pueblo.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Gladis Lorena Chávez Ledesma",
+        "cargo": "invitado",
+        "sobre": "Protección de la imagen de menores",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Recordó la importancia de proteger la imagen infantil.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Paola Cabezas",
+        "cargo": "legislador",
+        "sobre": "Proceso de fiscalización por instrumentalización",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Propuso iniciar un proceso de fiscalización inmediata.",
+        "proyecto": "",
+        "id": "EC:cabezas castillo"
+      },
+      {
+        "orador": "Mireya Pasmiño",
+        "cargo": "legislador",
+        "sobre": "Denuncias de abuso infantil",
+        "postura": "pregunta",
+        "tema": "Otros",
+        "dijo": "Preguntó por el número de denuncias de abuso registradas.",
+        "proyecto": "",
+        "id": "EC:pazmino arregui"
+      },
+      {
+        "orador": "Rodrigo Fernando Varela Torres",
+        "cargo": "invitado",
+        "sobre": "Monitoreo de medidas de protección",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Confirmó que se realiza el monitoreo de denuncias.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Mireya Pasmiño",
+        "cargo": "legislador",
+        "sobre": "Moción de fiscalización",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Respaldó la moción para fiscalizar la instrumentalización infantil.",
+        "proyecto": "",
+        "id": "EC:pazmino arregui"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1453664753622406"
   }
 }
