@@ -13712,5 +13712,82 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=1650390449626200"
+  },
+  "fb_2733455193781930": {
+    "fecha": "2026-12-14",
+    "organo": "Comisión de Seguridad Integral",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Diego Javier Rovalino Villarroel",
+        "cargo": "invitado",
+        "sobre": "proyecto de ley de activos virtuales",
+        "postura": "propone",
+        "tema": "Tecnología",
+        "dijo": "Propuso modificaciones al proyecto de ley de activos virtuales para garantizar la seguridad jurídica.",
+        "proyecto": "proyecto de ley orgánica de activos virtuales",
+        "id": null
+      },
+      {
+        "orador": "Juan Israel Berresueta",
+        "cargo": "invitado",
+        "sobre": "proyecto de ley de activos virtuales",
+        "postura": "con observaciones",
+        "tema": "Banca",
+        "dijo": "Advirtió que el proyecto de ley de activos virtuales no debe incluir moneda de curso legal.",
+        "proyecto": "proyecto de ley orgánica de activos virtuales",
+        "id": null
+      },
+      {
+        "orador": "Insta Inés de Alarcom",
+        "cargo": "legislador",
+        "sobre": "regulación de activos virtuales",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Defendió la regulación de activos digitales para combatir la criminalidad organizada.",
+        "proyecto": "proyecto de ley orgánica de activos virtuales",
+        "id": "EC:de la"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=2733455193781930"
+  },
+  "fb_2236133533781353": {
+    "fecha": "2026-12-14",
+    "organo": "Comisión de Derecho a la Salud",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Diana Patrizia Ablacio Carrión",
+        "cargo": "legislador",
+        "sobre": "Proyecto de erradicación de violencia obstétrica",
+        "postura": "a favor",
+        "tema": "Salud",
+        "dijo": "Expuso la importancia de regular la atención para prevenir la violencia obstétrica.",
+        "proyecto": "proyecto de ley orgánica para la erradicación de la violencia obstétrica",
+        "id": "EC:blacio carrion"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=2236133533781353"
+  },
+  "fb_2358976858223007": {
+    "fecha": "2026-12-14",
+    "organo": "Comisión de Seguridad Integral",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Eran Eues",
+        "cargo": "invitado",
+        "sobre": "observaciones financieras al proyecto de ley militar",
+        "postura": "con observaciones",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Propuso condiciones presupuestarias para garantizar la sostenibilidad del proyecto de ley de las fuerzas armadas.",
+        "proyecto": "Ley orgánica de personal y disciplina las fuerzas armadas",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=2358976858223007"
   }
 }
