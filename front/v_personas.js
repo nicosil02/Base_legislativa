@@ -44,6 +44,21 @@ VISTAS.personas = (() => {
     return xs.length ? `<p class="cp-cargo">Integra ${xs.map((c) => `${esc(c.organo.replace(/^Comisión /, "la comisión "))}${c.cargo === "Suplente" ? " (suplente)" : ""}`).join(", ")}</p>` : "";
   };
   const preside = (p) => (p.cargos ?? []).find((c) => c.cargo.startsWith("Presiden"));
+  // lo que declaro al JNE al postular en 2026 (scripts/hojas_vida_jne.py)
+  const tit = (t) => String(t ?? "").toLowerCase().replace(/(^|[\s(])\p{L}/gu, (m) => m.toUpperCase())
+    .replace(/ (De|La|Las|Los|Del|Y|E|En|Con|Por|Para|A|Al)(?= )/g, (m) => m.toLowerCase());
+  const cargo = (c) => `${tit(c.cargo)}${c.anios || c.partido ? ` (${[c.anios, c.partido && tit(c.partido)].filter(Boolean).join(", ")})` : ""}`;
+  function hojaVida(h) {
+    if (!h) return "";
+    const bloque = (t, xs) => (xs.length ? `<h4>${t}</h4><ul>${xs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "");
+    const cuerpo = bloque("Cargos de elección", h.cargos_eleccion.map(cargo))
+      + bloque("Cargos en su partido", h.cargos_partidarios.map(cargo))
+      + bloque("Renunció a", h.renuncias.map((r) => `${tit(r.partido)}${r.anio ? ` (${r.anio})` : ""}`))
+      + bloque("Estudios", h.estudios.map(tit))
+      + bloque("Trabajo", h.trabajo.map((t) => `${tit(t.puesto)}${t.lugar ? `, ${tit(t.lugar)}` : ""}${t.anios ? ` (${t.anios})` : ""}`));
+    return cuerpo ? `<details class="cp-hoja"><summary>Hoja de vida declarada al JNE (2026)</summary>${cuerpo}
+      <p class="nota">Lo que declaró al postular por ${esc(tit(h.organizacion))}. El JNE no publica si es afiliado o invitado.</p></details>` : "";
+  }
 
   // Asientos en semicirculo: filas proporcionales al radio, de izquierda a derecha.
   function asientos(n) {
@@ -309,7 +324,7 @@ VISTAS.personas = (() => {
         ${p.previo?.length ? `<p class="cp-cargo">Fue congresista en ${p.previo.length === 1 ? "el periodo" : "los periodos"} ${p.previo.join(", ").replace(/, ([^,]*)$/, " y $1")}</p>` : ""}
         ${enlace}</div>
         <button type="button" class="cp-x" aria-label="Cerrar">${icono("x", 18)}</button></div>
-      <div class="cp-resena">${p.resena ? `<p>${esc(p.resena)}</p>` : ""}</div>
+      <div class="cp-resena">${p.resena ? `<p>${esc(p.resena)}</p>` : ""}</div>${hojaVida(p.hoja)}
       <div class="cp-cifras">${espera(1)}</div><div class="cp-temas"></div>
       <div class="cp-tabs"></div><div class="cp-cuerpo"></div>`;
     panel.classList.add("abierto");

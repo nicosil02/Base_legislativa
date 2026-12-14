@@ -19,6 +19,7 @@ import sys
 import time
 import types
 from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
 
 import pandas as pd
 
@@ -920,9 +921,11 @@ def atender(a: dict, usuario: str | None) -> dict | list | str | None:
         c, previos = cargos(), excongresistas(pe)
         # cuanto se divide y falta cada bancada en el Pleno: va en cada persona para no pedirlo aparte
         div = {(cam, x["bancada"]): x for cam in ("senado", "diputados") for x in bancadas(pe, cam)}
+        hojas = Path("data/hojas_vida_pe.json")  # scripts/hojas_vida_jne.py
+        hojas = json.loads(hojas.read_text(encoding="utf-8")) if hojas.exists() else {}
         return [{**p, "cargos": c.get(p["id"], []), "orientacion": ORIENTACION_PE.get(p["bancada"]) if p["pais"] == "PE" else None,
                  "previo": periodos_previos(previos, p["id"]) if p["pais"] == "PE" else [],
-                 "div_bancada": div.get((p["camara"], p["bancada"]))} for p in integrantes()]
+                 "div_bancada": div.get((p["camara"], p["bancada"])), "hoja": hojas.get(p["id"])} for p in integrantes()]
     elif tipo == "dijo_persona":
         from consultas import posturas
         from consultas.integrantes import integrantes

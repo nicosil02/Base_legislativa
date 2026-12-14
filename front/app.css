@@ -427,6 +427,10 @@ b.contra { color:#C62828; font-weight:600; }
 .cp-tit { flex:1; min-width:0; }
 .cp-tit h2 { font-size:19px; margin:2px 0 4px; line-height:1.2; }
 .cp-tit p { margin:0 0 4px; font-size:13px; color:var(--ink2); }
+.cp-hoja { margin:10px 0 4px; font-size:13px; }
+.cp-hoja summary { cursor:pointer; font-weight:500; color:var(--ink2); }
+.cp-hoja h4 { margin:10px 0 3px; font-size:12px; font-weight:600; color:var(--ink3); text-transform:uppercase; letter-spacing:.03em; }
+.cp-hoja ul { margin:0; padding-left:18px; line-height:1.45; }
 .cp-x { border:0; background:none; color:var(--ink3); padding:6px; border-radius:7px; cursor:pointer; }
 .cp-x:hover { background:var(--hover); color:var(--ink); }
 .cp-resena p { margin:14px 0 2px; font-size:13.5px; line-height:1.55; color:var(--ink2); }

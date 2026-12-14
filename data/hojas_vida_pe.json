@@ -1,0 +1,7106 @@
+{
+ "diputados:abensur pinasco": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO Y CIENCIAS POLITICAS (Universidad de San Martín de Porres)",
+   "ABOGADO (Universidad de San Martín de Porres)",
+   "MAESTRO EN GESTIÓN PÚBLICA (Universidad de San Martín de Porres)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2013",
+    "partido": "PARTIDO POPULAR CRISTIANO - PPC"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2004-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "ESPECIALISTA PARLAMENTARIO"
+   },
+   {
+    "anios": "2025-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "ASESOR PARLAMENTARIO"
+   }
+  ]
+ },
+ "diputados:aguirre ramos": {
+  "cargos_eleccion": [
+   {
+    "anios": "2011-2014",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "ALIANZA REGIONAL JUNIN SOSTENIBLE"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN INGENIERÍA CIVIL (Universidad Peruana Los Andes)",
+   "BACHILLER EN INGENIERÍA ELÉCTRICA (Universidad Continental S.A.C.)",
+   "Ingeniero Civil (Universidad Peruana Los Andes)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2025",
+    "partido": "ALIANZA NACIONAL DE TRABAJADORES AGRICULTORES UNIVERSITARIOS RESERVISTAS Y OBREROS"
+   },
+   {
+    "anio": "2024",
+    "partido": "PARTIDO POLITICO PRIN"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2015-2025",
+    "lugar": "EMPRESA DE MADERAS OXAPAMPA S.A.C.",
+    "puesto": "GERENTE GENERAL"
+   }
+  ]
+ },
+ "diputados:alayza maccera": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS SOCIALES (Pontificia Universidad Católica del Perú)",
+   "Master (Rome Business School)",
+   "Diplomado en Inversión Social Privada (Tecnológico de Monterrey)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [
+   {
+    "anio": "2014",
+    "partido": "PARTIDO POLÍTICO PARTIDO DEMOCRATICO SOMOS PERU"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2018-2025",
+    "lugar": "ALYZ MACC",
+    "puesto": "Gerente General"
+   },
+   {
+    "anios": "2012-2015",
+    "lugar": "Asociación UNACEM",
+    "puesto": "Asistente de Comunicaciones & RSE"
+   },
+   {
+    "anios": "2017-2018",
+    "lugar": "Ministerio de Educación",
+    "puesto": "Especialista en Redes & Oportunidades"
+   },
+   {
+    "anios": "2018-2019",
+    "lugar": "Innova Schools",
+    "puesto": "Líder de captación de usuarios"
+   },
+   {
+    "anios": "2023-2023",
+    "lugar": "Asociación Educativa Caritas Graciosas",
+    "puesto": "Recaudadora de fondos"
+   }
+  ]
+ },
+ "diputados:albanil carmona": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN ARQUITECTURA Y URBANISMO (Universidad Nacional de Piura)",
+   "ARQUITECTO (Universidad Nacional de Piura)"
+  ],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "PERU MODERNO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "MUNICIPALIDAD DISTRITAL DE MARCAVILCA",
+    "puesto": "LOCADOR CONSULTOR DE OBRAS"
+   }
+  ]
+ },
+ "diputados:alegria garcia": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2024-2025",
+    "cargo": "SECRETARIO NACIONAL DEL GRUPO PARLAMENTARIO",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "NO CONCLUIDO (UNIVERSIDAD SAN IGNACIO DE LOYOLA)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2015",
+    "partido": "PARTIDO POPULAR CRISTIANO - PPC"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2009-2011",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASISTENTE NIVEL SA-2 EN EL DESPACHO DEL EX CONGRESISTA LUIS GALARRETA"
+   },
+   {
+    "anios": "2011-2013",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASISTENTE NIVEL SA-2 EN EL DESPACHO DEL EX CONGRESISTA LUIS GALARRETA"
+   },
+   {
+    "anios": "2013-2016",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASISTENTE NIVEL SA-2 y TÉCNICO NIVEL ST-6 EN EL DESPACHO DEL EX CONGRESISTA LUIS GALARRETA"
+   },
+   {
+    "anios": "2016-2020",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "TECNICO NIVEL ST-6 y ASESOR NIVEL SP-9 EN EL DESPACHO DEL EX CONGRESISTA LUIS GALARRETA"
+   }
+  ]
+ },
+ "diputados:alvaron de la cruz": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS AGRONOMIA (Universidad Nacional Santiago Antúnez de Mayolo)",
+   "INGENIERO AGRONOMO (Universidad Nacional Santiago Antúnez de Mayolo)"
+  ],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "PERU MODERNO"
+   },
+   {
+    "anio": "2017",
+    "partido": "PERU POSIBLE"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "MINISTERIO DE VIVIENDA CONSTRUCCION Y SANEAMIENTO",
+    "puesto": "INGENIERO PERITO TASADOR"
+   }
+  ]
+ },
+ "diputados:ambrosio dominguez": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN ENFERMERIA (Universidad de Huánuco)",
+   "TITULO PROFESIONAL DE LICENCIADA EN ENFERMERIA (Universidad de Huánuco)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2020-2025",
+    "lugar": "P.S Villavista",
+    "puesto": "Enfermería"
+   }
+  ]
+ },
+ "diputados:andrade salguero de alvarez": {
+  "cargos_eleccion": [
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2020-2025",
+    "cargo": "TERCER MIEMBRO SUPLENTE DEL TRIBUNAL ELECTORAL NACIONAL",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad Continental S.A.C.)",
+   "ABOGADA (Universidad Continental S.A.C.)",
+   "Gestión Pública (Universidad San Ignacio de Loyola)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2024-2024",
+    "lugar": "Carmen Rodriguez Figueroa",
+    "puesto": "Apoyo Administrativo"
+   },
+   {
+    "anios": "2024-2024",
+    "lugar": "Carofi Bienes Raíces EIRL",
+    "puesto": "Apoyo Administrativo"
+   },
+   {
+    "anios": "2022-2023",
+    "lugar": "Notaría Villavicencio",
+    "puesto": "Asistente Legal"
+   },
+   {
+    "anios": "2016-2020",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista de la República"
+   },
+   {
+    "anios": "2015-2016",
+    "lugar": "Trece SAC",
+    "puesto": "Apoyo Administrativo"
+   }
+  ]
+ },
+ "diputados:aranda vasquez": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2019-2021",
+    "cargo": "SECRETARIO REGIONAL DE PLAN DE GOBIERNO",
+    "partido": "PARTIDO POLÍTICO PARTIDO POPULAR CRISTIANO - PPC"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad La Salle)",
+   "GESTIÓN PÚBLICA Y POLÍTICAS PÚBLICAS (UNIVERSIDAD CATÓLICA SAN PABLO)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [
+   {
+    "anio": "2022",
+    "partido": "AREQUIPA TRANSFORMACION"
+   },
+   {
+    "anio": "2021",
+    "partido": "PARTIDO POPULAR CRISTIANO - PPC"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "MUNICIPALIDAD DISTRITAL DE YANAHUARA",
+    "puesto": "JEFE DE TRÁMITE DOCUMENTARIO Y ARCHIVO"
+   },
+   {
+    "anios": "2023-2025",
+    "lugar": "MUNICIPALIDAD DISTRITAL DE YANAHUARA",
+    "puesto": "COORDINADOR AGENCIA LOCAL DE EMPLEO"
+   },
+   {
+    "anios": "2012-2025",
+    "lugar": "ARVA NEGOCIOS SERVICIOS GENERALES Y REPRESENTACIONES SOCIEDAD COMERCIAL DE RESPONSABILIDAD LIMITADA",
+    "puesto": "TRABAJADOR"
+   },
+   {
+    "anios": "2019-2019",
+    "lugar": "CORPORACIÓN CEPAZ Y SERVICIOS GENERALES SRL",
+    "puesto": "GERENTE"
+   },
+   {
+    "anios": "2019-2019",
+    "lugar": "RENOVANDO LAURELES DE AYER S.R.L.",
+    "puesto": "GERENTE"
+   }
+  ]
+ },
+ "diputados:arminta valencia": {
+  "cargos_eleccion": [
+   {
+    "anios": "2022-2026",
+    "cargo": "CONSEJERO REGIONAL",
+    "partido": "YO AREQUIPA"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2006-2010",
+    "cargo": "PERSONERO LEGAL TITULAR",
+    "partido": "DECIDE"
+   },
+   {
+    "anios": "2010-2011",
+    "cargo": "SECRETARIO REGIONAL DE ETICA Y DISCIPLINA",
+    "partido": "DECIDE"
+   }
+  ],
+  "estudios": [
+   "CONTADOR PUBLICO (Universidad Nacional de San Agustín de Arequipa)",
+   "BACHILLER EN CONTABILIDAD (Universidad Nacional de San Agustín de Arequipa)",
+   "DOCTORA EN CIENCIAS EMPRESARIALES (Universidad Nacional de San Agustín de Arequipa)",
+   "MAESTRO EN CIENCIAS: CONTABLES Y ADMINISTRATIVAS (Universidad Nacional de San Agustín de Arequipa)",
+   "Maestría en Psicología Clínica Educativa Infantil y Adolescencial (Universidad Nacional de San Agustín)"
+  ],
+  "organizacion": "AHORA NACION - AN",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "YO AREQUIPA"
+   },
+   {
+    "anio": "2011",
+    "partido": "DECIDE"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "Gobierno Regional de Arequipa",
+    "puesto": "Consejera Regional de Arequipa"
+   },
+   {
+    "anios": "2018-2022",
+    "lugar": "Inversiones Plus EIRL",
+    "puesto": "Asesora Gerencial Externa"
+   }
+  ]
+ },
+ "diputados:avendano vilca": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2023-actualidad",
+    "cargo": "SECRETARÍA NACIONAL DE PLAN DE GOBIERNO Y COMANDOS PROFESIONALES",
+    "partido": "JUNTOS POR EL PERU"
+   },
+   {
+    "anios": "2017-2021",
+    "cargo": "SECRETARÍA DE MYPES, PYMES Y EMPRENDEDORES",
+    "partido": "JUNTOS POR EL PERU"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad Nacional Federico Villarreal)",
+   "ABOGADO (Universidad Nacional Federico Villarreal)",
+   "Ciencias Políticas (Universitat Pompeu Fabra)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2014",
+    "partido": "PARTIDO NACIONALISTA PERUANO"
+   },
+   {
+    "anio": "2007",
+    "partido": "PARTIDO MOVIMIENTO HUMANISTA PERUANO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2011-2025",
+    "lugar": "Defensoría del Pueblo",
+    "puesto": "Jefe de Área"
+   },
+   {
+    "anios": "2021-2021",
+    "lugar": "Ministerio de Comercio Exterior y Turismo",
+    "puesto": "Asesora del despacho ministerial"
+   },
+   {
+    "anios": "2021-2022",
+    "lugar": "Ministerio de Comercio Exterior y Turismo",
+    "puesto": "Jefe del Gabinete de Asesores"
+   },
+   {
+    "anios": "2022-2022",
+    "lugar": "Centro de Formación en Turismo",
+    "puesto": "Directora Nacional"
+   }
+  ]
+ },
+ "diputados:baella malca": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN ADMINISTRACION Y CIENCIAS POLICIALES (Escuela de Oficiales de la Policía Nacional del Perú)",
+   "LICENCIADO EN ADMINISTRACION Y CIENCIAS POLICIALES (Escuela de Oficiales de la Policía Nacional del Perú)",
+   "BACHILLER EN DERECHO (Universidad Nacional Federico Villarreal)",
+   "ABOGADO (Universidad Nacional Federico Villarreal)",
+   "MAGISTER EN GESTION PUBLICA (Universidad ESAN)",
+   "MAESTRO EN ADMINISTRACIÓN Y CIENCIAS POLICIALES (Escuela Superior de la Policia del Perú)",
+   "PLANEAMIENTO ESTRATEGICO (UNIVERSIDAD PACIFICO)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "MUNICIPALIDAD METROPOLITANA DE LIMA",
+    "puesto": "SERVICIO DE SEGURIDAD"
+   },
+   {
+    "anios": "1981-2020",
+    "lugar": "POLICIA NACIONAL DEL PERU",
+    "puesto": "OFICIAL GENERAL"
+   }
+  ]
+ },
+ "diputados:barbaran reyes": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2023-2023",
+    "cargo": "SECRETARÍA NACIONAL DE JUVENTUDES",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2024-actualidad",
+    "cargo": "SECRETARÍA NACIONAL DE JÓVENES",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN INGENIERIA ECONOMICA Y DE NEGOCIOS (Universidad Científica del Sur S.A.C.)",
+   "INGENIERA ECONOMISTA (Universidad Científica del Sur S.A.C.)",
+   "TÍTULO OFICIAL DE MÁSTER UNIVERSITARIO EN CIENCIA POLÍTICA Y GESTIÓN PÚBLICA (GRADO DE MAESTRO) (UNIVERSIDAD REY JUAN CARLOS)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "TÉCNICO"
+   },
+   {
+    "anios": "2019-2020",
+    "lugar": "EPS SEDA HUÁNUCO",
+    "puesto": "ASESORA"
+   },
+   {
+    "anios": "2019-2019",
+    "lugar": "OTASS",
+    "puesto": "APOYO ADM. EN GOBIERNO CORPORATIVO"
+   },
+   {
+    "anios": "2017-2019",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "TÉCNICO"
+   }
+  ]
+ },
+ "diputados:bazan calderon": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "RENOVACION POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2013-2017",
+    "cargo": "MIEMBRO DEL COMITÉ DEL DEPARTAMENTO DE LA LIBERTAD, PROVINCIA DE TRUJILLO, DISTRITO DE TRUJILLO",
+    "partido": "MOVIMIENTO REGIONAL O DEPARTAMENTAL MOVIMIENTO REGIONAL PARA EL DESARROLLO CON SEGURIDAD Y HONRADEZ"
+   }
+  ],
+  "estudios": [
+   "EGRESADO (UNIVERSIDAD PRIVADA DEL NORTE)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [
+   {
+    "anio": "2017",
+    "partido": "MOVIMIENTO REGIONAL PARA EL DESARROLLO CON SEGURIDAD Y HONRADEZ"
+   },
+   {
+    "anio": "2022",
+    "partido": "PARTIDO POLÍTICO RENOVACION POPULAR"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA DEL PERU",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2017-2021",
+    "lugar": "SERVICIOS GENERALES Y TURISTICOS LAREDO GRANDE SAC",
+    "puesto": "GERENTE"
+   },
+   {
+    "anios": "2016-2021",
+    "lugar": "INVERSIONES ALDIGO SAC",
+    "puesto": "GERENTE"
+   }
+  ]
+ },
+ "diputados:benitez barrionuevo": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "CIRUJANO DENTISTA (Universidad Alas Peruanas S.A.)",
+   "BACHILLER EN ESTOMATOLOGIA (Universidad Alas Peruanas S.A.)",
+   "TITULO DE ESPECIALISTA EN SALUD PUBLICA ESTOMATOLOGICA (Universidad Peruana Cayetano Heredia)",
+   "Maestra en Gestión Pública (Universidad César Vallejo S.A.C.)",
+   "Docencia e investigación universitaria (Universidad José Carlos Mariátegui)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "PARTIDO APRISTA PERUANO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2019-2025",
+    "lugar": "Ministerio de Salud",
+    "puesto": "Especialista en Salud Publica"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "Universidad Peruana Cayetano Heredia",
+    "puesto": "Docente de postgrado"
+   }
+  ]
+ },
+ "diputados:beteta rubin": {
+  "cargos_eleccion": [
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2006-2011",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "UNION POR EL PERU"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2018-2020",
+    "cargo": "SECRETARÍA NACIONAL DE LA MUJER E INCLUSIÓN SOCIAL",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2020-2025",
+    "cargo": "TESORERA TITULAR",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "ABOGADA (Universidad de Huánuco)",
+   "BACHILLER EN DERECHO Y CIENCIAS POLITICAS (Universidad de Huánuco)",
+   "Maestría en Comunicación y Marketing Político (Universidad de la Rioja - España)",
+   "Maestría en Derecho Civil y Comercial (Universidad Nacional Mayor de San Marcos)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2010",
+    "partido": "UNION POR EL PERU"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "FUNCIONARIA"
+   },
+   {
+    "anios": "2022-2024",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "FUNCIONARIA"
+   },
+   {
+    "anios": "2021-2022",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "FUNCIONARIA"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "FUNCIONARIA"
+   },
+   {
+    "anios": "2016-2020",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista"
+   }
+  ]
+ },
+ "diputados:bobadilla galindo": {
+  "cargos_eleccion": [
+   {
+    "anios": "2015-2018",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "CHIMPUM CALLAO"
+   },
+   {
+    "anios": "2011-2014",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "MI CALLAO"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO Y CIENCIA POLITICA (Universidad de San Martín de Porres)",
+   "ABOGADO (Universidad de San Martín de Porres)",
+   "MAESTRO EN DERECHO DE LA EMPRESA (Universidad Peruana de Ciencias Aplicadas S.A.C.)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2010",
+    "partido": "RENOVACION NACIONAL"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2017-2018",
+    "lugar": "Congreso de la República",
+    "puesto": "Asesor"
+   },
+   {
+    "anios": "2018-2020",
+    "lugar": "Congreso de la República",
+    "puesto": "Profesional"
+   },
+   {
+    "anios": "2019-2021",
+    "lugar": "Universidad de San Martín de Porres",
+    "puesto": "Profesor"
+   },
+   {
+    "anios": "2021-2024",
+    "lugar": "Abogado independiente",
+    "puesto": "Abogado"
+   },
+   {
+    "anios": "2025-2025",
+    "lugar": "Congreso de la República",
+    "puesto": "Profesional en el Servicio Parlamentario"
+   }
+  ]
+ },
+ "diputados:bravo quispe": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS CON MENCION EN INGENIERIA INDUSTRIAL (Universidad Nacional de Ingeniería)",
+   "TITULO PROFESIONAL DE INGENIERO INDUSTRIAL (Universidad Nacional de Ingeniería)",
+   "MASTER EN DIRECCIÓN DE EMPRESAS (Universidad de Piura)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "PARTIDO APRISTA PERUANO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "MUNICIPALIDAD METROPOLITANA DE LIMA",
+    "puesto": "ASESOR"
+   },
+   {
+    "anios": "2022-2025",
+    "lugar": "ESCUELA DE POSGRADO DE IBEROAMERICA SAC",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2024-2024",
+    "lugar": "MUNICIPALIDAD METROPOLITANA DE LIMA",
+    "puesto": "SERVICIO ESPECIALIZADO EN PROCESOS ADMINISTRATIVO"
+   },
+   {
+    "anios": "2020-2022",
+    "lugar": "GLOBAL TIC SERVICES PERU SAC",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2024-2024",
+    "lugar": "UNIVERSIDAD EUROPEA DE MADRID SAU",
+    "puesto": "CONSULTOR"
+   }
+  ]
+ },
+ "diputados:buitron martinez": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2017-2018",
+    "cargo": "FUNDADOR",
+    "partido": "AYACUCHO POR LA UNIDAD - APU"
+   },
+   {
+    "anios": "2017-2018",
+    "cargo": "SUB SECRETARIO GENERAL",
+    "partido": "AYACUCHO POR LA UNIDAD - APU"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN CIENCIAS DE LA EDUCACION (Universidad Nacional de San Cristóbal de Huamanga)",
+   "BACHILLER EN DERECHO (Universidad Nacional de San Cristóbal de Huamanga)",
+   "LICENCIADO EN EDUCACION SECUNDARIA (Universidad Nacional de San Cristóbal de Huamanga)",
+   "TITULO PROFESIONAL DE ABOGADO (Universidad Nacional de San Cristóbal de Huamanga)"
+  ],
+  "organizacion": "AHORA NACION - AN",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "RENACIMIENTO UNIDO NACIONAL"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2018-2025",
+    "lugar": "Servicios Falcons EIRL",
+    "puesto": "Gerente"
+   }
+  ]
+ },
+ "diputados:cabrera nieto": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2011-2017",
+    "lugar": "autoterminal sudamerica - IBC JAPON",
+    "puesto": "gerente de ventas"
+   },
+   {
+    "anios": "2018-2021",
+    "lugar": "NEUMATICOS DEL SUR SRL",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2018-2025",
+    "lugar": "PERNOS DEL SUR EIRL",
+    "puesto": "GERENTE GENERAL"
+   }
+  ]
+ },
+ "diputados:cahuaza mitivire": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "PARTIDO POLITICO NACIONAL PERU LIBRE"
+   },
+   {
+    "anio": "2015",
+    "partido": "CIENCIA Y ACCION MOVILIZADORA DE UCAYALI"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "1996-2025",
+    "lugar": "INSTITUTO EDUCATIVO N°64006 JORGE CHAVEZ",
+    "puesto": "DOCENTE"
+   },
+   {
+    "anios": "2022-2025",
+    "lugar": "SUBPREFECTURA REGION UCAYALI",
+    "puesto": "SUBPREFECTO"
+   },
+   {
+    "anios": "2023-2023",
+    "lugar": "MUNICIPALIDAD DISTRITAL DE MANANTAY",
+    "puesto": "JEFE ALMACEN"
+   }
+  ]
+ },
+ "diputados:camargo porta": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "LICENCIADO EN ADMINISTRACION (Universidad Nacional del Centro del Perú)",
+   "BACHILLER EN ADMINISTRACION DE EMPRESAS (Universidad Nacional del Centro del Perú)"
+  ],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [
+   {
+    "anio": "2020",
+    "partido": "PARTIDO NACIONALISTA PERUANO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "INVERSIONES CAM S.A.C",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2021-2023",
+    "lugar": "MINISTERIO DE TRANSPORTES Y COMUNICACIONES MTC",
+    "puesto": "CONSULTOR"
+   },
+   {
+    "anios": "2019-2025",
+    "lugar": "DYNAMIC INVESTMENT GROUP S.A.C",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2017-2018",
+    "lugar": "SERVICIOS POSTALES DEL PERÚ - SERPOST S.A",
+    "puesto": "PRESIDENTE DEL DIRECTORIO (e)"
+   },
+   {
+    "anios": "2012-2018",
+    "lugar": "SERVICIOS POSTALES DEL PERÚ - SERPOST S.A",
+    "puesto": "DIRECTOR"
+   }
+  ]
+ },
+ "diputados:castillo rivas": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2024-2024",
+    "cargo": "SECRETARÍA NACIONAL DEL GRUPO PARLAMENTARIO",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "DERECHO (UNIVERSIDAD CONTINENTAL)",
+   "DERECHO (UNIVERSIDAD CATOLICA LOS ANGELES DE CHIMBOTE)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "CONGRESISTA DE LA REPUBLICA"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "AUXILIAR"
+   },
+   {
+    "anios": "2016-2019",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "TECNICO"
+   },
+   {
+    "anios": "2014-2015",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "AUXILIAR"
+   }
+  ]
+ },
+ "diputados:castrejon fernandez": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2024-2025",
+    "cargo": "SECRETARIO PROVINCIAL DE ORGANIZACION",
+    "partido": "PARTIDO POLÍTICO PARTIDO DEL BUEN GOBIERNO"
+   }
+  ],
+  "estudios": [
+   "LICENCIADO EN EDUCACION (Universidad Nacional Pedro Ruiz Gallo)",
+   "BACHILLER EN CIENCIAS DE LA EDUCACION (Universidad Nacional Pedro Ruiz Gallo)",
+   "TITULO (UNIVERSIDAD TECNOLOGICA DEL PERU)",
+   "MAESTRO EN CIENCIAS DE LA EDUCACION CON MENCION EN INVESTIGACION Y DOCENCIA (Universidad Nacional Pedro Ruiz Gallo)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [
+   {
+    "anio": "2023",
+    "partido": "MOVIMIENTO VERDE UNIDO"
+   },
+   {
+    "anio": "2021",
+    "partido": "PARTIDO MORADO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2010-2025",
+    "lugar": "I.E. CESAR VALLEJO",
+    "puesto": "DOCENTE"
+   }
+  ]
+ },
+ "diputados:castro cruz": {
+  "cargos_eleccion": [
+   {
+    "anios": "1999-2002",
+    "cargo": "ALCALDE DISTRITAL",
+    "partido": "ADELANTE CHICLAYO"
+   },
+   {
+    "anios": "2007-2010",
+    "cargo": "ALCALDE DISTRITAL",
+    "partido": "TODOS POR LAMBAYEQUE - MANOS LIMPIAS"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "- (Universidad Particular de Chiclayo)",
+   "ABOGADO (Universidad Particular de Chiclayo)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "ACCION POPULAR"
+   },
+   {
+    "anio": "2021",
+    "partido": "MOVIMIENTO REGIONAL OBRAS POR LA MODERNIDAD"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2015-2023",
+    "lugar": "ROSA DEL CARMEN TOCTO MONTALVO",
+    "puesto": "COMUNICADOR"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "TELEJAC SAC.",
+    "puesto": "COMUNICADOR"
+   }
+  ]
+ },
+ "diputados:castro grandez": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO Y CIENCIAS POLITICAS (Universidad Inca Garcilaso de la Vega Asociación Civil)",
+   "ABOGADO (Universidad Inca Garcilaso de la Vega Asociación Civil)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "Estudio Contable K'PITAL E.I.R.L.",
+    "puesto": "Asesor legal"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "Estudio jurídico contable CRECECONT'S E. I. R. L.",
+    "puesto": "Asesor legal"
+   },
+   {
+    "anios": "2020-2024",
+    "lugar": "NEGOCIACIONES TAFUR E.I.R.L.",
+    "puesto": "Asesor legal"
+   },
+   {
+    "anios": "2024-2024",
+    "lugar": "AMAZONAS COFFEE FRIENDS S.A.C.",
+    "puesto": "Asesor legal"
+   }
+  ]
+ },
+ "diputados:celiz castillo": {
+  "cargos_eleccion": [
+   {
+    "anios": "2011-2014",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "PARTIDO POPULAR CRISTIANO - PPC"
+   },
+   {
+    "anios": "2003-2006",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "ALIANZA ELECTORAL UNIDAD NACIONAL"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "ABOGADO (Universidad de San Martín de Porres)",
+   "BACHILLER EN DERECHO (Universidad de San Martín de Porres)",
+   "Ciencias Políticas (Universidad Particular Ricardo Palma)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2015",
+    "partido": "PARTIDO POPULAR CRISTIANO - PPC"
+   },
+   {
+    "anio": "2009",
+    "partido": "RENOVACION NACIONAL"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2022-2025",
+    "lugar": "Congreso de la República",
+    "puesto": "Profesional"
+   },
+   {
+    "anios": "2022-2022",
+    "lugar": "Congreso de la República",
+    "puesto": "Profesional"
+   },
+   {
+    "anios": "2021-2022",
+    "lugar": "Congreso de la República",
+    "puesto": "Asesor"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "Congreso de la República",
+    "puesto": "Asesor"
+   },
+   {
+    "anios": "2019-2019",
+    "lugar": "Congreso de la República",
+    "puesto": "Especialista"
+   }
+  ]
+ },
+ "diputados:chacon de vettori": {
+  "cargos_eleccion": [
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2006-2011",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "ALIANZA POR EL FUTURO"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2018-2020",
+    "cargo": "SECRETARÍA NACIONAL DE ECONOMÍA",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2020-2022",
+    "cargo": "SECRETARÍA NACIONAL DE ETICA Y DISCIPLINA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "ADMINISTRACIÓN Y GERENCIA (UNIVERSIDAD RICARDO PALMA)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2019-2025",
+    "lugar": "MINKAMAR S.A.C",
+    "puesto": "ADMINISTRADORA"
+   },
+   {
+    "anios": "2006-2019",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "DIMOL S.A.C",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "MARSALA SAC",
+    "puesto": "GESTIÓN DE MARKETING"
+   }
+  ]
+ },
+ "diputados:chang apuy": {
+  "cargos_eleccion": [
+   {
+    "anios": "2007-2010",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "MOVIMIENTO REGIONAL OBRAS + OBRAS"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2017-2020",
+    "cargo": "FUNDADOR",
+    "partido": "MOVIMIENTO DE DESARROLLO LOCAL MODELO REGION PIURA"
+   }
+  ],
+  "estudios": [
+   "LICENCIADO EN CIENCIAS ADMINISTRATIVAS (Universidad Nacional de Piura)",
+   "Bachiller en Ciencias Administrativas (Universidad de Lima)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "ALIANZA PARA EL PROGRESO"
+   },
+   {
+    "anio": "2021",
+    "partido": "ORGANIZACION POLITICA UNIDAD REGIONAL"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "NEGOCIOS E INVERSIONES F.CHANG EIRL",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2017-2022",
+    "lugar": "MEGA UTILES Y SUMINISTROS SAC",
+    "puesto": "GERENTE GENERAL"
+   }
+  ]
+ },
+ "diputados:chipana condori": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "TITULO DE SEGUNDA ESPECIALIDAD EN ACOMPAÑAMIENTO PEDAGOGICO (Universidad Peruana Cayetano Heredia)",
+   "BACHILLER EN EDUCACIÓN (Universidad Nacional de San Agustín de Arequipa)",
+   "Maestría Gestión Publica (Universidad Nacional de Moquegua)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2020-2025",
+    "lugar": "IEI 265 - San Antonio de Padua",
+    "puesto": "Docente"
+   },
+   {
+    "anios": "2018-2019",
+    "lugar": "IEI 159 - Los Niños de Jesus",
+    "puesto": "Docente"
+   },
+   {
+    "anios": "2016-2017",
+    "lugar": "Caritas del Perú",
+    "puesto": "Jefa de Proyecto"
+   },
+   {
+    "anios": "2013-2015",
+    "lugar": "Ministerio de Educación - UGEL Mariscal nieto",
+    "puesto": "Acompañante Pedagogico - PELA"
+   }
+  ]
+ },
+ "diputados:cipriani thorne": {
+  "cargos_eleccion": [
+   {
+    "anios": "2019-2022",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "PERU PATRIA SEGURA"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "AVANZA PAIS - PARTIDO DE INTEGRACION SOCIAL"
+   },
+   {
+    "anio": "2021",
+    "partido": "ACCION POPULAR"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "FUNDACION LIMA",
+    "puesto": "PRESIDENTE"
+   }
+  ]
+ },
+ "diputados:colchado huamani": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "TITULO PROFESIONAL DE ABOGADO (Universidad de Huánuco)",
+   "LICENCIADO EN ADMINISTRACION Y CIENCIAS POLICIALES (Escuela de Oficiales de la Policía Nacional del Perú)",
+   "BACHILLER EN ADMINISTRACION Y CIENCIAS POLICIALES (Escuela de Oficiales de la Policía Nacional del Perú)",
+   "BACHILLER EN DERECHO (Universidad Nacional Federico Villarreal)",
+   "MAGÍSTER EN GOBIERNO Y POLÍTICAS PÚBLICAS (Pontificia Universidad Católica del Perú)"
+  ],
+  "organizacion": "AHORA NACION - AN",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2024-2024",
+    "lugar": "Observatorio del Delito y la Criminalidad - DIRNIC PNP",
+    "puesto": "Jefe de Unidad"
+   },
+   {
+    "anios": "2023-2024",
+    "lugar": "División de Investigaciones de Alta Complejidad (DIVIAC)",
+    "puesto": "Jefe de División"
+   },
+   {
+    "anios": "2022-2023",
+    "lugar": "Dirección General de Inteligencia - MININTER",
+    "puesto": "Jefe de División de Búsqueda"
+   },
+   {
+    "anios": "2022-2022",
+    "lugar": "Dirección de Medioambiente - PNP",
+    "puesto": "Jefe de Secretaría"
+   },
+   {
+    "anios": "2021-2022",
+    "lugar": "II MACREPOL Lambayeque",
+    "puesto": "Jefe de la Región Policial Lambayeque"
+   }
+  ]
+ },
+ "diputados:columbus murata": {
+  "cargos_eleccion": [
+   {
+    "anios": "2020-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2021-2023",
+    "cargo": "SECRETARIA NACIONAL DE FAMILIA",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2024-2025",
+    "cargo": "SECRETARÍA NACIONAL DE COMUNICACIONES",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "TÍTULO DE ABOGADO (Universidad Nacional Federico Villarreal)",
+   "BACHILLER EN DERECHO (Universidad Nacional Federico Villarreal)",
+   "MAESTRO EN SOLUCIÓN DE CONFLICTOS (Universidad de San Martín de Porres)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2013",
+    "partido": "PARTIDO POPULAR CRISTIANO - PPC"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASESOR DE GRUPO PARLAMENTARIO FP"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "JEFE DE DEPARTAMENTO"
+   },
+   {
+    "anios": "2021-2024",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "ASESOR"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2016-2025",
+    "lugar": "FACULTAD DE DERECHO USMP",
+    "puesto": "DOCENTE"
+   }
+  ]
+ },
+ "diputados:condori flores": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2023-actualidad",
+    "cargo": "SECRETARÍA NACIONAL DE MOVILIZACIÓN SOCIAL",
+    "partido": "JUNTOS POR EL PERU"
+   }
+  ],
+  "estudios": [
+   "ABOGADO (Universidad José Carlos Mariátegui)",
+   "BACHILLER EN DERECHO (Universidad Andina Néstor Cáceres Velásquez)",
+   "Derecho Constitucional (Universidad Andina Ne`stor Càceres Velasquez)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2017-2025",
+    "lugar": "Independiente",
+    "puesto": "Abogado"
+   }
+  ]
+ },
+ "diputados:de paz lancho": {
+  "cargos_eleccion": [
+   {
+    "anios": "2022-2026",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "RENOVACION POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [
+   {
+    "anio": "2017",
+    "partido": "PERU POSIBLE"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "MUNICIPALIDAD METROPOLITANA DE LIMA",
+    "puesto": "REGIDOR"
+   },
+   {
+    "anios": "2022-2023",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "COORDINADOR DE MEDIOS"
+   },
+   {
+    "anios": "2013-2022",
+    "lugar": "MCI LIMA",
+    "puesto": "DIRECTOR CREATIVO"
+   }
+  ]
+ },
+ "diputados:dodero jovich": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN TURISMO Y HOTELERÍA (Universidad Católica de Santa María)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2022-2025",
+    "lugar": "PD PRODUCTORA E.I.R.L.",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2010-2020",
+    "lugar": "AVIANCA PERÚ S.A.",
+    "puesto": "TRIPULANTE DE CABINA"
+   }
+  ]
+ },
+ "diputados:dominguez herrera": {
+  "cargos_eleccion": [
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad Privada Antenor Orrego)",
+   "ABOGADO (Universidad Privada Antenor Orrego)",
+   "MAESTRO EN GESTIÓN PÚBLICA (Universidad de San Martín de Porres)",
+   "MAESTRÍA EN DERECHO DE EMPRESA (PONTIFICIA UNIVERSIDAD CATÓLICA DEL PERÚ)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2023",
+    "partido": "MOVIMIENTO INDEPENDIENTE REGIONAL ANCASH A LA OBRA"
+   },
+   {
+    "anio": "2010",
+    "partido": "PARTIDO APRISTA PERUANO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "DOIL TRANSPORTES SAC",
+    "puesto": "ABOGADO"
+   },
+   {
+    "anios": "2015-2016",
+    "lugar": "DOIL INTERNATIONAL SAC",
+    "puesto": "ABOGADO"
+   }
+  ]
+ },
+ "diputados:duarte": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2024-actualidad",
+    "cargo": "TRIBUNAL NACIONAL DE ÉTICA Y DISCIPLINA - SEGUNDO MIEMBRO SUPLENTE",
+    "partido": "PARTIDO DEL BUEN GOBIERNO"
+   },
+   {
+    "anios": "2024-actualidad",
+    "cargo": "FUNDADOR",
+    "partido": "PARTIDO DEL BUEN GOBIERNO"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad Femenina del Sagrado Corazón)",
+   "ABOGADA (Universidad Femenina del Sagrado Corazón)",
+   "Maestría en Ciencias Políticas (UNIVERSIDAD RICARDO PALMA)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "Asociación Empezamos Creciendo",
+    "puesto": "Coordinadora de Proyectos"
+   }
+  ]
+ },
+ "diputados:espinoza huillca": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS DE LA COMUNICACION (Universidad Nacional de San Antonio Abad del Cusco)",
+   "LICENCIADO EN CIENCIAS DE LA COMUNICACION (Universidad Nacional de San Antonio Abad del Cusco)",
+   "Maestría en Economía (Universidad Nacional de San Antonio Abad de Cusco)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "PARTIDO FRENTE DE LA ESPERANZA 2021"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "ProInversión",
+    "puesto": "Consultor y Especialista Social sede Lima"
+   },
+   {
+    "anios": "2022-2025",
+    "lugar": "Programa Nacional Cuna Más – MIDIS",
+    "puesto": "Especialista Integral – UT Cusco"
+   },
+   {
+    "anios": "2023-2023",
+    "lugar": "Banco Interamericano de Desarrollo (BID)",
+    "puesto": "Consultor PEC - Proyecto IPC PTAR Cusco"
+   },
+   {
+    "anios": "2016-2018",
+    "lugar": "Ministerio del Interior",
+    "puesto": "Prefecto Regional de Cusco"
+   },
+   {
+    "anios": "2021-2021",
+    "lugar": "Municipalidad distrital de Ccorca",
+    "puesto": "Gerente Municipal y Gerente de Desarrollo Humano y Servicios Sociales"
+   }
+  ]
+ },
+ "diputados:eusebio padilla": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "LICENCIADO EN EDUCACION (Universidad Nacional de Educación Enrique Guzmán y Valle)",
+   "BACHILLER EN EDUCACION (Universidad Nacional de Educación Enrique Guzmán y Valle)",
+   "MAESTRO EN CIENCIAS DE LA EDUCACIÓN CON MENCIÓN EN GESTIÓN EDUCACIONAL (Universidad Nacional de Educación Enrique Guzmán y Valle)"
+  ],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [
+   {
+    "anio": "2023",
+    "partido": "PARTIDO POLITICO NACIONAL PERU LIBRE"
+   },
+   {
+    "anio": "2020",
+    "partido": "UNION POR EL PERU"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "INVERSIONES RENATUS",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2022-2025",
+    "lugar": "SOCIEDAD MINERA DE RESPONSABILIDAD LIMITADA AGRECASH",
+    "puesto": "GERENTE"
+   },
+   {
+    "anios": "2022-2023",
+    "lugar": "CENTRO VACACIONAL HUAMPANI",
+    "puesto": "PRESIDENTE DEL DIRECTORIO DEL CENTRO VACACIONAL HUAMPANI"
+   },
+   {
+    "anios": "2020-2020",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "ASESOR I DE BANCADA NUEVA CONSTITUCIÓN"
+   },
+   {
+    "anios": "2016-2017",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "AUXILIAR DE LA COMISION DE TRABAJO"
+   }
+  ]
+ },
+ "diputados:fernandez de la torre": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "Estudiante (Universidad de Lima)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2012-2025",
+    "lugar": "TRANSPORTE WARI SOCIEDAD ANONIMA CERRADA TRANSPORTE WARI S.A.C.",
+    "puesto": "Administradora"
+   }
+  ]
+ },
+ "diputados:fernandez gonzalez": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2020-2025",
+    "cargo": "Responsable político",
+    "partido": "PARTIDO POLÍTICO JUNTOS POR EL PERU"
+   }
+  ],
+  "estudios": [
+   "PSICOLOGA (Universidad Nacional de San Agustín de Arequipa)",
+   "BACHILLER EN PSICOLOGÍA (Universidad Nacional de San Agustín de Arequipa)",
+   "Educación Superior (Universidad Nacional San Agustín)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "UNESCO",
+    "puesto": "Psicóloga"
+   }
+  ]
+ },
+ "diputados:fernandez nina": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2024-2025",
+    "cargo": "SECRETARIO PROVINCIAL",
+    "partido": "PARTIDO POLÍTICO PARTIDO DEL BUEN GOBIERNO"
+   }
+  ],
+  "estudios": [
+   "INGENIERO DE EJECUCION EN ADMINISTRACION DE EMPRESAS (UNIVERSIDAD DE TARAPACA DE ARICA, CHILE)",
+   "MAESTRO EN ADMINISTRACION DE NEGOCIOS (NEUMANN BUSINESS SCHOOL)",
+   "MASTER EN INNOVACION Y EMPRENDIMIENTO (OBS BUSINESS SCHOOL)",
+   "MASTER EN INNOVACION DIGITAL Y EXCELENCIA EMPRESARIAL (EUROPEAN OPEN BUSINESS SCHOOL)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [
+   {
+    "anio": "2007",
+    "partido": "PARTIDO RENACIMIENTO ANDINO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2018-2025",
+    "lugar": "SEPROL PERU S.R.L.",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2018-2019",
+    "lugar": "TECHNOSERVE INC",
+    "puesto": "Consultor Empresarial"
+   },
+   {
+    "anios": "2015-2018",
+    "lugar": "MUNICIPALIDAD PROVINCIAL MARISCAL NIETO",
+    "puesto": "GERENTE - SUB GERENTE - JEFE DE OFICINA"
+   }
+  ]
+ },
+ "diputados:figari mendoza": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2009-actualidad",
+    "cargo": "FUNDADOR",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2009-2019",
+    "cargo": "PERSONERO LEGAL TITULAR",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad de Lima)",
+   "BACHILLER EN CIENCIAS DE LA COMUNICACIÓN (Universidad de Lima)",
+   "ABOGADO (Universidad de Lima)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2011",
+    "partido": "ALIANZA CAJAMARCA SIEMPRE VERDE - FUERZA 2011"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "ALIEM PERU S.A.C",
+    "puesto": "ASESOR COMERCIAL"
+   },
+   {
+    "anios": "2022-2025",
+    "lugar": "INMOBILIARIA E INVERSIONES RB S.A.C",
+    "puesto": "ASESOR LEGAL"
+   },
+   {
+    "anios": "2024-2024",
+    "lugar": "UNIVERSIDAD PRIVADA DE HUANCAYO FRANKLIN ROOSEVELT S.A.C",
+    "puesto": "ASESOR EXTERNO"
+   },
+   {
+    "anios": "2015-2021",
+    "lugar": "FUERZA POPULAR",
+    "puesto": "ASESOR"
+   }
+  ]
+ },
+ "diputados:flores valdizan": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS DE LA EDUCACION (Universidad Nacional Hermilio Valdizán de Huánuco)",
+   "LICENCIADO EN EDUCACION (Universidad Nacional Hermilio Valdizán de Huánuco)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2018",
+    "partido": "EL FRENTE AMPLIO POR JUSTICIA, VIDA Y LIBERTAD"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2024-2024",
+    "lugar": "I.E. Agropecuario Naranjillo",
+    "puesto": "Docente"
+   }
+  ]
+ },
+ "diputados:gamarra pita": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad Privada San Pedro)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2017-2025",
+    "lugar": "SERVICIOS GENERALES JACKSON SAC",
+    "puesto": "ADMINISTRADOR"
+   }
+  ]
+ },
+ "diputados:garcia huby": {
+  "cargos_eleccion": [
+   {
+    "anios": "2003-2006",
+    "cargo": "VICEGOBERNADOR REGIONAL",
+    "partido": "PERU POSIBLE"
+   },
+   {
+    "anios": "1999-2002",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "CHIMPUM - CALLAO"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2014-2015",
+    "cargo": "COMITÉ EJECUTIVO REGIONAL - PRESIDENTE",
+    "partido": "PUERTO CALLAO"
+   },
+   {
+    "anios": "2005-2010",
+    "cargo": "FUNDADOR",
+    "partido": "MOVIMIENTO AMPLIO REGIONAL CALLAO"
+   }
+  ],
+  "estudios": [
+   "en tramite (INCA GARCILASO DE LA VEGA)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "ALIANZA PARA EL PROGRESO"
+   },
+   {
+    "anio": "2015",
+    "partido": "PUERTO CALLAO"
+   }
+  ],
+  "trabajo": []
+ },
+ "diputados:gatica vega": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "CONTADOR PÚBLICO (Universidad Privada César Vallejo)",
+   "BACHILLER EN CONTABILIDAD (Universidad Privada César Vallejo)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "UNION REGIONAL"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2020-2020",
+    "lugar": "MARIA DEL PILAR SANCHEZ TAFUR",
+    "puesto": "TECNICO"
+   },
+   {
+    "anios": "2016-2017",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "Técnico en el Despacho del ex Congresista Gilmer Trujillo Zegarra"
+   },
+   {
+    "anios": "2009-2016",
+    "lugar": "GATICA PERU INGIENERIA Y CONSTRUCCION SAC",
+    "puesto": "TECNICO CONTABLE"
+   },
+   {
+    "anios": "2007-2008",
+    "lugar": "TUESTA SAAVEDRA MARIA ELENA",
+    "puesto": "PRACTICANTE"
+   }
+  ]
+ },
+ "diputados:gonzales delgado": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad Alas Peruanas S.A.)",
+   "ABOGADO (Universidad Alas Peruanas S.A.)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "GOBIERNO REGIONAL DE CAJAMARCA",
+    "puesto": "ASESOR DEL GOBERNADOR"
+   }
+  ]
+ },
+ "diputados:gonzales polar": {
+  "cargos_eleccion": [
+   {
+    "anios": "1996-1998",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "L.I. NRO 25 SOMOS MM"
+   },
+   {
+    "anios": "2011-2014",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "AREQUIPA RENACE"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2024-2025",
+    "cargo": "Secretario General",
+    "partido": "PARTIDO POLÍTICO PARTIDO DEL BUEN GOBIERNO"
+   }
+  ],
+  "estudios": [
+   "ABOGADO (Universidad José Carlos Mariátegui)",
+   "BACHILLER EN DERECHO (Universidad José Carlos Mariátegui)",
+   "BACHILLER EN CIENCIAS ADMINISTRATIVAS Y MARKETING ESTRATÉGICO (Universidad José Carlos Mariátegui)",
+   "Magister en Gestión Pública (Universidad Nacional San Agustin)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [
+   {
+    "anio": "2023",
+    "partido": "AREQUIPA RENACE"
+   },
+   {
+    "anio": "2006",
+    "partido": "PERU POSIBLE"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2016-2019",
+    "lugar": "Municipalidad Provincial de Arequipa",
+    "puesto": "Abogado/Asesor de alcaldia"
+   },
+   {
+    "anios": "2007-2015",
+    "lugar": "Municipalidad Distrital de José Luis Bustamante y Rivero",
+    "puesto": "Secretario General"
+   }
+  ]
+ },
+ "diputados:guevara ramirez": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2023-2025",
+    "cargo": "Secretaria General de Redes",
+    "partido": "PARTIDO POLÍTICO JUNTOS POR EL PERU"
+   },
+   {
+    "anios": "2023-2025",
+    "cargo": "Secretaria Nacional de Redes",
+    "partido": "PARTIDO POLÍTICO JUNTOS POR EL PERU"
+   }
+  ],
+  "estudios": [
+   "Bachiller en Administración (Universidad Privada del Norte S.A.C.)",
+   "Licenciada en Administración (Universidad Privada del Norte S.A.C.)",
+   "Dirección y Gestión del Talento Humano (Universidad Privada del Norte)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "Juntos por el Peru",
+    "puesto": "Coordinadora Administrativa"
+   }
+  ]
+ },
+ "diputados:guillen valencia": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2014-2020",
+    "cargo": "Responsable político regional ",
+    "partido": "PARTIDO POLÍTICO JUNTOS POR EL PERU"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN EDUCACION (Universidad Nacional Mayor de San Marcos)",
+   "Administración publica y gobierno (Universidad Nacional del Centro del Perú)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2018-2025",
+    "lugar": "I.E. Nuestra Señora de la Asunción",
+    "puesto": "Profesor"
+   }
+  ]
+ },
+ "diputados:hancco hancco": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN EDUCACIÓN (Universidad Nacional Federico Villarreal)",
+   "MAESTRIA EN INVESTIGACIÓN Y DOCENCIA UNIVERSITARIA (UNIVERSIDAD INCA GARCILAZO DE LA VEGA)"
+  ],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "UNION POR EL PERU"
+   },
+   {
+    "anio": "2019",
+    "partido": "ALIANZA PARA EL PROGRESO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2017-2025",
+    "lugar": "INSTITUCIÓN EDUCATIVA PRIMARIA 72581 JULIACA",
+    "puesto": "DOCENTE"
+   }
+  ]
+ },
+ "diputados:hirache pizarro": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CONTABILIDAD (Universidad Católica de Santa María)",
+   "CONTADOR PUBLICO (Universidad Católica de Santa María)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2011-2012",
+    "lugar": "agronegocios DD&P EIRL",
+    "puesto": "CONTADOR"
+   },
+   {
+    "anios": "2012-2015",
+    "lugar": "AGROINVERSIONES RODELCO SAC",
+    "puesto": "CONTADOR"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "AYALA CONDORI RECKI RUSSELL",
+    "puesto": "CONTADOR"
+   },
+   {
+    "anios": "2024-2024",
+    "lugar": "EMPRESA DE TRANSPORTES Y TURISMO ANTARES",
+    "puesto": "CONTADOR"
+   },
+   {
+    "anios": "2015-2016",
+    "lugar": "ZEGALAC EIRL",
+    "puesto": "CONTADOR"
+   }
+  ]
+ },
+ "diputados:holguin aguirre": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "LICENCIADO EN PERIODISMO (Escuela de Periodismo Jaime Bausate y Meza)",
+   "BACHILLER EN PERIODISMO (Escuela de Periodismo Jaime Bausate y Meza)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2007",
+    "partido": "PARTIDO APRISTA PERUANO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "1982-2023",
+    "lugar": "INSTITUCIÓN EDUCATIVA FAUSTINO MALDONADO",
+    "puesto": "PROFESOR DE AULA"
+   }
+  ]
+ },
+ "diputados:holguin loaiza": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2023-actualidad",
+    "cargo": "FUNDADOR",
+    "partido": "AHORA NACION - AN"
+   },
+   {
+    "anios": "2023-actualidad",
+    "cargo": "SECRETARÍA NACIONAL DE INTERCULTURALIDAD E IDENTIDAD",
+    "partido": "AHORA NACION - AN"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN ECONOMIA (Universidad Nacional de San Antonio Abad del Cusco)",
+   "ECONOMISTA (Universidad Nacional de San Antonio Abad del Cusco)",
+   "MAESTRO EN ECONOMÍA MENCIÓN GESTIÓN PÚBLICA Y DESARROLLO REGIONAL (Universidad Nacional de San Antonio Abad del Cusco)",
+   "Doctorado en Economía (Universidad Nacional San Antonio Abad del Cusco)"
+  ],
+  "organizacion": "AHORA NACION - AN",
+  "renuncias": [
+   {
+    "anio": "2022",
+    "partido": "AUTOGOBIERNO AYLLU"
+   },
+   {
+    "anio": "2021",
+    "partido": "NUEVO PERU, POR DEMOCRACIA, SOBERANIA Y JUSTICIA"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2019-2025",
+    "lugar": "Apu Millenium SAC",
+    "puesto": "Docente"
+   },
+   {
+    "anios": "2023-2024",
+    "lugar": "Universidad Andina del Cusco",
+    "puesto": "Docente"
+   },
+   {
+    "anios": "2023-2023",
+    "lugar": "Municipalidad Distrital de San Sebastián",
+    "puesto": "Consultor - Gestión Pública"
+   },
+   {
+    "anios": "2021-2022",
+    "lugar": "Consultoría Independiente",
+    "puesto": "Consultor / Inversión privada"
+   },
+   {
+    "anios": "2021-2022",
+    "lugar": "Ministerio de Economía y Finanzas",
+    "puesto": "Consultor / Inversión privada"
+   }
+  ]
+ },
+ "diputados:huaman cornejo": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "CIRUJANO DENTISTA (Universidad Alas Peruanas S.A.)",
+   "BACHILLER EN ESTOMATOLOGIA (Universidad Alas Peruanas S.A.)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2010-2025",
+    "lugar": "Independiente",
+    "puesto": "Cirujano Dentista"
+   }
+  ]
+ },
+ "diputados:huilca flores": {
+  "cargos_eleccion": [
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "EL FRENTE AMPLIO POR JUSTICIA, VIDA Y LIBERTAD"
+   },
+   {
+    "anios": "2013-2013",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "PARTIDO POLÍTICO PARTIDO DESCENTRALISTA FUERZA SOCIAL"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS SOCIALES ESPECIALIDAD SOCIOLOGIA (Universidad Nacional Mayor de San Marcos)",
+   "LICENCIADA EN SOCIOLOGIA (Universidad Nacional Mayor de San Marcos)",
+   "Maestría en Ciencia Política y Gobierno (Pontificia Universidad Católica del Perú)"
+  ],
+  "organizacion": "AHORA NACION - AN",
+  "renuncias": [
+   {
+    "anio": "2013",
+    "partido": "EL FRENTE AMPLIO POR JUSTICIA, VIDA Y LIBERTAD"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "Centro de la Mujer Peruana Flora Tristán",
+    "puesto": "Consultora Socióloga"
+   },
+   {
+    "anios": "2025-2025",
+    "lugar": "Centro de Estudios y Promoción del Desarrollo Ciudadano - DESCO Ciudadano",
+    "puesto": "Consultora Sociologa"
+   },
+   {
+    "anios": "2025-2025",
+    "lugar": "Fundación Friedrich Egert",
+    "puesto": "Sociologa"
+   },
+   {
+    "anios": "2025-2025",
+    "lugar": "Servicios Educativos El Agustino SEA",
+    "puesto": "Sociologa"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "Asociación Pro Derechos Humanos",
+    "puesto": "Socióloga"
+   }
+  ]
+ },
+ "diputados:infantes castaneda": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "LICENCIADA EN OBSTETRICIA (Universidad Particular de Chiclayo)",
+   "BACHILLER EN OBSTETRICIA (Universidad Particular de Chiclayo)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "Congreso de la República del Perú",
+    "puesto": "Congresista"
+   },
+   {
+    "anios": "2001-2021",
+    "lugar": "Botica Mery E. I. R. L.",
+    "puesto": "Obstetriz"
+   }
+  ]
+ },
+ "diputados:isla rojas": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN EDUCACIÒN (Universidad Nacional Pedro Ruiz Gallo)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": null,
+    "partido": "PARTIDO POLÍTICO PARTIDO NACIONALISTA PERUANO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "I.E. INICIAL N° 313 - CUNA JARDIN",
+    "puesto": "DIRECTORA"
+   },
+   {
+    "anios": "2017-2023",
+    "lugar": "INSTITUCION EDUCATIVA INICIAL N° 672",
+    "puesto": "DIRECTORA"
+   }
+  ]
+ },
+ "diputados:jibaja ramos": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "Administrador de Empresas (UNIVERSIDAD PARTICULAR DE CHICLAYO)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "EL FRENTE AMPLIO POR JUSTICIA, VIDA Y LIBERTAD"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2013-2025",
+    "lugar": "TODO ECOLOGICO E.I.R.L",
+    "puesto": "Gerente"
+   }
+  ]
+ },
+ "diputados:krklec torres": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "LICENCIADO EN COMERCIO Y NEGOCIOS INTERNACIONALES (Universidad Nacional Pedro Ruiz Gallo)",
+   "BACHILLER EN COMERCIO Y NEGOCIOS INTERNACIONALES (Universidad Nacional Pedro Ruiz Gallo)",
+   "BACHILLER EN DERECHO (Universidad Continental S.A.C.)",
+   "ABOGADO (Universidad Continental S.A.C.)",
+   "MAESTRO EN INTELIGENCIA ESTRATÉGICA (Centro de Altos Estudios Nacionales - CAEN)",
+   "TÍTULO OFICIAL DE MÁSTER UNIVERSITARIO EN DERECHO DE FAMILIA (GRADO DE MAESTRO) (UNIVERSIDAD DE NAVARRA)",
+   "DOCTORADO EN DESARROLLO Y SEGURIDAD ESTRATEGICA (CENTRO DE ALTOS DE ESTUDIOS NACIONALES)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2015-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "ASESOR / TECNICO"
+   },
+   {
+    "anios": "2021-2025",
+    "lugar": "UNIVERSIDAD SAN MARTIN DE PORRES",
+    "puesto": "DOCENTE"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "CENTRO PARA EL DESARROLLO REGULATORIO (CEDER) - E.I.R.L.",
+    "puesto": "ANALISTA"
+   },
+   {
+    "anios": "2023-2023",
+    "lugar": "CENTRO DE ALTOS ESTUDIOS NACIONALES (CAEN)",
+    "puesto": "DOCENTE"
+   }
+  ]
+ },
+ "diputados:lavado valdivia": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "TITULO DE SEGUNDA ESPECIALIDAD EN ACOMPAÑAMIENTO PEDAGOGICO (Universidad Peruana Cayetano Heredia)",
+   "BACHILLER EN EDUCACION (Universidad Nacional Mayor de San Marcos)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2016-2025",
+    "lugar": "COLEGIO MIGUEL GRAU N° 81024",
+    "puesto": "DOCENTE"
+   }
+  ]
+ },
+ "diputados:leiva baylon": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2018-actualidad",
+    "cargo": "TESORERO SUPLENTE",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "Bachiller en Administración de Empresas (Universidad San Ignacio de Loyola S.A.)",
+   "LICENCIADO EN ADMINISTRACIÓN DE EMPRESAS (Universidad San Ignacio de Loyola S.R.L.)",
+   "TÍTULO OFICIAL DE MÁSTER UNIVERSITARIO EN COMUNICACIÓN Y MARKETING POLÍTICO (GRADO DE MAESTRO) (UNIVERSIDAD INTERNACIONAL DE LA RIOJA)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASESOR"
+   },
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "TÉCNICO"
+   },
+   {
+    "anios": "2016-2018",
+    "lugar": "FUERZA POPULAR",
+    "puesto": "AUXILIAR"
+   },
+   {
+    "anios": "2010-2013",
+    "lugar": "CAFÉ DEL MUSEO",
+    "puesto": "ASISTENTE"
+   },
+   {
+    "anios": "2018-2021",
+    "lugar": "FUERZA POPULAR",
+    "puesto": "ADMINISTRADORA"
+   }
+  ]
+ },
+ "diputados:llaque linares": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "Educación (Universidad Femenina del Sagrado Corazón)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "1999-2025",
+    "lugar": "Atenea Programas de Intercambio EIRL",
+    "puesto": "Gerente"
+   }
+  ]
+ },
+ "diputados:lopez letona": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO CORPORATIVO (Universidad Privada Telesup S.A.C.)",
+   "ABOGADO (Universidad Privada Telesup S.A.C.)",
+   "MAESTRIA EN DERECHO PENAL (UNIVERSIDAD AUTONOMA DEL PERÚ)"
+  ],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2019-2025",
+    "lugar": "CENTRO DE CONCILIACION EXTRAJUDICIAL \"TRIPLE A\"",
+    "puesto": "DIRECTOR - ABOGADO"
+   }
+  ]
+ },
+ "diputados:manay pillaca": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS DE LA EDUCACION (Universidad Nacional de Educación Enrique Guzmán y Valle)",
+   "LICENCIADO EN EDUCACION (Universidad Nacional de Educación Enrique Guzmán y Valle)",
+   "MAESTRIA EN DOCENCIA UNIVERSITARIA (UNIVERSIDAD NACIONAL ENRIQUE GUZMAN Y VALLE)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2016-2025",
+    "lugar": "I.E NUESTRA SEÑORA DE LAS MERCEDES",
+    "puesto": "DOCENTE"
+   }
+  ]
+ },
+ "diputados:manrique olivera": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS CON MENCION EN INGENIERIA DE PETROLEO Y GAS NATURAL (Universidad Nacional de Ingeniería)"
+  ],
+  "organizacion": "AHORA NACION - AN",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "Marina de Guerra del Perú",
+    "puesto": "Programador de Parámetros Meteorológicos"
+   },
+   {
+    "anios": "2023-2023",
+    "lugar": "INICTEL UNI",
+    "puesto": "Docente Blockchain"
+   },
+   {
+    "anios": "2020-2024",
+    "lugar": "Divelia SAC",
+    "puesto": "CEO & Digital Transformator"
+   },
+   {
+    "anios": "2023-2025",
+    "lugar": "Tectopia Perú",
+    "puesto": "AI Developer"
+   },
+   {
+    "anios": "2018-2020",
+    "lugar": "Fdex Asesores SAC",
+    "puesto": "CEO & Full Stack Developer"
+   }
+  ]
+ },
+ "diputados:marcelo salazar": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2023-actualidad",
+    "cargo": "FUNDADOR",
+    "partido": "AHORA NACION - AN"
+   },
+   {
+    "anios": "2023-actualidad",
+    "cargo": "SECRETARÍA NACIONAL DE PROGRAMA Y PLAN DE GOBIERNO",
+    "partido": "AHORA NACION - AN"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN ECONOMIA (Universidad Nacional del Callao)",
+   "ECONOMISTA (Universidad Nacional del Callao)",
+   "Maestría en Finanzas Corporativas (Universidad Del Pacifico)"
+  ],
+  "organizacion": "AHORA NACION - AN",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "Municipalidad Metropolitana de Lima",
+    "puesto": "Especialista Económico Financiero"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "Autoridad de Transporte Urbano (ATU)",
+    "puesto": "Especialista económico Financiero"
+   },
+   {
+    "anios": "2021-2022",
+    "lugar": "Municipalidad Distrital De San Marcos",
+    "puesto": "Gerente de Administración"
+   },
+   {
+    "anios": "2016-2019",
+    "lugar": "Banco BBVA",
+    "puesto": "Gerente de Oficina"
+   }
+  ]
+ },
+ "diputados:marquez huanca": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "ABOGADO (Universidad Inca Garcilaso de la Vega Asociación Civil)",
+   "BACHILLER EN DERECHO (Universidad Alas Peruanas S.A.)",
+   "MAESTRA EN GESTIÓN PÚBLICA (Universidad César Vallejo S.A.C.)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "municipalidad distrital de Lurigancho",
+    "puesto": "abogado"
+   },
+   {
+    "anios": "2023-2024",
+    "lugar": "MUNICIPALIDAD DISTRITAL DE MEGANTONI",
+    "puesto": "ESPECIALISTA EN PROMOCIÓN PRODUCTIVO, AMBIENTAL, SOCIAL"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "MUNICIPALIDAD DISTRITAL DE QUIÑOTA",
+    "puesto": "JEFE DE OFICINA DEMUNA"
+   },
+   {
+    "anios": "2019-2019",
+    "lugar": "MUNICIPALIDAD DISTRITAL DE LLUSCO",
+    "puesto": "JEFE DE OFICINA DEMUNA"
+   },
+   {
+    "anios": "2018-2018",
+    "lugar": "MUNICIPALIDAD PROVINCIAL DE CHUMBIVILCAS",
+    "puesto": "ASISTENTE ADMINISTRATIVO II DE LA GERENCIA MUNICIPAL"
+   }
+  ]
+ },
+ "diputados:martinez paitan": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad de San Martín de Porres)",
+   "ABOGADA (Universidad de San Martín de Porres)",
+   "MAGISTRA EN CIENCIA POLÍTICA Y GOBIERNO CON MENCIÓN EN POLÍTICAS PÚBLICAS Y GESTIÓN PÚBLICA (Pontificia Universidad Católica del Perú)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "ASESOR"
+   },
+   {
+    "anios": "2015-2021",
+    "lugar": "CONTRALORIA GENERAL DE LA REPUBLICA",
+    "puesto": "ESPECIALISTA"
+   },
+   {
+    "anios": "2010-2015",
+    "lugar": "CORTE SUPERIOR DE JUSTICIA DE LIMA",
+    "puesto": "ASISTENTE DE CONTROL"
+   }
+  ]
+ },
+ "diputados:masco caceres": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2024-2025",
+    "cargo": "SECRETARIO GENERAL PROVINCIAL DE ISLAY - AREQUIPA",
+    "partido": "PARTIDO POLÍTICO PARTIDO CIVICO OBRAS"
+   }
+  ],
+  "estudios": [],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [
+   {
+    "anio": "2023",
+    "partido": "PARTIDO DEMOCRATICO SOMOS PERU"
+   },
+   {
+    "anio": "2023",
+    "partido": "PARTIDO POLÍTICO PARTIDO DEMOCRATICO SOMOS PERU"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "JK INGEYSER S.A.C.",
+    "puesto": "CONDUCTOR SEMI TRAILER"
+   },
+   {
+    "anios": "2020-2025",
+    "lugar": "INVERSIONES GENERALES Y SERVICIOS SLYC S.A.C. - INGEYSER SLYC S.A.C.",
+    "puesto": "REPRESENTANTE LEGAL"
+   },
+   {
+    "anios": "2016-2018",
+    "lugar": "TRANSALTISA S.A.",
+    "puesto": "CONDUCTOR DE RUTA"
+   },
+   {
+    "anios": "2014-2015",
+    "lugar": "TRANSPORTES HAGEMSA S.A.C",
+    "puesto": "CONDUCTOR SEMI TRAILER"
+   },
+   {
+    "anios": "2012-2014",
+    "lugar": "RICO POLLO S.A.C.",
+    "puesto": "CHOFER DE CARGA PESADA"
+   }
+  ]
+ },
+ "diputados:medina stein": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN ADMINISTRACIÓN Y MARKETING (Universidad ESAN)",
+   "LICENCIADA EN ADMINISTRACIÓN Y MARKETING (Universidad ESAN)"
+  ],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "UNION POR EL PERU"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "KUSCA YANAPAY",
+    "puesto": "PRESIDENTA"
+   }
+  ]
+ },
+ "diputados:mendoza bernedo": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "CIRUJANO DENTISTA (Universidad de San Martín de Porres)",
+   "BACHILLER EN ODONTOLOGIA (Universidad de San Martín de Porres)",
+   "TITULO DE MASTER EN IMPLANTOLOGÍA ORAL (UNIVERSIDAD DE SEVILLA)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2019-2025",
+    "lugar": "CENTRO DE ESPECIALIDADES DENTALES Y DE SALUD S.L.",
+    "puesto": "ODONTÓLOGA"
+   },
+   {
+    "anios": "2013-2019",
+    "lugar": "EXPERTOS EN ODONTOLOGÍA, IMPLANTOLOGIA Y ORTODONCIA SLP.",
+    "puesto": "ODONTÓLOGA"
+   }
+  ]
+ },
+ "diputados:meneses crispin": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2023-actualidad",
+    "cargo": "FUNDADOR",
+    "partido": "AHORA NACION - AN"
+   },
+   {
+    "anios": "2023-2024",
+    "cargo": "PERSONERO LEGAL TITULAR",
+    "partido": "AHORA NACION - AN"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN ECONOMIA (Universidad Nacional del Callao)",
+   "TÍTULO PROFESIONAL DE ECONOMISTA (Universidad Nacional del Callao)",
+   "MAESTRO EN GESTIÓN PÚBLICA (Universidad Privada César Vallejo)",
+   "DOCTOR EN GESTIÓN PÚBLICA Y GOBERNABILIDAD (Universidad César Vallejo S.A.C.)"
+  ],
+  "organizacion": "AHORA NACION - AN",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2014-2025",
+    "lugar": "Universidad Nacional del Callao",
+    "puesto": "Catedrático"
+   },
+   {
+    "anios": "2023-2023",
+    "lugar": "Organismo de Evaluación y Fiscalización Ambiental",
+    "puesto": "Proveedor de servicios"
+   },
+   {
+    "anios": "2022-2022",
+    "lugar": "Ministerio de la Mujer y Poblaciones Vulnerables",
+    "puesto": "Asesor económico"
+   },
+   {
+    "anios": "2021-2022",
+    "lugar": "Congreso de la República",
+    "puesto": "Asesor económico"
+   },
+   {
+    "anios": "2019-2025",
+    "lugar": "Universidad Privada del Norte",
+    "puesto": "Docente a tiempo completo"
+   }
+  ]
+ },
+ "diputados:meza rivera": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN PERIODISMO (Universidad Jaime Bausate y Meza)",
+   "LICENCIADO EN PERIODISMO (Universidad Jaime Bausate y Meza)",
+   "MASTER EN COMUNICACIÓN Y MARKETING POLÍTICO (UNIR)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "PROFESIONAL SP-8 - ASESOR"
+   },
+   {
+    "anios": "2018-2019",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "TÉCNICO ST-6"
+   },
+   {
+    "anios": "2018-2018",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASISTENTE SA-2"
+   },
+   {
+    "anios": "2017-2018",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "AUXILIAR SA-2"
+   },
+   {
+    "anios": "2016-2016",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASISTENTE SA-2"
+   }
+  ]
+ },
+ "diputados:molina soto": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN ODONTOLOGIA (Universidad Nacional Mayor de San Marcos)",
+   "CIRUJANA DENTISTA (Universidad Nacional Mayor de San Marcos)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2022-2025",
+    "lugar": "Universidad Nacional Mayor de San Marcos",
+    "puesto": "Servicios en la Clínica Universitaria"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "CENTRO MÉDICO NAVAL",
+    "puesto": "INTERNA DE ODONTOLOGÍA"
+   },
+   {
+    "anios": "2017-2019",
+    "lugar": "ORAL X",
+    "puesto": "ASISTENTE EN ODONTOLOGÍA"
+   }
+  ]
+ },
+ "diputados:muedas balbiese": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2025-2025",
+    "cargo": "Secretario Ejecutivo Regional Junín",
+    "partido": "PARTIDO POLÍTICO AHORA NACION - AN"
+   }
+  ],
+  "estudios": [
+   "Bachiller en Derecho y Ciencias Políticas (Universidad Peruana Los Andes)",
+   "Gestión Pública (Universidad Peruana Los Andes UPLA)"
+  ],
+  "organizacion": "AHORA NACION - AN",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "1998-2025",
+    "lugar": "Radiodifusora Huancayo SAC",
+    "puesto": "Director - conductor"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "Centro de Conciliación \"Conciliación del Centro\"",
+    "puesto": "Conciliador"
+   },
+   {
+    "anios": "2022-2025",
+    "lugar": "Instituto de Investigación Peruana de Política Social y Derecho Constitucional",
+    "puesto": "Presidente- Fundador"
+   },
+   {
+    "anios": "2022-2025",
+    "lugar": "Inmobiliaria y Constructora Techo Seguro Perú EIRL",
+    "puesto": "Gerente - Titular"
+   }
+  ]
+ },
+ "diputados:munoz yurivilca": {
+  "cargos_eleccion": [
+   {
+    "anios": "2015-2018",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "ABOGADA (Universidad Católica Los Ángeles de Chimbote)",
+   "BACHILLER EN DERECHO Y CIENCIA POLITICA (Universidad Católica Los Ángeles de Chimbote)",
+   "MAESTRA EN GESTIÓN PÚBLICA (Universidad César Vallejo S.A.C.)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "PARTIDO POLÍTICO FUERZA POPULAR"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2015-2025",
+    "lugar": "UNIDAD DE GESTION EDUCATIVA LOCAL OXAPAMPA",
+    "puesto": "ABOGADO"
+   }
+  ]
+ },
+ "diputados:navas sanchez": {
+  "cargos_eleccion": [
+   {
+    "anios": "2011-2014",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "TODO POR UCAYALI"
+   },
+   {
+    "anios": "2019-2022",
+    "cargo": "CONSEJERO REGIONAL",
+    "partido": "ALIANZA PARA EL PROGRESO"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS CONTABLES (Universidad Peruana Unión)",
+   "CONTADOR PÚBLICO (Universidad Peruana Unión)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2023",
+    "partido": "MOVIMIENTO INDEPENDIENTE REGIONAL CAMBIO UCAYALINO"
+   },
+   {
+    "anio": "2021",
+    "partido": "VICTORIA NACIONAL"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2016-2016",
+    "lugar": "MUNICIPALIDAD DISTRITAL DE MANANTAY",
+    "puesto": "SUB GERENTE"
+   },
+   {
+    "anios": "2016-2018",
+    "lugar": "DIRECCION REGIONAL SECTORIAL DE COMERCIO EXTERIOR Y TURISMO",
+    "puesto": "DIRECTORA REGIONAL"
+   },
+   {
+    "anios": "2023-2025",
+    "lugar": "GERENCIA TERRITORIAL DE PURUS",
+    "puesto": "GERENTE EJECUTIVO"
+   },
+   {
+    "anios": "2025-2025",
+    "lugar": "PROGRAMA REGIONAL DE INFRAESTRUCTURA MULTISECTORIAL",
+    "puesto": "DIRECTOR EJECUTIVO"
+   },
+   {
+    "anios": "2025-2025",
+    "lugar": "SERVICIOS E INVERSIONES VILLAFAED S.A.C.",
+    "puesto": "ASESORIA EXTERNA"
+   }
+  ]
+ },
+ "diputados:obando morgan": {
+  "cargos_eleccion": [
+   {
+    "anios": "2006-2011",
+    "cargo": "REPRESENTANTE ANTE EL PARLAMENTO ANDINO",
+    "partido": "UNIDAD NACIONAL"
+   },
+   {
+    "anios": "2015-2018",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "SOLIDARIDAD NACIONAL"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2004-2012",
+    "cargo": "FUNDADOR",
+    "partido": "CAMBIO RADICAL"
+   },
+   {
+    "anios": "2010-2010",
+    "cargo": "PERSONERO LEGAL ALTERNO",
+    "partido": "CAMBIO RADICAL"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN CIENCIAS DERECHO (Universidad de San Martín de Porres)",
+   "ABOGADO (Universidad de San Martín de Porres)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2012",
+    "partido": "CAMBIO RADICAL"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2015-2018",
+    "lugar": "Municipalidad Metropolitana de Lima",
+    "puesto": "Regidora"
+   },
+   {
+    "anios": "2015-2020",
+    "lugar": "Cámara de Comercio de Lima",
+    "puesto": "Coordinadora"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "Gobierno Regional del Callao - MEF",
+    "puesto": "Consultor"
+   },
+   {
+    "anios": "2021-2025",
+    "lugar": "Congreso de la República del Perú",
+    "puesto": "Congresista"
+   }
+  ]
+ },
+ "diputados:pacheco quispe": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2025-actualidad",
+    "cargo": "SECRETARÍA NACIONAL DE COMUNICACIONES",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2024-2025",
+    "cargo": "SECRETARÍA NACIONAL DE FORMACIÓN POLÍTICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN COMUNICACIÓN Y PUBLICIDAD (Universidad San Ignacio de Loyola S.R.L.)",
+   "GRADO DE LICENCIADO EN COMUNICACIÓN EN MULTIMEDIOS (UNIVERSIDAD MAYOR)",
+   "TÍTULO DE COMUNICADOR EN MULTIMEDIOS (TÍTULO PROFESIONAL) (UNIVERSIDAD MAYOR)",
+   "TÍTULO UNIVERSITARIO OFICIAL DE MÁSTER EN GOBIERNO Y GESTIÓN PÚBLICA EN AMÉRICA LATINA (GRADO DE MAESTRO) (UNIVERSITAT POMPEU FABRA)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2022-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASESOR"
+   },
+   {
+    "anios": "2022-2022",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "ASESOR"
+   },
+   {
+    "anios": "2020-2022",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "TÉCNICO"
+   },
+   {
+    "anios": "2019-2020",
+    "lugar": "FUERZA POPULAR",
+    "puesto": "COMUNICADOR"
+   }
+  ]
+ },
+ "diputados:palma mendoza": {
+  "cargos_eleccion": [
+   {
+    "anios": "2015-2018",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "ALIANZA PARA EL PROGRESO"
+   },
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad de San Martín de Porres)",
+   "ABOGADO (Universidad de San Martín de Porres)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "COPEMARY SAC",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2021-2025",
+    "lugar": "BOXES CAR TALLER AUTOBOUTIQUE SAC",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2016-2020",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "CONGRESISTA DE LA REPÚBLICA"
+   },
+   {
+    "anios": "2015-2016",
+    "lugar": "MUNICIPALIDAD DE SANTA ROSA",
+    "puesto": "REGIDOR"
+   },
+   {
+    "anios": "2008-2016",
+    "lugar": "GRUPO PALMA SAC.",
+    "puesto": "GERENTE"
+   }
+  ]
+ },
+ "diputados:palomino casavilca": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2024-actualidad",
+    "cargo": "SECRETARÍA NACIONAL DE JUVENTUDES",
+    "partido": "PARTIDO POLITICO TODO CON EL PUEBLO"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad Alas Peruanas S.A.)",
+   "ABOGADA (Universidad Alas Peruanas S.A.)",
+   "GESTION PUBLICA (UNIVERSIDAD NACIONAL DE HUANCAVELICA)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "TECNICO ST-6"
+   },
+   {
+    "anios": "2023-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "TECNICO ST-6"
+   },
+   {
+    "anios": "2022-2023",
+    "lugar": "COLEGIO DE ARQUITECTOS DEL PERU",
+    "puesto": "ASISTENTE LEGAL"
+   },
+   {
+    "anios": "2016-2017",
+    "lugar": "CONTRATISTAS GENERALES CIARGO SAC",
+    "puesto": "ASISTENTE LEGAL"
+   }
+  ]
+ },
+ "diputados:palomino pacheco": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN EDUCACION (Universidad Nacional de San Agustín de Arequipa)",
+   "BACHILLER EN DERECHO Y CIENCIAS POLÍTICAS (Universidad Inca Garcilaso de la Vega Asociación Civil)",
+   "Abogada (Universidad César Vallejo S.A.C.)",
+   "LICENCIADO EN EDUCACION (Universidad Nacional de San Agustín de Arequipa)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2022",
+    "partido": "MOVIMIENTO REGIONAL AREQUIPA AVANCEMOS"
+   },
+   {
+    "anio": "2020",
+    "partido": "PARTIDO NACIONALISTA PERUANO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "1992-2025",
+    "lugar": "Institución Educativa Horacio Morales Delgado 40075",
+    "puesto": "Licenciada en Educación"
+   }
+  ]
+ },
+ "diputados:paredes navarro": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN ADMINISTRACIÓN (Universidad Nacional de Cajamarca)",
+   "LICENCIADA EN ADMINISTRACIÓN (Universidad Nacional de Cajamarca)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "FRENTE REGIONAL DE CAJAMARCA"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "municipalidad chota- cajamarca- peru",
+    "puesto": "asistente administrativo"
+   },
+   {
+    "anios": "2019-2021",
+    "lugar": "municipalidad distrital de anguia",
+    "puesto": "administradora"
+   }
+  ]
+ },
+ "diputados:patino urco": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2018-2020",
+    "cargo": "SECRETARÍA NACIONAL DE AGRICULTURA Y MEDIO AMBIENTE",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "ABOGADO (Universidad de San Martín de Porres)",
+   "BACHILLER EN DERECHO (Universidad de San Martín de Porres)",
+   "GESTIÓN PÚBLICA (UNIVERSIDAD SAN MARTIN DE PORRES)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2005",
+    "partido": "PARTIDO DEMOCRATICO SOMOS PERU"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "MINISTERIO DE DESARROLLO AGRARIO Y RIEGO",
+    "puesto": "ASESORA DE LA ALTA DIRECCION"
+   },
+   {
+    "anios": "2008-2023",
+    "lugar": "CONGRESO  DE LA REPÙBLICA",
+    "puesto": "ASESOR"
+   }
+  ]
+ },
+ "diputados:paucara paxi": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2025-actualidad",
+    "cargo": "REPRESENTANTE ANTE EL SISTEMA FINANCIERO",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2024-2024",
+    "cargo": "SECRETARÍA NACIONAL DE DISCIPLINA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "TECNICO"
+   },
+   {
+    "anios": "2023-2023",
+    "lugar": "FUERZA POPULAR",
+    "puesto": "COORDINADORA"
+   },
+   {
+    "anios": "2022-2022",
+    "lugar": "FUERZA POPULAR",
+    "puesto": "COORDINADORA"
+   },
+   {
+    "anios": "2021-2021",
+    "lugar": "FUERZA POPULAR",
+    "puesto": "COORDINADORA"
+   },
+   {
+    "anios": "2020-2020",
+    "lugar": "FUERZA POPULAR",
+    "puesto": "ADMINISTRATIVO"
+   }
+  ]
+ },
+ "diputados:pena cordova": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "LICENCIADO EN EDUCACIÓN PRIMARIA (Universidad José Carlos Mariátegui)",
+   "BACHILLER EN EDUCACION (Universidad José Carlos Mariátegui)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2018-2025",
+    "lugar": "IE 00508 ROGELIO IZQUIERDO OLORTEGUI",
+    "puesto": "PROFESOR"
+   }
+  ]
+ },
+ "diputados:peralta jorpa": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER (universidad ALCIDES CARRIÓN)"
+  ],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2007-2025",
+    "lugar": "I.E.P. SANTA ISABEL",
+    "puesto": "DOCENTE"
+   }
+  ]
+ },
+ "diputados:perez alccahuaman": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "empresa minera vilsur s.s",
+    "puesto": "gerente general"
+   }
+  ]
+ },
+ "diputados:perez mallqui": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2017-2020",
+    "cargo": "Miembro Comité Regional",
+    "partido": "MOVIMIENTO REGIONAL O DEPARTAMENTAL MOVIMIENTO REGIONAL AGRO"
+   }
+  ],
+  "estudios": [
+   "DERECHO (UNIVERSIDAD CONTINENTAL)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2023",
+    "partido": "FUERZA INKA AMAZONICA"
+   },
+   {
+    "anio": "2021",
+    "partido": "PARTIDO POLITICO NACIONAL PERU LIBRE"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2013-2024",
+    "lugar": "SCORPIO A&C CONSULTORES EIRL",
+    "puesto": "GERENTE"
+   }
+  ]
+ },
+ "diputados:perez quispe": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "ABOGADA (Universidad Andina Néstor Cáceres Velásquez)",
+   "BACHILLER EN CIENCIAS CONTABLES (Universidad Andina Néstor Cáceres Velásquez)",
+   "BACHILLER EN DERECHO (Universidad Andina Néstor Cáceres Velásquez)",
+   "CONTADOR PUBLICO (Universidad Andina Néstor Cáceres Velásquez)",
+   "Magíster Scientiae en Contabilidad y Administración Mención en Administración y Finanzas (Universidad Nacional del Altiplano)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "SEGURO SOCIAL DE SALUD - ESSALUD",
+    "puesto": "CONTADORA"
+   },
+   {
+    "anios": "2025-2025",
+    "lugar": "PISCIFACTORIAS DE LOS ANDES SA",
+    "puesto": "CONTADORA"
+   },
+   {
+    "anios": "2024-2024",
+    "lugar": "PROYECTO ESPECIAL BINACIONAL LAGO TITICACA",
+    "puesto": "CONTADORA"
+   },
+   {
+    "anios": "2024-2024",
+    "lugar": "MUNICIPALIDAD DISTRITAL VENTANILLA",
+    "puesto": "ABOGADA"
+   },
+   {
+    "anios": "2023-2023",
+    "lugar": "PROGRAMA NACIONAL DE CENTROS JUVENILES",
+    "puesto": "CONTADORA"
+   }
+  ]
+ },
+ "diputados:pinan mamani": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIA POLITICA (Universidad Nacional Mayor de San Marcos)"
+  ],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2017-2018",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "TÉCNICO"
+   },
+   {
+    "anios": "2019-2019",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "AUXILIAR"
+   },
+   {
+    "anios": "2022-2022",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "TÉCNICO"
+   },
+   {
+    "anios": "2022-2023",
+    "lugar": "MARCOPOLA E.I.R.L",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2024-2024",
+    "lugar": "INDEPENDIENTE",
+    "puesto": "VENDEDOR"
+   }
+  ]
+ },
+ "diputados:pinasco montenegro": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN ADMINISTRACION DE EMPRESAS (Universidad Científica del Perú)",
+   "LICENCIADA EN ADMINISTRACION DE EMPRESAS (Universidad Científica del Perú)",
+   "Magíster en Gestión, mención en Finanzas Públicas (Universidad Científica del Perú)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "CPM INGENIERÍA & CONSTRUCCIÓN S.A.C",
+    "puesto": "GERENTE DE ADMINISTRACIÓN Y FINANZAS"
+   },
+   {
+    "anios": "2021-2024",
+    "lugar": "CONSORCIO ALAMEDA MONUMENTAL",
+    "puesto": "ADMINISTRADORA"
+   },
+   {
+    "anios": "2014-2025",
+    "lugar": "INVERSIONES E INMOBILIARIA MONTENEGRO S.A.C",
+    "puesto": "REPRESENTANTE LEGAL"
+   },
+   {
+    "anios": "2023-2025",
+    "lugar": "S3 CONSTRUCTORES Y CONSULTORES E.I.R.L",
+    "puesto": "TITULAR GERENTE"
+   },
+   {
+    "anios": "2023-2025",
+    "lugar": "SCOLLY TRAVEL TOURS & SERVICIOS GENERALES E.I.R.L",
+    "puesto": "TITULAR GERENTE"
+   }
+  ]
+ },
+ "diputados:poma huamani": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2010-2025",
+    "lugar": "Trabajadora del hogar",
+    "puesto": "Trabajadora del hogar"
+   }
+  ]
+ },
+ "diputados:prado vallejos": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2024-2025",
+    "cargo": "Secretaria de economía del comité de Ica",
+    "partido": "PARTIDO POLÍTICO PARTIDO DEL BUEN GOBIERNO"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN CONTABILIDAD (Universidad Nacional San Luis Gonzaga de Ica)",
+   "CONTADOR PUBLICO (Universidad Nacional San Luis Gonzaga de Ica)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [],
+  "trabajo": []
+ },
+ "diputados:quezada castro": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2014-2014",
+    "cargo": "FUNDADOR",
+    "partido": "DEMOCRACIA SEGURIDAD Y VALORES"
+   },
+   {
+    "anios": "2014-2014",
+    "cargo": "SECRETARIO DE ORGANIZACIÓN Y MOVILIZACIÓN - LA LIBERTAD",
+    "partido": "DEMOCRACIA SEGURIDAD Y VALORES"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad Privada Antenor Orrego)",
+   "ABOGADO (Universidad Privada Antenor Orrego)",
+   "MAESTRO EN DERECHO (Universidad de San Martín de Porres)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "VICTORIA NACIONAL"
+   },
+   {
+    "anio": "2014",
+    "partido": "PARTIDO APRISTA PERUANO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2020-2025",
+    "lugar": "GREEN PROJECT ASESORES & CONSULTORES S.A.C",
+    "puesto": "ASESOR LEGAL"
+   },
+   {
+    "anios": "2013-2025",
+    "lugar": "PERSONA NATURAL CON NEGOCIO - GEANMARCO QUEZADA CASTRO",
+    "puesto": "INDEPENDIENTE"
+   },
+   {
+    "anios": "2018-2018",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "ASESOR DE PRESIDENCIA"
+   },
+   {
+    "anios": "2016-2018",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "ASESOR 1"
+   },
+   {
+    "anios": "2014-2016",
+    "lugar": "INSERTRANS SANTA EDISA SAC",
+    "puesto": "ASESOR LEGAL"
+   }
+  ]
+ },
+ "diputados:quispe candia": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO Y CIENCIAS POLITICAS (Universidad Inca Garcilaso de la Vega Asociación Civil)",
+   "ABOGADO (Universidad Inca Garcilaso de la Vega Asociación Civil)",
+   "Psicología (Universidad Inca Garcilaso de la Vega Asociación Civil)",
+   "Maestría en Nuevo Código Procesal Penal con mención en Litigación Oral (Universidad Inca Garcilaso de la Vega Asociación Civil)",
+   "Doctorado en Derecho (Universidad Inca Garcilaso de la Vega Asociación Civil)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [
+   {
+    "anio": "2023",
+    "partido": "AVANZA PAIS - PARTIDO DE INTEGRACION SOCIAL"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2001-2025",
+    "lugar": "Luz Ambar S.A.C",
+    "puesto": "Gerente General"
+   },
+   {
+    "anios": "2007-2025",
+    "lugar": "ONG Luz Ambar Perú",
+    "puesto": "Presidente"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "Analisis & Soluciones Luz Ambar S.A.C.",
+    "puesto": "Gerente General"
+   }
+  ]
+ },
+ "diputados:ramos rosales": {
+  "cargos_eleccion": [
+   {
+    "anios": "2018-2019",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "PARTIDO POLÍTICO FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "Teología (Católica Santa María)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2010",
+    "partido": "PARTIDO APRISTA PERUANO"
+   },
+   {
+    "anio": "2008",
+    "partido": "PERU POSIBLE"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2016-2023",
+    "lugar": "María Candelaria Ramos - Persona natural con negocio (Candy Dorsay).",
+    "puesto": "Comerciante"
+   },
+   {
+    "anios": "2018-2019",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista de la República"
+   }
+  ]
+ },
+ "diputados:reto otero": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2024-actualidad",
+    "cargo": "FUNDADOR",
+    "partido": "PARTIDO DEL BUEN GOBIERNO"
+   },
+   {
+    "anios": "2024-actualidad",
+    "cargo": "SECRETARÍA DE ORGANIZACIÓN ",
+    "partido": "PARTIDO DEL BUEN GOBIERNO"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN CIENCIAS MILITARES (Escuela Militar de Chorrillos “Coronel Francisco Bolognesi”)",
+   "LICENCIADO EN CIENCIAS MILITARES (Escuela Militar de Chorrillos “Coronel Francisco Bolognesi”)",
+   "MAESTRO EN CIENCIAS MILITARES (Escuela Superior de Guerra del Ejército)",
+   "MAESTRO EN ADMINISTRACION (Universidad Alas Peruanas S.A.)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2019-2020",
+    "lugar": "ORGANIZACIÓN DE ESTADOS AMERICANOS",
+    "puesto": "Consejero en asuntos de seguridad hemisférica en la Misión Peruana ante OEA"
+   },
+   {
+    "anios": "2018-2018",
+    "lugar": "Ejército del Perú",
+    "puesto": "Jefe del Estado Mayor General del Ejército"
+   },
+   {
+    "anios": "2017-2017",
+    "lugar": "Ejército del Perú",
+    "puesto": "Comandante General de la Región Militar del Norte"
+   },
+   {
+    "anios": "2016-2016",
+    "lugar": "Comando Conjunto de la Fuerzas Armadas",
+    "puesto": "Jefe del Estado Mayor Conjunto"
+   }
+  ]
+ },
+ "diputados:revilla villanueva": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2025-actualidad",
+    "cargo": "SECRETARIO NACIONAL DEL GRUPO PARLAMENTARIO",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "CIRUJANO DENTISTA (Universidad Inca Garcilaso de la Vega Asociación Civil)",
+   "BACHILLER EN ESTOMATOLOGIA (Universidad César Vallejo S.A.C.)",
+   "MAGISTER EN GESTION DE LOS SERVICIOS DE LA SALUD (Universidad Privada César Vallejo)",
+   "DOCTOR EN GESTIÓN PÚBLICA Y GOBERNABILIDAD (Universidad César Vallejo S.A.C.)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2019",
+    "partido": "MOVIMIENTO REGIONAL SEGURIDAD Y PROSPERIDAD"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2014-2025",
+    "lugar": "UNIVERSIDAD NACIONAL DE PIURA",
+    "puesto": "DOCENTE"
+   },
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA DEL PERU",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2016-2017",
+    "lugar": "SEGURO SOCIAL DE SALUD - ESSALUD",
+    "puesto": "DIRECTOR DEL CENTRO DE ATENCION PRIMARIA III"
+   },
+   {
+    "anios": "2016-2016",
+    "lugar": "SEGURO SOCIAL DE SALUD - ESSALUD",
+    "puesto": "GERENTE DE RED ASISTENCIAL PIURA - RAPI"
+   },
+   {
+    "anios": "2015-2016",
+    "lugar": "SEGURO SOCIAL DE SALUD - ESSALUD",
+    "puesto": "DIRECTOR HOSPITAL SULLANA"
+   }
+  ]
+ },
+ "diputados:rocha gallegos": {
+  "cargos_eleccion": [
+   {
+    "anios": "2003-2006",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "PARTIDO DEMOCRATICO SOMOS PERU"
+   },
+   {
+    "anios": "2007-2010",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "ALIANZA ELECTORAL UNIDAD NACIONAL"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2025-actualidad",
+    "cargo": "SECRETARIO NACIONAL DE DIFUSIÓN",
+    "partido": "RENOVACION POPULAR"
+   },
+   {
+    "anios": "2003-2006",
+    "cargo": "FUNDADOR",
+    "partido": "PARTIDO DEMOCRATICO SOMOS PERU"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO Y CIENCIAS POLITICAS (Universidad de Lima)",
+   "ABOGADO (Universidad de Lima)",
+   "SOLUCION DE CONFLICTOS (UNIVERSIDAD SAN MARTIN DE PORRES)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [
+   {
+    "anio": "2006",
+    "partido": "PARTIDO DEMOCRATICO SOMOS PERU"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2019-2021",
+    "lugar": "SEGURO SOCIAL DEL PERU",
+    "puesto": "GERENTE"
+   },
+   {
+    "anios": "2017-2019",
+    "lugar": "ESTUDIOS ROCHA Y ABOGADOS ASOCIADOS",
+    "puesto": "ABOGADO"
+   },
+   {
+    "anios": "2015-2017",
+    "lugar": "INSTITUTO METROPOLITANO DE TRANSPORTE",
+    "puesto": "PRESIDENTE EJECUTIVA"
+   },
+   {
+    "anios": "2012-2013",
+    "lugar": "MINISTERIO DE TRANSPORTE Y COMUNICACIONES",
+    "puesto": "ASESORA DE ALTA DIRECCION"
+   },
+   {
+    "anios": "2003-2010",
+    "lugar": "MUNICIPALIDAD METROPOLITANA DE LIMA",
+    "puesto": "REGIDORA"
+   }
+  ]
+ },
+ "diputados:salas rivera": {
+  "cargos_eleccion": [
+   {
+    "anios": "2019-2022",
+    "cargo": "ALCALDE DISTRITAL",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2015-2016",
+    "lugar": "Municipalidad de Quilmana",
+    "puesto": "Gerente de Servicios Públicos"
+   },
+   {
+    "anios": "2019-2022",
+    "lugar": "Municipalidad Nuevo Imperial Cañete",
+    "puesto": "Alcalde"
+   },
+   {
+    "anios": "2019-2025",
+    "lugar": "Independiente",
+    "puesto": "Agricultor"
+   }
+  ]
+ },
+ "diputados:samanez gonzales vigil": {
+  "cargos_eleccion": [
+   {
+    "anios": "2003-2006",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "ALIANZA ELECTORAL UNIDAD NACIONAL"
+   },
+   {
+    "anios": "2007-2010",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "ALIANZA ELECTORAL UNIDAD NACIONAL"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [
+   {
+    "anio": "2017",
+    "partido": "RENOVACION POPULAR"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "EMBAJADA PERUANA DE CICLISMO",
+    "puesto": "PRESIDENTA"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "WIÑAY PERU SOCIEDAD ANONIMA - WIÑAY PERU S.A.",
+    "puesto": "ASESORIA PROYECTO WIÑAY PERU"
+   },
+   {
+    "anios": "2015-2022",
+    "lugar": "MUNICIPALIDAD METROPOLITANA DE LIMA",
+    "puesto": "SUB GERENTA DE TRANSPORTES NO MOTORIZADOS."
+   }
+  ]
+ },
+ "diputados:santana vera": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad Alas Peruanas S.A.)",
+   "ABOGADA (Universidad Alas Peruanas S.A.)",
+   "MAESTRIA CON MENCIÓN EN FAMILIA Y POLITICAS PUBLICAS DEL NIÑO Y EL ADOLESCENTE (UNIVERSIDAD NACION JOSE FAUSTINO SANCHEZ CARRIÓN)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [
+   {
+    "anio": "2016",
+    "partido": "FUERZA REGIONAL"
+   },
+   {
+    "anio": "2009",
+    "partido": "PARTIDO APRISTA PERUANO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2020-2025",
+    "lugar": "CONSULTORÍA & ASESPRÓA ESTUDIO JURÍDICO SANTANA VERA EIRL",
+    "puesto": "ABOGADO"
+   }
+  ]
+ },
+ "diputados:segura figueroa": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS MILITARES (Escuela Militar de Chorrillos “Coronel Francisco Bolognesi”)",
+   "LICENCIADO EN CIENCIAS MILITARES (Escuela Militar de Chorrillos “Coronel Francisco Bolognesi”)",
+   "ADMINSTRACION DE EMPRESA (UNIVERSIDAD INCA GARCILASO DE LA VEGA)",
+   "PROGRAMA DE REALIDAD NACIONAL (UNIVERSIDAD DE PIURA)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "Independiente",
+    "puesto": "analista"
+   }
+  ]
+ },
+ "diputados:silupu inga": {
+  "cargos_eleccion": [
+   {
+    "anios": "2020-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN ENFERMERIA (Universidad San Pedro)",
+   "LICENCIADA EN ENFERMERÍA (Universidad San Pedro)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2023",
+    "partido": "PODEMOS PERU"
+   },
+   {
+    "anio": "2021",
+    "partido": "MOVIMIENTO REGIONAL SEGURIDAD Y PROSPERIDAD"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "1998-2025",
+    "lugar": "PUESTO DE SALUD MALLARITOS - DIRECCION SUB REGIONAL DE SALUD LUCIANO CASTILLO SULLANA",
+    "puesto": "LICENCIADA ENFERMERIA"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "CONGRESISTA"
+   }
+  ]
+ },
+ "diputados:sonco villanueva": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2023-actualidad",
+    "cargo": "FUNDADOR",
+    "partido": "AHORA NACION - AN"
+   },
+   {
+    "anios": "2023-actualidad",
+    "cargo": "SECRETARÍA NACIONAL DE DESCENTRALIZACIÓN Y MOVILIZACIÓN",
+    "partido": "AHORA NACION - AN"
+   }
+  ],
+  "estudios": [
+   "Egresado (Universidad Nacional del Altiplano-Puno)"
+  ],
+  "organizacion": "AHORA NACION - AN",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2014-2025",
+    "lugar": "Trabajador independiente",
+    "puesto": "Comerciante"
+   }
+  ]
+ },
+ "diputados:soto ferrari": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "AGRONOMÍA (UNIVERSIDAD TECNOLÓGICA DE LOS ANDES)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "GOBIERNO REGIONAL DE APURIMAC",
+    "puesto": "AUXILIAR EN CONTRUCCION"
+   }
+  ]
+ },
+ "diputados:sulca castillo": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS DE LA EDUCACION (Universidad Nacional de San Cristóbal de Huamanga)",
+   "SEGUNDA ESPECIALIDAD PROFESIONAL (Universidad Andina Néstor Cáceres Velásquez)",
+   "MAESTRA EN EDUCACIÓN CON MENCIÓN EN GESTIÓN Y ACREDITACIÓN EDUCATIVA (Universidad Católica de Trujillo Benedicto XVI)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2019-2026",
+    "lugar": "I. E. I. N° 432-124 DE PAUCHO",
+    "puesto": "DOCENTE"
+   }
+  ]
+ },
+ "diputados:takayama jimenez": {
+  "cargos_eleccion": [
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2019-2025",
+    "cargo": "PERSONERO LEGAL TITULAR",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2018-2025",
+    "cargo": "REPRESENTANTE LEGAL",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "ABOGADO (Universidad Particular de Chiclayo)",
+   "BACHILLER EN DERECHO (Universidad Particular de Chiclayo)",
+   "MAESTRA EN GESTIÓN PÚBLICA (Universidad César Vallejo S.A.C.)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "PROFESIONAL"
+   },
+   {
+    "anios": "2022-2024",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "JEFE"
+   },
+   {
+    "anios": "2021-2022",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASESOR"
+   },
+   {
+    "anios": "2021-2021",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASESOR"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASESOR"
+   }
+  ]
+ },
+ "diputados:tapullima insapillo": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": []
+ },
+ "diputados:ticlla rafael": {
+  "cargos_eleccion": [
+   {
+    "anios": "2003-2006",
+    "cargo": "ALCALDE PROVINCIAL",
+    "partido": "MOVIMIENTO INDEPENDIENTE COMPROMISO CAMPESINO"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2006-2011",
+    "cargo": "FUNDADOR",
+    "partido": "COMPROMISO CAMPESINO"
+   },
+   {
+    "anios": "2006-2011",
+    "cargo": "PRESIDENTE",
+    "partido": "COMPROMISO CAMPESINO"
+   }
+  ],
+  "estudios": [],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "CAJAMARCA SIEMPRE VERDE"
+   },
+   {
+    "anio": "2024",
+    "partido": "PARTIDO DEMOCRATICO SOMOS PERU"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2003-2025",
+    "lugar": "LA PALMA AGRICOLA E.I.R.L",
+    "puesto": "GERENTE"
+   }
+  ]
+ },
+ "diputados:tito rojas": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad José Carlos Mariátegui)",
+   "ABOGADO (Universidad José Carlos Mariátegui)",
+   "Gestión Pública (Universidad Cesar Vallejo)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "1994-2025",
+    "lugar": "IEP 70146 - CCOPAMAYA",
+    "puesto": "Docente"
+   }
+  ]
+ },
+ "diputados:trujillo zegarra": {
+  "cargos_eleccion": [
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "1996-1998",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "L.I. NRO 11 FRENTE INDEPENDIENTE SOLIDARIDAD UCHICINA"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2010-2011",
+    "cargo": "APODERADO",
+    "partido": "CASERIOS PARA EL TRABAJO"
+   },
+   {
+    "anios": "2010-2011",
+    "cargo": "FUNDADOR",
+    "partido": "CASERIOS PARA EL TRABAJO"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad de San Martín de Porres)",
+   "ABOGADO (Universidad de San Martín de Porres)",
+   "MAGISTER EN GESTION PUBLICA (Universidad Privada César Vallejo)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2011",
+    "partido": "CASERIOS PARA EL TRABAJO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASESOR"
+   },
+   {
+    "anios": "2023-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "PROFESIONAL"
+   },
+   {
+    "anios": "2023-2023",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "PROFESIONAL"
+   },
+   {
+    "anios": "2021-2022",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "PROFESIONAL"
+   },
+   {
+    "anios": "2021-2021",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASESOR"
+   }
+  ]
+ },
+ "diputados:uribe saenz": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2021-2021",
+    "cargo": "Secretaría de Juventud - Distrito de Rímac",
+    "partido": "PARTIDO POLÍTICO PARTIDO MORADO"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad de San Martín de Porres)",
+   "ABOGADA (Universidad de San Martín de Porres)",
+   "Gestión Pública (Universidad San Ignacio de la Oyola)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "PARTIDO MORADO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2017-2018",
+    "lugar": "SUCAMEC",
+    "puesto": "Asistente Legal"
+   },
+   {
+    "anios": "2018-2018",
+    "lugar": "SUTRAN",
+    "puesto": "Apoyo Legal"
+   },
+   {
+    "anios": "2019-2019",
+    "lugar": "Estudio Juridico Caro & Asociados",
+    "puesto": "Practicante Legal"
+   },
+   {
+    "anios": "2021-2022",
+    "lugar": "Promsex",
+    "puesto": "Practicante pre profesional del área de litigio estratégico"
+   },
+   {
+    "anios": "2025-2025",
+    "lugar": "MIMP",
+    "puesto": "Analista legal"
+   }
+  ]
+ },
+ "diputados:valqui calderon": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "MOVIMIENTO REGIONAL O DEPARTAMENTAL MOVIMIENTO REGIONAL TRABAJO MAS TRABAJO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2005-2013",
+    "lugar": "EMPRESA AGROINDUSTRIAL POMALCA S.A.A.",
+    "puesto": "SEGURIDAD"
+   }
+  ]
+ },
+ "diputados:valqui ordonez": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS CON MENCIÓN EN INGENIERÍA CIVIL (Pontificia Universidad Católica del Perú)",
+   "INGENIERO CIVIL (Pontificia Universidad Católica del Perú)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "GOBIERNO REGIONAL DE HUANUCO",
+    "puesto": "ING. CIVIL"
+   },
+   {
+    "anios": "2021-2022",
+    "lugar": "GARCIA Y FRANCISCO E.I.R.L.",
+    "puesto": "ING. CIVIL"
+   },
+   {
+    "anios": "2020-2020",
+    "lugar": "CONSORCIO PM - DEVENCO",
+    "puesto": "ING. CIVIL"
+   },
+   {
+    "anios": "2019-2019",
+    "lugar": "DYET TECNOLOGIA Y CONSTRUCCION",
+    "puesto": "ING. CIVIL"
+   }
+  ]
+ },
+ "diputados:varas seguin": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "ABOGADO (Universidad Católica Los Ángeles de Chimbote)",
+   "BACHILLER EN DERECHO Y CIENCIA POLÍTICA (Universidad Católica Los Ángeles de Chimbote)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "PARTIDO NACIONALISTA PERUANO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "FIRMA LEGAL JEFFERSON VARAS",
+    "puesto": "ABOGADO"
+   }
+  ]
+ },
+ "diputados:vidaurre floridas": {
+  "cargos_eleccion": [
+   {
+    "anios": "2022-actualidad",
+    "cargo": "ALCALDE DISTRITAL",
+    "partido": "PARTIDO DEMOCRATICO SOMOS PERU"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "CONTADOR PUBLICO (Universidad Particular de Iquitos)",
+   "BACHILLER EN CONTABILIDAD (Universidad Científica del Perú)",
+   "MAGISTER EN GESTION EMPRESARIAL (Universidad Nacional de la Amazonía Peruana)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "PARTIDO DEMOCRATICO SOMOS PERU"
+   },
+   {
+    "anio": "2019",
+    "partido": "MOVIMIENTO ESPERANZA REGION AMAZONICA"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2010-2025",
+    "lugar": "SEGURO SOCIAL DE SALUD - ESSALUD",
+    "puesto": "CONTADOR PÚBLICO"
+   }
+  ]
+ },
+ "diputados:villanueva calderon": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN INGENIERIA INFORMATICA Y DE SISTEMAS (Universidad Particular de Chiclayo)",
+   "INGENIERO INFORMATICO Y DE SISTEMAS (Universidad Particular de Chiclayo)",
+   "BACHILLER EN ADMINISTRACION PUBLICA (Universidad Señor de Sipán S.A.C.)",
+   "LICENCIADO EN ADMINISTRACIÓN PÚBLICA (Universidad Señor de Sipán S.A.C.)",
+   "BACHILLER EN DERECHO (Universidad Señor de Sipán S.A.C.)",
+   "ABOGADO (Universidad Señor de Sipán S.A.C.)",
+   "MAESTRO EN ADMINISTRACION DE NEGOCIOS (Universidad Particular de Chiclayo)",
+   "MAESTRO EN GESTIÓN PÚBLICA (Universidad César Vallejo S.A.C.)",
+   "DOCTOR EN GESTIÓN PÚBLICA Y GOBERNABILIDAD (Universidad César Vallejo S.A.C.)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "Universidad Señor de Sipan",
+    "puesto": "Editor de Revista Científica"
+   }
+  ]
+ },
+ "diputados:yalta sotelo": {
+  "cargos_eleccion": [
+   {
+    "anios": "2022-2026",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "CONTIGO CALLAO"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad de San Martín de Porres)",
+   "ABOGADO (Universidad de San Martín de Porres)",
+   "MAESTRIA (PONTIFICIA UNIVERSIDAD CATOLICA DEL PERU)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "CONTIGO CALLAO"
+   },
+   {
+    "anio": "2021",
+    "partido": "PARTIDO POPULAR CRISTIANO - PPC"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "MINISTERIO DE EDUCACION",
+    "puesto": "DIRECTOR"
+   },
+   {
+    "anios": "2023-2024",
+    "lugar": "MINISTERIO DE JUSTICIA Y DERECHOS HUMANOS - PRONABI",
+    "puesto": "COORDINADOR EJECUTIVO"
+   },
+   {
+    "anios": "2018-2023",
+    "lugar": "SUPERINTENDENCIA NACIONAL DE BIENES ESTATALES",
+    "puesto": "PROFESIONAL"
+   },
+   {
+    "anios": "2018-2018",
+    "lugar": "SUPERINTENDENCIA NACIONAL DE BIENES ESTATALES",
+    "puesto": "ASESOR"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "MINISTERIO DE EDUCACIÓN",
+    "puesto": "ASESOR"
+   }
+  ]
+ },
+ "diputados:yarrow lumbreras": {
+  "cargos_eleccion": [
+   {
+    "anios": "2003-2006",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "ALIANZA ELECTORAL UNIDAD NACIONAL"
+   },
+   {
+    "anios": "2007-2010",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "ALIANZA ELECTORAL UNIDAD NACIONAL"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2007-2011",
+    "cargo": "SECRETARIO NACIONAL DE ORGANIZACIÓN",
+    "partido": "RENOVACION POPULAR"
+   },
+   {
+    "anios": "2025-actualidad",
+    "cargo": "SECRETARÍA GENERAL NACIONAL",
+    "partido": "RENOVACION POPULAR"
+   }
+  ],
+  "estudios": [
+   "ARQUITECTA (UNIFE)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [
+   {
+    "anio": "2014",
+    "partido": "PARTIDO SOLIDARIDAD NACIONAL"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2019-2021",
+    "lugar": "MUNICIPALIDAD METROPOLITANA DE LIMA",
+    "puesto": "REGIDORA METROPOLITANA"
+   },
+   {
+    "anios": "2016-2018",
+    "lugar": "MUNICIPALIDAD DISTRITAL DE BREÑA",
+    "puesto": "ASESORA"
+   },
+   {
+    "anios": "2015-2015",
+    "lugar": "MUNICIPALIDAD DE JESUS MARÍA",
+    "puesto": "GERENTA DE DESARROLLO URBANO Y AMBIENTAL"
+   }
+  ]
+ },
+ "diputados:yataco torrealva": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS MATEMATICAS E INFORMATICA (Universidad Nacional San Luis Gonzaga de Ica)",
+   "LICENCIADO EN MATEMATICA E INFORMATICA (Universidad Nacional San Luis Gonzaga de Ica)",
+   "BACHILLER EN INGENIERÍA INFORMÁTICA Y DE SISTEMAS (Grupo Educativo Universidad Privada de Ica S.A.C.)",
+   "INGENIERO EN INFORMÁTICA Y DE SISTEMAS (Grupo Educativo Universidad Privada de Ica S.A.C.)",
+   "MAESTRO EN INGENIERÍA DE SISTEMAS - MENCIÓN GESTIÓN DE LA TECNOLOGÍA DE LA INFORMACIÓN (Universidad Nacional San Luis Gonzaga)"
+  ],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [
+   {
+    "anio": "2022",
+    "partido": "PARTIDO POLITICO NACIONAL PERU LIBRE"
+   },
+   {
+    "anio": "2020",
+    "partido": "PARTIDO POLITICO CONTIGO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "Universidad Tecnologica del Perú",
+    "puesto": "Docente"
+   }
+  ]
+ },
+ "diputados:yonz nunez": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "ADMINISTRACION DE EMPRESAS (UNIVERSIDAD TECNOLOGICA DEL PERU)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "GRUPO CLUNA E.I.R.L",
+    "puesto": "ADMINISTRADOR"
+   },
+   {
+    "anios": "2020-2022",
+    "lugar": "ICA SUR AGROFRUIT E.I.R.L",
+    "puesto": "ADMINISTRADORA"
+   },
+   {
+    "anios": "2017-2020",
+    "lugar": "TIENDAS DEL MEJORAMIENTO DEL HOGAR S.A",
+    "puesto": "SUPERVISOR DE CAJA"
+   }
+  ]
+ },
+ "diputados:yuffra lugo": {
+  "cargos_eleccion": [
+   {
+    "anios": "2003-2006",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "MOVIMIENTO INDEPENDIENTE \"ACCION Y DESARROLLO\""
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2022-2025",
+    "cargo": "MIEMBRO COMITE PROVINCIAL MAYNAS - LORETO",
+    "partido": "PARTIDO POLÍTICO FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "CONTABILIDAD (UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2010",
+    "partido": "FRENTE INDEPENDIENTE DE LORETO"
+   },
+   {
+    "anio": "2006",
+    "partido": "ACCION Y DESARROLLO SAN JUANINO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "MUNICIPALIDAD DISTRITAL DE PUNCHANA",
+    "puesto": "COORDINADORA"
+   },
+   {
+    "anios": "2022-2022",
+    "lugar": "MUNICIPALIDAD DISTRITAL SAN JUAN BAUTISTA",
+    "puesto": "JEFE DE OFICINA"
+   },
+   {
+    "anios": "2024-2024",
+    "lugar": "OFICINA PRIVADA ING. JUAN GARCÍA",
+    "puesto": "ASISTENTE"
+   },
+   {
+    "anios": "2013-2014",
+    "lugar": "GOBIERNO REGIONAL DE LORETO",
+    "puesto": "COORDINADORA/GERENTE"
+   },
+   {
+    "anios": "2012-2012",
+    "lugar": "MUNICIPALIDAD PROVINCIAL DE MAYNAS",
+    "puesto": "ASESORA ALCALDÍA"
+   }
+  ]
+ },
+ "diputados:zeballos aponte": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "RENOVACION POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS CON MENCION EN INGENIERIA INDUSTRIAL (Universidad Nacional de Ingeniería)",
+   "TITULO PROFESIONAL DE INGENIERO INDUSTRIAL (Universidad Nacional de Ingeniería)",
+   "MAGISTER (Universidad ESAN)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2000-2020",
+    "lugar": "FLORIDA DEPARTMENT OF TRANSPORTATION",
+    "puesto": "LOGISTICA Y DISTRIBUCION PARA SOUTH FLORIDA"
+   }
+  ]
+ },
+ "diputados:zegarra sanchez": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2010-2015",
+    "cargo": "PERSONERO TÉCNICO TITULAR",
+    "partido": "FRENTE REGIONAL PROGRESISTA IQUEÑO"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN INGENIERIA DE SISTEMAS E INFORMATICA (Universidad Alas Peruanas S.A.)",
+   "INGENIERO DE SISTEMAS E INFORMATICA (Universidad Alas Peruanas S.A.)",
+   "MAESTRO EN INVESTIGACIÓN Y DOCENCIA UNIVERSITARIA (Universidad Peruana de Ciencias e Informática S.A.C.)",
+   "DOCTOR EN EDUCACIÓN (Universidad Nacional Santiago Antúnez de Mayolo)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2022",
+    "partido": "UNO POR ICA"
+   },
+   {
+    "anio": "2015",
+    "partido": "FRENTE REGIONAL PROGRESISTA IQUEÑO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "Gobierno Regional de Ica",
+    "puesto": "Asesor II"
+   },
+   {
+    "anios": "2023-2025",
+    "lugar": "Gobierno Regional de Ica",
+    "puesto": "Director Regional"
+   },
+   {
+    "anios": "2016-2024",
+    "lugar": "Grupo Promotor Talento e Innovación",
+    "puesto": "Gerente General"
+   },
+   {
+    "anios": "2015-2016",
+    "lugar": "Servicios de Parque de Lima",
+    "puesto": "personal de Informática"
+   },
+   {
+    "anios": "2011-2015",
+    "lugar": "Gobierno Regional de Ica",
+    "puesto": "Personal de Informática"
+   }
+  ]
+ },
+ "diputados:zunini yerren": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2023-actualidad",
+    "cargo": "SECRETARÍA GENERAL NACIONAL",
+    "partido": "JUNTOS POR EL PERU"
+   },
+   {
+    "anios": "2021-2021",
+    "cargo": "SECRETARÍA NACIONAL DE DESARROLLO HUMANO Y SOCIAL",
+    "partido": "JUNTOS POR EL PERU"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN SOCIOLOGIA (Universidad Nacional Pedro Ruiz Gallo)",
+   "LICENCIADO EN SOCIOLOGIA (Universidad Nacional Pedro Ruiz Gallo)",
+   "GESTIÓN PÚBLICA (UNIVERSIDAD DE SAN MARTÍN DE PORRES)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASESOR TÉCNICO"
+   },
+   {
+    "anios": "2022-2023",
+    "lugar": "Ministerio de Comercio Exterior y Turismo",
+    "puesto": "Director General de Artesanía"
+   },
+   {
+    "anios": "2021-2022",
+    "lugar": "Ministerio de Comercio Exterior y Turismo - MINCETUR",
+    "puesto": "Director de Desarrollo Artesanal"
+   }
+  ]
+ },
+ "senado:aguinaga recuenco": {
+  "cargos_eleccion": [
+   {
+    "anios": "2006-2011",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "ALIANZA POR EL FUTURO"
+   },
+   {
+    "anios": "2011-2016",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA 2011"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2009-actualidad",
+    "cargo": "FUNDADOR",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2011-2014",
+    "cargo": "SECRETARÍA NACIONAL DEL GRUPO PARLAMENTARIO",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "MEDICO CIRUJANO (Universidad Nacional Federico Villarreal)",
+   "BACHILLER EN MEDICINA (Universidad Nacional Federico Villarreal)",
+   "CIRUGIA GENERAL (UNMSM-UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "1986-2020",
+    "lugar": "HOSPITAL NACIONAL ARZOBISPO LOAYZA",
+    "puesto": "MÉDICO ESPECIALISTA"
+   },
+   {
+    "anios": "2019-2020",
+    "lugar": "UNIVERSIDAD CIENTÍFICA DEL SUR",
+    "puesto": "DOCENTE"
+   }
+  ]
+ },
+ "senado:alcorta suero": {
+  "cargos_eleccion": [
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2006-2011",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "UNIDAD NACIONAL"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2003-2007",
+    "cargo": "OFICINAS NACIONALES DE APOYO",
+    "partido": "PARTIDO POPULAR CRISTIANO - PPC"
+   }
+  ],
+  "estudios": [],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [
+   {
+    "anio": "2013",
+    "partido": "PARTIDO POPULAR CRISTIANO - PPC"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2006-2020",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista"
+   }
+  ]
+ },
+ "senado:ampuero meza": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO Y CIENCIA POLITICA (Universidad Nacional Mayor de San Marcos)",
+   "ABOGADA EN DERECHO Y CIENCIA POLITICA (Universidad Nacional Mayor de San Marcos)",
+   "ABOGADO (Universidad Nacional Mayor de San Marcos)",
+   "CIENCIAS PENALES (UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "JEFA DE GABINETE DE ASESORES DEL GRUPO PARLAMENTARIO DE RENOVACIÓN POPULAR"
+   }
+  ]
+ },
+ "senado:andres lujan": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2009",
+    "partido": "PARTIDO APRISTA PERUANO"
+   }
+  ],
+  "trabajo": []
+ },
+ "senado:arista arbildo": {
+  "cargos_eleccion": [
+   {
+    "anios": "2011-2014",
+    "cargo": "GOBERNADOR REGIONAL",
+    "partido": "ALIANZA REGIONAL JUNTOS POR AMAZONAS"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2010-2014",
+    "cargo": "PRESIDENTE",
+    "partido": "ALIANZA REGIONAL JUNTOS POR AMAZONAS"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN CIENCIAS SOCIALES (Pontificia Universidad Católica del Perú)",
+   "Maestro (Universidad de California de los Angeles (USA))"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2014",
+    "partido": "ALIANZA REGIONAL JUNTOS POR AMAZONAS"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "Ministerio de Economía y Finanzas",
+    "puesto": "Ministro de Estado"
+   },
+   {
+    "anios": "2018-2021",
+    "lugar": "Corporación Andina de Fomento",
+    "puesto": "Consultor"
+   },
+   {
+    "anios": "2016-2017",
+    "lugar": "Ministerio de Economía y Finanzas",
+    "puesto": "Asesor"
+   },
+   {
+    "anios": "2018-2018",
+    "lugar": "Ministerio de Agricultura y Riego",
+    "puesto": "Ministro de Estado"
+   },
+   {
+    "anios": "2015-2016",
+    "lugar": "Ministerio de Educación",
+    "puesto": "Consultor"
+   }
+  ]
+ },
+ "senado:armacanqui morales": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2025-actualidad",
+    "cargo": "TESORERO SUPLENTE ",
+    "partido": "JUNTOS POR EL PERU"
+   },
+   {
+    "anios": "2023-actualidad",
+    "cargo": "VOCALÍA POLÍTICA",
+    "partido": "JUNTOS POR EL PERU"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN ECONOMÍA (Universidad Nacional San Luis Gonzaga)",
+   "ECONOMISTA (Universidad Nacional San Luis Gonzaga)",
+   "MAESTRIA DE ADMINISTRACION (UNIVERSIDAD NACIONAL FEDERICO VILLARREAL)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2017",
+    "partido": "EL FRENTE AMPLIO POR JUSTICIA, VIDA Y LIBERTAD"
+   },
+   {
+    "anio": "2010",
+    "partido": "PARTIDO NACIONALISTA PERUANO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "INDEPENDIENTE",
+    "puesto": "EDUCACIÓN PARTICULAR"
+   },
+   {
+    "anios": "2021-2024",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "ASESOR"
+   },
+   {
+    "anios": "2017-2019",
+    "lugar": "UNICIENCIA",
+    "puesto": "PROFESOR PREUNIVERSITARIO"
+   },
+   {
+    "anios": "2016-2016",
+    "lugar": "RED DE SALUD - LIMA NORTE",
+    "puesto": "ENCARGADO DE ARCHIVO CENTRAL"
+   },
+   {
+    "anios": "2011-2015",
+    "lugar": "MUNICIPALIDAD DE LIMA METROPOLITANA - SISOL",
+    "puesto": "ENCARGADO DE CONTROL PATRIMONIAL Y ADMINISTRACION DE CENTROS DE SALUD"
+   }
+  ]
+ },
+ "senado:astucuri laura": {
+  "cargos_eleccion": [
+   {
+    "anios": "2007-2010",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "PARTIDO NACIONALISTA PERUANO"
+   },
+   {
+    "anios": "2022-actualidad",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "JUNTOS POR EL PERU"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS AGRICOLAS (Universidad Nacional de San Cristóbal de Huamanga)",
+   "INGENIERO AGRONOMO (Universidad Nacional de San Cristóbal de Huamanga)",
+   "MAGISTER EN GESTION PUBLICA (Universidad Privada César Vallejo)"
+  ],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "PARTIDO NACIONALISTA PERUANO"
+   },
+   {
+    "anio": "2008",
+    "partido": "PERU POSIBLE"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2003-2025",
+    "lugar": "SEDAPAL",
+    "puesto": "ESPECIALISTA EN GESTIÓN AMBIENTAL"
+   }
+  ]
+ },
+ "senado:astudillo salcedo": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "INGENIERO DE SISTEMAS E INFORMATICA (Universidad Alas Peruanas S.A.)",
+   "BACHILLER EN INGENIERIA DE SISTEMAS E INFORMATICA (Universidad Alas Peruanas S.A.)",
+   "BACHILLER EN CIENCIAS MILITARES (Escuela Militar de Chorrillos “Coronel Francisco Bolognesi”)",
+   "MAESTRO EN ADMINISTRACION (Universidad Alas Peruanas S.A.)",
+   "MAESTRO EN CIENCIAS MILITARES (Escuela Superior de Guerra del Ejército)",
+   "DOCTOR EN DESARROLLO Y SEGURIDAD ESTRATÉGICA (Centro de Altos Estudios Nacionales - CAEN)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "RENOVACION POPULAR"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2018-2021",
+    "lugar": "Comando Conjunto de las FFAA",
+    "puesto": "Jefe"
+   },
+   {
+    "anios": "2017-2018",
+    "lugar": "Ejército del Perú",
+    "puesto": "Comandante General"
+   },
+   {
+    "anios": "2016-2017",
+    "lugar": "Ejército del Perú",
+    "puesto": "Inspector"
+   },
+   {
+    "anios": "2014-2015",
+    "lugar": "Ejército del Perú",
+    "puesto": "Comandante"
+   }
+  ]
+ },
+ "senado:barragan coloma": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2021",
+    "cargo": "SEGUNDO VICEPRESIDENTE",
+    "partido": "PARTIDO POLÍTICO UNION POR EL PERU"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2022-actualidad",
+    "cargo": "APODERADO",
+    "partido": "PARTIDO CIVICO OBRAS"
+   },
+   {
+    "anios": "2022-actualidad",
+    "cargo": "SECRETARÍA GENERAL NACIONAL",
+    "partido": "PARTIDO CIVICO OBRAS"
+   }
+  ],
+  "estudios": [
+   "LICENCIADO EN CIENCIAS DE LA ADMINISTRACION AEROESPACIAL (Escuela de Oficiales de la Fuerza Aérea del Perú)",
+   "BACHILLER EN CIENCIAS DE LA ADMINISTRACION AEROESPACIAL (Escuela de Oficiales de la Fuerza Aérea del Perú)",
+   "CURSO ESPECIAL DE DESARROLLO Y DEFENSA NACIONAL– AÑO 1999 (EPG-CENTRO DE ALTOS ESTUDIOS NACIONALES-CAEN)"
+  ],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "UNION POR EL PERU"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2020-2021",
+    "lugar": "CONGRESO DE LA REPUBLICA DEL PERU",
+    "puesto": "ASESOR Y COORDINADOR PARLAMENTARIO"
+   },
+   {
+    "anios": "2017-2017",
+    "lugar": "MINISTERIO DE DESARROLLO E INCLUSION SOCIAL",
+    "puesto": "SEGUIMIENTO Y SUPERVISION DE LA GESTION TERRITORIAL EN LA MACRO REGION 1"
+   },
+   {
+    "anios": "2022-2022",
+    "lugar": "MINISTERIO DEFENSA",
+    "puesto": "MINISTRO DE DEFENSA"
+   },
+   {
+    "anios": "2022-2022",
+    "lugar": "COMERCIO EXTERIOR Y TURISMO",
+    "puesto": "ASESOR DEL DESPACHO MINISTERIAL"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "COLEGIO DE LICENCIADO EN ADMINISTRACION",
+    "puesto": "PRESIDENTE DEL TRIBUNAL DE HONOR NACIONAL"
+   }
+  ]
+ },
+ "senado:bonifaz carmona": {
+  "cargos_eleccion": [
+   {
+    "anios": "1999-2002",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "MOVIMIENTO INDEPENDIENTE SOMOS PERU"
+   },
+   {
+    "anios": "1996-1998",
+    "cargo": "REGIDOR DISTRITAL",
+    "partido": "SOMOS LIMA"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2024-actualidad",
+    "cargo": "FUNDADOR",
+    "partido": "PARTIDO DEL BUEN GOBIERNO"
+   },
+   {
+    "anios": "2024-actualidad",
+    "cargo": "SECRETARÍA DE LA COMISIÓN POLÍTICA CONSULTIVA",
+    "partido": "PARTIDO DEL BUEN GOBIERNO"
+   }
+  ],
+  "estudios": [
+   "LICENCIADO EN SOCIOLOGÍA (Pontificia Universidad Católica del Perú)",
+   "MAGÍSTER EN SOCIOLOGÍA (Pontificia Universidad Católica del Perú)",
+   "SOCIOLOGIA (PUCP)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "PARTIDO DEMOCRATICO SOMOS PERU"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "1989-2025",
+    "lugar": "UNIVERSIDAD RICARDO PALMA",
+    "puesto": "DOCENTE"
+   }
+  ]
+ },
+ "senado:caballero leon": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2024-2025",
+    "cargo": "TRIBUNAL NACIONAL DE ÉTICA Y DISCIPLINA - PRESIDENTE",
+    "partido": "PARTIDO DEL BUEN GOBIERNO"
+   }
+  ],
+  "estudios": [
+   "LICENCIADO EN CIENCIAS DE LA ADMINISTRACION AEROESPACIAL (Escuela de Oficiales de la Fuerza Aérea del Perú)",
+   "BACHILLER EN CIENCIAS DE LA ADMINISTRACION AEROESPACIAL (Escuela de Oficiales de la Fuerza Aérea del Perú)",
+   "GRADO ACADÉMICO DE MAGÍSTER EN ESTUDIOS DE DEFENSA Y SEGURIDAD DE LAS AMÉRICAS (GRADO DE MAESTRO) (ACADEMIA NACIONAL DE ESTUDIOS POLÍTICOS Y ESTRATÉGICOS)",
+   "GRADO DE MAGÍSTER EN CIENCIAS EN DEFENSA Y SEGURIDAD INTERAMERICANA (GRADO DE MAESTRO) (INTER-AMERICAN DEFENSE COLLEGE)",
+   "DIPLOMA DE INGENIERO DE CONSTRUCCIONES AERONÁUTICAS (GRADO DE BACHILLER, TÍTULO PROFESIONAL Y GRADO DE MAESTRO) (ECOLE NATIONALE SUPERIEURE D'INGENIEURS DE CONSTRUCTIONS AERONAUTIQUES)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2019-2025",
+    "lugar": "CP Consult S.R.L.",
+    "puesto": "Gerente"
+   },
+   {
+    "anios": "2017-2018",
+    "lugar": "Comisión Nacional de Investigación y Desarrollo Aeroespacial (CONIDA)",
+    "puesto": "Jefe institucional de CONIDA"
+   },
+   {
+    "anios": "2016-2016",
+    "lugar": "Fuerza Aérea del Perú (FAP)",
+    "puesto": "Director de Telemática de la FAP"
+   },
+   {
+    "anios": "2016-2016",
+    "lugar": "Agencia de Compras de las Fuerzas Armadas (ACFFAA)",
+    "puesto": "Jefe de la Agencia de Compras de las Fuerzas Armadas"
+   }
+  ]
+ },
+ "senado:calisto giampietri": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2021-2022",
+    "cargo": "APODERADO",
+    "partido": "MOVIMIENTO REGIONAL SOMOS CALLAO"
+   },
+   {
+    "anios": "2021-2023",
+    "cargo": "FUNDADOR",
+    "partido": "MOVIMIENTO REGIONAL SOMOS CALLAO"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN CIENCIAS MARITIMO NAVALES (Escuela Naval del Perú)",
+   "LICENCIADO EN CIENCIAS MARITIMAS NAVALES (Escuela Naval del Perú)",
+   "MAESTRO EN DESARROLLO Y DEFENSA NACIONAL (Centro de Altos Estudios Nacionales - CAEN)",
+   "ADMINISTRACION DE LA EDUCACION (UNIVERSIDAD GARCILASO)",
+   "ADMINISTRACION Y GESTION PUBLICA (CAEN)",
+   "POLITICA Y ESTRATEGIA (CAEN)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "PERU MODERNO"
+   },
+   {
+    "anio": "2022",
+    "partido": "MOVIMIENTO REGIONAL SOMOS CALLAO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "1982-2020",
+    "lugar": "MARINA DE GUERRA DEL PERU",
+    "puesto": "OFICIAL DE MARINA"
+   }
+  ]
+ },
+ "senado:castillo terrones": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "1981-2025",
+    "lugar": "Independiente",
+    "puesto": "Agricultor / Ganadero"
+   }
+  ]
+ },
+ "senado:ccahuana aymachoque": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2006-2011",
+    "cargo": "FUNDADOR",
+    "partido": "RENOVACION POR EL DESARROLLO"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad Andina del Cusco)",
+   "ABOGADO (Universidad Alas Peruanas S.A.)",
+   "MAESTRIA EN DESARROLLO Y DEFENSA NACIONAL (CENTRO DE ALTOS ESTUDIOS NACIONALES - CAEN PERÚ)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2011",
+    "partido": "RENOVACION POR EL DESARROLLO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2009-2025",
+    "lugar": "ESTUDIO JURIDICO CCAHUANA Y ABOGADOS",
+    "puesto": "ABOGADO DEFENSA LIBRE"
+   },
+   {
+    "anios": "2023-2023",
+    "lugar": "DIRECCION GENERAL DE PROGRAMAS Y PROYECTOS EN CONSTRUCCION Y SANEAMIENTO DEL MINISTERIO DE VIVIENDA",
+    "puesto": "SERVICIO DE DIAGNOSTICO"
+   },
+   {
+    "anios": "2023-2023",
+    "lugar": "GOBIERNO REGIONAL DE MADRE DE DIOS",
+    "puesto": "ESPECIALISTA LEGAL"
+   },
+   {
+    "anios": "2015-2016",
+    "lugar": "GOBIERNO REGIONAL DE MADRE DE DIOS",
+    "puesto": "ESPECIALISTA LEGAL"
+   }
+  ]
+ },
+ "senado:chacon trujillo": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN FARMACIA Y BIOQUIMICA (Universidad los Ángeles de Chimbote)",
+   "QUIMICO FARMACEUTICO (Universidad los Ángeles de Chimbote)",
+   "INGENIERÍA CIVIL (UNIVERSIDAD CESAR VALLEJO)",
+   "MAESTRÍA EN GESTIÓN PÚBLICA (UNIVERSIDAD TECNOLÓGICA DEL PERÚ - UTP)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2012-2021",
+    "lugar": "BOTICA ROMA",
+    "puesto": "Director Técnico - Químico Farmaceútico"
+   },
+   {
+    "anios": "2019-2021",
+    "lugar": "CONSTRUREDES",
+    "puesto": "Conductor de vehículo"
+   },
+   {
+    "anios": "2006-2016",
+    "lugar": "INVERSIONES GENERALES AMAT SAC",
+    "puesto": "Gerente General"
+   },
+   {
+    "anios": "2012-2017",
+    "lugar": "Inversiones Generales ARIBET Corporation SAC.",
+    "puesto": "Gerente General"
+   },
+   {
+    "anios": "2021-2025",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista de la República"
+   }
+  ]
+ },
+ "senado:chavez cossio": {
+  "cargos_eleccion": [
+   {
+    "anios": "",
+    "cargo": "CONGRESISTA CONSTITUYENTE",
+    "partido": "ALIANZA NUEVA MAYORIA - CAMBIO 90"
+   },
+   {
+    "anios": "2020-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2025-2025",
+    "cargo": "PERSONERO LEGAL TITULAR",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2025-actualidad",
+    "cargo": "REPRESENTANTE LEGAL",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO (Pontificia Universidad Católica del Perú)",
+   "ABOGADO (Pontificia Universidad Católica del Perú)",
+   "MAESTRÍA EN DERECHO INTERNACIONAL ECONOMICO (PONTIFICIA UNIVERSIDAD CATOLICA DEL PERÚ)",
+   "Maestría en Derecho Constitucional y Gobierno (Universidad Privada San Juan Bautista)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2007-2019",
+    "lugar": "Universidad Privada San Juan Bautista",
+    "puesto": "Docente"
+   },
+   {
+    "anios": "2011-2016",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista de la República"
+   },
+   {
+    "anios": "2016-2020",
+    "lugar": "Congreso de la República",
+    "puesto": "Asesor"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista de la República"
+   },
+   {
+    "anios": "2021-2025",
+    "lugar": "Congreso de la República",
+    "puesto": "Asesor"
+   }
+  ]
+ },
+ "senado:chipana chipana": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS DE LA EDUCACION (Universidad Nacional del Altiplano)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "PARTIDO APRISTA PERUANO"
+   },
+   {
+    "anio": "2010",
+    "partido": "FUERZA NACIONAL"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "IES Varones Huancane",
+    "puesto": "Docente"
+   },
+   {
+    "anios": "2014-2020",
+    "lugar": "IES Libertador José de San Martin - Huarisani Renjachi",
+    "puesto": "Docente"
+   }
+  ]
+ },
+ "senado:cutipa ccama": {
+  "cargos_eleccion": [
+   {
+    "anios": "2011-2014",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "FRENTE DE INTEGRACION REGIONAL MOQUEGUA EMPRENDEDORA FIRME"
+   },
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "PARTIDO POLITICO NACIONAL PERU LIBRE"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2010-2017",
+    "cargo": "SECRETARIO REGIONAL DE POLÍTICA",
+    "partido": "FRENTE DE INTEGRACION REGIONAL MOQUEGUA EMPRENDEDORA FIRME"
+   }
+  ],
+  "estudios": [
+   "ABOGADO (Universidad Privada San Pedro)",
+   "BACHILLER EN DERECHO (Universidad Privada de Tacna)",
+   "Maestría en Derecho Constitucional (Universidad privada Jose Carlos Mariategui)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "FRENTE DE INTEGRACION REGIONAL MOQUEGUA EMPRENDEDORA FIRME"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "Congreso de la Republica",
+    "puesto": "Congresista"
+   },
+   {
+    "anios": "2003-2025",
+    "lugar": "Independiente",
+    "puesto": "Abogado"
+   }
+  ]
+ },
+ "senado:del aguila cardenas": {
+  "cargos_eleccion": [
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2003-2006",
+    "cargo": "ALCALDE PROVINCIAL",
+    "partido": "PARTIDO APRISTA PERUANO"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2014-2014",
+    "cargo": "VICE PRESIDENTE",
+    "partido": "MI LORETO PARA TODOS"
+   },
+   {
+    "anios": "2014-2015",
+    "cargo": "APODERADO",
+    "partido": "LORETO PARA TODOS"
+   }
+  ],
+  "estudios": [
+   "ADMINISTRACIÓN (UNIVERSIDAD NACIONAL DE LA AMAZONÍA PERUANA)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2015",
+    "partido": "LORETO PARA TODOS"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2022-2025",
+    "lugar": "AMAZONIA PRODUCCIONES E.I.R.L",
+    "puesto": "TITULAR GERENTE"
+   },
+   {
+    "anios": "2020-2020",
+    "lugar": "MINISTERIO DE RELACIONES EXTERIORES",
+    "puesto": "ASESOR AD-HONOREM"
+   },
+   {
+    "anios": "2016-2019",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "CONGRESISTA"
+   }
+  ]
+ },
+ "senado:delgado zegarra": {
+  "cargos_eleccion": [
+   {
+    "anios": "2011-2016",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "GANA PERU"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad Nacional de San Agustín de Arequipa)",
+   "TITULO DE SEGUNDA ESPECIALIDAD (Pontificia Universidad Católica del Perú)",
+   "ABOGADO (Universidad Nacional de San Agustín de Arequipa)",
+   "MAGISTER EN POLITICAS Y PLANIFICACION EN SALUD (Universidad Nacional Mayor de San Marcos)"
+  ],
+  "organizacion": "AHORA NACION - AN",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "Congreso de la República",
+    "puesto": "Asesor"
+   },
+   {
+    "anios": "2021-2021",
+    "lugar": "Defensoría del Pueblo",
+    "puesto": "Asesor"
+   },
+   {
+    "anios": "2020-2020",
+    "lugar": "Congreso de la República",
+    "puesto": "Asesor"
+   },
+   {
+    "anios": "2011-2016",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista"
+   }
+  ]
+ },
+ "senado:figallo rivadeneyra": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2024-actualidad",
+    "cargo": "FUNDADOR",
+    "partido": "PARTIDO DEL BUEN GOBIERNO"
+   },
+   {
+    "anios": "2024-actualidad",
+    "cargo": "SECRETARÍA DE PLAN DE GOBIERNO",
+    "partido": "PARTIDO DEL BUEN GOBIERNO"
+   }
+  ],
+  "estudios": [
+   "LICENCIADO EN SOCIOLOGIA (Pontificia Universidad Católica del Perú)",
+   "BACHILLER EN CIENCIAS SOCIALES (Pontificia Universidad Católica del Perú)",
+   "MAGÍSTER EN POLÍTICA Y GESTIÓN UNIVERSITARIA (Pontificia Universidad Católica del Perú)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2000-2025",
+    "lugar": "Pontificia Universidad Católica del Perú",
+    "puesto": "Sociologo"
+   },
+   {
+    "anios": "2014-2016",
+    "lugar": "MInisterio de Educación",
+    "puesto": "Viceministro"
+   }
+  ]
+ },
+ "senado:flores cordova": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2022-actualidad",
+    "cargo": "FUNDADOR",
+    "partido": "PARTIDO CIVICO OBRAS"
+   }
+  ],
+  "estudios": [],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "1992-2025",
+    "lugar": "PROMO TOURS S.A.",
+    "puesto": "Gerente General"
+   }
+  ]
+ },
+ "senado:flores ruiz": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN FARMACIA Y BIOQUIMICA (Universidad Nacional de Trujillo)",
+   "QUIMICO FARMACEUTICO (Universidad Nacional de Trujillo)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2011-2021",
+    "lugar": "CLINICA SALUD FARMEDICA S.A.C.",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2003-2020",
+    "lugar": "FARMEDICA S.A.C.",
+    "puesto": "GERENTE GENERAL"
+   }
+  ]
+ },
+ "senado:flores suarez": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO Y CIENCIAS POLITICAS (Universidad los Ángeles de Chimbote)",
+   "ABOGADO (Universidad los Ángeles de Chimbote)",
+   "MAESTRIA EN DERECHO CONSTITUCIONAL (UNIVERSIDAD NACIONAL DE SAN AGUSTIN)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2012-2024",
+    "lugar": "INDEPENDIENTE",
+    "puesto": "Abogado"
+   }
+  ]
+ },
+ "senado:gago rodriguez": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "CIENCIAS ADMINISTRATIVAS Y CIENCIAS ECONÓMICAS (UNIVERSIDAD INCA GARCILASO DE LA VEGA)",
+   "DERECHO (PONTIFICIA UNIVERSIDAD CATOLICA DEL PERÚ)"
+  ],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "PARTIDO POLÍTICO UNION POR EL PERU"
+   },
+   {
+    "anio": "2017",
+    "partido": "PARTIDO POLÍTICO PERU POSIBLE"
+   }
+  ],
+  "trabajo": []
+ },
+ "senado:gavidia rodriguez": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS BIOLOGICAS (Universidad Nacional Mayor de San Marcos)",
+   "BIOLOGO CON MENCION EN MICROBIOLOGIA Y PARASITOLOGIA (Universidad Nacional Mayor de San Marcos)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2015-2020",
+    "lugar": "Chunghaemaru Perú SAC",
+    "puesto": "Investigador"
+   },
+   {
+    "anios": "2013-2015",
+    "lugar": "UNIVERSIDAD CIENTIFICA DEL SUR S.A.C.",
+    "puesto": "Profesor"
+   },
+   {
+    "anios": "2015-2017",
+    "lugar": "CORPORACION KHIPU S.A.C.",
+    "puesto": "Director Investigador"
+   },
+   {
+    "anios": "2015-2017",
+    "lugar": "Universidad Alas Peruanas S.A.",
+    "puesto": "Asesor en Investigación"
+   },
+   {
+    "anios": "2009-2015",
+    "lugar": "ECO D&S Ltda",
+    "puesto": "R&D Director"
+   }
+  ]
+ },
+ "senado:iturregui byrne": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO (Pontificia Universidad Católica del Perú)",
+   "ABOGADO (Pontificia Universidad Católica del Perú)",
+   "GRADO DE MÁSTER EN DERECHO CON ESPECIALIZACIÓN EN DERECHO AMBIENTAL (GRADO DE MAESTRO)  (UNIVERSITY OF LONDON (THE SCHOOL OF ORIENTAL AND AFRICAN STUDIES))"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "PARTIDO DEL BUEN GOBIERNO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2022-2025",
+    "lugar": "consultora ambiental independiente",
+    "puesto": "abogada"
+   },
+   {
+    "anios": "2008-2015",
+    "lugar": "Embajada Britànica en Lima",
+    "puesto": "consejera en seguridad climàtica y energìa"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "Congreso de la Repùblica",
+    "puesto": "abogada, asesora principal de la Comisión Especial de Cambio Climático"
+   },
+   {
+    "anios": "2008-2008",
+    "lugar": "Ministerio de Comercio Exterior y Turismo",
+    "puesto": "negociadora"
+   },
+   {
+    "anios": "1995-2007",
+    "lugar": "Consejo Nacional del Ambiente",
+    "puesto": "abogada jefe de la Unidad de Cambio Climàtico y Calidad del Aire"
+   }
+  ]
+ },
+ "senado:jauregui martinez de aguayo": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "RENOVACION POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA",
+    "partido": "PARTIDO POLÍTICO RENOVACION POPULAR"
+   }
+  ],
+  "estudios": [],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [
+   {
+    "anio": "2012",
+    "partido": "RENOVACION NACIONAL"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2005-2020",
+    "lugar": "LA CASA DEL PADRE",
+    "puesto": "PASTORA"
+   },
+   {
+    "anios": "2022-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "CONGRESISTA"
+   }
+  ]
+ },
+ "senado:jimenez heredia": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "ABOGADO (Universidad Peruana Los Andes)",
+   "BACHILLER EN DERECHO (Universidad Nacional Federico Villarreal)",
+   "MAESTRO EN EDUCACIÓN CON MENCIÓN EN GESTIÓN UNIVERSITARIA (Universidad de San Martín de Porres)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2019",
+    "partido": "PARTIDO POPULAR CRISTIANO - PPC"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2010-2021",
+    "lugar": "UNIVERSIDAD PRIVADA DE HUANCAYO FRANKLIN ROOSEVELT",
+    "puesto": "GERENTE GENERAL"
+   }
+  ]
+ },
+ "senado:juarez gallegos": {
+  "cargos_eleccion": [
+   {
+    "anios": "2015-2018",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "SOLIDARIDAD NACIONAL"
+   },
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2022-2023",
+    "cargo": "SECRETARIO NACIONAL DEL GRUPO PARLAMENTARIO",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2024-actualidad",
+    "cargo": "SECRETARÍA NACIONAL DE GOBIERNOS SUBNACIONALES",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "Bachiller en Derecho y Ciencias Políticas (Universidad Federico Villareal)",
+   "PROGRAMA DE GESTIÓN MUNICIPAL (ESAN)",
+   "Maestría en Derecho Civil y Comercial (Universidad San MartÍn de Porres)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2016",
+    "partido": "ALIANZA ELECTORAL SOLIDARIDAD NACIONAL - UPP"
+   },
+   {
+    "anio": "2011",
+    "partido": "ALIANZA SOLIDARIDAD NACIONAL"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2013-2015",
+    "lugar": "Congreso de la Republica del Perú",
+    "puesto": "Asesora del Congreso de la Republica"
+   },
+   {
+    "anios": "2015-2018",
+    "lugar": "Municipalidad de Lima",
+    "puesto": "Regidora"
+   },
+   {
+    "anios": "2020-2020",
+    "lugar": "Abogada Independiente",
+    "puesto": "Abogada"
+   },
+   {
+    "anios": "2019-2019",
+    "lugar": "Municipalidad de Miraflores",
+    "puesto": "Secretaria General"
+   },
+   {
+    "anios": "2021-2025",
+    "lugar": "Congreso de la Republica del Perú",
+    "puesto": "Congresista"
+   }
+  ]
+ },
+ "senado:lopez chau nava": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2023-actualidad",
+    "cargo": "FUNDADOR",
+    "partido": "AHORA NACION - AN"
+   },
+   {
+    "anios": "2025-2025",
+    "cargo": "PRESIDENTE",
+    "partido": "ALIANZA ELECTORAL AHORA NACION"
+   }
+  ],
+  "estudios": [
+   "ECONOMISTA (Universidad Nacional del Callao)",
+   "BACHILLER EN CIENCIAS ECONOMICAS (Universidad Nacional del Callao)",
+   "GRADO DE DOCTOR EN ECONOMÍA (UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO)",
+   "GRADO DE MAESTRO EN ECONOMÍA  (UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO)"
+  ],
+  "organizacion": "AHORA NACION - AN",
+  "renuncias": [
+   {
+    "anio": "2010",
+    "partido": "UNION POR EL PERU"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "Universidad Nacional de Ingeniería",
+    "puesto": "Rector"
+   },
+   {
+    "anios": "2017-2019",
+    "lugar": "Universidad Nacional de Ingeniería",
+    "puesto": "Director de la Escuela de Ingeniería Económica"
+   },
+   {
+    "anios": "1990-2025",
+    "lugar": "Universidad Nacional de Ingeniería",
+    "puesto": "Profesor Principal"
+   }
+  ]
+ },
+ "senado:luque ibarra": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "JUNTOS POR EL PERU"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2021-2022",
+    "cargo": "APODERADO LEGAL",
+    "partido": "NUEVO PERU, POR DEMOCRACIA, SOBERANIA Y JUSTICIA"
+   },
+   {
+    "anios": "2021-2022",
+    "cargo": "FUNDADOR",
+    "partido": "NUEVO PERU, POR DEMOCRACIA, SOBERANIA Y JUSTICIA"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO Y CIENCIAS POLITICAS (Universidad Nacional de San Antonio Abad del Cusco)",
+   "ABOGADA (Universidad Nacional de San Antonio Abad del Cusco)",
+   "Maestría en Derechos Humanos (Pontificia Universidad Católica del Perú)",
+   "Maestría en Derecho Penal y Procesal Penal (Universidad Nacional San Antonio Abad del Cusco)"
+  ],
+  "organizacion": "AHORA NACION - AN",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista"
+   },
+   {
+    "anios": "2016-2021",
+    "lugar": "Congreso de la República",
+    "puesto": "Asesora"
+   },
+   {
+    "anios": "2013-2016",
+    "lugar": "Derechos Humanos sin Fronteras",
+    "puesto": "Abogada - Directora Ejecutiva"
+   }
+  ]
+ },
+ "senado:mancha pineda": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2006-2006",
+    "cargo": "FUNDADOR",
+    "partido": "INTEGRACION FUERZA SAN ANTONINA"
+   },
+   {
+    "anios": "2006-2006",
+    "cargo": "PRESIDENTE",
+    "partido": "INTEGRACION FUERZA SAN ANTONINA"
+   }
+  ],
+  "estudios": [
+   "LICENCIADO EN EDUCACION (Universidad Nacional del Altiplano)",
+   "BACHILLER EN CIENCIAS DE LA EDUCACION (Universidad Nacional del Altiplano)",
+   "DOCTOR EN CIENCIAS DE LA EDUCACION (Universidad Alas Peruanas S.A.)",
+   "MAGISTER SCIENTIAE EN CIENCIAS SOCIALES (Universidad Nacional del Altiplano)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "PERU MODERNO"
+   },
+   {
+    "anio": "2023",
+    "partido": "FRENTE AMPLIO PARA EL DESARROLLO DEL PUEBLO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2003-2025",
+    "lugar": "UNIVERSIDAD NACIONAL DEL ALTIPLANO PUNO",
+    "puesto": "DOCENTE UNIVERSITARIO"
+   }
+  ]
+ },
+ "senado:maravi olarte": {
+  "cargos_eleccion": [
+   {
+    "anios": "2015-2018",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "UNIDOS POR EL DESARROLLO DE AYACUCHO"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "LICENCIADO EN CIENCIAS DE LA EDUCACION (Universidad Nacional San Luis Gonzaga de Ica)",
+   "ABOGADO (Universidad Nacional San Luis Gonzaga de Ica)",
+   "Maestria en Derecho con Mención en Ciencias Penales (Universidad Nacional San Luis Gonzaga de Ica)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2021",
+    "partido": "NUEVO PERU, POR DEMOCRACIA, SOBERANIA Y JUSTICIA"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2004-2022",
+    "lugar": "IE Nuestra Señora de las Mercedes",
+    "puesto": "Docente"
+   },
+   {
+    "anios": "2021-2021",
+    "lugar": "Ministerio de Trabajo y Promoción del Empleo",
+    "puesto": "Ministro"
+   }
+  ]
+ },
+ "senado:matute charun": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "LICENCIADO EN EDUCACION (Universidad Nacional de Educación Enrique Guzmán y Valle)",
+   "BACHILLER EN EDUCACION (Universidad Nacional de Educación Enrique Guzmán y Valle)",
+   "MAESTRO EN CIENCIAS DE LA EDUCACION (Universidad Alas Peruanas S.A.)"
+  ],
+  "organizacion": "PARTIDO DEL BUEN GOBIERNO",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2014-2016",
+    "lugar": "Ministerio de Educación",
+    "puesto": "Especialista en Educación Intercultural y Cultura Afroperuana"
+   },
+   {
+    "anios": "2016-2025",
+    "lugar": "Ministerio de Cultura",
+    "puesto": "Directora de políticas para población afroperuana"
+   },
+   {
+    "anios": "2025-2025",
+    "lugar": "Ministerio de cultura",
+    "puesto": "Directora general de ciudadania intercultural"
+   }
+  ]
+ },
+ "senado:melgar valdez": {
+  "cargos_eleccion": [
+   {
+    "anios": "2011-2016",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA 2011"
+   },
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2018-2019",
+    "cargo": "SECRETARÍA NACIONAL DE MOVILIZACIÓN",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2014-2017",
+    "cargo": "SECRETARÍA NACIONAL DE MOVILIZACIÓN",
+    "partido": "PARTIDO POLÍTICO FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO Y CIENCIAS POLITICAS (Universidad Inca Garcilaso de la Vega Asociación Civil)",
+   "ABOGADO (Universidad Inca Garcilaso de la Vega Asociación Civil)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2016-2019",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista de la República"
+   }
+  ]
+ },
+ "senado:mesia ramirez": {
+  "cargos_eleccion": [
+   {
+    "anios": "2020-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad de San Martín de Porres)",
+   "ABOGADO (Universidad de San Martín de Porres)",
+   "MAGISTER EN DERECHO. MENCION EN DERECHO CONSTITUCIONAL (Pontificia Universidad Católica del Perú)",
+   "DOCTOR EN DERECHO Y CIENCIA POLITICA (Universidad Nacional Mayor de San Marcos)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2019",
+    "partido": "PARTIDO APRISTA PERUANO"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "Superintendencia Nacional de Educación Superior Universitaria - Sunedu",
+    "puesto": "Jefe de Asesoría Jurídica"
+   },
+   {
+    "anios": "2021-2025",
+    "lugar": "Universidad San Martín de Porres - USMP",
+    "puesto": "Docente universitario"
+   },
+   {
+    "anios": "2022-2025",
+    "lugar": "Carlos Mesía & Abogados S.A.C.",
+    "puesto": "Gerente General - Abogado"
+   },
+   {
+    "anios": "2021-2023",
+    "lugar": "Congreso de la República",
+    "puesto": "Asesor"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista de la República"
+   }
+  ]
+ },
+ "senado:miyashiro arashiro": {
+  "cargos_eleccion": [
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2015-2018",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2018-2020",
+    "cargo": "SECRETARIA NACIONAL DE SEGURIDAD, ORDEN INTERNO Y DEFENSA NACIONAL",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN ADMINISTRACION Y CIENCIAS POLICIALES (Escuela de Oficiales de la Policía Nacional del Perú)",
+   "LICENCIADO EN ADMINISTRACIÓN (FAUSTINO SANCHEZ CARRION)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2020",
+    "partido": "PARTIDO POLÍTICO FUERZA POPULAR"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "COMPLEJO AGROINDUSTRIAL BETA SAC",
+    "puesto": "EXPOSITOR"
+   },
+   {
+    "anios": "2025-2025",
+    "lugar": "GOBERNA ANALITICS SAC",
+    "puesto": "EXPOSITOR"
+   },
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "ASESOR"
+   },
+   {
+    "anios": "2016-2019",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2015-2015",
+    "lugar": "MUNICIPALIDAD METROPOLITANA DE LIMA",
+    "puesto": "REGIDOR"
+   }
+  ]
+ },
+ "senado:morales ramirez": {
+  "cargos_eleccion": [
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "EL FRENTE AMPLIO POR JUSTICIA, VIDA Y LIBERTAD"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2017-2020",
+    "cargo": "MIEMBRO DE LA COMISIÓN POLÍTICA NACIONAL",
+    "partido": "EL FRENTE AMPLIO POR JUSTICIA, VIDA Y LIBERTAD"
+   }
+  ],
+  "estudios": [
+   "INGENIERO AGRONOMO (Universidad Nacional de San Cristóbal de Huamanga)",
+   "BACHILLER EN CIENCIAS AGRICOLAS (Universidad Nacional de San Cristóbal de Huamanga)",
+   "MAESTRO EN DOCENCIA UNIVERSITARIA (Universidad Nacional de San Cristóbal de Huamanga)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2020",
+    "partido": "EL FRENTE AMPLIO POR JUSTICIA, VIDA Y LIBERTAD"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "UNIVERSIDAD NACIONAL DE SAN CRISTOBAL DE HUAMANGA. UNSCH",
+    "puesto": "DOCENTE UNIVERSITARIO"
+   },
+   {
+    "anios": "2021-2023",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "ASESOR PRINCIPAL"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "INSTITUTO DE EDUCACIÓN SUPERIOR PÚBLICO \"HUANTA\"",
+    "puesto": "DOCENTE"
+   },
+   {
+    "anios": "2016-2019",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASESOR"
+   },
+   {
+    "anios": "2015-2016",
+    "lugar": "INSTITUTO DE EDUCACIÓN SUPERIOR PÚBLICO \"HUANTA\"",
+    "puesto": "DOCENTE"
+   }
+  ]
+ },
+ "senado:moyano delgado": {
+  "cargos_eleccion": [
+   {
+    "anios": "2006-2011",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "ALIANZA POR EL FUTURO"
+   },
+   {
+    "anios": "2000-2001",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "ALIANZA ELECTORAL PERU 2000"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2004-2010",
+    "cargo": "FUNDADOR",
+    "partido": "AGRUPACION INDEPENDIENTE SI CUMPLE"
+   },
+   {
+    "anios": "2004-2010",
+    "cargo": "SECRETARÍA NACIONAL DE LA MUJER",
+    "partido": "AGRUPACION INDEPENDIENTE SI CUMPLE"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO CORPORATIVO (Universidad Privada Telesup S.A.C.)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2010",
+    "partido": "AGRUPACION INDEPENDIENTE SI CUMPLE"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista"
+   },
+   {
+    "anios": "2019-2021",
+    "lugar": "Municipalidad Metropolitana de Lima",
+    "puesto": "Regidora"
+   },
+   {
+    "anios": "2018-2018",
+    "lugar": "Ministerio de Trabajo y Promoción del Empleo",
+    "puesto": "Técnica en formalización"
+   },
+   {
+    "anios": "2016-2017",
+    "lugar": "MUNICIPALIDAD DISTRITAL DE BREÑA",
+    "puesto": "GERENTE DE DESARROLLO HUMANO"
+   }
+  ]
+ },
+ "senado:munante barrios": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "RENOVACION POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad Señor de Sipán S.A.C.)",
+   "ABOGADO (Universidad Señor de Sipán S.A.C.)",
+   "MAESTRIA (UNIVERSIDAD DE SAN MARTIN DE PORRES)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2019-2020",
+    "lugar": "M & M Mondragón y Muñante Abogados Consultores",
+    "puesto": "Abogado"
+   },
+   {
+    "anios": "2019-2019",
+    "lugar": "Congreso de la República",
+    "puesto": "Asesor"
+   }
+  ]
+ },
+ "senado:noriega reategui": {
+  "cargos_eleccion": [
+   {
+    "anios": "2015-2018",
+    "cargo": "GOBERNADOR REGIONAL",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN MEDICINA (Universidad Nacional de Trujillo)",
+   "MEDICO CIRUJANO (Universidad Nacional de Trujillo)",
+   "MAGISTER EN DOCENCIA UNIVERSITARIA (Universidad Privada César Vallejo)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2010-2025",
+    "lugar": "UNIDAD EJECUTORA HOSPITAL II-2 TARAPOTO",
+    "puesto": "GINECO-OBSTETRA"
+   },
+   {
+    "anios": "2019-2025",
+    "lugar": "VICTOR MANUEL NORIEGA REATEGUI",
+    "puesto": "GINECOLOGO"
+   },
+   {
+    "anios": "2003-2018",
+    "lugar": "UNIVERSIDAD NACIONAL SAN MARTIN",
+    "puesto": "profesor auxiliar tiempo parcial"
+   }
+  ]
+ },
+ "senado:osorio palpan": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2005-2008",
+    "cargo": "miembro de comite distrital de oxapampa",
+    "partido": "PARTIDO POLÍTICO PERU POSIBLE"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN CIENCIAS Y ARTES DE LA COMUNICACIÓN CON MENCIÓN EN COMUNICACIÓN PARA EL DESARROLLO (Pontificia Universidad Católica del Perú)",
+   "maestria de solución de conflictos (Universidad de san martin de porres)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2024",
+    "partido": "ALIANZA NACIONAL DE TRABAJADORES AGRICULTORES UNIVERSITARIOS RESERVISTAS Y OBREROS"
+   },
+   {
+    "anio": "2022",
+    "partido": "PARTIDO DEMOCRATICO SOMOS PERU"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2024-2025",
+    "lugar": "Municioalidad distrital de Puerto Bermudez",
+    "puesto": "Gerente de desarrollo social"
+   }
+  ]
+ },
+ "senado:quito sarmiento": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "PARTIDO POLITICO NACIONAL PERU LIBRE"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2017-2018",
+    "cargo": "FUNDADOR",
+    "partido": "PAUCARPATA EN MARCHA"
+   },
+   {
+    "anios": "2017-2018",
+    "cargo": "PRESIDENTE",
+    "partido": "PAUCARPATA EN MARCHA"
+   }
+  ],
+  "estudios": [
+   "ABOGADO (Universidad José Carlos Mariátegui)",
+   "BACHILLER EN DERECHO (Universidad José Carlos Mariátegui)",
+   "DERECHO (UNIVERSIDAD NACIONAL DE SAN AGUSTIN)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2023",
+    "partido": "PARTIDO POLITICO NACIONAL PERU LIBRE"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2018-2021",
+    "lugar": "ABOGADO INDEPENDIENTE",
+    "puesto": "ABOGADO"
+   },
+   {
+    "anios": "2015-2017",
+    "lugar": "RESTAURANTE RANCHO CRIOLLO",
+    "puesto": "ADMINISTRADOR"
+   }
+  ]
+ },
+ "senado:ramos huillcas": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": null,
+    "partido": "PARTIDO POLÍTICO DEMOCRACIA DIRECTA"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "INDEPENDIENTE",
+    "puesto": "AGRICULTOR"
+   },
+   {
+    "anios": "1989-2022",
+    "lugar": "UGEL ABANCAY",
+    "puesto": "COORDINADOR DE PRONOEI"
+   }
+  ]
+ },
+ "senado:robles araujo": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "PARTIDO POLITICO NACIONAL PERU LIBRE"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "CIRUJANO DENTISTA (Universidad Alas Peruanas S.A.)",
+   "BACHILLER EN ESTOMATOLOGÍA (Universidad Alas Peruanas S.A.)",
+   "ESPECIALIZACIÓN EN ODONTOPEDIATRÍA (TÍTULO DE SEGUNDA ESPECIALIDAD PROFESIONAL) (FACULDADE UNICPO)",
+   "Maestra en Antropología Jurídica (Universidad Nacional del Centro del Perú)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2023",
+    "partido": "PARTIDO POLITICO NACIONAL PERU LIBRE"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "Congreso de la Republica",
+    "puesto": "Congresista"
+   },
+   {
+    "anios": "2022-2022",
+    "lugar": "MINISTERIO DE CULTURA",
+    "puesto": "MINISTRA"
+   },
+   {
+    "anios": "2019-2021",
+    "lugar": "RED DE SALUD CHANCHAMAYO",
+    "puesto": "JEFA MICRO RED"
+   },
+   {
+    "anios": "2017-2018",
+    "lugar": "MINISTERIO DE SALUD",
+    "puesto": "CIRUJANO DENTISTA - SERUMS"
+   }
+  ]
+ },
+ "senado:rodrich ackerman": {
+  "cargos_eleccion": [
+   {
+    "anios": "2001-2006",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "PERU POSIBLE"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "no obtuve título (Pontificia Universidad Católica)",
+   "no obtuve título (Universidad Hebrea de Jerusalén)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2007",
+    "partido": "PERU POSIBLE"
+   },
+   {
+    "anio": "2007",
+    "partido": "PARTIDO POLÍTICO PERU POSIBLE"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2017-2025",
+    "lugar": "Grupo Farenet",
+    "puesto": "Asesor"
+   },
+   {
+    "anios": "2008-2016",
+    "lugar": "Farenet",
+    "puesto": "Apoderado"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "Elección Inteligente Comercializadora S.A.C.",
+    "puesto": "Administrador"
+   },
+   {
+    "anios": "2024-2025",
+    "lugar": "Marsala - Eureka Park",
+    "puesto": "Asesor"
+   }
+  ]
+ },
+ "senado:rospigliosi capurro": {
+  "cargos_eleccion": [
+   {
+    "anios": "2023-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "PARTIDO POLÍTICO FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER EN CIENCIAS SOCIALES (Pontificia Universidad Católica del Perú)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista de la República"
+   },
+   {
+    "anios": "2019-2023",
+    "lugar": "FRC CONSULTORES E.I.R.L.",
+    "puesto": "Gerente"
+   }
+  ]
+ },
+ "senado:schaefer cuculiza": {
+  "cargos_eleccion": [
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2011-2016",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA 2011"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2014-2017",
+    "cargo": "SECRETARÍA NACIONAL DE POLÍTICAS SOCIALES",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2022-2024",
+    "lugar": "CLINICA SAN GABRIEL SAC",
+    "puesto": "ASESORIA"
+   },
+   {
+    "anios": "2024-2024",
+    "lugar": "PURE LNG SAC",
+    "puesto": "ASESORIA"
+   },
+   {
+    "anios": "2016-2019",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2011-2016",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "CONGRESISTA"
+   },
+   {
+    "anios": "2025-2025",
+    "lugar": "OPERACIONES Y PROYECTOS INTEGRALES SAC",
+    "puesto": "ASESORAMIENTO EN GESTION PUBLICA Y PRIVADA"
+   }
+  ]
+ },
+ "senado:tapia bernal": {
+  "cargos_eleccion": [
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2011-2016",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA 2011"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2004-2007",
+    "cargo": "MIEMBRO DE LA ASAMBLEA GENERAL",
+    "partido": "PARTIDO JUSTICIA NACIONAL"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN MEDICINA HUMANA (Universidad Nacional Pedro Ruiz Gallo)",
+   "MEDICO CIRUJANO (Universidad Nacional Pedro Ruiz Gallo)",
+   "ESPECIALISTA EN GINECOLOGIA Y OBSTETRICIA (Universidad Peruana Cayetano Heredia)",
+   "MAGISTER EN MEDICINA (Universidad Peruana Cayetano Heredia)",
+   "DOCTOR EN MEDICINA (Universidad Nacional Mayor de San Marcos)",
+   "MAESTRO EN DIRECCION Y ORGANIZACION DE HOSPITALES Y SERVICIOS DE SALUD (Universidad Nacional Federico Villarreal)",
+   "TÍTULO OFICIAL DE MÁSTER UNIVERSITARIO EN COMUNICACIÓN Y MARKETING POLÍTICO (GRADO DE MAESTRO) (UNIVERSIDAD INTERNACIONAL DE LA RIOJA)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2007",
+    "partido": "PARTIDO JUSTICIA NACIONAL"
+   },
+   {
+    "anio": "2007",
+    "partido": "PERU POSIBLE"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2020-2025",
+    "lugar": "UNIVERSIDAD NACIONAL FEDERICO VILLARREAL",
+    "puesto": "DOCENTE"
+   },
+   {
+    "anios": "2004-2025",
+    "lugar": "HOSPITAL NACIONAL ARZOBISPO LOAYZA",
+    "puesto": "MEDICO GINECOLOGO - OBSTETRA"
+   },
+   {
+    "anios": "2016-2019",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "CONGRESISTA DE LA REPUBLICA"
+   },
+   {
+    "anios": "2012-2015",
+    "lugar": "UNIVERSIDAD DE SAN MARTIN DE PORRES",
+    "puesto": "DOCENTE"
+   },
+   {
+    "anios": "2011-2016",
+    "lugar": "CONGRESO DE LA REPUBLICA",
+    "puesto": "CONGRESISTA DE LA REPUBLICA"
+   }
+  ]
+ },
+ "senado:ticona cohaila": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2023-2025",
+    "cargo": "SECRETARIA DE ACTAS",
+    "partido": "PARTIDO POLÍTICO PARTIDO CIVICO OBRAS"
+   }
+  ],
+  "estudios": [
+   "LICENCIADA EN EDUCACION PRIMARIA (Universidad Privada de Tacna)",
+   "BACHILLER EN EDUCACION (Universidad Nacional de San Agustín de Arequipa)",
+   "PSICOPEDAGOGIA (UNIVERSIDAD PRIVADA DE TACNA)"
+  ],
+  "organizacion": "PARTIDO CIVICO OBRAS",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "1985-2025",
+    "lugar": "UNIDAD DE GESTION EDUCATIVA LOCAL - TACNA",
+    "puesto": "LICENCIADA DE EDUCACION"
+   }
+  ]
+ },
+ "senado:torres morales": {
+  "cargos_eleccion": [
+   {
+    "anios": "2016-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2025-actualidad",
+    "cargo": "APODERADO",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anios": "2018-2020",
+    "cargo": "SECRETARÍA NACIONAL DE EDUCACIÓN, ARTE, CULTURA, INNOVACIÓN Y TECNOLOGÍA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN DERECHO (Universidad de Lima)",
+   "ABOGADO (Universidad de Lima)",
+   "MAGISTER EN GOBIERNO DE LAS ORGANIZACIONES (Universidad de Piura)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2018-2024",
+    "lugar": "UNIVERSIDAD SAN IGNACIO DE LOYOLA",
+    "puesto": "DOCENTE"
+   },
+   {
+    "anios": "2020-2024",
+    "lugar": "TRES PUNTAS PRODUCCIONES E.I.R.L.",
+    "puesto": "DIRECTOR ACADÉMICO DE ESCUELA DIGITAL"
+   },
+   {
+    "anios": "2006-2025",
+    "lugar": "UNIVERSIDAD DE LIMA",
+    "puesto": "DOCENTE"
+   },
+   {
+    "anios": "2021-2025",
+    "lugar": "CONGRESO DE LA REPÚBLICA",
+    "puesto": "ASESOR - JEFE DE GABINETE"
+   },
+   {
+    "anios": "2022-2025",
+    "lugar": "UNIVERSIDAD ESAN",
+    "puesto": "DOCENTE"
+   }
+  ]
+ },
+ "senado:vasquez chuquilin": {
+  "cargos_eleccion": [
+   {
+    "anios": "2020-2021",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "EL FRENTE AMPLIO POR JUSTICIA, VIDA Y LIBERTAD"
+   }
+  ],
+  "cargos_partidarios": [],
+  "estudios": [
+   "ABOGADO (Universidad Nacional de Cajamarca)",
+   "BACHILLER EN DERECHO (Universidad Nacional de Cajamarca)",
+   "MAGISTER EN GERENCIA SOCIAL (Pontificia Universidad Católica del Perú)",
+   "Derecho Ambiental (Universidad Internacional de Andalucía - España)"
+  ],
+  "organizacion": "AHORA NACION - AN",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2023-2025",
+    "lugar": "ONG Grufides",
+    "puesto": "Asesor legal"
+   },
+   {
+    "anios": "2023-2025",
+    "lugar": "Universidad de Ciencias y Humanidades",
+    "puesto": "Docente"
+   },
+   {
+    "anios": "2022-2023",
+    "lugar": "Pontificia Universidad Católica del Perú",
+    "puesto": "Docente"
+   },
+   {
+    "anios": "2021-2022",
+    "lugar": "Presidencia del Consejo de Ministros",
+    "puesto": "Presidenta del Consejo de Ministros"
+   },
+   {
+    "anios": "2020-2021",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista de la República"
+   }
+  ]
+ },
+ "senado:vasquez villanueva": {
+  "cargos_eleccion": [
+   {
+    "anios": "2000-2001",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "ALIANZA ELECTORAL PERU 2000"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2017-2020",
+    "cargo": "FUNDADOR",
+    "partido": "PODEMOS PERU"
+   },
+   {
+    "anios": "2009-2017",
+    "cargo": "FUNDADOR",
+    "partido": "CAJAMARCA SIEMPRE VERDE"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN CIENCIAS - INGENIERÍA AGRÍCOLA (Universidad Nacional Agraria La Molina)",
+   "INGENIERO AGRÍCOLA (Universidad Nacional Agraria La Molina)",
+   "MAGISTER SCIENTIAE EN INGENIERÍA DE RECURSOS DE AGUA Y TIERRA (Universidad Nacional Agraria La Molina)",
+   "DOCTORIS PHILOSOPHIAE (Universidad Nacional Agraria La Molina)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [
+   {
+    "anio": "2025",
+    "partido": "FUERZA POPULAR"
+   },
+   {
+    "anio": "2020",
+    "partido": "PODEMOS PERU"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "1983-2025",
+    "lugar": "UNIVERSIDAD NACIONAL AGRARIA LA MOLINA",
+    "puesto": "DOCENTE"
+   }
+  ]
+ },
+ "senado:velasquez garcia": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [],
+  "estudios": [
+   "BACHILLER (SEATTLE CATHOLIC UNIVERSITY)"
+  ],
+  "organizacion": "RENOVACION POPULAR",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "1997-2024",
+    "lugar": "CONSUL GENERAL AH DEL PERU",
+    "puesto": "CONSUL GENERAL"
+   }
+  ]
+ },
+ "senado:velasquez portocarrero": {
+  "cargos_eleccion": [
+   {
+    "anios": "2011-2014",
+    "cargo": "GOBERNADOR REGIONAL",
+    "partido": "INTEGRANDO UCAYALI"
+   },
+   {
+    "anios": "2007-2010",
+    "cargo": "GOBERNADOR REGIONAL",
+    "partido": "INTEGRANDO UCAYALI"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2015-2023",
+    "cargo": "FUNDADOR",
+    "partido": "INTEGRANDO UCAYALI"
+   },
+   {
+    "anios": "2015-2023",
+    "cargo": "PRESIDENTE FUNDADOR",
+    "partido": "INTEGRANDO UCAYALI"
+   }
+  ],
+  "estudios": [
+   "ABOGADO (Universidad de San Martín de Porres)",
+   "BACHILLER EN DERECHO (Universidad de San Martín de Porres)",
+   "ABOGADA (Universidad de San Martín de Porres)",
+   "GESTION DE NEGOCIOS (UNIVERSIDAD SAN MARTÍN DE PORRES)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2023",
+    "partido": "INTEGRANDO UCAYALI"
+   },
+   {
+    "anio": "2015",
+    "partido": "INTEGRANDO UCAYALI"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2015-2025",
+    "lugar": "JORGE VELASQUEZ PORTOCARRERO",
+    "puesto": "ABOGADO"
+   }
+  ]
+ },
+ "senado:ventura angel": {
+  "cargos_eleccion": [
+   {
+    "anios": "2021-2025",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "FUERZA POPULAR"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2015-2019",
+    "cargo": "FUNDADOR",
+    "partido": "ROCA FUERTE - SEGUNDA JERUSALEN"
+   },
+   {
+    "anios": "2015-2019",
+    "cargo": "PERSONERO LEGAL TITULAR",
+    "partido": "ROCA FUERTE - SEGUNDA JERUSALEN"
+   }
+  ],
+  "estudios": [
+   "ABOGADO (Universidad Privada \"San Juan Bautista\")",
+   "BACHILLER EN DERECHO (Universidad Privada \"San Juan Bautista\")",
+   "Maestria en Derecho Civil (Universidad San Martín de Porres)",
+   "Maestria en Derecho, Gestión Parlamentaria y Sistemas Electorales. (Universidad Privada San Juan Bautista)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2019",
+    "partido": "ROCA FUERTE - SEGUNDA JERUSALEN"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2021-2025",
+    "lugar": "Congreso de la República",
+    "puesto": "Congresista de la República"
+   },
+   {
+    "anios": "2016-2021",
+    "lugar": "IE Sudamericano",
+    "puesto": "asesoría legal"
+   },
+   {
+    "anios": "2015-2016",
+    "lugar": "Congreso de la República",
+    "puesto": "asesor"
+   },
+   {
+    "anios": "2015-2015",
+    "lugar": "IE Sudamericano",
+    "puesto": "asesoría legal"
+   }
+  ]
+ },
+ "senado:verano saravia": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2023-actualidad",
+    "cargo": "SECRETARÍA NACIONAL DE IDEOLOGÍA, DOCTRINA Y FORMACIÓN POLÍTICA",
+    "partido": "JUNTOS POR EL PERU"
+   }
+  ],
+  "estudios": [
+   "ECONOMIA (UNIVERSIDAD NACIONAL SAN ANTONIO ABAD DEL CUSCO)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [
+   {
+    "anio": "2011",
+    "partido": "QOSQOLLAY"
+   },
+   {
+    "anio": "2006",
+    "partido": "UNION POR EL PERU"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2025-2025",
+    "lugar": "Municipalidad distrital de San Geronimo",
+    "puesto": "Promotor"
+   },
+   {
+    "anios": "2014-2016",
+    "lugar": "Federación departamental de trabajadores",
+    "puesto": "Asesor técnico"
+   }
+  ]
+ },
+ "senado:yamashiro ore": {
+  "cargos_eleccion": [
+   {
+    "anios": "2006-2011",
+    "cargo": "CONGRESISTA DE LA REPÚBLICA",
+    "partido": "UNIDAD NACIONAL"
+   },
+   {
+    "anios": "2015-2018",
+    "cargo": "REGIDOR PROVINCIAL",
+    "partido": "PARTIDO POPULAR CRISTIANO - PPC"
+   }
+  ],
+  "cargos_partidarios": [
+   {
+    "anios": "2011-2017",
+    "cargo": "SECRETARIO GENERAL NACIONAL",
+    "partido": "PARTIDO POPULAR CRISTIANO - PPC"
+   },
+   {
+    "anios": "2007-2011",
+    "cargo": "VICEPRESIDENTE",
+    "partido": "PARTIDO POPULAR CRISTIANO - PPC"
+   }
+  ],
+  "estudios": [
+   "Bachiller en Ciencias Administrativas (Universidad de Lima)",
+   "ADMINISTRACIÓN - GESTIÓN PÚBLICA (UNIVERSIDAD NACIONAL SAN LUIS GONZAGA DE ICA)"
+  ],
+  "organizacion": "FUERZA POPULAR",
+  "renuncias": [
+   {
+    "anio": "2019",
+    "partido": "PARTIDO POPULAR CRISTIANO - PPC"
+   }
+  ],
+  "trabajo": [
+   {
+    "anios": "2013-2025",
+    "lugar": "CONSILIUM S.A.C.",
+    "puesto": "GERENTE GENERAL"
+   },
+   {
+    "anios": "2022-2025",
+    "lugar": "POLLERÍAS EL PARADERO S.R.L.",
+    "puesto": "GERENTE MARKETING"
+   },
+   {
+    "anios": "2023-2025",
+    "lugar": "INVERSIONES EN TURISMO PALERMO S.R.L.",
+    "puesto": "GERENTE COMERCIAL"
+   },
+   {
+    "anios": "2015-2018",
+    "lugar": "MUNICIPALIDAD METROPOLITANA DE LIMA",
+    "puesto": "REGIDOR"
+   }
+  ]
+ },
+ "senado:yauri tunque": {
+  "cargos_eleccion": [],
+  "cargos_partidarios": [
+   {
+    "anios": "2006-2015",
+    "cargo": "FUNDADOR",
+    "partido": "PROYECTO INTEGRACIONISTA DE COMUNIDADES ORGANIZADAS"
+   },
+   {
+    "anios": "2006-2015",
+    "cargo": "PERSONERO TÉCNICO TITULAR",
+    "partido": "PROYECTO INTEGRACIONISTA DE COMUNIDADES ORGANIZADAS"
+   }
+  ],
+  "estudios": [
+   "BACHILLER EN CIENCIAS DE INGENIERIA (Universidad Nacional de Huancavelica)",
+   "INGENIERO CIVIL (Universidad Nacional de Huancavelica)",
+   "BACHILLER EN ELECTRONICA (Universidad Nacional de Huancavelica)",
+   "INGENIERO ELECTRONICO (Universidad Nacional de Huancavelica)",
+   "GESTION PUBLICA (UNIVERSIDAD NACIONAL DE HUANCAVELICA)"
+  ],
+  "organizacion": "JUNTOS POR EL PERU",
+  "renuncias": [],
+  "trabajo": [
+   {
+    "anios": "2019-2025",
+    "lugar": "PROVIAS DESCENTRALIZADO",
+    "puesto": "INGENIERO ESPECIALISTA"
+   },
+   {
+    "anios": "2016-2019",
+    "lugar": "SENCICO",
+    "puesto": "GERENTE ZONAL"
+   },
+   {
+    "anios": "2013-2015",
+    "lugar": "SENCICO",
+    "puesto": "COORDINADOR"
+   }
+  ]
+ }
+}
