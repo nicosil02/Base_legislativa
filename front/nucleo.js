@@ -4,6 +4,8 @@
 const PAISES = { PE: "Perú", EC: "Ecuador" };
 const PASO = 60;
 const VIGENCIA_MS = 5 * 60 * 1000;
+// el chat con Gemini tarda hasta ~90 s: pasado esto la respuesta se dio por perdida
+const ESPERA_MAX_MS = 180 * 1000;
 const VISTAS = {};
 const quieto = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -80,10 +82,27 @@ const App = {
     if (this.enCurso || !this.cola.length) return;
     this.enCurso = this.cola.shift();
     this.enviar("accion", this.enCurso.a);
+    // si la respuesta se pierde, la cola entera quedaria esperando: se corta y se avisa
+    clearTimeout(this.reloj);
+    this.reloj = setTimeout(() => this.vencer(), ESPERA_MAX_MS);
+  },
+  vencer() {
+    if (!this.enCurso) return;
+    const { mal } = this.enCurso;
+    this.enCurso = null;
+    mal(new Error("El servidor no respondió. Recarga la página."));
+    this.bombear();
+  },
+  // el servidor se reinicio (deploy, reboot): lo que se habia mandado no llego a la sesion nueva
+  nuevaSesion(sesion) {
+    const habia = this.sesion;
+    this.sesion = sesion;
+    if (habia && habia !== sesion && this.enCurso) this.enviar("accion", this.enCurso.a);
   },
   recibir(salidas) {
     for (const r of salidas ?? []) {
       if (r.id !== this.enCurso?.a.id) continue;
+      clearTimeout(this.reloj);
       const { ok, mal } = this.enCurso;
       this.enCurso = null;
       if (r.error) mal(new Error(r.error)); else ok(r.datos);
@@ -478,6 +497,7 @@ function precargar() {
 export default function ({ data, parentElement, setTriggerValue }) {
   const raiz = parentElement.querySelector(".app");
   App.enviar = setTriggerValue;
+  App.nuevaSesion(data?.sesion);
   if (!App.raiz || !App.raiz.isConnected) {
     App.d = data;
     montar(raiz);

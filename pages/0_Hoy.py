@@ -2,6 +2,8 @@
 pagina solo lo monta y atiende lo que el navegador le pide."""
 from __future__ import annotations
 
+import uuid
+
 import streamlit as st
 
 from alerts import historial
@@ -43,7 +45,9 @@ def _app() -> None:
         st.logout()
     # se manda cada respuesta una sola vez: reenviarlas pesaria megas en cada ida y vuelta
     salidas = st.session_state.pop("vali_salidas", [])
-    app(data={**BASE, "salidas": salidas}, key="vali", on_accion_change=_al_pedir)
+    # la sesion cambia si el servidor se reinicio: el navegador reenvia lo que esperaba
+    sesion = st.session_state.setdefault("vali_sesion", uuid.uuid4().hex)
+    app(data={**BASE, "salidas": salidas, "sesion": sesion}, key="vali", on_accion_change=_al_pedir)
 
 
 _app()

@@ -8,6 +8,9 @@ apellidos (lo que va antes de la coma), sin tildes.
 from __future__ import annotations
 
 import collections
+import difflib
+import functools
+import re
 import sqlite3
 
 from core.text import norm
@@ -15,9 +18,46 @@ from core.text import norm
 _POSTURAS = ("SI", "NO", "ABST")  # lo demas (AUS, licencias, SINRESP) no es postura
 
 
+def _letras(s: str) -> str:
+    return re.sub(r"[^a-z]", "", s)
+
+
+@functools.lru_cache(maxsize=4096)
 def clave_congresista(camara: str, nombre: str) -> str:
+    """'senado:matute charun': el id de integrantes() de quien firma la votacion.
+    Las actas cortan apellidos ("JAUREGUI MARTINEZ DE..."), el OCR los pega
+    ("ARMACANQUIMORALES") o pone punto en vez de coma: si no hay coincidencia
+    exacta se busca un unico integrante con las mismas letras al inicio, o uno
+    casi igual. Sin coincidencia queda la clave del acta."""
     # ponytail: dos congresistas con los mismos dos apellidos en la misma camara se juntan
-    return f"{camara}:{norm(nombre.split(',')[0])}"
+    base = norm(re.split(r"[,.]", nombre)[0])
+    clave = f"{camara}:{base}"
+    ids = _ids(camara)
+    if not ids or clave in ids:
+        return clave
+    letras = _letras(base)
+    if len(letras) >= 6:
+        prefijo = [i for i, l in ids.items() if l.startswith(letras) or letras.startswith(l)]
+        if len(prefijo) == 1:
+            return prefijo[0]
+        casi = difflib.get_close_matches(letras, list(ids.values()), n=2, cutoff=0.85)
+        if len(casi) == 1:
+            return next(i for i, l in ids.items() if l == casi[0])
+    return clave
+
+
+_IDS: dict[str, dict[str, str]] = {}
+
+
+def _ids(camara: str) -> dict[str, str]:
+    """{id: letras de los apellidos} de la camara; vacio si no hay lista (tests, EC)."""
+    if camara not in _IDS:
+        try:
+            from consultas.integrantes import integrantes
+            _IDS[camara] = {p["id"]: _letras(p["id"].split(":", 1)[1]) for p in integrantes() if p["camara"] == camara}
+        except Exception:  # sin la copia de integrantes se cruza solo por coincidencia exacta
+            _IDS[camara] = {}
+    return _IDS[camara]
 
 
 def _votos(conn: sqlite3.Connection, where: str = "", params=()) -> list[dict]:

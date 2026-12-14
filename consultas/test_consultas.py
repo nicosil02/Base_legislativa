@@ -44,3 +44,19 @@ def test_excongresistas_de_wikipedia():
 |[[Archivo:Logo.jpg|50px]]<br>{{small|[[Frente Independiente Moralizador]]}}
 |}"""
     assert w.por_periodo(texto) == [{"nombre": "Juan Humberto Requena Oliva", "periodo": "2001-2006"}]
+
+
+def test_clave_congresista_tolera_actas():
+    from consultas import votaciones as v
+    v._IDS["senado"] = {i: v._letras(i.split(":")[1]) for i in
+                        ("senado:jauregui martinez de aguayo", "senado:armacanqui morales", "senado:velasquez garcia",
+                         "senado:velasquez portocarrero", "senado:munante barrios")}
+    v.clave_congresista.cache_clear()
+    try:
+        assert v.clave_congresista("senado", "JÁUREGUI MARTÍNEZ DE") == "senado:jauregui martinez de aguayo"  # cortado
+        assert v.clave_congresista("senado", "ARMACANQUIMORALES.") == "senado:armacanqui morales"  # pegado
+        assert v.clave_congresista("senado", "MUlilANTE BARRIOS, ALEJANDRO") == "senado:munante barrios"  # OCR
+        assert v.clave_congresista("senado", "VELÁSQUEZ") == "senado:velasquez"  # ambiguo: no se adivina
+    finally:
+        del v._IDS["senado"]
+        v.clave_congresista.cache_clear()
