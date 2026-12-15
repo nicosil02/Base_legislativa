@@ -14141,5 +14141,83 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=GBFTiWdWYcU"
+  },
+  "fb_1723177459598521": {
+    "fecha": "2026-12-15",
+    "organo": "Comisión de Transparencia y Participación Ciudadana",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Sacladimir Solano Calle",
+        "cargo": "legislador",
+        "sobre": "unificación de proyectos de reforma legislativa",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso la unificación de los proyectos de reforma a la Ley Orgánica de la Función Legislativa.",
+        "proyecto": "Ley del Verano Legislativo",
+        "id": "EC:solano calle"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1723177459598521"
+  },
+  "fb_4079765562333229": {
+    "fecha": "2026-12-15",
+    "organo": "Comisión de Educación",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Carmen Yolanda Tipul Urquizo",
+        "cargo": "legislador",
+        "sobre": "Reforma a la LOEI",
+        "postura": "a favor",
+        "tema": "Educación",
+        "dijo": "Defendió la reforma a la Ley Orgánica de Educación Intercultural.",
+        "proyecto": "Reforma a la LOEI",
+        "id": "EC:tiupul urquizo"
+      },
+      {
+        "orador": "John Polanco",
+        "cargo": "legislador",
+        "sobre": "Unificación de proyectos de ley",
+        "postura": "propone",
+        "tema": "Educación",
+        "dijo": "Propuso la unificación de los proyectos de ley educativa.",
+        "proyecto": "Resolución 029 CST 2025-2027",
+        "id": "EC:polanco lara"
+      },
+      {
+        "orador": "Ana Belén Yela",
+        "cargo": "legislador",
+        "sobre": "Caso de Rolando Vera",
+        "postura": "propone",
+        "tema": "Educación",
+        "dijo": "Pidió seguimiento al caso de jubilación de Rolando Vera.",
+        "proyecto": "",
+        "id": "EC:yela duarte"
+      },
+      {
+        "orador": "Ana María Ráfaro",
+        "cargo": "legislador",
+        "sobre": "Pagos al Magisterio Nacional",
+        "postura": "propone",
+        "tema": "Educación",
+        "dijo": "Pidió fiscalizar los pagos pendientes al Magisterio Nacional.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Serrano",
+        "cargo": "legislador",
+        "sobre": "Comparecencia del Ministro de Educación",
+        "postura": "propone",
+        "tema": "Educación",
+        "dijo": "Pidió la comparecencia del Ministro de Educación.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=4079765562333229"
   }
 }
