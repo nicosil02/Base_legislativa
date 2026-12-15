@@ -1,7 +1,5 @@
 {
  "alertados": [
-  "R1E7WGTStac",
-  "SHSVUEeVePs",
   "fb_1092095570488188",
   "CVI6JYhpN4I",
   "34DpLfVMQu0",
@@ -299,25 +297,11 @@
   "eaYx15UnGLM",
   "gjkdJA6Gero",
   "MNSUP_3oJ-A",
-  "zWKXffansQk"
+  "zWKXffansQk",
+  "fb_1466562882356695",
+  "fb_2056261711731735"
  ],
  "sesiones": [
-  {
-   "id": "R1E7WGTStac",
-   "titulo": "🔴EN VIVO: Comisión de Justicia y Derechos Humanos de la Cámara de Diputados | 20/10/2026",
-   "tipo": "Comision: Justicia",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=R1E7WGTStac",
-   "visto_at": "2026-10-20T20:09:44Z"
-  },
-  {
-   "id": "SHSVUEeVePs",
-   "titulo": "🔴EN VIVO: Sesión de la Comisión de Desarrollo Agrario de la Cámara de Diputados | 20/10/2026",
-   "tipo": "Comision: Agrario",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=SHSVUEeVePs",
-   "visto_at": "2026-10-20T20:12:53Z"
-  },
   {
    "id": "fb_1092095570488188",
    "titulo": "Sesión No. 129-2025-2027 de la Comisión de Soberanía Alimentaria y Desarrollo del Sector Agropecuario y Pesquero",
@@ -2701,6 +2685,22 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=zWKXffansQk",
    "visto_at": "2026-12-15T13:19:40Z"
+  },
+  {
+   "id": "fb_1466562882356695",
+   "titulo": "Sesión Nº131",
+   "tipo": "Comision: Transparencia y Participación Ciudadana (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1466562882356695",
+   "visto_at": "2026-12-15T14:21:43Z"
+  },
+  {
+   "id": "fb_2056261711731735",
+   "titulo": "Sesión No. 099 CEPDTSS-2025-2027",
+   "tipo": "Comision: Derecho al Trabajo (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=2056261711731735",
+   "visto_at": "2026-12-15T14:21:43Z"
   }
  ],
  "avisado": {
