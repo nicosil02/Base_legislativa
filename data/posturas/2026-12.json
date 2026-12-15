@@ -13789,5 +13789,50 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=2358976858223007"
+  },
+  "zWKXffansQk": {
+    "fecha": "2026-12-15",
+    "organo": "Comisión de Ética Parlamentaria",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [],
+    "url": "https://www.youtube.com/watch?v=zWKXffansQk"
+  },
+  "mISHdW9kQ6Y": {
+    "fecha": "2026-12-15",
+    "organo": "Comisión de Salud",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [],
+    "url": "https://www.youtube.com/watch?v=mISHdW9kQ6Y"
+  },
+  "fb_1466562882356695": {
+    "fecha": "2026-12-15",
+    "organo": "Comisión de Transparencia y Participación Ciudadana",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Abigail Vasco Álvarez",
+        "cargo": "ministro o autoridad",
+        "sobre": "Programa Alerte Emilia",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Explicó el funcionamiento del programa Alerte Emilia y su efectividad en la localización de menores.",
+        "proyecto": "Ley Infancia Segura",
+        "id": null
+      },
+      {
+        "orador": "Denis Cárdenas",
+        "cargo": "ministro o autoridad",
+        "sobre": "Funcionamiento de Alerte Emilia",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Detalló el proceso de activación y la importancia de la denuncia en Alerte Emilia.",
+        "proyecto": "Ley Infancia Segura",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1466562882356695"
   }
 }
