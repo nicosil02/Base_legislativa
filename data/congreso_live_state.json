@@ -1,7 +1,5 @@
 {
  "alertados": [
-  "3F0hJn2PZBY",
-  "fb_1644292137195316",
   "fb_1009276272224478",
   "fb_2366758590820159",
   "CzLAVmmi5ZE",
@@ -299,25 +297,11 @@
   "fb_2056261711731735",
   "mISHdW9kQ6Y",
   "fb_2380783972496652",
-  "GBFTiWdWYcU"
+  "GBFTiWdWYcU",
+  "fb_4079765562333229",
+  "fb_1723177459598521"
  ],
  "sesiones": [
-  {
-   "id": "3F0hJn2PZBY",
-   "titulo": "🔴EN VIVO: Comisión en asuntos de Desarrollo Productivo, Energía y Minas, Infraestructura y Trabajo",
-   "tipo": "Comision: Energia Y Minas",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=3F0hJn2PZBY",
-   "visto_at": "2026-10-20T21:16:22Z"
-  },
-  {
-   "id": "fb_1644292137195316",
-   "titulo": "SESIÓN No.132 COMISIÓN ESPECIALIZADA PERMANENTE DE BIODIVERSIDAD Y RECURSOS NATURALES",
-   "tipo": "Comision: Biodiversidad (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=1644292137195316",
-   "visto_at": "2026-10-20T22:07:31Z"
-  },
   {
    "id": "fb_1009276272224478",
    "titulo": "SESIÓN No.133 COMISIÓN ESPECIALIZADA PERMANENTE DE BIODIVERSIDAD Y RECURSOS NATURALES",
@@ -2701,6 +2685,22 @@
    "pais": "EC",
    "url": "https://www.youtube.com/watch?v=GBFTiWdWYcU",
    "visto_at": "2026-12-15T15:11:42Z"
+  },
+  {
+   "id": "fb_4079765562333229",
+   "titulo": "CONTINUACIÓN DE LA SESIÓN ORDINARIA NRO. 2025-2027-100 DE LA COMISIÓN ESPECIALIZADA PERMANENTE DE EDUCACIÓN. - MODALIDAD VIRTUAL",
+   "tipo": "Comision: Educación (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=4079765562333229",
+   "visto_at": "2026-12-15T20:18:23Z"
+  },
+  {
+   "id": "fb_1723177459598521",
+   "titulo": "Sesión Nº132",
+   "tipo": "Comision: Transparencia y Participación Ciudadana (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1723177459598521",
+   "visto_at": "2026-12-15T20:18:23Z"
   }
  ],
  "avisado": {
