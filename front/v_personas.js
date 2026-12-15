@@ -245,6 +245,9 @@ VISTAS.personas = (() => {
   // lo que dijo llega aparte (Gemini lee cada sesion): la ficha no lo espera
   // posturas: Gemini ya las leyo en la corrida diaria (consultas/posturas.precalcular)
   const PESTANA = "Posturas en el Congreso";
+  // cita literal y minuto del turno (consultas/posturas.momento); el enlace abre el video en ese segundo
+  const minuto = (s) => `${Math.floor(s / 3600)}:${String(Math.floor(s % 3600 / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+  const cita = (x) => (x.cita ? `<p class="d-cita">«${esc(x.cita)}» <small>Transcripción automática, min ${minuto(x.ini)}</small></p>` : "");
   function dijo(caja, r, sel, p) {
     if (!r.dijo) {
       caja.innerHTML = espera(3);
@@ -263,8 +266,8 @@ VISTAS.personas = (() => {
     const mencion = todas.length - habla.length;
     const libre = !sel.tema && !sel.organo && !sel.postura;
     caja.innerHTML = `<div class="f-caja"></div>` + (ses.map((x) => `<div class="pv dicho">${x.postura ? chipPostura(x.postura) : `<span class="voto bv-nv">Sin resumir</span>`}<div>
-        ${x.piensa ? `<p class="d-piensa">${esc(x.piensa)}</p>` : (x.trozos ?? []).slice(0, 1).map((t) => `<p>«${esc(t)}»</p>`).join("")}
-        <small>${x.sobre ? `Sobre ${esc(x.sobre)} · ` : x.tema && x.tema !== "Otros" ? `${esc(x.tema)} · ` : ""}${esc(fechaCorta(x.fecha))} · ${esc(x.organo)} ${enlaceIcono(x.url, "Ver la sesión")}</small></div></div>`).join("")
+        ${x.piensa ? `<p class="d-piensa">${esc(x.piensa)}</p>` : (x.trozos ?? []).slice(0, 1).map((t) => `<p>«${esc(t)}»</p>`).join("")}${cita(x)}
+        <small>${x.sobre ? `Sobre ${esc(x.sobre)} · ` : x.tema && x.tema !== "Otros" ? `${esc(x.tema)} · ` : ""}${esc(fechaCorta(x.fecha))} · ${esc(x.organo)} ${enlaceIcono(x.url_min ?? x.url, x.url_min ? "Ver en el minuto que habló" : "Ver la sesión")}</small></div></div>`).join("")
       || `<div class="vacio">${todas.length ? "Ninguna postura con estos filtros." : "No interviene en las sesiones transcritas."}</div>`)
       + (mencion && libre ? `<p class="nota">En ${mencion} ${mencion === 1 ? "sesión más solo lo nombran" : "sesiones más solo lo nombran"}, sin que hable.</p>` : "")
       + (r.dijo.mesas.length && libre ? `<h3 class="p-sub">Mesas técnicas que organizó</h3>${r.dijo.mesas.map((m) => `<div class="pv"><div><p>${esc(m.titulo ?? "")}</p>
@@ -292,8 +295,8 @@ VISTAS.personas = (() => {
     d.forEach((x) => { (grupos[x.bancada ?? "Ejecutivo, invitados y otros"] ??= []).push(x); });
     caja.innerHTML = Object.entries(grupos).sort(([a], [b]) => lugar(a) - lugar(b)).map(([b, xs]) => `<div class="db-grupo">
         <h4>${COLOR[b] ? bancada(b) : esc(b)}</h4>${xs.map((x) => `<div class="db-dicho">${chipPostura(x.postura)}<div>
-          <p><b>${esc(x.nombre ? nombre({ ...x, pais }) : oracion(x.orador))}</b> <small>${esc(x.rol)}</small></p><p>${esc(x.dijo)}</p>
-          <small>${esc(fechaCorta(x.fecha))} · ${esc(x.organo)} ${enlaceIcono(x.url, "Ver la sesión")}</small></div></div>`).join("")}</div>`).join("")
+          <p><b>${esc(x.nombre ? nombre({ ...x, pais }) : oracion(x.orador))}</b> <small>${esc(x.rol)}</small></p><p>${esc(x.dijo)}</p>${cita(x)}
+          <small>${esc(fechaCorta(x.fecha))} · ${esc(x.organo)} ${enlaceIcono(x.url_min ?? x.url, x.url_min ? "Ver en el minuto que habló" : "Ver la sesión")}</small></div></div>`).join("")}</div>`).join("")
       + `<p class="nota">Resumen hecho con IA a partir de la transcripción.</p>`;
   }
 

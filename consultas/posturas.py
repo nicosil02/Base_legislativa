@@ -302,15 +302,62 @@ def precalcular(db: str, gente: list[dict], hilos: int = 3, maximo: int | None =
 
 
 # ---- consultas (sin Gemini) ----
+def _clave(s: str) -> set[str]:
+    """Raices (6 letras) de las palabras con contenido: "denuncio" y "denunciamos" cuentan igual."""
+    return {w[:6] for w in _palabras(s) if len(w) >= 5}
+
+
+def momento(turnos: list[dict], orador: str, dijo: str, sobre: str = "") -> tuple[int, str] | None:
+    """(segundo, cita literal) del turno donde `orador` dijo eso, buscado en los turnos de
+    congreso_live/oradores.py. None si no hay turno suyo que hable de lo mismo: no se inventa minuto.
+    ponytail: coincidencia por palabras, no por sentido; si falla mucho, comparar con embeddings."""
+    nombre = {w for w in _palabras(orador) if len(w) >= 4 and w not in _CARGOS}
+    suyo = lambda q: bool(nombre & set(_palabras(q))) or ("ministr" in norm(orador) and "ministr" in norm(q))
+    clave = _clave(f"{dijo} {sobre}")
+    if not clave:
+        return None
+    mejor, ini, cita = 0, None, ""
+    for t in turnos:
+        if not t.get("quien") or not suyo(t["quien"]):
+            continue
+        # la transcripcion suele venir sin puntos: las frases largas van en tramos de 35 palabras
+        f = [" ".join(w[j:j + 35]) for x in re.split(r"(?<=[.?!])\s+", t["texto"]) for w in [x.split()] for j in range(0, len(w), 35)]
+        for i, frase in enumerate(f):
+            n = len(clave & {w[:6] for w in _palabras(frase)})
+            if n > mejor:
+                mejor, ini = n, t["ini"]
+                cita = frase if len(frase) > 120 or i + 1 == len(f) else f"{frase} {f[i + 1]}"
+    if mejor < max(2, len(clave) // 3):
+        return None
+    cita = cita.strip()
+    return int(ini), cita if len(cita) <= 260 else cita[:260].rsplit(" ", 1)[0] + "…"
+
+
+def _con_minuto(pe: sqlite3.Connection, vid: str, url: str, x: dict, cache: dict) -> dict:
+    """{ini, cita, url_min} del dicho `x`, o {} si no hay turnos o no se ubica."""
+    if vid not in cache:
+        try:
+            f = pe.execute("SELECT turnos FROM sesiones_turnos WHERE video_id = ?", (vid,)).fetchone()
+        except sqlite3.OperationalError:  # base sin la parte de transcripciones
+            f = None
+        cache[vid] = json.loads(f[0]) if f else []
+    m = momento(cache[vid], x["orador"], x["dijo"], x["sobre"]) if cache[vid] else None
+    if not m:
+        return {}
+    # Facebook no deja saltar a un segundo: va el enlace de siempre y el minuto en texto
+    return {"ini": m[0], "cita": m[1], "url_min": f"{url}&t={m[0]}s" if "youtube.com/watch" in url else url}
+
+
 def dijo(pe: sqlite3.Connection, pais: str, ident: str, nombre: str = "", gente: list[dict] | None = None) -> dict:
     """{sesiones: [{fecha, organo, url, sobre, postura, tema, piensa}], mesas: [...]}, de la mas nueva.
     Con `gente` (integrantes()) tambien cuenta lo que quedo sin dueno al leer."""
-    sesiones = []
+    sesiones, turnos = [], {}
     for vid, s in guardado().items():
         for x in s["dichos"]:
             if _dueno(s, x, gente) == ident:
                 sesiones.append({"video_id": vid, "fecha": s["fecha"], "organo": s["organo"], "url": s["url"], "sobre": x["sobre"],
-                                 "postura": x["postura"], "tema": x["tema"], "piensa": x["dijo"], "proyecto": x["proyecto"]})
+                                 "postura": x["postura"], "tema": x["tema"], "piensa": x["dijo"], "proyecto": x["proyecto"],
+                                 **_con_minuto(pe, vid, s["url"], x, turnos)})
     sesiones.sort(key=lambda x: x["fecha"], reverse=True)
     mesas = []
     if pais == "PE":
@@ -343,8 +390,8 @@ def debate(pe: sqlite3.Connection, ec: sqlite3.Connection, pais: str, pl: str, g
     if not fila:
         return []
     por_id = {p["id"]: p for p in gente}
-    out = []
-    for s in guardado().values():
+    out, turnos = [], {}
+    for vid, s in guardado().items():
         if s["pais"] != pais or s["fecha"] < (fila[-1] or "")[:10]:  # un numero de PL se repite entre periodos
             continue
         for x in s["dichos"]:
@@ -352,7 +399,8 @@ def debate(pe: sqlite3.Connection, ec: sqlite3.Connection, pais: str, pl: str, g
                 m = por_id.get(_dueno(s, x, gente))
                 out.append({"fecha": s["fecha"], "organo": s["organo"], "url": s["url"], "orador": x["orador"],
                             "rol": x["cargo"] if not m else "", "postura": x["postura"], "dijo": x["dijo"],
-                            "bancada": m["bancada"] if m else None, "id": m["id"] if m else None, "nombre": m["nombre"] if m else None})
+                            "bancada": m["bancada"] if m else None, "id": m["id"] if m else None, "nombre": m["nombre"] if m else None,
+                            **_con_minuto(pe, vid, s["url"], x, turnos)})
     return sorted(out, key=lambda x: x["fecha"], reverse=True)
 
 
@@ -378,6 +426,14 @@ if __name__ == "__main__":
     ts = trozos("palabra " * 12_000)
     assert len(ts) == 3 and all(len(t) <= TROZO for t in ts) and ts[1][:SOLAPE] == ts[0][-SOLAPE:], [len(t) for t in ts]
     assert [d["id"] for d in s["dichos"]] == ["senado:matute charun", None] and s["organo"] == "Pleno del Senado", s
+    tt = [{"ini": 5, "quien": "Presidencia", "texto": "Tiene la palabra la congresista Arminta."},
+          {"ini": 65, "quien": "Arminta Valencia, Marleny Bibiana", "texto": "Gracias presidente. En el hospital Sabogal no hay "
+           "medicamentos, el desabastecimiento es total. Pido que venga el ministro."},
+          {"ini": 300, "quien": "Arminta Valencia, Marleny Bibiana", "texto": "Voto a favor."}]
+    m = momento(tt, "Marleny Arminta", "Denunció el desabastecimiento de medicamentos en el hospital Sabogal.", "Desabastecimiento en Sabogal")
+    assert m and m[0] == 65 and "Sabogal" in m[1], m
+    assert momento(tt, "Yesica Benítez", "Denunció el desabastecimiento de medicamentos en el hospital Sabogal.") is None  # no es suyo
+    assert momento(tt, "Marleny Arminta", "Pidió aprobar la ley de pesca artesanal.") is None  # no habla de eso
     if "precalcular" in sys.argv:
         from consultas.integrantes import integrantes
         from core.db import ROOT

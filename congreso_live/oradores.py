@@ -118,23 +118,50 @@ def miembros(texto_asistencia: str, gente: list[dict]) -> list[tuple[str, str]]:
     return list(dict.fromkeys(out))
 
 
+_PRESIDE = re.compile(r"bajo la presidencia de(?:l| la)? (?:senor(?:a|ita)? )?(?:diputad[oa]|senador[a]?|congresista)? ?((?:\S+ ){1,6})")
+_MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
+          "octubre", "noviembre", "diciembre")
+
+
+def _en_texto(t: str, p: dict) -> re.Match | None:
+    """Donde sale p ("Apellidos, Nombres") escrito "Nombres Apellidos" en el texto normalizado."""
+    from core.text import norm
+    ap, _, pila = norm(p["nombre"]).partition(",")
+    if not pila.split():
+        return None
+    return re.search(rf"\b{re.escape(pila.split()[0])}(?: \S+){{0,3}} {re.escape(' '.join(ap.split()))}\b", t)
+
+
 def miembros_acta(texto: str, gente: list[dict]) -> list[tuple[str, str]]:
     """[(nombre oficial, cargo)] de un acta de comision PE, donde los nombres van como
     "Svieta Valia Fernández González": primer nombre y apellidos de la lista oficial. Quien
-    figura "bajo la presidencia del diputado X" es el Presidente, el resto "Integrante"."""
+    figura "bajo la presidencia de la senorita diputada X" es el Presidente; "X (vicepresidenta)"
+    o "X, secretario" toman ese cargo; el resto "Integrante"."""
     from core.text import norm
     t = " ".join(norm(texto).split())
-    m = re.search(r"bajo la presidencia de(?:l| la)? (?:diputad[oa]|senador[a]?|congresista)? ?((?:\S+ ){1,5})", t)
-    preside = m[1] if m else ""
+    m = _PRESIDE.search(t)
+    preside = (m[1] if m else "") + " "
     out = []
     for p in gente:
-        ap, _, pila = norm(p["nombre"]).partition(",")
-        if not pila.split():
+        if not (e := _en_texto(t, p)):
             continue
-        rx = rf"\b{re.escape(pila.split()[0])}(?: \S+){{0,3}} {re.escape(' '.join(ap.split()))}\b"
-        if re.search(rx, t):
-            out.append((p["nombre"], "Presidente" if re.search(rx, preside + " ") else "Integrante"))
-    return sorted(out, key=lambda x: x[1] != "Presidente")
+        junto = re.match(r"\W{0,3}(vicepresident|secretari)", t[e.end():e.end() + 20])
+        cargo = ("Presidente" if _en_texto(preside, p) else
+                 "Vicepresidente" if junto and junto[1] == "vicepresident" else
+                 "Secretario" if junto else "Integrante")
+        out.append((p["nombre"], cargo))
+    return sorted(out, key=lambda x: ("Presidente", "Vicepresidente", "Secretario", "Integrante").index(x[1]))
+
+
+def preside_acta(texto: str, fecha: str, gente: list[dict]) -> str | None:
+    """Quien presidio la sesion del dia `fecha`, si el acta es de ese dia ("lunes 9 de
+    noviembre de 2026 ... bajo la presidencia de la diputada X"). None si no calza."""
+    from core.text import norm
+    t = " ".join(norm(texto).split())
+    a, mes, d = fecha.split("-")
+    if f"{int(d)} de {_MESES[int(mes) - 1]} de {a}" not in t[:3000] or not (m := _PRESIDE.search(t)):
+        return None
+    return next((p["nombre"] for p in gente if _en_texto(m[1] + " ", p)), None)
 
 
 def _pdf_texto(id_alfresco: str) -> str:
@@ -203,6 +230,19 @@ def contexto(tipo: str, titulo: str | None, fecha: str | None) -> dict:
                     ctx["miembros"] = miembros_acta(_pdf_texto(doc[1]), gente)
                     if ctx["miembros"]:
                         break
+        # quien presidio ESA sesion: el acta sale en la sesion siguiente (~1 semana despues).
+        # Sin acta los turnos quedan "Presidencia" y reparar_presidencia() los completa luego:
+        # el presidente de la lista no sirve, a veces preside el vicepresidente
+        if fecha:
+            from sesiones import api
+            for sesion in [s for s, f, _ in reversed(filas) if f > fecha][:2]:
+                for acta in (api.ApiClient().get_sesion(sesion).get("agenda") or {}).get("actasAnteriores") or []:
+                    doc = re.search(r"idDocument=([\w-]+)", acta.get("idAlfresco") or "")
+                    if doc and (quien := preside_acta(_pdf_texto(doc[1]), fecha, gente)):
+                        ctx["preside"] = quien
+                        break
+                if ctx.get("preside"):
+                    break
     except Exception as e:
         print(f"[oradores] contexto de {tipo}: {str(e)[:150]}")
     return ctx
@@ -255,7 +295,6 @@ def nombrar(ts: list[dict], tipo: str, generar=None, espera: int = 65, ctx: dict
     gente = _gente(tipo, ctx.get("camara"))
     lista = set(gente)
     agenda = norm(ctx.get("agenda", ""))
-    presidente = next((n for n, c in ctx.get("miembros", []) if c.startswith("President")), None)
     for i in range(0, len(ts), POR_LLAMADA):
         bloque = ts[i:i + POR_LLAMADA]
         if all("quien" in t and not t.get("pendiente") for t in bloque):
@@ -292,12 +331,50 @@ def nombrar(ts: list[dict], tipo: str, generar=None, espera: int = 65, ctx: dict
                 q = ""  # "a favor" suelto: el voto ya sale de las actas
             elif not legislador and not invitado and not any(c in q.lower() for c in CARGOS):
                 q = ""  # ni de la lista ni un cargo: no se confia
-            elif presidente and q.lower().startswith("presidencia"):
-                # ponytail: si preside el vicepresidente (titular ausente) queda mal; leer la columna
-                # de asistencia de la constancia si pasa
-                q = presidente
+            elif q.lower().startswith("presidencia"):
+                t["rol"] = "Presidencia"  # reparar_presidencia() pone el nombre cuando sale el acta
+                q = ctx.get("preside") or "Presidencia"
             t["quien"] = q
-    return propagar(ts)
+    return propagar(_un_nombre(ts))
+
+
+def _un_nombre(ts: list[dict]) -> list[dict]:
+    """Un invitado, un nombre: "Nakazaki Servigón, César Augusto" y "Nakazaki Servigón, César
+    Augusto, miembro del Consejo..." quedan con la forma mas larga (la que trae el cargo)."""
+    from core.text import norm
+    largo: dict[str, str] = {}
+    for t in ts:
+        if q := t.get("quien"):
+            k = norm(q.split(",")[0])
+            if len(q) > len(largo.get(k, "")):
+                largo[k] = q
+    for t in ts:
+        if t.get("quien"):
+            t["quien"] = largo[norm(t["quien"].split(",")[0])]
+    return ts
+
+
+def reparar_presidencia(conn: sqlite3.Connection, dias: int = 30) -> int:
+    """Pone nombre a los turnos "Presidencia" de comisiones PE de los ultimos `dias` cuando
+    el acta de esa sesion ya salio (en la sesion siguiente). Sin Gemma. Devuelve cuantas."""
+    init_schema(conn)
+    hechas = 0
+    for vid, turnos_json, tipo, titulo, fecha in conn.execute(
+            """SELECT u.video_id, u.turnos, t.tipo, t.titulo, t.fecha FROM sesiones_turnos u
+               JOIN sesiones_transcripciones t USING (video_id)
+               WHERE t.tipo LIKE 'Comision:%' AND t.tipo NOT LIKE '%(EC)' AND t.fecha >= date('now', ?)
+                 AND u.turnos LIKE '%"quien": "Presidencia"%'""", (f"-{dias} days",)).fetchall():
+        if not (quien := contexto(tipo, titulo, fecha).get("preside")):
+            continue
+        ts = json.loads(turnos_json)
+        for t in ts:
+            if t.get("quien") == "Presidencia":
+                t["quien"], t["rol"] = quien, "Presidencia"
+        conn.execute("UPDATE sesiones_turnos SET turnos = ? WHERE video_id = ?", (json.dumps(ts, ensure_ascii=False), vid))
+        conn.commit()
+        hechas += 1
+        print(f"[oradores] {vid}: presidio {quien} (acta)")
+    return hechas
 
 
 def propagar(ts: list[dict]) -> list[dict]:
@@ -380,6 +457,7 @@ def pendientes(max_min: float = 150, dias: int = 10, db_path=None) -> int:
     conn = sqlite3.connect(str(db_path or _find_db_path()), timeout=30)
     init_schema(conn)
     renombrar(conn)
+    reparar_presidencia(conn)
     filas = conn.execute(
         """SELECT video_id, tipo FROM sesiones_transcripciones t
            WHERE fecha >= date('now', ?) AND duracion_seg >= 600 AND tipo NOT LIKE 'Entrevista%'
@@ -436,6 +514,16 @@ if __name__ == "__main__":
                    {"voz": 1, "ini": 9, "texto": "buenos dias soy la ministra de desarrollo e inclusion social"}], "Comision: Salud",
                   generar=lambda p: json.dumps([{"turno": 0, "quien": "Presidencia"}, {"turno": 1, "quien": "Maritza Canales, ministra"}]),
                   ctx={"camara": "diputados", "miembros": [("Abensur Pinasco, Jaime Americo", "Presidente")],
+                       "preside": "Abensur Pinasco, Jaime Americo",
                        "agenda": "Presentación de la señora Maritza Ivonne Canales Martínez, ministra de Desarrollo"})
     assert [t["quien"] for t in ts3] == ["Abensur Pinasco, Jaime Americo", "Maritza Canales, ministra"], ts3
+    del ts3[0]["quien"]
+    assert nombrar(ts3[:1], "Comision: Salud", generar=lambda p: json.dumps([{"turno": 0, "quien": "Presidencia"}]),
+                   ctx={"camara": "diputados"})[0]["quien"] == "Presidencia"  # sin acta no se adivina
+    gente = [{"nombre": "Paredes Navarro, Yenifer Noelia"}, {"nombre": "Camargo Porta, Raúl Jesús"}]
+    acta = ("Lima, martes 2 de diciembre de 2026, bajo la presidencia de la señorita diputada Yenifer Noelia "
+            "Paredes Navarro , con la asistencia del señor diputado Raúl Jesús Camargo Porta , vicepresidente")
+    assert miembros_acta(acta, gente) == [("Paredes Navarro, Yenifer Noelia", "Presidente"), ("Camargo Porta, Raúl Jesús", "Vicepresidente")]
+    assert preside_acta(acta, "2026-12-02", gente) == "Paredes Navarro, Yenifer Noelia"
+    assert preside_acta(acta, "2026-12-09", gente) is None  # acta de otro dia
     print("ok")
