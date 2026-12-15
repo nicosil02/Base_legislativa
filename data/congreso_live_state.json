@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "34DpLfVMQu0",
   "3F0hJn2PZBY",
   "fb_1644292137195316",
   "fb_1009276272224478",
@@ -299,17 +298,10 @@
   "fb_1466562882356695",
   "fb_2056261711731735",
   "mISHdW9kQ6Y",
-  "fb_2380783972496652"
+  "fb_2380783972496652",
+  "GBFTiWdWYcU"
  ],
  "sesiones": [
-  {
-   "id": "34DpLfVMQu0",
-   "titulo": "🔴EN VIVO: Comisión en asuntos de Gestión del Estado y Contraloría",
-   "tipo": "Comision: Gestion Del Estado",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=34DpLfVMQu0",
-   "visto_at": "2026-10-20T20:17:07Z"
-  },
   {
    "id": "3F0hJn2PZBY",
    "titulo": "🔴EN VIVO: Comisión en asuntos de Desarrollo Productivo, Energía y Minas, Infraestructura y Trabajo",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=2380783972496652",
    "visto_at": "2026-12-15T14:42:58Z"
+  },
+  {
+   "id": "GBFTiWdWYcU",
+   "titulo": "Sesión No. 142-AN-2025-2029 del pleno de la Asamblea Nacional",
+   "tipo": "Pleno: Asamblea Nacional (EC)",
+   "pais": "EC",
+   "url": "https://www.youtube.com/watch?v=GBFTiWdWYcU",
+   "visto_at": "2026-12-15T15:11:42Z"
   }
  ],
  "avisado": {
