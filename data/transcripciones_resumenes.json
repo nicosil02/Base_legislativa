@@ -10548,15 +10548,17 @@
   },
   {
     "video_id": "mISHdW9kQ6Y",
-    "resumen": "La Comisión de Salud de la Cámara de Diputados realizó una sesión descentralizada en Lambayeque para evaluar la situación sanitaria regional y las brechas de salud. Durante la sesión, un representante del MINSA expuso el uso de una \"torre de control\" para el monitoreo de datos en tiempo real y detalló las estrategias de vacunación para combatir el dengue.",
+    "resumen": "La sesión se centró en la crisis sanitaria por el brote de dengue en las regiones de Lambayeque y La Libertad, analizando las cifras de contagios, fallecimientos y el avance de la vacunación. Autoridades del Ministerio de Salud y gobiernos regionales expusieron la falta de infraestructura y deudas presupuestarias, mientras los diputados solicitaron la declaratoria de emergencia nacional.",
     "ideas_clave": [
-      "Un representante del MINSA informó que la región Lambayeque se encuentra altamente afectada por el dengue.",
-      "El MINSA utiliza una \"torre de control\" para el monitoreo de información sanitaria en tiempo real y georreferenciada.",
-      "La estrategia de vacunación actual se enfoca en el rango de edad de 6 a 20 años.",
-      "La región Lambayeque lidera actualmente los niveles de vacunación en todo el Perú."
+      "El Ministerio de Salud informó 165,000 contagiados de dengue y 203 fallecidos a nivel nacional.",
+      "El gerente regional de salud de Lambayeque reportó 28,786 casos de dengue y 83 defunciones en su región.",
+      "El Ministro de Salud confirmó que viajará a Madre de Dios el próximo jueves para gestionar la situación del hospital de la región.",
+      "En La Libertad se reportaron 32,963 casos de dengue y 38 fallecidos, con el compromiso de habilitar 160 camas UCI adicionales para fines de diciembre.",
+      "El director de salud de La Libertad denunció que el Seguro Integral de Salud adeuda 157 millones de soles a su región.",
+      "El gobernador regional de Lambayeque entregará 11 ambulancias adicionales el próximo jueves."
     ],
-    "generated_at": "2026-12-15T15:00:24Z",
-    "duracion_seg": 591,
+    "generated_at": "2026-12-15T17:38:34Z",
+    "duracion_seg": 8203,
     "agenda_cumplida": null
   },
   {
@@ -10575,16 +10577,17 @@
   },
   {
     "video_id": "GBFTiWdWYcU",
-    "resumen": "La Asamblea Nacional debatió el Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal para Combatir la Impunidad y el Proyecto de Ley de Concurso Preventivo para el Fortalecimiento de la Continuidad Empresarial. Durante la sesión, la asambleísta Rosa Torres expuso las modificaciones al COIP para endurecer sanciones y ampliar plazos de investigación, mientras se informó sobre el avance del informe de la Comisión de Desarrollo Económico respecto a la ley de continuidad empresarial.",
+    "resumen": "La Asamblea Nacional debatió en segundo debate el Proyecto de Ley Orgánica Reformatoria al COIP para combatir la impunidad y el Proyecto de Ley de Concurso Preventivo. Durante la sesión, los asambleístas discutieron el incremento de penas para delitos como peculado y abigeato, así como la modernización del régimen de insolvencia empresarial.",
     "ideas_clave": [
-      "Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal para Combatir la Impunidad: la reforma incrementa penas por feminicidio hasta 30 años, extorsión sexual hasta 16 años y abigeato hasta 13 años.",
-      "Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal para Combatir la Impunidad: establece la ampliación de plazos de investigación previa hasta cinco años y de instrucción fiscal hasta doscientos días.",
-      "Proyecto de Ley de Concurso Preventivo para el Fortalecimiento de la Continuidad Empresarial: la Comisión de Desarrollo Económico aprobó su informe el 13 de diciembre con ocho votos a favor.",
-      "La asambleísta Rosa Torres informó que la reforma al COIP tipifica el comercio ilegal de datos personales con penas de tres a cinco años de privación de libertad.",
-      "La presidenta de la Asamblea Nacional anunció que el próximo miércoles se analizará en primer debate el Proyecto de Ley de Alivio Financiero para los Afectados por el Fenómeno del Niño."
+      "Proyecto de Ley Orgánica Reformatoria al COIP para Fortalecer la Lucha contra la Corrupción y Promover la Integridad Empresarial, debatido en segundo debate, propone penas de 13 a 16 años por el delito de peculado.",
+      "Proyecto de Ley de Concurso Preventivo para el Fortalecimiento de la Continuidad Empresarial, de la asambleísta Anabela Singh, busca modernizar el régimen de insolvencia mediante una moratoria concursal.",
+      "La reforma al COIP establece penas de 3 a 5 años de privación de libertad por el comercio ilegal de datos personales.",
+      "La reforma al COIP propone elevar la pena por abigeato de un rango de 1 a 3 años a uno de 5 a 7 años, alcanzando hasta 13 años si existe violencia o intimidación.",
+      "La presidenta de la Asamblea Nacional anunció que el miércoles se analizará en primer debate el Proyecto de Ley de Alivio Financiero para los Afectados por el Fenómeno del Niño.",
+      "La reforma al COIP contempla ampliar los plazos de investigación previa para el crimen organizado de un año a cinco años."
     ],
-    "generated_at": "2026-12-15T16:44:17Z",
-    "duracion_seg": 4044,
+    "generated_at": "2026-12-15T17:47:31Z",
+    "duracion_seg": 6573,
     "agenda_cumplida": null
   }
 ]
