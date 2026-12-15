@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "CVI6JYhpN4I",
   "34DpLfVMQu0",
   "3F0hJn2PZBY",
   "fb_1644292137195316",
@@ -299,17 +298,10 @@
   "zWKXffansQk",
   "fb_1466562882356695",
   "fb_2056261711731735",
-  "mISHdW9kQ6Y"
+  "mISHdW9kQ6Y",
+  "fb_2380783972496652"
  ],
  "sesiones": [
-  {
-   "id": "CVI6JYhpN4I",
-   "titulo": "🔴EN VIVO: Comisión de Ciencia, Innovación Tecnológica de la Cámara de Diputados | 20/10/2026",
-   "tipo": "Comision: Ciencia",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=CVI6JYhpN4I",
-   "visto_at": "2026-10-20T20:17:07Z"
-  },
   {
    "id": "34DpLfVMQu0",
    "titulo": "🔴EN VIVO: Comisión en asuntos de Gestión del Estado y Contraloría",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=mISHdW9kQ6Y",
    "visto_at": "2026-12-15T14:30:08Z"
+  },
+  {
+   "id": "fb_2380783972496652",
+   "titulo": "Sesión Nro. 2025-2027-183 de la Comisión de Soberanía, Integración y Seguridad Integral",
+   "tipo": "Comision: Seguridad Integral (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=2380783972496652",
+   "visto_at": "2026-12-15T14:42:58Z"
   }
  ],
  "avisado": {
