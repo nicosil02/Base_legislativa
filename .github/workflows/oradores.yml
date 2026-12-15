@@ -66,7 +66,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           timeout 9000 python -X utf8 -u -m congreso_live.oradores pendientes --max-min 140 \
-              || echo "[warn] oradores termino con error, sigo al commit igual"
+              || echo "::warning title=paso fallido::oradores termino con error, sigo al commit igual"
 
       - name: Publicar base en la rama datos
         run: |

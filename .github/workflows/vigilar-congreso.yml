@@ -133,7 +133,7 @@ jobs:
           YT_DLP_PROXY: socks5://127.0.0.1:40000
         run: |
           # Despues del bootstrap para sumar la agenda de hoy al aviso (best-effort).
-          python -X utf8 -u -m congreso_live.cli check || echo "[warn] check fallo, sigo"
+          python -X utf8 -u -m congreso_live.cli check || echo "::warning title=paso fallido::check fallo, sigo"
 
       - name: Transcribir sesiones en vivo (continuo, hasta 170 min, con commits periodicos)
         env:
@@ -193,7 +193,7 @@ jobs:
             fi
           done
           echo "[commit-loop] watch_pid=$watch_pid termino, salgo del loop de commits ($tick ticks)"
-          wait "$watch_pid" || echo "[warn] live-watch fallo, sigo"
+          wait "$watch_pid" || echo "::warning title=paso fallido::live-watch fallo, sigo"
           set -e
 
       - name: Publicar base en la rama datos

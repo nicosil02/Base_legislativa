@@ -105,7 +105,7 @@ jobs:
         run: |
           # Descarga el CSV fresco del portal Ppless v2 + re-importa.
           # Captura proyectos nuevos y cambios de estado en los existentes.
-          python -X utf8 -m scraper_ec.cli actualizar-csv || echo "[warn] actualizar-csv fallo, sigue con DB actual"
+          python -X utf8 -m scraper_ec.cli actualizar-csv || echo "::warning title=paso fallido::actualizar-csv fallo, sigue con DB actual"
 
       - name: Stats post-actualizar-csv
         run: |
@@ -139,7 +139,7 @@ jobs:
 
       - name: Enriquecer documentos
         run: |
-          python -X utf8 -m scraper_ec.cli enriquecer-documentos ${{ steps.params.outputs.args }} || echo "[warn] enriquecer termino con errores, sigue al snapshot"
+          python -X utf8 -m scraper_ec.cli enriquecer-documentos ${{ steps.params.outputs.args }} || echo "::warning title=paso fallido::enriquecer termino con errores, sigue al snapshot"
 
       - name: Avisar cambios en los PLs que sigue el analista (boton Seguir)
         env:
@@ -148,7 +148,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PYTHONIOENCODING: utf-8
-        run: python -X utf8 -m alerts.pls_seguidos EC || echo "[warn] pls_seguidos EC fallo, sigo"
+        run: python -X utf8 -m alerts.pls_seguidos EC || echo "::warning title=paso fallido::pls_seguidos EC fallo, sigo"
 
       - name: Actualizar agenda parlamentaria (ICS de Zimbra + matching PLs)
         run: |
@@ -157,7 +157,7 @@ jobs:
           # substring del titulo contra DESCRIPTION. ~5 seg, sin Playwright.
           python -X utf8 -m agenda_ec.cli --db proyectos_ec.db update \
               --days-back 60 --days-fwd 120 \
-              || echo "[warn] agenda_ec update fallo, sigue al snapshot"
+              || echo "::warning title=paso fallido::agenda_ec update fallo, sigue al snapshot"
 
       - name: Scrapear grupos de unificacion del portal Ppless
         run: |
@@ -167,7 +167,7 @@ jobs:
           # se unifica algo nuevo y cuando se desunifica.
           # ~2-3 min para iterar las ~25 paginas via Playwright headless.
           timeout 600 python -X utf8 -m scraper_ec.cli scrapear-unificados \
-              || echo "[warn] scrapear-unificados fallo, sigue al snapshot"
+              || echo "::warning title=paso fallido::scrapear-unificados fallo, sigue al snapshot"
 
       - name: Heartbeats (registra corrida exitosa)
         run: |

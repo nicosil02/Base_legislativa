@@ -114,7 +114,7 @@ jobs:
           # de todos los PLs.
           FLAG=""
           if [ "$FORCE_FULL" = "true" ]; then FLAG="--full"; fi
-          timeout 2400 python -m scraper.cli update $FLAG || echo "[warn] sync PE timeout — sigo con DB actual"
+          timeout 2400 python -m scraper.cli update $FLAG || echo "::warning title=paso fallido::sync PE (lista de PL) fallo, sigo con DB actual"
 
       - name: Alertar cambios de estado en PLs de interes (matrices de cliente)
         env:
@@ -126,7 +126,7 @@ jobs:
         run: |
           # Justo despues del sync para leer el estado mas fresco
           # (ver clientes/alertas_pl.py).
-          python -X utf8 -m clientes.alertas_pl check || echo "[warn] alertas_pl fallo, sigo"
+          python -X utf8 -m clientes.alertas_pl check || echo "::warning title=paso fallido::alertas_pl fallo, sigo"
 
       - name: Avisar cambios en los PLs que sigue el analista (boton Seguir)
         env:
@@ -135,42 +135,42 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PYTHONIOENCODING: utf-8
-        run: python -X utf8 -m alerts.pls_seguidos PE || echo "[warn] pls_seguidos PE fallo, sigo"
+        run: python -X utf8 -m alerts.pls_seguidos PE || echo "::warning title=paso fallido::pls_seguidos PE fallo, sigo"
 
       - name: Refrescar catalogo de comisiones (limpia basura)
         run: |
           # Re-baja el catalogo desde la API del Congreso PE. Filtra entradas
           # Re-baja el catalogo y filtra entradas basura; idempotente.
-          python -X utf8 -m scraper.cli refresh-comisiones || echo "[warn] refresh-comisiones fallo, sigo"
+          python -X utf8 -m scraper.cli refresh-comisiones || echo "::warning title=paso fallido::refresh-comisiones fallo, sigo"
 
       - name: Actualizar agenda de sesiones (PE)
         run: |
           # Periodo 2026-2031 (bicameral). --periodo-leg all: sin el solo se
           # sincroniza un periodo legislativo y se pierden los demas.
-          timeout 1200 python -X utf8 -m sesiones.cli update --periodo-par 2026 --periodo-leg all || echo "[warn] sesiones sync fallo, sigo"
+          timeout 1200 python -X utf8 -m sesiones.cli update --periodo-par 2026 --periodo-leg all || echo "::warning title=paso fallido::sesiones sync fallo, sigo"
 
       - name: Actualizar agendas del Pleno (PE)
         run: |
           # API adp-portal-service, ambos periodos, incremental.
-          timeout 900 python -X utf8 -m pleno.cli update || echo "[warn] pleno sync fallo, sigo"
+          timeout 900 python -X utf8 -m pleno.cli update || echo "::warning title=paso fallido::pleno sync fallo, sigo"
           # Esa API no tiene agendas del periodo bicameral: las camaras las
           # publican como PDF en su sitio, y eso lo cubre pleno.agenda_pdf.
-          timeout 300 python -X utf8 -m pleno.agenda_pdf sync || echo "[warn] pleno agenda_pdf fallo, sigo"
+          timeout 300 python -X utf8 -m pleno.agenda_pdf sync || echo "::warning title=paso fallido::pleno agenda_pdf fallo, sigo"
           # Votaciones nominales y asistencias del Pleno (PDF de texto; los
           # escaneados se cuentan y se saltan). Lee tambien las URL que
           # agenda_pdf guardo (provisionales que la web despues reemplaza).
-          timeout 300 python -X utf8 -m votaciones.pleno_bicameral sync || echo "[warn] votaciones pleno fallo, sigo"
+          timeout 300 python -X utf8 -m votaciones.pleno_bicameral sync || echo "::warning title=paso fallido::votaciones pleno fallo, sigo"
 
       - name: Actualizar mesas de trabajo + eventos del Congreso PE
         run: |
           # 1) RSS feed: captura los ultimos posts publicados con URL real
           #    (para tener el enlace al post individual completo)
           timeout 300 python -X utf8 -m mesas_tecnicas.cli sync --pages 5 \
-              || echo "[warn] mesas_tecnicas sync RSS fallo, sigo"
+              || echo "::warning title=paso fallido::mesas_tecnicas sync RSS fallo, sigo"
           # 2) Listado por dia (14 atras, 21 adelante) con la hora real.
           timeout 300 python -X utf8 -m mesas_tecnicas.cli sync-dias \
               --days-back 14 --days-fwd 21 \
-              || echo "[warn] mesas_tecnicas sync-dias fallo, sigo"
+              || echo "::warning title=paso fallido::mesas_tecnicas sync-dias fallo, sigo"
 
       - name: Actualizar noticias y coyuntura (PE + EC)
         env:
@@ -189,48 +189,48 @@ jobs:
             RO_FLAG="--con-ro-ec"
           fi
           timeout 600 python -X utf8 -m noticias.cli seed \
-              || echo "[warn] noticias seed fallo, sigo"
+              || echo "::warning title=paso fallido::noticias seed fallo, sigo"
           timeout 600 python -X utf8 -m noticias.cli sync $RO_FLAG \
-              || echo "[warn] noticias sync fallo, sigo"
+              || echo "::warning title=paso fallido::noticias sync fallo, sigo"
           # PLs seguidos de Ecuador: los boletines de la Asamblea cuentan el
           # avance dias antes que el portal. Gemini (LITE) solo con notas nuevas.
           GH_TOKEN="$GH_TOKEN_STORE" GH_REPO="${{ github.repository }}" GEMINI_API_KEY="${{ secrets.GEMINI_API_KEY }}" \
             timeout 180 python -X utf8 -m alerts.pls_seguidos noticias_ec \
-              || echo "[warn] pls_seguidos noticias_ec fallo, sigo"
+              || echo "::warning title=paso fallido::pls_seguidos noticias_ec fallo, sigo"
           # Digest de WhatsApp en 2 horarios fijos (9-10am y 2-3pm Lima). Ventana
           # de 2 h, no minuto exacto: tolera cron atrasado y corridas por push.
           # digest.run no manda otro si ya salio uno hace menos de 3 h. Gemini
           # (LITE) solo en este paso: deja los 5 hechos de peso por pais.
           if [ "$HOUR" -ge 14 ] && [ "$HOUR" -le 15 ]; then
             GEMINI_API_KEY="${{ secrets.GEMINI_API_KEY }}" timeout 180 python -X utf8 -m noticias.cli avisar \
-                || echo "[warn] noticias avisar fallo, sigo"
+                || echo "::warning title=paso fallido::noticias avisar fallo, sigo"
           elif [ "$HOUR" -ge 19 ] && [ "$HOUR" -le 20 ]; then
             GEMINI_API_KEY="${{ secrets.GEMINI_API_KEY }}" timeout 180 python -X utf8 -m noticias.cli avisar \
-                || echo "[warn] noticias avisar fallo, sigo"
+                || echo "::warning title=paso fallido::noticias avisar fallo, sigo"
           elif [ "$IS_DISPATCH" = "true" ]; then
             GEMINI_API_KEY="${{ secrets.GEMINI_API_KEY }}" timeout 180 python -X utf8 -m noticias.cli avisar \
-                || echo "[warn] noticias avisar fallo, sigo"
+                || echo "::warning title=paso fallido::noticias avisar fallo, sigo"
           else
             echo "[avisar] fuera de los horarios fijos (9-10am/2-3pm Lima) - skip"
           fi
           # sync solo re-toca lo mas reciente; esto repara fecha_pub NULL
           # visitando el articulo (--limit acota el tiempo por corrida).
           timeout 300 python -X utf8 -m noticias.cli backfill-fechas --limit 300 \
-              || echo "[warn] noticias backfill-fechas fallo, sigo"
+              || echo "::warning title=paso fallido::noticias backfill-fechas fallo, sigo"
           # Antes de la purga: anota la ultima noticia de cada fuente y avisa
           # por Telegram las que llevan 7+ dias sin traer nada.
           timeout 60 python -X utf8 -m noticias.fuentes_caidas \
-              || echo "[warn] fuentes caidas fallo, sigo"
+              || echo "::warning title=paso fallido::fuentes caidas fallo, sigo"
           # Purge: la UI muestra por defecto solo "hoy"; conservamos 7d
           # como buffer historico para evitar que la DB crezca infinito.
           timeout 120 python -X utf8 -m noticias.cli purge --dias 7 \
-              || echo "[warn] noticias purge fallo, sigo"
+              || echo "::warning title=paso fallido::noticias purge fallo, sigo"
           # Aviso del Anexo 1 Foc R4T (Agrocalidad); se apaga el 2026-12-31.
           timeout 240 python -X utf8 scripts/vigilar_anexo_foc.py \
-              || echo "[warn] vigilar_anexo_foc fallo, sigo"
+              || echo "::warning title=paso fallido::vigilar_anexo_foc fallo, sigo"
           # Aviso de la compra de medicinas a India (AIL EP); se apaga el 2026-12-31.
           timeout 120 python -X utf8 scripts/vigilar_medicinas_india.py \
-              || echo "[warn] vigilar_medicinas_india fallo, sigo"
+              || echo "::warning title=paso fallido::vigilar_medicinas_india fallo, sigo"
 
       - name: Instalar Cloudflare WARP en modo proxy (SOCKS5 :40000)
         # Ventana por hora real (steps.hora), no el string exacto del cron:
@@ -267,7 +267,7 @@ jobs:
           pip install -c constraints.txt -q yt-dlp
           # --max 60: con 25 comisiones reconocidas, 20 streams no alcanzaban.
           timeout 300 python -X utf8 -m congreso_live.cli sync-transcripciones --max 60 \
-              || echo "[warn] sync-transcripciones fallo, sigo"
+              || echo "::warning title=paso fallido::sync-transcripciones fallo, sigo"
 
       - name: Reclasificar PLs en "Otros" con alta confianza
         run: |
@@ -276,20 +276,20 @@ jobs:
           # "Otros" con confianza >= 0.85 → cambio automatico. Confianza
           # 0.70-0.85 → sugerencia pendiente. ~10 seg.
           pip install -c constraints.txt -q scikit-learn joblib
-          python -X utf8 -m clasificador.cli reclassify --apply || echo "[warn] reclassify fallo, sigo"
+          python -X utf8 -m clasificador.cli reclassify --apply || echo "::warning title=paso fallido::reclassify fallo, sigo"
 
       - name: Aplicar decisiones de reclasificacion (aceptar/rechazar desde la app)
         run: |
           # La app no puede escribir proyectos.db: registra las decisiones en
           # data/clasificador_decisiones.json y este paso las aplica.
-          python -X utf8 -m clasificador.cli aplicar-decisiones || echo "[warn] aplicar-decisiones fallo, sigo"
+          python -X utf8 -m clasificador.cli aplicar-decisiones || echo "::warning title=paso fallido::aplicar-decisiones fallo, sigo"
 
       - name: Reclasificar temas de transcripciones con el resumen limpio
         run: |
           # Usa el resumen limpio (data/transcripciones_resumenes.json), no la
           # transcripcion cruda, que da falsos positivos por nombres y cortesias.
           if [ -f proyectos.db ]; then
-            python -X utf8 -m congreso_live.reclasificar_temas run || echo "[warn] reclasificar_temas fallo, sigo"
+            python -X utf8 -m congreso_live.reclasificar_temas run || echo "::warning title=paso fallido::reclasificar_temas fallo, sigo"
           fi
 
       - name: Cargos en comisiones (PE) y votos nominales de comisiones (EC y PE)
@@ -300,10 +300,10 @@ jobs:
           GH_REPO: ${{ github.repository }}
           PYTHONIOENCODING: utf-8
         run: |
-          timeout 300 python -X utf8 -m consultas.cargos || echo "[warn] cargos fallo, sigo"
+          timeout 300 python -X utf8 -m consultas.cargos || echo "::warning title=paso fallido::cargos fallo, sigo"
           pip install -q -c constraints.txt pymupdf
-          timeout 900 python -X utf8 -m consultas.votos_ec_comisiones || echo "[warn] votos de comisiones EC fallo, sigo"
-          timeout 900 python -X utf8 -c "from consultas.votos_pe_comisiones import bajar; print(bajar())" || echo "[warn] votos de comisiones PE fallo, sigo"
+          timeout 900 python -X utf8 -m consultas.votos_ec_comisiones || echo "::warning title=paso fallido::votos de comisiones EC fallo, sigo"
+          timeout 900 python -X utf8 -c "from consultas.votos_pe_comisiones import bajar; print(bajar())" || echo "::warning title=paso fallido::votos de comisiones PE fallo, sigo"
 
       - name: Envio de alerta diaria (am/pm)
         env:
@@ -319,11 +319,11 @@ jobs:
           if [ -z "$RESEND_API_KEY" ]; then
             echo "[alert-backup] sin RESEND_API_KEY, skip"
           elif [ "$HOUR" -ge 14 ] && [ "$HOUR" -le 15 ]; then
-            python -X utf8 -m alerts.cli send --slot am || echo "[warn] alert send (am) fallo, sigo"
+            python -X utf8 -m alerts.cli send --slot am || echo "::warning title=paso fallido::alert send (am) fallo, sigo"
           elif [ "$HOUR" -ge 19 ] && [ "$HOUR" -le 20 ]; then
-            python -X utf8 -m alerts.cli send --slot pm || echo "[warn] alert send (pm) fallo, sigo"
+            python -X utf8 -m alerts.cli send --slot pm || echo "::warning title=paso fallido::alert send (pm) fallo, sigo"
           elif [ "$IS_DISPATCH" = "true" ]; then
-            python -X utf8 -m alerts.cli send --slot manual || echo "[warn] alert send (manual) fallo, sigo"
+            python -X utf8 -m alerts.cli send --slot manual || echo "::warning title=paso fallido::alert send (manual) fallo, sigo"
           else
             echo "[alert-backup] fuera de los horarios fijos (9-10am/2-3pm Lima) - skip"
           fi
@@ -333,7 +333,7 @@ jobs:
           # La UI muestra "actualizado hace X min" desde esta tabla.
           python -X utf8 -m sistema.heartbeat --db proyectos.db --source pe_proyectos
           python -X utf8 -m sistema.heartbeat --db proyectos.db --source pe_sesiones
-          python -X utf8 -m sistema.heartbeat --db proyectos.db --source pe_pleno || echo "[warn] heartbeat pleno fallo"
+          python -X utf8 -m sistema.heartbeat --db proyectos.db --source pe_pleno || echo "::warning title=paso fallido::heartbeat pleno fallo"
 
       - name: Stats final
         run: |

@@ -74,9 +74,9 @@ jobs:
                 gh workflow run tv-en-vivo.yml -f minutos=60 && echo "disparada tv-en-vivo (vivo de interes)"
               fi
             fi
-            python -X utf8 -u -m noticias.videos buscar proyectos.db || echo "[warn] busqueda de videos fallo"
-            python -X utf8 -u -m noticias.tv_monitor escanear proyectos.db || echo "[warn] monitor de TV fallo"
-            bash scripts/publicar_db.sh proyectos.db tv || echo "[warn] publicar fallo"
+            python -X utf8 -u -m noticias.videos buscar proyectos.db || echo "::warning title=paso fallido::busqueda de videos fallo"
+            python -X utf8 -u -m noticias.tv_monitor escanear proyectos.db || echo "::warning title=paso fallido::monitor de TV fallo"
+            bash scripts/publicar_db.sh proyectos.db tv || echo "::warning title=paso fallido::publicar fallo"
             if [ "$i" -lt "$VUELTAS" ]; then
               espera=$(( 1800 - ($(date +%s) - t0) ))
               [ "$espera" -gt 0 ] && sleep "$espera"

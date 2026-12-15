@@ -39,7 +39,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PYTHONIOENCODING: utf-8
-        run: timeout 25m python -X utf8 -u -m congreso_live.resumir correr 22 || echo "[warn] resumir corto; la proxima corrida sigue"
+        run: timeout 25m python -X utf8 -u -m congreso_live.resumir correr 22 || echo "::warning title=paso fallido::resumir corto; la proxima corrida sigue"
 
       - name: Guardar resumenes (el JSON pasa 1 MB, va por git y no por la API)
         run: |
@@ -57,4 +57,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           PYTHONIOENCODING: utf-8
-        run: timeout 30m python -X utf8 -u -m consultas.posturas precalcular || echo "[warn] corte por tiempo o error; la proxima corrida sigue"
+        run: timeout 30m python -X utf8 -u -m consultas.posturas precalcular || echo "::warning title=paso fallido::corte por tiempo o error; la proxima corrida sigue"

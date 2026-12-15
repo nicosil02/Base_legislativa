@@ -8,7 +8,13 @@ Mira con la API de GitHub (sin `gh`: corre igual en local):
   - workflows que fallaron FALLAS_SEGUIDAS veces seguidas (en la ultima semana),
   - la rama `datos` sin publicar hace mas de HORAS_DATOS,
   - WARP que no conecto en la ultima corrida que lo uso (scripts/warp.sh
-    deja la anotacion "WARP no conecto").
+    deja la anotacion "WARP no conecto"),
+  - pasos que fallan en las dos ultimas corridas aunque el workflow termine
+    en verde (`|| echo "::warning title=paso fallido::..."`): asi se paso
+    el scraper de PL de Peru, roto del 07/12 al 15/12 sin aviso.
+
+Un atraso del cron nativo no es falla: solo avisa si faltaron DOS disparos
+seguidos (antes avisaba con uno y casi todos los avisos eran ruido).
 
 Un aviso por problema (estado en data/salud_estado.json via core.store) y
 otro cuando se recupera; todo junto en un solo mensaje.
@@ -101,7 +107,8 @@ def leer_workflows() -> dict[str, dict]:
         w = yaml.safe_load(texto)
         on = w.get(True) or w.get("on") or {}
         crons = [c["cron"] for c in (on.get("schedule") or [])] if isinstance(on, dict) else []
-        out[f.name] = {"nombre": w.get("name", f.name), "crons": crons, "warp": "scripts/warp.sh" in texto}
+        out[f.name] = {"nombre": w.get("name", f.name), "crons": crons, "warp": "scripts/warp.sh" in texto,
+                   "pasos": "paso fallido" in texto}
     return out
 
 
@@ -109,10 +116,11 @@ def leer_workflows() -> dict[str, dict]:
 
 def sin_correr(nombre: str, crons: list[str], runs: list[dict], ahora: datetime) -> dict[str, str]:
     tocaba = ultimo_disparo(crons, ahora - MARGEN)
-    if not tocaba or any(r["status"] != "completed" for r in runs):
+    antes = ultimo_disparo(crons, tocaba - timedelta(minutes=1)) if tocaba else None
+    if not antes or any(r["status"] != "completed" for r in runs):
         return {}  # corriendo o en cola (tv-monitor y vigilar-congreso duran horas): esta vivo
     ultima = _fecha(runs[0]["created_at"]) if runs else None
-    if ultima and ultima >= tocaba:
+    if ultima and ultima >= antes:  # se salto a lo mas un disparo: atraso del cron, no falla
         return {}
     desde = f"desde {_lima(ultima)}" if ultima else "nunca"
     return {f"sin_correr:{nombre}": f"{nombre}: no corre {desde} (tocaba {_lima(tocaba)})"}
@@ -149,6 +157,22 @@ def warp(nombre: str, runs: list[dict]) -> dict[str, str] | None:
     return None
 
 
+def pasos(nombre: str, runs: list[dict]) -> dict[str, str]:
+    """Pasos con anotacion 'paso fallido' en las DOS ultimas corridas terminadas
+    (uno suelto suele ser un timeout que se arregla solo)."""
+    vistos = []
+    for r in [r for r in runs if r["status"] == "completed" and r["conclusion"] != "cancelled"][:2]:
+        msgs = set()
+        for job in api(f"/actions/runs/{r['id']}/jobs")["jobs"]:
+            msgs |= {n.get("message") or "" for n in api(f"/check-runs/{job['id']}/annotations")
+                     if n.get("title") == "paso fallido"}
+        vistos.append((msgs, r["html_url"]))
+    if len(vistos) < 2:
+        return {}
+    return {f"paso:{nombre}:{m[:60]}": f"{nombre}: {m} (2 corridas seguidas, {vistos[0][1]})"
+            for m in sorted(vistos[0][0] & vistos[1][0])}
+
+
 def revisar(ahora: datetime | None = None, previos: dict | None = None) -> dict[str, str]:
     """{clave: mensaje} de los problemas de ahora."""
     ahora = ahora or datetime.now(timezone.utc)
@@ -163,6 +187,8 @@ def revisar(ahora: datetime | None = None, previos: dict | None = None) -> dict[
         if w["crons"]:
             problemas |= sin_correr(w["nombre"], w["crons"], runs, ahora)
         problemas |= fallas(w["nombre"], runs, ahora)
+        if w["pasos"]:
+            problemas |= pasos(w["nombre"], runs)
         if w["warp"]:
             r = warp(w["nombre"], runs)
             clave = f"warp:{w['nombre']}"

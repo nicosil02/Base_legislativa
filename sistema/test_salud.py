@@ -21,7 +21,10 @@ def test_sin_correr_con_margen():
     assert salud.sin_correr("TV", crons, corrio, _t(2026, 10, 18, 15, 0)) == {}
     # el de hoy todavia esta dentro del margen: se mira el de ayer
     assert salud.sin_correr("TV", crons, corrio, _t(2026, 10, 19, 12, 0)) == {}
-    assert "sin_correr:TV" in salud.sin_correr("TV", crons, corrio, _t(2026, 10, 19, 13, 0))
+    # un disparo saltado es atraso del cron nativo: no avisa
+    assert salud.sin_correr("TV", crons, corrio, _t(2026, 10, 19, 13, 0)) == {}
+    # dos disparos saltados si
+    assert "sin_correr:TV" in salud.sin_correr("TV", crons, corrio, _t(2026, 10, 20, 13, 0))
 
 
 def test_fallas_seguidas_ignora_canceladas():

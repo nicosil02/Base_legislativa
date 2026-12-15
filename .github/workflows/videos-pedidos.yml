@@ -77,7 +77,7 @@ jobs:
           FFMPEG_BIN: /usr/bin/ffmpeg
         run: |
           python -X utf8 -u -m congreso_live.cli backfill-auto --solo-pedidos --max 5 \
-              || echo "[warn] termino con error, publico lo que haya"
+              || echo "::warning title=paso fallido::termino con error, publico lo que haya"
 
       - name: Publicar base en la rama datos
         run: |
