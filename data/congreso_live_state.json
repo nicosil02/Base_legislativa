@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "nG7VW9Mgmss",
   "R1E7WGTStac",
   "SHSVUEeVePs",
   "fb_1092095570488188",
@@ -299,17 +298,10 @@
   "3cVeB9TzUhE",
   "eaYx15UnGLM",
   "gjkdJA6Gero",
-  "MNSUP_3oJ-A"
+  "MNSUP_3oJ-A",
+  "zWKXffansQk"
  ],
  "sesiones": [
-  {
-   "id": "nG7VW9Mgmss",
-   "titulo": "Continuación de la sesión No. 130-AN-2025-2029 del pleno de la Asamblea Nacional",
-   "tipo": "Pleno: Asamblea Nacional (EC)",
-   "pais": "EC",
-   "url": "https://www.youtube.com/watch?v=nG7VW9Mgmss",
-   "visto_at": "2026-10-20T18:09:01Z"
-  },
   {
    "id": "R1E7WGTStac",
    "titulo": "🔴EN VIVO: Comisión de Justicia y Derechos Humanos de la Cámara de Diputados | 20/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=MNSUP_3oJ-A",
    "visto_at": "2026-12-12T14:57:53Z"
+  },
+  {
+   "id": "zWKXffansQk",
+   "titulo": "🔴EN VIVO: Sesión de la Comisión de Ética Parlamentaria de la Cámara de Diputados | 15/12/2026",
+   "tipo": "Comision: Etica Parlamentaria",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=zWKXffansQk",
+   "visto_at": "2026-12-15T13:19:40Z"
   }
  ],
  "avisado": {
