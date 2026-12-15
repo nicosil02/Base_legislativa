@@ -94,15 +94,25 @@ class ApiClient:
         comision_id: int | None = None,
         cod_tipo_parl: str | None = None,
     ) -> list[dict]:
-        """Todo el período en una sola respuesta (el API ignora `rows`/`first`).
+        """Todo el período, paginado. Desde el 07/12/2026 el API exige
+        `pageSize`/`rowStart` (el viejo `first`/`rows: 99999` da 400
+        "Paginación no válida"; pageSize 500 también).
         `cod_tipo_parl` 'C'/'D'/'S': desde 2026, sin él el API devuelve solo 'C'."""
-        payload: dict[str, Any] = {"perParId": per_par_id, "first": 0, "rows": 99999}
-        if comision_id is not None:
-            payload["comisionId"] = comision_id
-        if cod_tipo_parl is not None:
-            payload["codTipoParl"] = cod_tipo_parl
-        body = self._request("POST", "/proyecto-ley/lista-con-filtro", json=payload)
-        return (body.get("data") or {}).get("proyectos") or []
+        page = 100
+        out: list[dict] = []
+        while True:
+            payload: dict[str, Any] = {"perParId": per_par_id, "pageSize": page, "rowStart": len(out)}
+            if comision_id is not None:
+                payload["comisionId"] = comision_id
+            if cod_tipo_parl is not None:
+                payload["codTipoParl"] = cod_tipo_parl
+            body = self._request("POST", "/proyecto-ley/lista-con-filtro", json=payload)
+            data = body.get("data") or {}
+            filas = data.get("proyectos") or []
+            out.extend(filas)
+            total = data.get("rowsTotal") or 0
+            if len(filas) < page or len(out) >= total:
+                return out
 
     def iter_proyectos(
         self,
