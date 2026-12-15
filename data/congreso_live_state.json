@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_2366758590820159",
   "CzLAVmmi5ZE",
   "fb_1974410993515218",
   "gD1ekqBA_Xs",
@@ -299,17 +298,10 @@
   "GBFTiWdWYcU",
   "fb_4079765562333229",
   "fb_1723177459598521",
-  "fb_1468725388212896"
+  "fb_1468725388212896",
+  "fb_4611083635777230"
  ],
  "sesiones": [
-  {
-   "id": "fb_2366758590820159",
-   "titulo": "Sesión Nro. 2025-2027-164 de la Comisión de Soberanía, Integración y Seguridad Integral",
-   "tipo": "Comision: Seguridad Integral (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=2366758590820159",
-   "visto_at": "2026-10-21T13:33:45Z"
-  },
   {
    "id": "CzLAVmmi5ZE",
    "titulo": "🔴EN VIVO: Comisión de Acusaciones Constitucionales de la Cámara de Diputados | 21/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1468725388212896",
    "visto_at": "2026-12-15T20:28:58Z"
+  },
+  {
+   "id": "fb_4611083635777230",
+   "titulo": "SESIÓN No.150 COMISIÓN ESPECIALIZADA PERMANENTE DE BIODIVERSIDAD Y RECURSOS NATURALES",
+   "tipo": "Comision: Biodiversidad (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=4611083635777230",
+   "visto_at": "2026-12-15T23:19:01Z"
   }
  ],
  "avisado": {
