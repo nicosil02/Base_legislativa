@@ -10547,17 +10547,17 @@
   },
   {
     "video_id": "mISHdW9kQ6Y",
-    "resumen": "La Comisión de Salud de la Cámara de Diputados realizó una sesión descentralizada para abordar la crisis sanitaria por dengue en Lambayeque y La Libertad. Durante la sesión, funcionarios del Ministerio de Salud y gerentes regionales expusieron cifras sobre contagios, vacunación y deudas presupuestales. También se debatió la reorganización del Ministerio de Salud y la gestión de recursos para la prevención de enfermedades.",
+    "resumen": "La Comisión de Salud sesionó de forma descentralizada en Chiclayo para abordar la emergencia por dengue y la situación sanitaria en Lambayeque y La Libertad. El ministro de Salud expuso sobre la adquisición de vacunas y la ampliación de camas UCI, mientras que parlamentarios y funcionarios denunciaron deficiencias en la ejecución presupuestal y deudas del Seguro Integral de Salud.",
     "ideas_clave": [
-      "El Ministerio de Salud informó un total nacional de 165,000 contagiados y 203 fallecidos por dengue.",
-      "El Ministerio de Salud realizó una transferencia de 250 millones de soles el 17 de noviembre de 2026 para prevención.",
-      "El gerente regional de salud de La Libertad informó que el Seguro Integral de Salud adeuda 157 millones de soles a la región.",
-      "El ministro de Salud se comprometió a viajar al departamento de Madre de Dios el próximo jueves.",
-      "El gerente regional de salud de Lambayeque informó que este jueves se entregarán 11 ambulancias adicionales.",
-      "Gerardo Florián Gómez propuso una ley para unificar y aplicar multas a los vecinos que impidan el ingreso para el control vectorial."
+      "El ministro de Salud anunció la compra de 1,400,000 vacunas adicionales contra el dengue realizada hace una semana y media.",
+      "El ministro de Salud informó la adquisición de 100 camas UCI en Lima y la negociación de 120 camas adicionales con el sector privado.",
+      "El gerente regional de salud de Lambayeque anunció la entrega de 11 nuevas ambulancias para la región este jueves.",
+      "Un diputado cuestionó que el gobierno regional de Lambayeque solo haya ejecutado el 50% de los 42 millones de soles destinados a prevención y atención de desastres.",
+      "En la región La Libertad, se reportó que el Seguro Integral de Salud adeuda 157 millones de soles por la atención de pacientes asegurados.",
+      "El ministro de Salud anunció su viaje al departamento de Madre de Dios para el próximo jueves."
     ],
-    "generated_at": "2026-12-15T18:40:36Z",
-    "duracion_seg": 10488,
+    "generated_at": "2026-12-16T14:50:25Z",
+    "duracion_seg": 13125,
     "agenda_cumplida": null
   },
   {
@@ -10642,6 +10642,35 @@
     ],
     "generated_at": "2026-12-16T01:06:00Z",
     "duracion_seg": 3087,
+    "agenda_cumplida": null
+  },
+  {
+    "video_id": "fb_2796639474087817",
+    "resumen": "La sesión abordó la comparecencia de la subsecretaria de Gestión de Riesgos, Mariana Quispillo, en el marco de la resolución de fiscalización RL-2025-2029-123. La funcionaria informó sobre la gestión institucional de riesgos y los eventos climáticos ocurridos en el Centro de Desarrollo Comunitario Quitepía. La comisión recibió la documentación técnica para su revisión y análisis posterior.",
+    "ideas_clave": [
+      "Comparecencia de la subsecretaria de Gestión de Riesgos en el proceso de fiscalización de la resolución RL-2025-2029-123.",
+      "Entrega de información técnica relacionada con el oficio SNGR-CGR-2026-1002-5.",
+      "Emisión del boletín de advertencia número 77 por fuertes precipitaciones y tormentas eléctricas entre el 1 y el 5 de octubre.",
+      "Reporte de niveles de alerta por fenómeno de El Niño: amarilla en mayo, naranja en julio, roja en agosto y declaratoria de emergencia actual.",
+      "Registro de un evento por lluvias intensas el 4 de octubre en la parroquia Rumi Pamba que afectó al Centro de Desarrollo Comunitario Quitepía."
+    ],
+    "generated_at": "2026-12-16T14:52:42Z",
+    "duracion_seg": 777,
+    "agenda_cumplida": null
+  },
+  {
+    "video_id": "fb_1852962162522012",
+    "resumen": "La Comisión de Educación recibió a expertos en inteligencia artificial para analizar diversos proyectos de ley sobre la gobernanza y el uso ético de esta tecnología en el país. Los ponentes discutieron la necesidad de fomentar el desarrollo tecnológico nacional y la importancia de proteger los derechos colectivos y saberes ancestrales frente a posibles sesgos de la IA.",
+    "ideas_clave": [
+      "Proyecto de ley orgánica para el desarrollo de uso ético y gobernanza de la inteligencia artificial en el Ecuador, presentado por la asambleísta Rosa Baltazar.",
+      "Proyecto de ley sobre la regulación de simulaciones de imágenes, voces y audio, presentado por la asambleísta Paola Villa Creses.",
+      "Proyecto de ley sobre la protección de la voz humana, presentado por la asambleísta Paola Cabezas.",
+      "El experto de la Escuela Politécnica Nacional informó que Ecuador tiene un puntaje de 77 sobre 100 en gobernanza de IA y 39 sobre 100 en investigación.",
+      "El experto de la Escuela Politécnica Nacional señaló que en el año 2025 Ecuador ocupó el puesto 113 de 139 países en innovación.",
+      "Un experto en relaciones internacionales propuso unificar los tres proyectos de ley para establecer una sola autoridad de control y evitar la dispersión de competencias."
+    ],
+    "generated_at": "2026-12-16T14:53:46Z",
+    "duracion_seg": 1874,
     "agenda_cumplida": null
   }
 ]
