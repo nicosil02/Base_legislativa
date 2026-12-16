@@ -1,11 +1,9 @@
 {
-  "sin_correr:Actualizar Ecuador (CSV + documentos)": "Actualizar Ecuador (CSV + documentos): no corre desde 15/12 10:15 (tocaba 15/12 12:00)",
-  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 14/12 21:33 (tocaba 15/12 10:40)",
-  "sin_correr:Votaciones Pleno bicameral (OCR de escaneados)": "Votaciones Pleno bicameral (OCR de escaneados): no corre desde 15/12 05:14 (tocaba 15/12 07:30)",
+  "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "Posturas de congresistas (Gemma): corte por tiempo o error; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/49703514842)",
+  "paso:Posturas de congresistas (Gemma):resumir corto; la proxima corrida sigue": "Posturas de congresistas (Gemma): resumir corto; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/49703514842)",
   "_desde": {
-    "sin_correr:Actualizar Ecuador (CSV + documentos)": "15/12",
-    "sin_correr:Quien habla (transcripciones por turnos)": "12/12",
-    "sin_correr:Votaciones Pleno bicameral (OCR de escaneados)": "15/12"
+    "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "15/12",
+    "paso:Posturas de congresistas (Gemma):resumir corto; la proxima corrida sigue": "15/12"
   },
   "_recordado": "2026-12-15"
 }
