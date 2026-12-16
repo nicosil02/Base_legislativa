@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_29083195037986270",
   "fb_1662040862228406",
   "fb_1874788896848368",
   "fb_1020012634445195",
@@ -299,17 +298,10 @@
   "BX-Xv7G7jsU",
   "OALZs79B07A",
   "_nSAqI4eTEI",
-  "fb_1042217512264415"
+  "fb_1042217512264415",
+  "fb_1704072421626035"
  ],
  "sesiones": [
-  {
-   "id": "fb_29083195037986270",
-   "titulo": "SESIÓN No.135 COMISIÓN ESPECIALIZADA PERMANENTE DE BIODIVERSIDAD Y RECURSOS NATURALES",
-   "tipo": "Comision: Biodiversidad (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=29083195037986270",
-   "visto_at": "2026-10-21T16:14:43Z"
-  },
   {
    "id": "fb_1662040862228406",
    "titulo": "Sesión Nro. 2025-2027-140 de la Comisión de Régimen Económico y Tributario y su Regulación y Control",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1042217512264415",
    "visto_at": "2026-12-16T20:08:53Z"
+  },
+  {
+   "id": "fb_1704072421626035",
+   "titulo": "Sesión No. 139-2025-2027 de la Comisión de Soberanía Alimentaria y Desarrollo del Sector Agropecuario y Pesquero",
+   "tipo": "Comision: Soberanía Alimentaria (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1704072421626035",
+   "visto_at": "2026-12-16T20:14:07Z"
   }
  ],
  "avisado": {
