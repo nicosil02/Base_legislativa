@@ -14516,5 +14516,242 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=BX-Xv7G7jsU"
+  },
+  "fb_1852962162522012": {
+    "fecha": "2026-12-16",
+    "organo": "Comisión de Educación",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Marco Enrique Benalcázar Palacios",
+        "cargo": "invitado",
+        "sobre": "desarrollo y gobernanza de inteligencia artificial",
+        "postura": "comenta",
+        "tema": "Tecnología",
+        "dijo": "Explicó el desarrollo de la inteligencia artificial en Ecuador.",
+        "proyecto": "Proyecto de ley de inteligencia artificial",
+        "id": null
+      },
+      {
+        "orador": "Alexis Germán Charupi Jua",
+        "cargo": "invitado",
+        "sobre": "unificación y enfoque intercultural de la ley",
+        "postura": "propone",
+        "tema": "Tecnología",
+        "dijo": "Propuso unificar la legislación con un enfoque intercultural.",
+        "proyecto": "Proyecto de ley de inteligencia artificial",
+        "id": null
+      },
+      {
+        "orador": "Marco Enrique",
+        "cargo": "invitado",
+        "sobre": "Funciones de la inteligencia artificial",
+        "postura": "comenta",
+        "tema": "Tecnología",
+        "dijo": "Informó sobre las funciones de la inteligencia artificial de pequeña y gran escala.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Julio César Díanes",
+        "cargo": "legislador",
+        "sobre": "Conectividad y educación para la inteligencia artificial",
+        "postura": "con observaciones",
+        "tema": "Tecnología",
+        "dijo": "Cuestionó la viabilidad tecnológica debido a la falta de conectividad y educación.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1852962162522012"
+  },
+  "_nSAqI4eTEI": {
+    "fecha": "2026-12-16",
+    "organo": "Pleno de la Asamblea",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Esteban Torres",
+        "cargo": "legislador",
+        "sobre": "Sostenibilidad del sistema de pensiones",
+        "postura": "en contra",
+        "tema": "Pensiones",
+        "dijo": "Criticó la falta de propuestas para la sostenibilidad del sistema de pensiones.",
+        "proyecto": "",
+        "id": "EC:torres cobo"
+      },
+      {
+        "orador": "Juan González",
+        "cargo": "legislador",
+        "sobre": "Reforma a la Ley de Seguridad Social",
+        "postura": "con observaciones",
+        "tema": "Trabajo",
+        "dijo": "Cuestionó la propuesta de gravar los décimos de los trabajadores.",
+        "proyecto": "Ley de Alivio Financiero",
+        "id": "EC:gonzalez alvear"
+      },
+      {
+        "orador": "Hector Rodríguez",
+        "cargo": "legislador",
+        "sobre": "Ejecución de presupuestos estatales",
+        "postura": "en contra",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Denunció la baja ejecución presupuestaria en Salud y Educación.",
+        "proyecto": "",
+        "id": "EC:rodriguez chavez"
+      },
+      {
+        "orador": "Jorge Chamba",
+        "cargo": "legislador",
+        "sobre": "Proyecto de Alivio Financiero",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Respaldó el Proyecto de Alivio Financiero para los damnificados.",
+        "proyecto": "Proyecto de Alivio Financiero",
+        "id": "EC:chamba cabanilla"
+      },
+      {
+        "orador": "Alfredo Serrano",
+        "cargo": "legislador",
+        "sobre": "Crisis financiera del IESS",
+        "postura": "en contra",
+        "tema": "Pensiones",
+        "dijo": "Denunció la crisis financiera y desfalco del IESS.",
+        "proyecto": "",
+        "id": "EC:serrano valladares"
+      },
+      {
+        "orador": "Sergio Peña",
+        "cargo": "legislador",
+        "sobre": "Financiamiento de la seguridad social",
+        "postura": "a favor",
+        "tema": "Pensiones",
+        "dijo": "Defendió la legalidad de gravar los décimos para el IESS.",
+        "proyecto": "",
+        "id": "EC:pena veloz"
+      },
+      {
+        "orador": "Viviana Albeló",
+        "cargo": "legislador",
+        "sobre": "Deuda del IESS y décimos",
+        "postura": "en contra",
+        "tema": "Pensiones",
+        "dijo": "Denunció el incremento de la deuda con el IESS.",
+        "proyecto": "Proyecto de Alivio Financiero",
+        "id": null
+      },
+      {
+        "orador": "Diana Hakome",
+        "cargo": "legislador",
+        "sobre": "Proyecto de Alivio Financiero",
+        "postura": "en contra",
+        "tema": "Otros",
+        "dijo": "Cuestionó las decisiones políticas que generaron la crisis.",
+        "proyecto": "Proyecto de Alivio Financiero",
+        "id": null
+      },
+      {
+        "orador": "Rupar Tapino",
+        "cargo": "legislador",
+        "sobre": "Alivio financiero para afectados",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Respaldó la figura de alivio financiero por ser solidaria.",
+        "proyecto": "Proyecto de Alivio Financiero",
+        "id": null
+      },
+      {
+        "orador": "Gerardo Machado",
+        "cargo": "legislador",
+        "sobre": "Protección de adultos mayores",
+        "postura": "con observaciones",
+        "tema": "Otros",
+        "dijo": "Propuso fortalecer las garantías para la atención presencial.",
+        "proyecto": "Proyecto de Protección de Adultas Mayores",
+        "id": "EC:machado clavijo"
+      },
+      {
+        "orador": "Jorge Chamba",
+        "cargo": "legislador",
+        "sobre": "Protección de adultos mayores",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Respaldó el proyecto de protección de adultos mayores.",
+        "proyecto": "Proyecto de Protección de Adultas Mayores",
+        "id": "EC:chamba cabanilla"
+      },
+      {
+        "orador": "Edmundo Ocerda",
+        "cargo": "legislador",
+        "sobre": "Derechos de adultos mayores",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Respaldó la reforma para garantizar derechos de los mayores.",
+        "proyecto": "Proyecto de Protección de Adultas Mayores",
+        "id": "EC:cerda tapuy"
+      },
+      {
+        "orador": "Jimmy Blasio",
+        "cargo": "legislador",
+        "sobre": "Seguridad jurídica en entornos digitales",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Propuso mecanismos de seguridad para la firma electrónica.",
+        "proyecto": "Proyecto de Protección de Adultas Mayores",
+        "id": "EC:blacio ochoa"
+      },
+      {
+        "orador": "Juan Gonzaga",
+        "cargo": "legislador",
+        "sobre": "Responsabilidad de la familia hacia adultos mayores",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso reformas legales para asegurar la responsabilidad familiar y judicial hacia adultos mayores.",
+        "proyecto": "Proyecto de Ley Orgánica de la Función Judicial",
+        "id": "EC:gonzaga salazar"
+      },
+      {
+        "orador": "Natalia Faninango",
+        "cargo": "legislador",
+        "sobre": "Aplicación de beneficios para adultos mayores",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Defendió la aplicación de beneficios de oficio para proteger a adultos mayores.",
+        "proyecto": "Proyecto de Ley Orgánica Reformatoria de varios Códigos Legales para la Protección de las Personas Adultas Mayores",
+        "id": "EC:farinango delgado"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=_nSAqI4eTEI"
+  },
+  "fb_1704072421626035": {
+    "fecha": "2026-12-16",
+    "organo": "Comisión de Soberanía Alimentaria",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Juan Marco González Alazar",
+        "cargo": "legislador",
+        "sobre": "unificación de proyectos de ley",
+        "postura": "propone",
+        "tema": "Agricultura",
+        "dijo": "Propuso la aprobación de la resolución para unificar los proyectos.",
+        "proyecto": "Ley Reformatoria al INIAP",
+        "id": null
+      },
+      {
+        "orador": "Madeline Córdoba",
+        "cargo": "legislador",
+        "sobre": "aprobación de la unificación de proyectos",
+        "postura": "a favor",
+        "tema": "Agricultura",
+        "dijo": "Respaldó la moción para unificar los proyectos de ley.",
+        "proyecto": "Ley Reformatoria al INIAP",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1704072421626035"
   }
 }
