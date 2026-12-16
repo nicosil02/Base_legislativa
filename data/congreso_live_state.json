@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_28957761680521250",
   "fb_2376024616547641",
   "fb_1362073759338536",
   "NNfSFqKV43o",
@@ -299,17 +298,10 @@
   "fb_4611083635777230",
   "fb_1852962162522012",
   "fb_1555953716366716",
-  "fb_2796639474087817"
+  "fb_2796639474087817",
+  "BX-Xv7G7jsU"
  ],
  "sesiones": [
-  {
-   "id": "fb_28957761680521250",
-   "titulo": "SESIÓN No.134 COMISIÓN ESPECIALIZADA PERMANENTE DE BIODIVERSIDAD Y RECURSOS NATURALES",
-   "tipo": "Comision: Biodiversidad (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=28957761680521250",
-   "visto_at": "2026-10-21T15:13:47Z"
-  },
   {
    "id": "fb_2376024616547641",
    "titulo": "SESIÓN No. 198-2025-2027 Comisión de Desarrollo Económico",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=2796639474087817",
    "visto_at": "2026-12-16T14:11:27Z"
+  },
+  {
+   "id": "BX-Xv7G7jsU",
+   "titulo": "Sesión No. 143-AN-2025-2029 del pleno de la Asamblea Nacional",
+   "tipo": "Pleno: Asamblea Nacional (EC)",
+   "pais": "EC",
+   "url": "https://www.youtube.com/watch?v=BX-Xv7G7jsU",
+   "visto_at": "2026-12-16T15:11:01Z"
   }
  ],
  "avisado": {
