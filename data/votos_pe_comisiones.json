@@ -81,7 +81,10 @@
     "19f5e70f-5435-4f88-9ae1-cac1d9bce585",
     "221fe414-9819-4c5c-8d56-873cbe978171",
     "675d4f9a-def2-4ea6-8799-03ac3d5f8faf",
-    "b8301ba8-99d2-469b-aa68-c4150c753092"
+    "b8301ba8-99d2-469b-aa68-c4150c753092",
+    "36b117d0-ccbf-42b3-81fe-9ee779ead447",
+    "3aa86a59-a341-440f-ad37-b1389b00a0fd",
+    "4c836ccd-6257-4db6-90ea-110eed2f7b9f"
   ],
   "votaciones": [
     {
@@ -367,6 +370,90 @@
       "comision": "Justicia y Derechos Humanos",
       "sesion": 3666,
       "url": "https://wb2server.congreso.gob.pe/service-alfresco/alfresko/detalle/preview/file?idDocument=59150d98-7046-4447-b58d-a109240a40b1&key=47j6sp1KH2elP2IphiOp78e"
+    },
+    {
+      "pl": "201",
+      "camara_pl": "D",
+      "asunto": "lebrada el 23 de noviembre de 2026. 2. Se aprobó por unanimidad (15 votos a favor) el dictamen favorable con texto sustitutorio actualizado recaído en la Proposición Legislativa 00201-2026-2031-CD, que propone la Ley que modifica la Ley 29973, Ley General de la Persona con Discapacidad, para fortalecer el acceso a las prestaciones de salud mediante la atención domiciliaria de las personas con discapacidad severa. 3.",
+      "no": 0,
+      "abst": 0,
+      "si": 17,
+      "votos": {},
+      "fecha": "2026-11-30",
+      "camara": "diputados",
+      "comision": "Inclusión Social, Familia, Mujer y Pueblos Andinos, Amazónicos y Afroperuanos",
+      "sesion": 3762,
+      "url": "https://wb2server.congreso.gob.pe/service-alfresco/alfresko/detalle/preview/file?idDocument=4c836ccd-6257-4db6-90ea-110eed2f7b9f&key=47j6sp1KH2elP2IphiOp78e"
+    },
+    {
+      "pl": "410",
+      "camara_pl": "D",
+      "asunto": "miciliaria de las personas con discapacidad severa. 3. Se aprobó por unanimidad (17 votos a favor) el dictamen favorable con texto sustitutorio recaído en la Proposición Legislativa 00410-2026-2031-CD, que propone la Ley que modifica la Ley 27972, Ley Orgánica de Municipalidades, para promover la autonomía económica de las mujeres víctimas de violencia mediante la Estrategia de Desarrollo Municipal Florece Mujer. 4.",
+      "no": 5,
+      "abst": 4,
+      "si": 8,
+      "votos": {},
+      "fecha": "2026-11-30",
+      "camara": "diputados",
+      "comision": "Inclusión Social, Familia, Mujer y Pueblos Andinos, Amazónicos y Afroperuanos",
+      "sesion": 3762,
+      "url": "https://wb2server.congreso.gob.pe/service-alfresco/alfresko/detalle/preview/file?idDocument=4c836ccd-6257-4db6-90ea-110eed2f7b9f&key=47j6sp1KH2elP2IphiOp78e"
+    },
+    {
+      "pl": "65",
+      "camara_pl": "D",
+      "asunto": "vor, 5 en contra y 4 abstenciones) el dictamen favorable con texto sustitutorio recaído en las Proposiciones Legislativas 00065-2026- 2031-CD y 00947-2026-2031-CD (acumuladas), que propone la Ley que modifica la Ley 27337, Ley que aprueba el Nuevo Código de los Niños y Adolescentes, para establecer medidas frente a la obstrucción del régimen de visitas en resguardo del interés superior del niño y del adolescente. 5.",
+      "no": 0,
+      "abst": 4,
+      "si": 10,
+      "votos": {},
+      "fecha": "2026-11-30",
+      "camara": "diputados",
+      "comision": "Inclusión Social, Familia, Mujer y Pueblos Andinos, Amazónicos y Afroperuanos",
+      "sesion": 3762,
+      "url": "https://wb2server.congreso.gob.pe/service-alfresco/alfresko/detalle/preview/file?idDocument=4c836ccd-6257-4db6-90ea-110eed2f7b9f&key=47j6sp1KH2elP2IphiOp78e"
+    },
+    {
+      "pl": "85",
+      "camara_pl": "D",
+      "asunto": "y 4 abstenciones) el dictamen favorable con texto sustitutorio recaído en la Proposición Legislativa 00085-2026-2031-CD, que propone la Ley que modifica la Ley 30490, Ley de la Persona Adulta Mayor, y la Ley 30001, Ley de Reinserción Económica y Social para el Migrante Retornado, para garantizar la protección social y la atención de salud de las personas adultas mayores peruanas retornadas en situación de riesgo. 6.",
+      "no": 0,
+      "abst": 0,
+      "si": 14,
+      "votos": {},
+      "fecha": "2026-11-30",
+      "camara": "diputados",
+      "comision": "Inclusión Social, Familia, Mujer y Pueblos Andinos, Amazónicos y Afroperuanos",
+      "sesion": 3762,
+      "url": "https://wb2server.congreso.gob.pe/service-alfresco/alfresko/detalle/preview/file?idDocument=4c836ccd-6257-4db6-90ea-110eed2f7b9f&key=47j6sp1KH2elP2IphiOp78e"
+    },
+    {
+      "pl": "201",
+      "camara_pl": "D",
+      "asunto": "cera Disposición Complementaria Final, a fin de incorporar la denominación \"Ley General de la Persona con Discapacidad\" a continuación de la referencia al cumplimiento del artículo 76 de la Ley 29973. Acto seguido, dio cuenta de la incorporación a la sesión de las diputadas Pierangeli Dodero Jovich, Rosángela Barbarán Reyes y Nary Pinasco Montenegro (Vicepresidenta). Sometido el texto actualizado a votación nominal,",
+      "no": 0,
+      "abst": 0,
+      "si": 15,
+      "votos": {},
+      "fecha": "2026-11-30",
+      "camara": "diputados",
+      "comision": "Inclusión Social, Familia, Mujer y Pueblos Andinos, Amazónicos y Afroperuanos",
+      "sesion": 3762,
+      "url": "https://wb2server.congreso.gob.pe/service-alfresco/alfresko/detalle/preview/file?idDocument=4c836ccd-6257-4db6-90ea-110eed2f7b9f&key=47j6sp1KH2elP2IphiOp78e"
+    },
+    {
+      "pl": "780",
+      "camara_pl": "D",
+      "asunto": "tornos digitales. La señora Vicepresidenta en ejercicio de la Presidencia dio cuenta del pedido formulado por la diputada Martínez Paitán en la sesión pasada, a través del cual solicitó que la Comisión acuerde requerir el decreto para estudio y dictamen de la Proposición Legislativa 00780- 2026-2031-CD por corresponder a la materia de la comisión. Sometido el pedido de la diputada Martínez Paitán a votación nominal,",
+      "no": 0,
+      "abst": 0,
+      "si": 14,
+      "votos": {},
+      "fecha": "2026-11-30",
+      "camara": "diputados",
+      "comision": "Inclusión Social, Familia, Mujer y Pueblos Andinos, Amazónicos y Afroperuanos",
+      "sesion": 3762,
+      "url": "https://wb2server.congreso.gob.pe/service-alfresco/alfresko/detalle/preview/file?idDocument=4c836ccd-6257-4db6-90ea-110eed2f7b9f&key=47j6sp1KH2elP2IphiOp78e"
     }
   ]
 }
