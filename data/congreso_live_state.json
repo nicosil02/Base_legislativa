@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_1974410993515218",
   "gD1ekqBA_Xs",
   "fb_28957761680521250",
   "fb_2376024616547641",
@@ -299,17 +298,10 @@
   "fb_1723177459598521",
   "fb_1468725388212896",
   "fb_4611083635777230",
-  "fb_1852962162522012"
+  "fb_1852962162522012",
+  "fb_1555953716366716"
  ],
  "sesiones": [
-  {
-   "id": "fb_1974410993515218",
-   "titulo": "Sesión No. 093-CEPDTSS-2025-2027",
-   "tipo": "Comision: Derecho al Trabajo (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=1974410993515218",
-   "visto_at": "2026-10-21T14:57:54Z"
-  },
   {
    "id": "gD1ekqBA_Xs",
    "titulo": "🔴EN VIVO: Sesión del Pleno del Senado de la República | 21 DE OCTUBRE DEL 2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1852962162522012",
    "visto_at": "2026-12-16T13:50:14Z"
+  },
+  {
+   "id": "fb_1555953716366716",
+   "titulo": "Sesión No. 138-2025-2027 de la Comisión de Soberanía Alimentaria y Desarrollo del Sector Agropecuario y Pesquero",
+   "tipo": "Comision: Soberanía Alimentaria (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1555953716366716",
+   "visto_at": "2026-12-16T14:00:49Z"
   }
  ],
  "avisado": {
