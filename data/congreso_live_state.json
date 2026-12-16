@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_1362073759338536",
   "NNfSFqKV43o",
   "fb_29083195037986270",
   "fb_1662040862228406",
@@ -299,17 +298,10 @@
   "fb_1555953716366716",
   "fb_2796639474087817",
   "BX-Xv7G7jsU",
-  "OALZs79B07A"
+  "OALZs79B07A",
+  "_nSAqI4eTEI"
  ],
  "sesiones": [
-  {
-   "id": "fb_1362073759338536",
-   "titulo": "SESIÓN ORDINARIA Nro. 2025-2027-092 DE LA COMISIÓN ESPECIALIZADA PERMANENTE DE EDUCACIÓN - MODALIDAD VIRTUAL",
-   "tipo": "Comision: Educación (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=1362073759338536",
-   "visto_at": "2026-10-21T16:08:59Z"
-  },
   {
    "id": "NNfSFqKV43o",
    "titulo": "🔴EN VIVO: Comisión de Modernización de la Gestión del Estado y Contraloría (Diputados) | 21/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=OALZs79B07A",
    "visto_at": "2026-12-16T15:50:25Z"
+  },
+  {
+   "id": "_nSAqI4eTEI",
+   "titulo": "Sesión No. 143-AN-2025-2029 del pleno de la Asamblea Nacional",
+   "tipo": "Pleno: Asamblea Nacional (EC)",
+   "pais": "EC",
+   "url": "https://www.youtube.com/watch?v=_nSAqI4eTEI",
+   "visto_at": "2026-12-16T16:23:07Z"
   }
  ],
  "avisado": {
