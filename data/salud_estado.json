@@ -1,7 +1,9 @@
 {
-  "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "Posturas de congresistas (Gemma): corte por tiempo o error; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/49703514842)",
-  "paso:Posturas de congresistas (Gemma):resumir corto; la proxima corrida sigue": "Posturas de congresistas (Gemma): resumir corto; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/49703514842)",
+  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 15/12 18:43 (tocaba 15/12 22:40)",
+  "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "Posturas de congresistas (Gemma): corte por tiempo o error; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/49717390652)",
+  "paso:Posturas de congresistas (Gemma):resumir corto; la proxima corrida sigue": "Posturas de congresistas (Gemma): resumir corto; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/49717390652)",
   "_desde": {
+    "sin_correr:Quien habla (transcripciones por turnos)": "16/12",
     "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "15/12",
     "paso:Posturas de congresistas (Gemma):resumir corto; la proxima corrida sigue": "15/12"
   },
