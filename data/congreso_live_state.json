@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_2376024616547641",
   "fb_1362073759338536",
   "NNfSFqKV43o",
   "fb_29083195037986270",
@@ -299,17 +298,10 @@
   "fb_1852962162522012",
   "fb_1555953716366716",
   "fb_2796639474087817",
-  "BX-Xv7G7jsU"
+  "BX-Xv7G7jsU",
+  "OALZs79B07A"
  ],
  "sesiones": [
-  {
-   "id": "fb_2376024616547641",
-   "titulo": "SESIÓN No. 198-2025-2027 Comisión de Desarrollo Económico",
-   "tipo": "Comision: Desarrollo Económico (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=2376024616547641",
-   "visto_at": "2026-10-21T15:19:15Z"
-  },
   {
    "id": "fb_1362073759338536",
    "titulo": "SESIÓN ORDINARIA Nro. 2025-2027-092 DE LA COMISIÓN ESPECIALIZADA PERMANENTE DE EDUCACIÓN - MODALIDAD VIRTUAL",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.youtube.com/watch?v=BX-Xv7G7jsU",
    "visto_at": "2026-12-16T15:11:01Z"
+  },
+  {
+   "id": "OALZs79B07A",
+   "titulo": "🔴EN VIVO: Audiencia Pública de la Comisión de Modernización de la Gestión del Estado | 16/12/2026",
+   "tipo": "Comision: Gestion Del Estado",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=OALZs79B07A",
+   "visto_at": "2026-12-16T15:50:25Z"
   }
  ],
  "avisado": {
