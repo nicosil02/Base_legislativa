@@ -10660,17 +10660,59 @@
   },
   {
     "video_id": "fb_1852962162522012",
-    "resumen": "La Comisión de Educación recibió a expertos en inteligencia artificial para analizar diversos proyectos de ley sobre la gobernanza y el uso ético de esta tecnología en el país. Los ponentes discutieron la necesidad de fomentar el desarrollo tecnológico nacional y la importancia de proteger los derechos colectivos y saberes ancestrales frente a posibles sesgos de la IA.",
+    "resumen": "La Comisión Especializada Permanente de Educación analizó el proyecto de ley para el desarrollo, uso ético y gobernanza de la inteligencia artificial. Durante la sesión, expertos y asambleístas expusieron sobre la necesidad de un marco regulatorio mixto, la protección de la voz humana y la importancia de incluir saberes ancestrales en la normativa tecnológica.",
     "ideas_clave": [
-      "Proyecto de ley orgánica para el desarrollo de uso ético y gobernanza de la inteligencia artificial en el Ecuador, presentado por la asambleísta Rosa Baltazar.",
-      "Proyecto de ley sobre la regulación de simulaciones de imágenes, voces y audio, presentado por la asambleísta Paola Villa Creses.",
-      "Proyecto de ley sobre la protección de la voz humana, presentado por la asambleísta Paola Cabezas.",
-      "El experto de la Escuela Politécnica Nacional informó que Ecuador tiene un puntaje de 77 sobre 100 en gobernanza de IA y 39 sobre 100 en investigación.",
-      "El experto de la Escuela Politécnica Nacional señaló que en el año 2025 Ecuador ocupó el puesto 113 de 139 países en innovación.",
-      "Un experto en relaciones internacionales propuso unificar los tres proyectos de ley para establecer una sola autoridad de control y evitar la dispersión de competencias."
+      "Proyecto de ley marco de la asambleísta Rosa Cecilia Baltazar sobre la regulación de la inteligencia artificial.",
+      "Proyecto de ley de la asambleísta Paola Villa Creses sobre simulaciones de imágenes, voces y audio.",
+      "Proyecto de ley de la asambleísta Paola Cabezas sobre la protección de la voz humana.",
+      "Un experto propuso establecer multas de entre uno y diez salarios básicos unificados para las plataformas.",
+      "Según el índice latinoamericano de inteligencia artificial de 2023, Ecuador obtuvo 77 puntos en gobernanza, 47 en factores habilitantes y 39 en investigación.",
+      "En el año 2025, Ecuador ocupó el puesto 113 de 139 países en innovación."
     ],
-    "generated_at": "2026-12-16T14:53:46Z",
-    "duracion_seg": 1874,
+    "generated_at": "2026-12-16T16:06:59Z",
+    "duracion_seg": 3439,
+    "agenda_cumplida": null
+  },
+  {
+    "video_id": "fb_1555953716366716",
+    "resumen": "La Comisión de Soberanía Alimentaria debatió el texto final del Proyecto de Ley Orgánica Reformatoria para una caracterización acuícola pesquera a la Ley Orgánica para el Desarrollo de la Acuicultura y Pesca. Tras intervenciones sobre la protección de recursos hídricos y la pesca artesanal, la comisión aprobó el informe para segundo debate con siete votos a favor y tres en contra.",
+    "ideas_clave": [
+      "Proyecto de Ley Orgánica Reformatoria para una caracterización acuícola pesquera a la Ley Orgánica para el Desarrollo de la Acuicultura y Pesca, para su informe de segundo debate.",
+      "Votación del texto final del proyecto: 7 votos a favor y 3 votos en contra.",
+      "Votación de la reconsideración de la moción: rechazada con 1 voto a favor.",
+      "El vicepresidente de la comisión indicó que el componente presupuestario para la Amazonía es de aproximadamente 250 millones de dólares proyectados.",
+      "El asambleísta Molina destacó la incorporación de la protección de las ocho millas para el sector pesquero artesanal."
+    ],
+    "generated_at": "2026-12-16T16:03:08Z",
+    "duracion_seg": 2168,
+    "agenda_cumplida": null
+  },
+  {
+    "video_id": "BX-Xv7G7jsU",
+    "resumen": "La Asamblea Nacional realizó el primer debate del Proyecto de Ley Orgánica de Alivio Financiero para las Personas Afectadas por el Fenómeno del Niño. La asambleísta Valentina Centeno presentó el informe de la Comisión de Desarrollo Económico proponiendo medidas de alivio crediticio, mientras que otros legisladores cuestionaron el impacto de la norma en la seguridad social.",
+    "ideas_clave": [
+      "Proyecto de Ley Orgánica de Alivio Financiero para las Personas Afectadas por el Fenómeno del Niño, presentado por la Comisión de Desarrollo Económico, propone ampliar el diferimiento de pago de créditos de tres a seis meses.",
+      "Proyecto de Ley Orgánica de Alivio Financiero para las Personas Afectadas por el Fenómeno del Niño, presentado por la Comisión de Desarrollo Económico, contempla la suspensión de procesos de coactiva para emprendedores, microempresarios y Mipymes.",
+      "La Secretaría de Gestión de Riesgos declaró el estado de emergencia nacional por un periodo de 90 días ante las afectaciones por lluvias e inundaciones.",
+      "El informe de la Comisión para primer debate registró 197.038 personas impactadas y 56.424 viviendas afectadas por la emergencia.",
+      "Una asambleísta denunció que el proyecto incluye un rubro permanente para el aporte al IESS utilizando los décimos de los trabajadores."
+    ],
+    "generated_at": "2026-12-16T16:07:57Z",
+    "duracion_seg": 1992,
+    "agenda_cumplida": null
+  },
+  {
+    "video_id": "OALZs79B07A",
+    "resumen": "La jefa de la oficina zonal de COFOPRI expuso sobre los avances, brechas y estrategias de formalización de la propiedad informal en la región de Huánuco. Durante la sesión se detallaron los marcos legales vigentes y la necesidad de coordinación institucional para garantizar el acceso a servicios públicos en zonas de riesgo.",
+    "ideas_clave": [
+      "La oficina zonal de COFOPRI en la región de Huánuco fue establecida en junio-julio de 2007.",
+      "La formalización de posesiones informales en terrenos estatales tiene vigencia hasta el 31 de diciembre de 2021.",
+      "La formalización de propiedades privadas mediante prescripción adquisitiva de dominio tiene plazo hasta el 31 de diciembre de 2021.",
+      "La Ley 286685 establece modificaciones para la titulación en comunidades campesinas.",
+      "La Ley 32293 condiciona la formalización en centros poblados dentro de comunidades campesinas a la transferencia de terrenos al gobierno local o a COFOPRI."
+    ],
+    "generated_at": "2026-12-16T16:09:31Z",
+    "duracion_seg": 410,
     "agenda_cumplida": null
   }
 ]
