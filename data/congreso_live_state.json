@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "NNfSFqKV43o",
   "fb_29083195037986270",
   "fb_1662040862228406",
   "fb_1874788896848368",
@@ -299,17 +298,10 @@
   "fb_2796639474087817",
   "BX-Xv7G7jsU",
   "OALZs79B07A",
-  "_nSAqI4eTEI"
+  "_nSAqI4eTEI",
+  "fb_1042217512264415"
  ],
  "sesiones": [
-  {
-   "id": "NNfSFqKV43o",
-   "titulo": "🔴EN VIVO: Comisión de Modernización de la Gestión del Estado y Contraloría (Diputados) | 21/10/2026",
-   "tipo": "Comision: Gestion Del Estado",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=NNfSFqKV43o",
-   "visto_at": "2026-10-21T16:13:09Z"
-  },
   {
    "id": "fb_29083195037986270",
    "titulo": "SESIÓN No.135 COMISIÓN ESPECIALIZADA PERMANENTE DE BIODIVERSIDAD Y RECURSOS NATURALES",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.youtube.com/watch?v=_nSAqI4eTEI",
    "visto_at": "2026-12-16T16:23:07Z"
+  },
+  {
+   "id": "fb_1042217512264415",
+   "titulo": "SESIÓN Nro. 185–CEPDSD–2025-2027",
+   "tipo": "Comision: Derecho a la Salud (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1042217512264415",
+   "visto_at": "2026-12-16T20:08:53Z"
   }
  ],
  "avisado": {
