@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "CzLAVmmi5ZE",
   "fb_1974410993515218",
   "gD1ekqBA_Xs",
   "fb_28957761680521250",
@@ -299,17 +298,10 @@
   "fb_4079765562333229",
   "fb_1723177459598521",
   "fb_1468725388212896",
-  "fb_4611083635777230"
+  "fb_4611083635777230",
+  "fb_1852962162522012"
  ],
  "sesiones": [
-  {
-   "id": "CzLAVmmi5ZE",
-   "titulo": "🔴EN VIVO: Comisión de Acusaciones Constitucionales de la Cámara de Diputados | 21/10/2026",
-   "tipo": "Comision: Constitucion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=CzLAVmmi5ZE",
-   "visto_at": "2026-10-21T14:12:46Z"
-  },
   {
    "id": "fb_1974410993515218",
    "titulo": "Sesión No. 093-CEPDTSS-2025-2027",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=4611083635777230",
    "visto_at": "2026-12-15T23:19:01Z"
+  },
+  {
+   "id": "fb_1852962162522012",
+   "titulo": "SESIÓN ORDINARIA Nro. 2025-2027-102 DE LA COMISIÓN ESPECIALIZADA PERMANENTE DE EDUCACIÓN",
+   "tipo": "Comision: Educación (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1852962162522012",
+   "visto_at": "2026-12-16T13:50:14Z"
   }
  ],
  "avisado": {
