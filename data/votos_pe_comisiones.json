@@ -84,7 +84,9 @@
     "b8301ba8-99d2-469b-aa68-c4150c753092",
     "36b117d0-ccbf-42b3-81fe-9ee779ead447",
     "3aa86a59-a341-440f-ad37-b1389b00a0fd",
-    "4c836ccd-6257-4db6-90ea-110eed2f7b9f"
+    "4c836ccd-6257-4db6-90ea-110eed2f7b9f",
+    "802e1be3-7e54-4a15-9787-385f0dc0122b",
+    "9a680093-5c33-4d8e-b301-05c8982a324b"
   ],
   "votaciones": [
     {
@@ -370,6 +372,20 @@
       "comision": "Justicia y Derechos Humanos",
       "sesion": 3666,
       "url": "https://wb2server.congreso.gob.pe/service-alfresco/alfresko/detalle/preview/file?idDocument=59150d98-7046-4447-b58d-a109240a40b1&key=47j6sp1KH2elP2IphiOp78e"
+    },
+    {
+      "pl": "681",
+      "camara_pl": "D",
+      "asunto": "ha hecho es que la firma auditora inicie el proceso con antelación. El señor diputado QUEZADA CASTRO (FP), indicó que, al amparo de lo establecido en el literal “d” del artículo 33 del Reglamento de la Cámara de Diputados, solicitó que se someta a votación la proposición legislativa 00681/2026-2031-CD, para que sea decretada a la Comisión de Trabajo y Seguridad Social. Acto seguido, el presidente sometió a votación.",
+      "no": 0,
+      "abst": 0,
+      "si": 12,
+      "votos": {},
+      "fecha": "2026-11-25",
+      "camara": "diputados",
+      "comision": "Trabajo y Seguridad Social",
+      "sesion": 3758,
+      "url": "https://wb2server.congreso.gob.pe/service-alfresco/alfresko/detalle/preview/file?idDocument=9a680093-5c33-4d8e-b301-05c8982a324b&key=47j6sp1KH2elP2IphiOp78e"
     },
     {
       "pl": "201",
