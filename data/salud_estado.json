@@ -1,9 +1,9 @@
 {
-  "paso:Quien habla (transcripciones por turnos):oradores termino con error, sigo al commit igual": "Quien habla (transcripciones por turnos): oradores termino con error, sigo al commit igual (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/50031392948)",
-  "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "Posturas de congresistas (Gemma): corte por tiempo o error; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/50084499926)",
+  "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "Posturas de congresistas (Gemma): corte por tiempo o error; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/50142040816)",
+  "paso:Posturas de congresistas (Gemma):resumir corto; la proxima corrida sigue": "Posturas de congresistas (Gemma): resumir corto; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/50142040816)",
   "_desde": {
-    "paso:Quien habla (transcripciones por turnos):oradores termino con error, sigo al commit igual": "17/12",
-    "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "15/12"
+    "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "15/12",
+    "paso:Posturas de congresistas (Gemma):resumir corto; la proxima corrida sigue": "17/12"
   },
   "_recordado": "2026-12-17"
 }
