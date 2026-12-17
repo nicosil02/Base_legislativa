@@ -1249,10 +1249,14 @@
       "organo": "Comisión de desarrollo agrario"
     }
   ],
-  "diputados:jibaja ramos": [
+  "diputados:pena cordova": [
     {
       "cargo": "Vicepresidente",
       "organo": "Comisión de desarrollo agrario"
+    },
+    {
+      "cargo": "Vicepresidente",
+      "organo": "Comisión de infraestructura, vivienda y transportes"
     }
   ],
   "diputados:marcelo salazar": [
@@ -1301,6 +1305,10 @@
     {
       "cargo": "Vicepresidente",
       "organo": "Comisión de energía y minas"
+    },
+    {
+      "cargo": "Vicepresidente",
+      "organo": "Comisión especial de seguimiento y fiscalización parlamentaria de las inversiones y recursos públicos destinados a la prevención y atención de los efectos del fenómeno el niño"
     }
   ],
   "diputados:santana vera": [
@@ -1330,12 +1338,6 @@
   "diputados:quispe candia": [
     {
       "cargo": "Presidente",
-      "organo": "Comisión de infraestructura, vivienda y transportes"
-    }
-  ],
-  "diputados:pena cordova": [
-    {
-      "cargo": "Vicepresidente",
       "organo": "Comisión de infraestructura, vivienda y transportes"
     }
   ],
