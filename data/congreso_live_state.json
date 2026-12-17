@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_1819599545719510",
   "l-2b95G29Zw",
   "fb_1874572143904977",
   "da-jbzlI3f4",
@@ -299,17 +298,10 @@
   "fb_1704072421626035",
   "FYbeZoHrZX0",
   "ZanKdKZxfOw",
-  "fb_3446995225483629"
+  "fb_3446995225483629",
+  "fb_1485983273153002"
  ],
  "sesiones": [
-  {
-   "id": "fb_1819599545719510",
-   "titulo": "Sesión No. 130-2025-2027 de la Comisión de Soberanía Alimentaria y Desarrollo del Sector Agropecuario y Pesquero",
-   "tipo": "Comision: Soberanía Alimentaria (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=1819599545719510",
-   "visto_at": "2026-10-21T17:19:11Z"
-  },
   {
    "id": "l-2b95G29Zw",
    "titulo": "🔴EN VIVO: Comisión de Economía, Banca, Finanzas e Inteligencia Financiera (Diputados) | 21/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=3446995225483629",
    "visto_at": "2026-12-17T19:33:31Z"
+  },
+  {
+   "id": "fb_1485983273153002",
+   "titulo": "Sesión Nro. 2025-2027-150 de la Comisión de Régimen Económico y Tributario y su Regulación y Control",
+   "tipo": "Comision: Régimen Económico (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1485983273153002",
+   "visto_at": "2026-12-17T20:38:49Z"
   }
  ],
  "avisado": {
