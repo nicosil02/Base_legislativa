@@ -15240,5 +15240,372 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=4611083635777230"
+  },
+  "FYbeZoHrZX0": {
+    "fecha": "2026-12-17",
+    "organo": "Comisión de Ética Parlamentaria",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Eber López de Tona",
+        "cargo": "legislador",
+        "sobre": "Su responsabilidad ética",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Pidió perdón al pueblo por sus errores.",
+        "proyecto": "",
+        "id": "diputados:lopez letona"
+      },
+      {
+        "orador": "Eber López de Tona",
+        "cargo": "legislador",
+        "sobre": "El accidente y la fuga",
+        "postura": "en contra",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Rechazó las acusaciones de fuga y daños.",
+        "proyecto": "",
+        "id": "diputados:lopez letona"
+      },
+      {
+        "orador": "Cipriani",
+        "cargo": "legislador",
+        "sobre": "La conducta del diputado",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó que el diputado desviara la atención.",
+        "proyecto": "",
+        "id": "diputados:cipriani thorne"
+      },
+      {
+        "orador": "Fabián Alvarado",
+        "cargo": "invitado",
+        "sobre": "La fuga del diputado",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Informó que el diputado se fugó de la intervención.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Manuel Pérez Fernández",
+        "cargo": "invitado",
+        "sobre": "La colisión del vehículo",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Informó sobre la colisión del vehículo policial.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Alexis Buitrón Quispe",
+        "cargo": "invitado",
+        "sobre": "Los daños al patrullero",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Informó sobre los daños al patrullero.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Jimmy Gálvez Solorti",
+        "cargo": "invitado",
+        "sobre": "La persecución policial",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Comentó la persecución del vehículo del diputado.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Erwin Calvayortis",
+        "cargo": "invitado",
+        "sobre": "El estado de ebriedad",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Informó que el diputado estaba ebrio.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Eber López de Tona",
+        "cargo": "legislador",
+        "sobre": "Las declaraciones de los testigos",
+        "postura": "en contra",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Denunció contradicciones en los testimonios recibidos.",
+        "proyecto": "",
+        "id": "diputados:lopez letona"
+      },
+      {
+        "orador": "Edwin",
+        "cargo": "legislador",
+        "sobre": "Su conducta tras conducir ebrio",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Defendió su conducta y negó haber huido de la autoridad.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Presidente",
+        "cargo": "legislador",
+        "sobre": "La presunta fuga del diputado",
+        "postura": "pregunta",
+        "tema": "Política y control político",
+        "dijo": "Preguntó por la posible fuga del diputado tras el accidente.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Edwin",
+        "cargo": "legislador",
+        "sobre": "El retiro del lugar del accidente",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Explicó que se retiró del lugar por la congestión.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Riera",
+        "cargo": "invitado",
+        "sobre": "El enfoque ético de la sesión",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Aclaró que la reunión debe tratar sobre el comportamiento ético.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Edwin",
+        "cargo": "legislador",
+        "sobre": "Su arrepentimiento y pedido de perdón",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Pidió perdón al país y a su región Cusco.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Riera",
+        "cargo": "invitado",
+        "sobre": "La determinación de la sanción",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso aplicar la proporcionalidad al momento de sancionar.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Cipriani",
+        "cargo": "legislador",
+        "sobre": "El debate sobre la conducta ética",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó que el debate se desvíe del hecho ético.",
+        "proyecto": "",
+        "id": "diputados:cipriani thorne"
+      },
+      {
+        "orador": "Presidente",
+        "cargo": "legislador",
+        "sobre": "La conclusión de la sesión",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Informó que se remitirá el informe final para votar.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=FYbeZoHrZX0"
+  },
+  "ZanKdKZxfOw": {
+    "fecha": "2026-12-17",
+    "organo": "Pleno de la Asamblea",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Inés Alarcón",
+        "cargo": "legislador",
+        "sobre": "Ley de Personal de las FF.AA.",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Defendió la reforma para la carrera militar.",
+        "proyecto": "Ley de Personal y Disciplina de las Fuerzas Armadas",
+        "id": "EC:alarcon bueno"
+      },
+      {
+        "orador": "Rosa Torres",
+        "cargo": "legislador",
+        "sobre": "Reformas al COIP",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Respaldó las reformas al COIP para combatir la impunidad.",
+        "proyecto": "Reforma al COIP",
+        "id": "EC:torres cadena"
+      },
+      {
+        "orador": "Andrés Castillo",
+        "cargo": "legislador",
+        "sobre": "Ley de Personal de las FF.AA.",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Comentó la mejora en el retiro militar.",
+        "proyecto": "Ley de Personal y Disciplina de las Fuerzas Armadas",
+        "id": "EC:castillo maldonado"
+      },
+      {
+        "orador": "Isac Solano",
+        "cargo": "legislador",
+        "sobre": "Proyecto contra la impunidad",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Respaldó el proyecto pero pidió investigaciones más sólidas.",
+        "proyecto": "Reforma al COIP",
+        "id": "EC:solano calle"
+      },
+      {
+        "orador": "Paola Cabezas",
+        "cargo": "legislador",
+        "sobre": "Reforma al COIP",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Cuestionó la ampliación del poder punitivo en el COIP.",
+        "proyecto": "Reforma al COIP",
+        "id": "EC:cabezas castillo"
+      },
+      {
+        "orador": "Mario Sambran",
+        "cargo": "legislador",
+        "sobre": "Reforma contra el abigeato",
+        "postura": "a favor",
+        "tema": "Agricultura",
+        "dijo": "Respaldó la protección para el sector ganadero.",
+        "proyecto": "Reforma al COIP",
+        "id": "EC:zambrano vera"
+      },
+      {
+        "orador": "Adrián Castro",
+        "cargo": "legislador",
+        "sobre": "Tipificación de nuevos delitos",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Respaldó la tipificación del exhibicionismo sexual.",
+        "proyecto": "Reforma al COIP",
+        "id": "EC:castro piedra"
+      },
+      {
+        "orador": "Inés Alarcón",
+        "cargo": "legislador",
+        "sobre": "Reformas al COIP",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Respaldó el trabajo de la Comisión de Justicia.",
+        "proyecto": "Reforma al COIP",
+        "id": "EC:alarcon bueno"
+      },
+      {
+        "orador": "Inés Alarcón",
+        "cargo": "legislador",
+        "sobre": "Reforma contra la piratería y manipulación deportiva",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Defendió las reformas del COIP contra la piratería y la manipulación deportiva.",
+        "proyecto": "COIP",
+        "id": "EC:alarcon bueno"
+      },
+      {
+        "orador": "Asca Pagaracho",
+        "cargo": "legislador",
+        "sobre": "Reforma contra la minería ilegal",
+        "postura": "a favor",
+        "tema": "Minería",
+        "dijo": "Respaldó la reforma del COIP contra la minería ilegal en Napo.",
+        "proyecto": "COIP",
+        "id": null
+      },
+      {
+        "orador": "Molina",
+        "cargo": "legislador",
+        "sobre": "Reforma contra la extorsión y corrupción",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Respaldó la reforma del COIP contra la extorsión y la corrupción.",
+        "proyecto": "COIP",
+        "id": null
+      },
+      {
+        "orador": "Antonio Iveserra",
+        "cargo": "legislador",
+        "sobre": "Reforma contra el abigeato",
+        "postura": "a favor",
+        "tema": "Agricultura",
+        "dijo": "Defendió la reforma del COIP para proteger al sector ganadero.",
+        "proyecto": "COIP",
+        "id": null
+      },
+      {
+        "orador": "Javier Ordoñes",
+        "cargo": "legislador",
+        "sobre": "Reforma contra apuestas y protección policial",
+        "postura": "a favor",
+        "tema": "Deporte",
+        "dijo": "Apoyó la reforma del COIP contra el amaño de partidos deportivos.",
+        "proyecto": "COIP",
+        "id": "EC:ordonez fuentes"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=ZanKdKZxfOw"
+  },
+  "fb_2186959009357922": {
+    "fecha": "2026-12-16",
+    "organo": "Comisión de Régimen Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Jaime Andrés Villacreses Valle",
+        "cargo": "invitado",
+        "sobre": "Reforma a la Ley de Contratación Pública",
+        "postura": "con observaciones",
+        "tema": "Trabajo",
+        "dijo": "Sugirió archivar el proyecto por ser innecesario ante reformas vigentes.",
+        "proyecto": "Ley de Contratación Pública",
+        "id": null
+      },
+      {
+        "orador": "Chísima",
+        "cargo": "legislador",
+        "sobre": "Unificación de proyectos de ley",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Presentó una moción para aprobar la resolución planteada.",
+        "proyecto": "Resolución 017",
+        "id": null
+      },
+      {
+        "orador": "Alman",
+        "cargo": "legislador",
+        "sobre": "Unificación del Código Monetario y Financiero",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Expresó acuerdo con la unificación pero advirtió posibles retrasos.",
+        "proyecto": "Código Monetario y Financiero",
+        "id": "EC:aleman marmol"
+      },
+      {
+        "orador": "Carlos Estevan Millacres Salazar",
+        "cargo": "legislador",
+        "sobre": "Aprobación de la resolución de unificación",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Respaldó la moción para aprobar la resolución presentada.",
+        "proyecto": "Resolución 017",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=2186959009357922"
   }
 }
