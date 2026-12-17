@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_1874788896848368",
   "fb_1020012634445195",
   "fb_1819599545719510",
   "l-2b95G29Zw",
@@ -299,17 +298,10 @@
   "_nSAqI4eTEI",
   "fb_1042217512264415",
   "fb_1704072421626035",
-  "FYbeZoHrZX0"
+  "FYbeZoHrZX0",
+  "ZanKdKZxfOw"
  ],
  "sesiones": [
-  {
-   "id": "fb_1874788896848368",
-   "titulo": "Sesión Nro. 142 de la Comisión Especializada Permanente de Justicia y Estructura del Estado.",
-   "tipo": "Comision: Justicia (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=1874788896848368",
-   "visto_at": "2026-10-21T17:01:37Z"
-  },
   {
    "id": "fb_1020012634445195",
    "titulo": "Sesión Nº127",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=FYbeZoHrZX0",
    "visto_at": "2026-12-17T14:01:51Z"
+  },
+  {
+   "id": "ZanKdKZxfOw",
+   "titulo": "Continuación de la Sesión No. 142-AN-2025-2029 del pleno de la Asamblea Nacional",
+   "tipo": "Pleno: Asamblea Nacional (EC)",
+   "pais": "EC",
+   "url": "https://www.youtube.com/watch?v=ZanKdKZxfOw",
+   "visto_at": "2026-12-17T15:11:27Z"
   }
  ],
  "avisado": {
