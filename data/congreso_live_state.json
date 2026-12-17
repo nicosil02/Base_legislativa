@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_1874572143904977",
   "da-jbzlI3f4",
   "fb_1764340731931385",
   "fb_1446626054070945",
@@ -299,17 +298,10 @@
   "ZanKdKZxfOw",
   "fb_3446995225483629",
   "fb_1485983273153002",
-  "fb_1915249823245428"
+  "fb_1915249823245428",
+  "fb_2075552373116058"
  ],
  "sesiones": [
-  {
-   "id": "fb_1874572143904977",
-   "titulo": "Sesión Nº128",
-   "tipo": "Comision: Transparencia y Participación Ciudadana (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=1874572143904977",
-   "visto_at": "2026-10-21T18:23:51Z"
-  },
   {
    "id": "da-jbzlI3f4",
    "titulo": "🔴EN VIVO: Comisión de Economía, Banca, Finanzas e Inteligencia Financiera (Diputados) | 21/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1915249823245428",
    "visto_at": "2026-12-17T21:15:57Z"
+  },
+  {
+   "id": "fb_2075552373116058",
+   "titulo": "Sesión Nro. 213-2025-2027 Comisión de Desarrollo Económico, Productivo y la Microempresa",
+   "tipo": "Comision: Desarrollo Económico (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=2075552373116058",
+   "visto_at": "2026-12-17T23:13:38Z"
   }
  ],
  "avisado": {
