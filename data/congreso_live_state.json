@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_1020012634445195",
   "fb_1819599545719510",
   "l-2b95G29Zw",
   "fb_1874572143904977",
@@ -299,17 +298,10 @@
   "fb_1042217512264415",
   "fb_1704072421626035",
   "FYbeZoHrZX0",
-  "ZanKdKZxfOw"
+  "ZanKdKZxfOw",
+  "fb_3446995225483629"
  ],
  "sesiones": [
-  {
-   "id": "fb_1020012634445195",
-   "titulo": "Sesión Nº127",
-   "tipo": "Comision: Transparencia y Participación Ciudadana (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=1020012634445195",
-   "visto_at": "2026-10-21T17:13:17Z"
-  },
   {
    "id": "fb_1819599545719510",
    "titulo": "Sesión No. 130-2025-2027 de la Comisión de Soberanía Alimentaria y Desarrollo del Sector Agropecuario y Pesquero",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.youtube.com/watch?v=ZanKdKZxfOw",
    "visto_at": "2026-12-17T15:11:27Z"
+  },
+  {
+   "id": "fb_3446995225483629",
+   "titulo": "SESIÓN Nro. 163 CEPPINNA-2025-2027",
+   "tipo": "Comision: Niñez y Adolescencia (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=3446995225483629",
+   "visto_at": "2026-12-17T19:33:31Z"
   }
  ],
  "avisado": {
