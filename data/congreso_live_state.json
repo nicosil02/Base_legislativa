@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "l-2b95G29Zw",
   "fb_1874572143904977",
   "da-jbzlI3f4",
   "fb_1764340731931385",
@@ -299,17 +298,10 @@
   "FYbeZoHrZX0",
   "ZanKdKZxfOw",
   "fb_3446995225483629",
-  "fb_1485983273153002"
+  "fb_1485983273153002",
+  "fb_1915249823245428"
  ],
  "sesiones": [
-  {
-   "id": "l-2b95G29Zw",
-   "titulo": "🔴EN VIVO: Comisión de Economía, Banca, Finanzas e Inteligencia Financiera (Diputados) | 21/10/2026",
-   "tipo": "Comision: Economia",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=l-2b95G29Zw",
-   "visto_at": "2026-10-21T18:18:06Z"
-  },
   {
    "id": "fb_1874572143904977",
    "titulo": "Sesión Nº128",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1485983273153002",
    "visto_at": "2026-12-17T20:38:49Z"
+  },
+  {
+   "id": "fb_1915249823245428",
+   "titulo": "SESIÓN Nro. 212-2025-2027 Comisión Especializada Permanente de Desarrollo Económico, Productivo y la Microempresa.",
+   "tipo": "Comision: Desarrollo Económico (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1915249823245428",
+   "visto_at": "2026-12-17T21:15:57Z"
   }
  ],
  "avisado": {
