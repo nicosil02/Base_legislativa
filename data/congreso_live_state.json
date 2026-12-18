@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "7xb1vH1EPfQ",
   "7hbNGfyiJJw",
   "LLkxXj_QJyw",
   "fb_959796786743679",
@@ -299,17 +298,10 @@
   "fb_2075552373116058",
   "fb_4967231470170712",
   "fb_1148482884698730",
-  "KObohTwqnP0"
+  "KObohTwqnP0",
+  "fb_2095658294469564"
  ],
  "sesiones": [
-  {
-   "id": "7xb1vH1EPfQ",
-   "titulo": "🔴EN VIVO: Sesión de la Comisión de Trabajo y Seguridad Social de la Cámara de Diputados | 21/10/2026",
-   "tipo": "Comision: Trabajo",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=7xb1vH1EPfQ",
-   "visto_at": "2026-10-21T20:01:59Z"
-  },
   {
    "id": "7hbNGfyiJJw",
    "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República l 21/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=KObohTwqnP0",
    "visto_at": "2026-12-18T17:04:15Z"
+  },
+  {
+   "id": "fb_2095658294469564",
+   "titulo": "Sesión Nro. 215-2025-2027 Comisión de Desarrollo Económico, Productivo y la Microempresa",
+   "tipo": "Comision: Desarrollo Económico (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=2095658294469564",
+   "visto_at": "2026-12-18T17:14:42Z"
   }
  ],
  "avisado": {
