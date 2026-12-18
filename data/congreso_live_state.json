@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "7hbNGfyiJJw",
   "LLkxXj_QJyw",
   "fb_959796786743679",
   "1GkSZl09wVw",
@@ -299,17 +298,10 @@
   "fb_4967231470170712",
   "fb_1148482884698730",
   "KObohTwqnP0",
-  "fb_2095658294469564"
+  "fb_2095658294469564",
+  "fb_3343489115849970"
  ],
  "sesiones": [
-  {
-   "id": "7hbNGfyiJJw",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República l 21/10/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=7hbNGfyiJJw",
-   "visto_at": "2026-10-21T20:08:24Z"
-  },
   {
    "id": "LLkxXj_QJyw",
    "titulo": "🔴EN VIVO: Comisión de Educación, Cultura y Deporte 21/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=2095658294469564",
    "visto_at": "2026-12-18T17:14:42Z"
+  },
+  {
+   "id": "fb_3343489115849970",
+   "titulo": "Sesión No. 102-CEPDTSS-2025-2027",
+   "tipo": "Comision: Derecho al Trabajo (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=3343489115849970",
+   "visto_at": "2026-12-18T18:15:08Z"
   }
  ],
  "avisado": {
