@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "da-jbzlI3f4",
   "fb_1764340731931385",
   "fb_1446626054070945",
   "7xb1vH1EPfQ",
@@ -299,17 +298,10 @@
   "fb_3446995225483629",
   "fb_1485983273153002",
   "fb_1915249823245428",
-  "fb_2075552373116058"
+  "fb_2075552373116058",
+  "fb_4967231470170712"
  ],
  "sesiones": [
-  {
-   "id": "da-jbzlI3f4",
-   "titulo": "🔴EN VIVO: Comisión de Economía, Banca, Finanzas e Inteligencia Financiera (Diputados) | 21/10/2026",
-   "tipo": "Comision: Economia",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=da-jbzlI3f4",
-   "visto_at": "2026-10-21T18:39:45Z"
-  },
   {
    "id": "fb_1764340731931385",
    "titulo": "SESIÓN Nro. 153 CEPPINNA-2025-2027",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=2075552373116058",
    "visto_at": "2026-12-17T23:13:38Z"
+  },
+  {
+   "id": "fb_4967231470170712",
+   "titulo": "Sesión Nro. 214-2025-2027 Comisión de Desarrollo Económico, Productivo y la Microempresa.",
+   "tipo": "Comision: Desarrollo Económico (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=4967231470170712",
+   "visto_at": "2026-12-18T15:04:03Z"
   }
  ],
  "avisado": {
