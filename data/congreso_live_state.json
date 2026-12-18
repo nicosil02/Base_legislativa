@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_1764340731931385",
   "fb_1446626054070945",
   "7xb1vH1EPfQ",
   "7hbNGfyiJJw",
@@ -299,17 +298,10 @@
   "fb_1485983273153002",
   "fb_1915249823245428",
   "fb_2075552373116058",
-  "fb_4967231470170712"
+  "fb_4967231470170712",
+  "fb_1148482884698730"
  ],
  "sesiones": [
-  {
-   "id": "fb_1764340731931385",
-   "titulo": "SESIÓN Nro. 153 CEPPINNA-2025-2027",
-   "tipo": "Comision: Niñez y Adolescencia (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=1764340731931385",
-   "visto_at": "2026-10-21T19:10:57Z"
-  },
   {
    "id": "fb_1446626054070945",
    "titulo": "SESIÓN Nro. 175–CEPDSD–2025-2027",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=4967231470170712",
    "visto_at": "2026-12-18T15:04:03Z"
+  },
+  {
+   "id": "fb_1148482884698730",
+   "titulo": "Sesión Nro. 153 de la Comisión Especializada Permanente de Justicia y Estructura del Estado.  - MODALIDAD VIRTUAL",
+   "tipo": "Comision: Justicia (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1148482884698730",
+   "visto_at": "2026-12-18T16:16:53Z"
   }
  ],
  "avisado": {
