@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_1446626054070945",
   "7xb1vH1EPfQ",
   "7hbNGfyiJJw",
   "LLkxXj_QJyw",
@@ -299,17 +298,10 @@
   "fb_1915249823245428",
   "fb_2075552373116058",
   "fb_4967231470170712",
-  "fb_1148482884698730"
+  "fb_1148482884698730",
+  "KObohTwqnP0"
  ],
  "sesiones": [
-  {
-   "id": "fb_1446626054070945",
-   "titulo": "SESIÓN Nro. 175–CEPDSD–2025-2027",
-   "tipo": "Comision: Derecho a la Salud (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=1446626054070945",
-   "visto_at": "2026-10-21T19:26:08Z"
-  },
   {
    "id": "7xb1vH1EPfQ",
    "titulo": "🔴EN VIVO: Sesión de la Comisión de Trabajo y Seguridad Social de la Cámara de Diputados | 21/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1148482884698730",
    "visto_at": "2026-12-18T16:16:53Z"
+  },
+  {
+   "id": "KObohTwqnP0",
+   "titulo": "🔴EN VIVO: Sesión de la Comisión de Ética Parlamentaria de la Cámara de Diputados | 18/12/2026",
+   "tipo": "Comision: Etica Parlamentaria",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=KObohTwqnP0",
+   "visto_at": "2026-12-18T17:04:15Z"
   }
  ],
  "avisado": {
