@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "LLkxXj_QJyw",
   "fb_959796786743679",
   "1GkSZl09wVw",
   "xcDBBOyQSpI",
@@ -299,17 +298,10 @@
   "fb_1148482884698730",
   "KObohTwqnP0",
   "fb_2095658294469564",
-  "fb_3343489115849970"
+  "fb_3343489115849970",
+  "fb_1769108447520841"
  ],
  "sesiones": [
-  {
-   "id": "LLkxXj_QJyw",
-   "titulo": "🔴EN VIVO: Comisión de Educación, Cultura y Deporte 21/10/2026",
-   "tipo": "Comision: Cultura",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=LLkxXj_QJyw",
-   "visto_at": "2026-10-21T20:10:52Z"
-  },
   {
    "id": "fb_959796786743679",
    "titulo": "Sesión Nro. 114-CGADCOT-2025-2027",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=3343489115849970",
    "visto_at": "2026-12-18T18:15:08Z"
+  },
+  {
+   "id": "fb_1769108447520841",
+   "titulo": "Sesión No. 103-CEPDTSS-2025-2027",
+   "tipo": "Comision: Derecho al Trabajo (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1769108447520841",
+   "visto_at": "2026-12-18T20:13:31Z"
   }
  ],
  "avisado": {
