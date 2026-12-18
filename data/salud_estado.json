@@ -1,11 +1,9 @@
 {
-  "falla:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): fallo 2 veces seguidas (https://github.com/nicosil02/Base_legislativa/actions/runs/50172603610)",
-  "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "Posturas de congresistas (Gemma): corte por tiempo o error; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/50198829016)",
-  "paso:Posturas de congresistas (Gemma):resumir corto; la proxima corrida sigue": "Posturas de congresistas (Gemma): resumir corto; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/50198829016)",
+  "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "Posturas de congresistas (Gemma): corte por tiempo o error; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/50299499975)",
+  "paso:Posturas de congresistas (Gemma):resumir corto; la proxima corrida sigue": "Posturas de congresistas (Gemma): resumir corto; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/50299499975)",
   "_desde": {
-    "falla:Quien habla (transcripciones por turnos)": "17/12",
     "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "15/12",
     "paso:Posturas de congresistas (Gemma):resumir corto; la proxima corrida sigue": "17/12"
   },
-  "_recordado": "2026-12-17"
+  "_recordado": "2026-12-18"
 }
