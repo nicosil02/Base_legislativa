@@ -16101,5 +16101,322 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=1915249823245428"
+  },
+  "fb_4967231470170712": {
+    "fecha": "2026-12-18",
+    "organo": "Comisión de Desarrollo Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Gustavo Camacho Davila",
+        "cargo": "ministro o autoridad",
+        "sobre": "Proyecto de alivio financiero para damnificados",
+        "postura": "con observaciones",
+        "tema": "Banca",
+        "dijo": "Pidió precisiones sobre los seguros en el proyecto de alivio financiero.",
+        "proyecto": "Ley de alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Marco Naranjo Chiriboga",
+        "cargo": "invitado",
+        "sobre": "Alivio financiero y sostenibilidad de pensiones",
+        "postura": "a favor",
+        "tema": "Pensiones",
+        "dijo": "Apoyó el proyecto de alivio financiero y propuso fondos para el BIESS.",
+        "proyecto": "Ley de alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Alejandro Mite Vivar",
+        "cargo": "invitado",
+        "sobre": "Proyecto de alivio financiero para damnificados",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Respaldó el proyecto de alivio financiero para los afectados por el Niño.",
+        "proyecto": "Ley de alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Edwin Salazar Brito",
+        "cargo": "invitado",
+        "sobre": "Proyecto de alivio financiero para trabajadores",
+        "postura": "a favor",
+        "tema": "Trabajo",
+        "dijo": "Apoyó el proyecto de alivio financiero para proteger a los trabajadores.",
+        "proyecto": "Ley de alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Edwin Salazar Brito",
+        "cargo": "invitado",
+        "sobre": "Aporte de décimos para el IESS",
+        "postura": "a favor",
+        "tema": "Pensiones",
+        "dijo": "Respaldó el proyecto de ley para proteger las pensiones.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Richard Parra Gapendoza",
+        "cargo": "invitado",
+        "sobre": "Alivio financiero y aporte de décimos",
+        "postura": "con observaciones",
+        "tema": "Pensiones",
+        "dijo": "Respaldó la ley pero pidió moratorias para casos especiales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Diego Franco",
+        "cargo": "legislador",
+        "sobre": "Reporte de cuotas en alivio financiero",
+        "postura": "pregunta",
+        "tema": "Banca",
+        "dijo": "Preguntó sobre el impacto en el historial crediticio.",
+        "proyecto": "",
+        "id": "EC:franco hanze"
+      },
+      {
+        "orador": "Gustavo Camacho",
+        "cargo": "ministro o autoridad",
+        "sobre": "Mecanismo de alivio financiero",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Explicó la diferencia entre cuotas vencidas y por vencer.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Alex Bonang",
+        "cargo": "legislador",
+        "sobre": "Naturaleza política del proyecto de ley",
+        "postura": "a favor",
+        "tema": "Pensiones",
+        "dijo": "Defendió el proyecto de ley frente a la politización.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Diego Salas",
+        "cargo": "legislador",
+        "sobre": "Regulación de seguros para diferimientos",
+        "postura": "pregunta",
+        "tema": "Seguros",
+        "dijo": "Consultó sobre la regulación de seguros para diferimientos.",
+        "proyecto": "",
+        "id": "EC:salas barriga"
+      },
+      {
+        "orador": "Diego Salas",
+        "cargo": "legislador",
+        "sobre": "Impacto financiero del diferimiento",
+        "postura": "pregunta",
+        "tema": "Pensiones",
+        "dijo": "Preguntó sobre el impacto del diferimiento en el IESS.",
+        "proyecto": "",
+        "id": "EC:salas barriga"
+      },
+      {
+        "orador": "Marco Naranjo",
+        "cargo": "invitado",
+        "sobre": "Manejo de seguros y fondos del IESS",
+        "postura": "comenta",
+        "tema": "Pensiones",
+        "dijo": "Informó sobre la seguridad de los fondos del IESS.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Alejandro Mite",
+        "cargo": "invitado",
+        "sobre": "Alivio financiero para jubilados",
+        "postura": "comenta",
+        "tema": "Pensiones",
+        "dijo": "Manifestó la necesidad de apoyar a los jubilados damnificados.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Jimmy Blasio",
+        "cargo": "legislador",
+        "sobre": "Respaldo al aporte de décimos",
+        "postura": "pregunta",
+        "tema": "Pensiones",
+        "dijo": "Preguntó por el respaldo de trabajadores al aporte.",
+        "proyecto": "",
+        "id": "EC:blacio ochoa"
+      },
+      {
+        "orador": "Edwin Salazar Brito",
+        "cargo": "invitado",
+        "sobre": "Administración y transparencia del IESS",
+        "postura": "a favor",
+        "tema": "Pensiones",
+        "dijo": "Pidió una administración ejemplar para el Seguro Social.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Mabel Méndez",
+        "cargo": "legislador",
+        "sobre": "Protección de la calificación crediticia",
+        "postura": "pregunta",
+        "tema": "Banca",
+        "dijo": "Consultó sobre mecanismos para proteger la calificación crediticia.",
+        "proyecto": "",
+        "id": "EC:mendez rojas"
+      },
+      {
+        "orador": "Marco Naranjo",
+        "cargo": "invitado",
+        "sobre": "Participación de la academia en el debate",
+        "postura": "comenta",
+        "tema": "Pensiones",
+        "dijo": "Destacó la importancia de la participación de la academia.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Manuel Tapu",
+        "cargo": "legislador",
+        "sobre": "Continuidad de décimos para jubilados",
+        "postura": "pregunta",
+        "tema": "Pensiones",
+        "dijo": "Preguntó sobre el pago de décimos a jubilados.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Richard Parra Gapendoza",
+        "cargo": "invitado",
+        "sobre": "Garantías en el uso de recursos",
+        "postura": "con observaciones",
+        "tema": "Pensiones",
+        "dijo": "Pidió garantías para que los recursos no se desvíen.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Gustavo Camacho",
+        "cargo": "ministro o autoridad",
+        "sobre": "Respaldo al proyecto de ley",
+        "postura": "a favor",
+        "tema": "Seguros",
+        "dijo": "Reiteró su respaldo total al proyecto de ley presidencial.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Gustavo Camacho",
+        "cargo": "ministro o autoridad",
+        "sobre": "Seguros en operaciones de crédito",
+        "postura": "a favor",
+        "tema": "Seguros",
+        "dijo": "Respaldó el proyecto de ley enviado por el presidente de la República.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=4967231470170712"
+  },
+  "fb_1148482884698730": {
+    "fecha": "2026-12-18",
+    "organo": "Comisión de Justicia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Kevin Fernando Gallardo Ruiz",
+        "cargo": "legislador",
+        "sobre": "fiscalización de selección de jueces en Chimborazo",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso fiscalizar la selección de jueces en la provincia de Chimborazo.",
+        "proyecto": "",
+        "id": "EC:gallardo ruiz"
+      },
+      {
+        "orador": "Ferdinand Arturo Álvarez Zambrano",
+        "cargo": "legislador",
+        "sobre": "reforma al Código Orgánico General de Procesos",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Defendió la reforma para agilizar la citación mediante medios electrónicos.",
+        "proyecto": "reforma al COGEP",
+        "id": "EC:alvarez zambrano"
+      },
+      {
+        "orador": "Rosa Legria Torres Cadena",
+        "cargo": "legislador",
+        "sobre": "reforma al Código Orgánico General de Procesos",
+        "postura": "a favor",
+        "tema": "Justicia",
+        "dijo": "Respaldó la propuesta de reforma presentada por el asambleísta Álvarez.",
+        "proyecto": "reforma al COGEP",
+        "id": "EC:torres cadena"
+      },
+      {
+        "orador": "Yosebe Jaramillo",
+        "cargo": "legislador",
+        "sobre": "unificación de proyectos de reforma al COGEP",
+        "postura": "propone",
+        "tema": "Justicia",
+        "dijo": "Propuso unificar los proyectos de reforma al Código Orgánico General de Procesos.",
+        "proyecto": "reforma al COGEP",
+        "id": "EC:jaramillo rodriguez"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1148482884698730"
+  },
+  "fb_1769108447520841": {
+    "fecha": "2026-12-18",
+    "organo": "Comisión de Derecho al Trabajo",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Juan Javier Silva Cabrera",
+        "cargo": "ministro o autoridad",
+        "sobre": "Aumento del aporte patronal",
+        "postura": "a favor",
+        "tema": "Pensiones",
+        "dijo": "Informó el aval para aumentar el aporte patronal.",
+        "proyecto": "Proyecto de ley de seguridad social de la Policía Nacional",
+        "id": null
+      },
+      {
+        "orador": "Santiago Garcés",
+        "cargo": "invitado",
+        "sobre": "Aprobación de estudios actuariales",
+        "postura": "a favor",
+        "tema": "Seguros",
+        "dijo": "Ratificó la solidez técnica de los estudios de seguros.",
+        "proyecto": "Proyecto de ley de seguridad social de la Policía Nacional",
+        "id": null
+      },
+      {
+        "orador": "Marcos Alvarado",
+        "cargo": "legislador",
+        "sobre": "Proyecto de ley de seguridad social",
+        "postura": "en contra",
+        "tema": "Pensiones",
+        "dijo": "Cuestionó la falta de estudios financieros actualizados para la ley.",
+        "proyecto": "Proyecto de ley de seguridad social de la Policía Nacional",
+        "id": "EC:alvarado espinel"
+      },
+      {
+        "orador": "Santiago Garcés",
+        "cargo": "invitado",
+        "sobre": "Vigencia de estudios actuales",
+        "postura": "a favor",
+        "tema": "Seguros",
+        "dijo": "Confirmó que los estudios actuales siguen siendo vigentes.",
+        "proyecto": "Proyecto de ley de seguridad social de la Policía Nacional",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1769108447520841"
   }
 }
