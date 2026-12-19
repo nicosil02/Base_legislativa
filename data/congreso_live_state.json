@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_959796786743679",
   "1GkSZl09wVw",
   "xcDBBOyQSpI",
   "ubmnWklg9n4",
@@ -299,17 +298,10 @@
   "KObohTwqnP0",
   "fb_2095658294469564",
   "fb_3343489115849970",
-  "fb_1769108447520841"
+  "fb_1769108447520841",
+  "fb_1836065577696676"
  ],
  "sesiones": [
-  {
-   "id": "fb_959796786743679",
-   "titulo": "Sesión Nro. 114-CGADCOT-2025-2027",
-   "tipo": "Comision: Gobiernos Autónomos (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=959796786743679",
-   "visto_at": "2026-10-21T20:15:26Z"
-  },
   {
    "id": "1GkSZl09wVw",
    "titulo": "🔴EN VIVO: Sesión del Pleno del Senado de la República | 21 DE OCTUBRE DEL 2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1769108447520841",
    "visto_at": "2026-12-18T20:13:31Z"
+  },
+  {
+   "id": "fb_1836065577696676",
+   "titulo": "Sesión Nro. 104-CEPDTSS-2025-2027",
+   "tipo": "Comision: Derecho al Trabajo (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1836065577696676",
+   "visto_at": "2026-12-19T14:52:31Z"
   }
  ],
  "avisado": {
