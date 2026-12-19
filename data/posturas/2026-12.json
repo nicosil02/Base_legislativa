@@ -16418,5 +16418,223 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=1769108447520841"
+  },
+  "fb_2095658294469564": {
+    "fecha": "2026-12-18",
+    "organo": "Comisión de Desarrollo Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Javier Arsentales",
+        "cargo": "ministro o autoridad",
+        "sobre": "Inclusión de sectores pesquero y acuícola",
+        "postura": "propone",
+        "tema": "Pesca",
+        "dijo": "Propuso incluir los sectores pesquero y acuícola en la ley.",
+        "proyecto": "Proyecto de alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Carmen Corral-Ponce",
+        "cargo": "invitado",
+        "sobre": "Financiamiento de la seguridad social",
+        "postura": "con observaciones",
+        "tema": "Pensiones",
+        "dijo": "Sugirió que el diferimiento sea solo para aportes patronales.",
+        "proyecto": "Proyecto de alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Maricela Benítez-Lor",
+        "cargo": "ministro o autoridad",
+        "sobre": "Ejes de alivio financiero",
+        "postura": "propone",
+        "tema": "Banca",
+        "dijo": "Propuso tres ejes de alivio financiero para los sectores.",
+        "proyecto": "Proyecto de alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Jorge Moncayo",
+        "cargo": "invitado",
+        "sobre": "Sostenibilidad del fondo de pensiones",
+        "postura": "a favor",
+        "tema": "Pensiones",
+        "dijo": "Respaldó la medida de financiamiento para las pensiones.",
+        "proyecto": "Proyecto de alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Rosario Muñoz",
+        "cargo": "invitado",
+        "sobre": "Reforma integral de la seguridad social",
+        "postura": "propone",
+        "tema": "Pensiones",
+        "dijo": "Pidió una reforma integral y diálogo en la seguridad social.",
+        "proyecto": "Proyecto de alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Diego Salas",
+        "cargo": "legislador",
+        "sobre": "Registro de productores y operatividad financiera",
+        "postura": "pregunta",
+        "tema": "Pesca",
+        "dijo": "Preguntó sobre el registro de los productores afectados.",
+        "proyecto": "Proyecto de alivio financiero",
+        "id": "EC:salas barriga"
+      },
+      {
+        "orador": "Maricela Benítez",
+        "cargo": "ministro o autoridad",
+        "sobre": "Alcance de la banca de segundo piso",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Aclaró que el alivio aplica a banca de primer piso.",
+        "proyecto": "Proyecto de alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Javier Arsentales",
+        "cargo": "ministro o autoridad",
+        "sobre": "Apoyo para sectores afectados por clima",
+        "postura": "comenta",
+        "tema": "Pesca",
+        "dijo": "Informó sobre la gestión de ayudas para los sectores.",
+        "proyecto": "Proyecto de alivio financiero",
+        "id": null
+      },
+      {
+        "orador": "Javier Arsentales",
+        "cargo": "legislador",
+        "sobre": "Registro de productores acuícolas y pescadores",
+        "postura": "pregunta",
+        "tema": "Pesca",
+        "dijo": "Preguntó cuántos productores cuentan con registro actualizado.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Delegado del Viceministerio",
+        "cargo": "ministro o autoridad",
+        "sobre": "Trámites de regularización del sector pesquero",
+        "postura": "comenta",
+        "tema": "Pesca",
+        "dijo": "Informó sobre los 3.438 acuerdos ministeriales de concesión.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "López",
+        "cargo": "legislador",
+        "sobre": "Alternativas de pago para pequeños negocios",
+        "postura": "pregunta",
+        "tema": "Banca",
+        "dijo": "Preguntó por alternativas de pago para productores afectados.",
+        "proyecto": "",
+        "id": "EC:lopez pico"
+      },
+      {
+        "orador": "Maricela Benítez",
+        "cargo": "invitado",
+        "sobre": "Remisión de intereses y procesos coactivos",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Informó sobre la efectividad de la remisión de intereses.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Mendes",
+        "cargo": "legislador",
+        "sobre": "Alivio financiero para trabajadores pesqueros",
+        "postura": "pregunta",
+        "tema": "Pesca",
+        "dijo": "Pidió información sobre los beneficios para trabajadores pesqueros.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Javier Arsentales",
+        "cargo": "legislador",
+        "sobre": "Garantía de incentivos para pescadores",
+        "postura": "comenta",
+        "tema": "Pesca",
+        "dijo": "Defendió el uso de títulos habilitantes para beneficios.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Jorge Moncayo",
+        "cargo": "invitado",
+        "sobre": "Aportaciones para la liquidez de pensiones",
+        "postura": "a favor",
+        "tema": "Pensiones",
+        "dijo": "Respaldó la medida para mejorar la liquidez de fondos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Juli Lucas",
+        "cargo": "legislador",
+        "sobre": "Registro para acceso a beneficios económicos",
+        "postura": "pregunta",
+        "tema": "Pesca",
+        "dijo": "Preguntó por la importancia del registro ministerial.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Javier Arsentales",
+        "cargo": "legislador",
+        "sobre": "Importancia del registro para productores",
+        "postura": "comenta",
+        "tema": "Pesca",
+        "dijo": "Defendió la utilidad del registro para los productores.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=2095658294469564"
+  },
+  "fb_1468725388212896": {
+    "fecha": "2026-12-15",
+    "organo": "Comisión de Justicia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Daniel Pontón",
+        "cargo": "invitado",
+        "sobre": "Ley de Recuperación Productiva y Territorial",
+        "postura": "con observaciones",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Cuestionó la duplicidad normativa y la gestión de bienes incautados.",
+        "proyecto": "Ley de Recuperación Productiva y Territorial",
+        "id": null
+      },
+      {
+        "orador": "José Carlos Lucero",
+        "cargo": "invitado",
+        "sobre": "uso de redes sociales e inteligencia artificial",
+        "postura": "propone",
+        "tema": "Educación",
+        "dijo": "Pidió mayor educación para manejar la inteligencia artificial y redes sociales.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Diana Romero Zapata",
+        "cargo": "invitado",
+        "sobre": "aplicación de la ley en territorio",
+        "postura": "propone",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Propuso la metodología de las 5Rs para la aplicación territorial.",
+        "proyecto": "Ley de Recuperación Productiva y Territorial",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1468725388212896"
   }
 }
