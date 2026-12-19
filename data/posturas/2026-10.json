@@ -26832,5 +26832,582 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=iyEO8b-JAwQ"
+  },
+  "1Xnv6hHYipQ": {
+    "fecha": "2026-10-15",
+    "organo": "Comisión de Constitución",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Rodrich",
+        "cargo": "legislador",
+        "sobre": "Error tecnológico en la votación",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Cuestionó el uso de errores tecnológicos para ganar votaciones.",
+        "proyecto": "",
+        "id": "senado:rodrich ackerman"
+      },
+      {
+        "orador": "Juárez Gallegos",
+        "cargo": "legislador",
+        "sobre": "Rectificación de la votación",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Pidió la rectificación de la votación aplicando el artículo 91.",
+        "proyecto": "",
+        "id": "senado:juarez gallegos"
+      },
+      {
+        "orador": "Juárez Gallegos",
+        "cargo": "legislador",
+        "sobre": "Dictamen sobre seguridad ciudadana",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Pidió que se permita a otros grupos expresar su posición.",
+        "proyecto": "PL 003-2026-2031-S",
+        "id": "senado:juarez gallegos"
+      },
+      {
+        "orador": "Cahuana",
+        "cargo": "legislador",
+        "sobre": "Reconsideración de la votación",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso realizar una reconsideración de la votación según el reglamento.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Alcorta Suero",
+        "cargo": "legislador",
+        "sobre": "Incorporación de senadores",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Pidió la incorporación inmediata de los senadores titulares.",
+        "proyecto": "",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Lourdes Alcorta",
+        "cargo": "legislador",
+        "sobre": "Actitud de las bancadas",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció la actitud de las bancadas que buscan paralizar la sesión.",
+        "proyecto": "",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Lourdes Alcorta",
+        "cargo": "legislador",
+        "sobre": "Debate sobre seguridad ciudadana",
+        "postura": "en contra",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Denunció la demora en la discusión de temas de seguridad.",
+        "proyecto": "PL 003-2026-2031-S",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Ventura",
+        "cargo": "legislador",
+        "sobre": "Entorpecimiento de funciones",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció actos de entorpecimiento a las funciones del Congreso.",
+        "proyecto": "",
+        "id": "senado:ventura angel"
+      },
+      {
+        "orador": "Moyano",
+        "cargo": "legislador",
+        "sobre": "Rol del Senado",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Denunció los errores cometidos durante la votación del dictamen.",
+        "proyecto": "PL 003-2026-2031-S",
+        "id": "senado:moyano delgado"
+      },
+      {
+        "orador": "Morales Ramírez",
+        "cargo": "legislador",
+        "sobre": "Efectividad del debate",
+        "postura": "pregunta",
+        "tema": "Política y control político",
+        "dijo": "Preguntó si el debate logrará delimitar los hechos para acuerdos.",
+        "proyecto": "",
+        "id": "senado:morales ramirez"
+      },
+      {
+        "orador": "Rodríguez",
+        "cargo": "legislador",
+        "sobre": "obstruccionismo de la izquierda",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció el obstruccionismo de la izquierda radical en el Senado.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Juárez",
+        "cargo": "legislador",
+        "sobre": "votos de Fuerza Popular",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Garantizó la presencia y el voto de su bancada.",
+        "proyecto": "",
+        "id": "senado:juarez gallegos"
+      },
+      {
+        "orador": "Cavana",
+        "cargo": "legislador",
+        "sobre": "reconsideración de la votación",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso solicitar una reconsideración de la votación.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Alcorta",
+        "cargo": "legislador",
+        "sobre": "incorporación de senadores",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Defendió la incorporación de senadores suplentes.",
+        "proyecto": "",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Rodríguez",
+        "cargo": "legislador",
+        "sobre": "uso de tecnicismos",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Criticó el uso de tecnicismos en el debate.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Aguinaga",
+        "cargo": "legislador",
+        "sobre": "debate de temas de fondo",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Defendió la necesidad de debatir temas de fondo.",
+        "proyecto": "",
+        "id": "senado:aguinaga recuenco"
+      },
+      {
+        "orador": "Morales",
+        "cargo": "legislador",
+        "sobre": "adecuación del debate",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Criticó el ambiente coloquial del debate parlamentario.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Juárez",
+        "cargo": "legislador",
+        "sobre": "repetición de la votación",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Solicitó repetir la votación por razones democráticas.",
+        "proyecto": "",
+        "id": "senado:juarez gallegos"
+      },
+      {
+        "orador": "Luque",
+        "cargo": "legislador",
+        "sobre": "procedimiento de reconsideración",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Rechazó la interpretación para repetir la votación.",
+        "proyecto": "",
+        "id": "senado:luque ibarra"
+      },
+      {
+        "orador": "Cabuendán",
+        "cargo": "legislador",
+        "sobre": "debate de la propuesta",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Desmintió que su bancada se opusiera al debate.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Alcorta",
+        "cargo": "legislador",
+        "sobre": "rectificación de la votación",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Sugirió rectificar la votación de forma amistosa.",
+        "proyecto": "",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Cavana",
+        "cargo": "legislador",
+        "sobre": "validez de la votación",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Argumentó que la votación ya había concluido.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Juárez",
+        "cargo": "legislador",
+        "sobre": "rectificación de la votación",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Insistió en rectificar la votación por errores cometidos.",
+        "proyecto": "",
+        "id": "senado:juarez gallegos"
+      },
+      {
+        "orador": "Presidente",
+        "cargo": "legislador",
+        "sobre": "sustento del dictamen",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Sustentó el dictamen sobre seguridad y fenómeno del niño.",
+        "proyecto": "0013-2026-2031-S",
+        "id": null
+      },
+      {
+        "orador": "Rodrich",
+        "cargo": "legislador",
+        "sobre": "la votación del dictamen",
+        "postura": "propone",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Propuso la votación del dictamen tras la exposición técnica.",
+        "proyecto": "",
+        "id": "senado:rodrich ackerman"
+      },
+      {
+        "orador": "Juarez",
+        "cargo": "legislador",
+        "sobre": "la lucha contra la criminalidad",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Defendió el debate sobre la seguridad ciudadana.",
+        "proyecto": "",
+        "id": "senado:juarez gallegos"
+      },
+      {
+        "orador": "Lourdes Alcorza",
+        "cargo": "legislador",
+        "sobre": "la conducta de la oposición",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció la actitud de las bancadas que se retiraron.",
+        "proyecto": "",
+        "id": "senado:alcorta suero"
+      },
+      {
+        "orador": "Ventura",
+        "cargo": "legislador",
+        "sobre": "el entorpecimiento de las funciones",
+        "postura": "en contra",
+        "tema": "Política y control político",
+        "dijo": "Denunció actos que entorpecen las funciones del Congreso.",
+        "proyecto": "",
+        "id": "senado:ventura angel"
+      },
+      {
+        "orador": "Moyano",
+        "cargo": "legislador",
+        "sobre": "el error técnico en la sesión",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Defendió que la situación fue un error técnico.",
+        "proyecto": "",
+        "id": "senado:moyano delgado"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=1Xnv6hHYipQ"
+  },
+  "KqEnB2t2Kts": {
+    "fecha": "2026-10-07",
+    "organo": "Comisión de Justicia",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Jorge Wagner Chavez-Potrina",
+        "cargo": "invitado",
+        "sobre": "Criminalidad organizada y fiscalías",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Informó sobre la criminalidad organizada y las necesidades de las fiscalías.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Jorge Wagner Chavez-Potrina",
+        "cargo": "invitado",
+        "sobre": "Modificaciones a la colaboración eficaz",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Propuso realizar ajustes en la normativa de colaboración eficaz.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Jorge Wagner Chavez-Potrina",
+        "cargo": "invitado",
+        "sobre": "Definición de organización criminal",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Cuestionó las contradicciones normativas en la definición de organización criminal.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Jorge Wagner Chavez-Potrina",
+        "cargo": "invitado",
+        "sobre": "Presencia de abogados en allanamientos",
+        "postura": "en contra",
+        "tema": "Justicia",
+        "dijo": "Rechazó la obligatoriedad de presencia de abogados durante los allanamientos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Chávez Cotrina",
+        "cargo": "invitado",
+        "sobre": "Carga procesal de la Fiscalía",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Informó que la carga de la Fiscalía es del sesenta y nueve por ciento.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Chávez Cotrina",
+        "cargo": "invitado",
+        "sobre": "Fiscalías contra la extorsión",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Detalló la creación de fiscalías especializadas en Trujillo.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Chávez Cotrina",
+        "cargo": "invitado",
+        "sobre": "Extorsión en centros penitenciarios",
+        "postura": "propone",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Propuso limitar el tiempo de comunicación de los internos.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Chávez Cotrina",
+        "cargo": "invitado",
+        "sobre": "Casos de organizaciones criminales",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Explicó el modus operandi de la organización criminal Tren de Aragua.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=KqEnB2t2Kts"
+  },
+  "cFp-ypDtJAA": {
+    "fecha": "2026-10-07",
+    "organo": "Comisión de Constitución",
+    "pais": "PE",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Aldo Bravo Quispe",
+        "cargo": "legislador",
+        "sobre": "Rectificación de la senadora Ruth Luque",
+        "postura": "a favor",
+        "tema": "Política y control político",
+        "dijo": "Saludó la rectificación de la senadora Ruth Luque sobre sus pedidos.",
+        "proyecto": "",
+        "id": "diputados:bravo quispe"
+      },
+      {
+        "orador": "Columbus Murata",
+        "cargo": "legislador",
+        "sobre": "Rectificación de la senadora Ruth Luque",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Respaldo la rectificación para resguardar el debido proceso.",
+        "proyecto": "",
+        "id": "diputados:columbus murata"
+      },
+      {
+        "orador": "Iván Rojas",
+        "cargo": "invitado",
+        "sobre": "Denuncia contra Mirta Vásquez",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Propuso declarar la caducidad de la prerrogativa de Mirta Vásquez.",
+        "proyecto": "0010X114",
+        "id": null
+      },
+      {
+        "orador": "Aldo Bravo Quispe",
+        "cargo": "legislador",
+        "sobre": "Caducidad de la denuncia contra Mirta Vásquez",
+        "postura": "con observaciones",
+        "tema": "Política y control político",
+        "dijo": "Pidió deslindar responsabilidades por la demora en el trámite.",
+        "proyecto": "0010X114",
+        "id": "diputados:bravo quispe"
+      },
+      {
+        "orador": "Aldo Bravo Quispe",
+        "cargo": "legislador",
+        "sobre": "Denuncia contra Elice Navarro",
+        "postura": "comenta",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Exigió celeridad para evitar que los casos caduquen.",
+        "proyecto": "0036-2026",
+        "id": "diputados:bravo quispe"
+      },
+      {
+        "orador": "Duarte Georgina",
+        "cargo": "legislador",
+        "sobre": "Gestión de denuncias constitucionales",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso amonestar a los miembros de la comisión anterior.",
+        "proyecto": "",
+        "id": "diputados:duarte"
+      },
+      {
+        "orador": "Catherine Palomino",
+        "cargo": "legislador",
+        "sobre": "Denuncias constitucionales",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Pidió evitar la persecución política en las denuncias.",
+        "proyecto": "",
+        "id": "diputados:palomino casavilca"
+      },
+      {
+        "orador": "Iván Rojas",
+        "cargo": "invitado",
+        "sobre": "Denuncia contra Gastón Rojer Remillaxa",
+        "postura": "comenta",
+        "tema": "Pensiones",
+        "dijo": "Propuso declarar improcedente la denuncia contra Gastón Rojer.",
+        "proyecto": "00072X723",
+        "id": null
+      },
+      {
+        "orador": "Fernando García Ubi",
+        "cargo": "legislador",
+        "sobre": "Denuncia contra Gastón Rojer Remillaxa",
+        "postura": "comenta",
+        "tema": "Pensiones",
+        "dijo": "Sugirió someter a votación inmediata la improcedencia.",
+        "proyecto": "00072X723",
+        "id": null
+      },
+      {
+        "orador": "Duarte Georgina",
+        "cargo": "legislador",
+        "sobre": "Denuncias contra funcionarios de la ONP",
+        "postura": "propone",
+        "tema": "Pensiones",
+        "dijo": "Solicitó votar las tres improcedencias de forma conjunta.",
+        "proyecto": "",
+        "id": "diputados:duarte"
+      },
+      {
+        "orador": "Columbus Murata",
+        "cargo": "legislador",
+        "sobre": "Expedientes próximos a caducar",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Pidió diligenciar los expedientes con riesgo de caducidad.",
+        "proyecto": "",
+        "id": "diputados:columbus murata"
+      },
+      {
+        "orador": "Iván Rojas",
+        "cargo": "invitado",
+        "sobre": "Denuncia contra Gastón Rojas Remillaxa",
+        "postura": "comenta",
+        "tema": "Pensiones",
+        "dijo": "Explicó la improcedencia de la denuncia contra Gastón Rojas.",
+        "proyecto": "0075-2026",
+        "id": null
+      },
+      {
+        "orador": "Fernando García Ubi",
+        "cargo": "legislador",
+        "sobre": "Denuncia contra Gastón Rojas Remillaxa",
+        "postura": "comenta",
+        "tema": "Pensiones",
+        "dijo": "Observó que varios ciudadanos presentan denuncias similares.",
+        "proyecto": "0075-2026",
+        "id": null
+      },
+      {
+        "orador": "Fernando Garciubi",
+        "cargo": "legislador",
+        "sobre": "precisión de la denuncia 0075",
+        "postura": "con observaciones",
+        "tema": "Política y control político",
+        "dijo": "Sugirió precisar que los ciudadanos usaron la vía legal incorrecta.",
+        "proyecto": "0075",
+        "id": "diputados:garcia huby"
+      },
+      {
+        "orador": "Richard Santillán",
+        "cargo": "ministro o autoridad",
+        "sobre": "informe de la denuncia 0077",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Informó que la denuncia 0077 debe ser declarada improcedente.",
+        "proyecto": "0077",
+        "id": null
+      },
+      {
+        "orador": "Georgina Duarte",
+        "cargo": "legislador",
+        "sobre": "celeridad de la denuncia 0012X403",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Pidió celeridad en el trámite para evitar la caducidad.",
+        "proyecto": "0012X403",
+        "id": "diputados:duarte"
+      },
+      {
+        "orador": "Fernando García-Uvín",
+        "cargo": "legislador",
+        "sobre": "trámite de la denuncia 0012X403",
+        "postura": "propone",
+        "tema": "Política y control político",
+        "dijo": "Propuso elevar la denuncia al pleno de la Cámara.",
+        "proyecto": "0012X403",
+        "id": null
+      },
+      {
+        "orador": "Cecilia de Chacón de Vitori",
+        "cargo": "legislador",
+        "sobre": "remisión de la denuncia 0012X403",
+        "postura": "comenta",
+        "tema": "Política y control político",
+        "dijo": "Afirmó que el envío de la denuncia es un trámite de forma.",
+        "proyecto": "0012X403",
+        "id": "diputados:chacon de vettori"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=cFp-ypDtJAA"
   }
 }
