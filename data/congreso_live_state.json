@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "1GkSZl09wVw",
   "xcDBBOyQSpI",
   "ubmnWklg9n4",
   "lwiO_paYRPk",
@@ -299,17 +298,10 @@
   "fb_2095658294469564",
   "fb_3343489115849970",
   "fb_1769108447520841",
-  "fb_1836065577696676"
+  "fb_1836065577696676",
+  "fb_1214835831232990"
  ],
  "sesiones": [
-  {
-   "id": "1GkSZl09wVw",
-   "titulo": "🔴EN VIVO: Sesión del Pleno del Senado de la República | 21 DE OCTUBRE DEL 2026",
-   "tipo": "Pleno: Senado",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=1GkSZl09wVw",
-   "visto_at": "2026-10-21T20:31:47Z"
-  },
   {
    "id": "xcDBBOyQSpI",
    "titulo": "🔴EN VIVO: Sesión descentralizada de la Comisión de Justicia del Senado | 22/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1836065577696676",
    "visto_at": "2026-12-19T14:52:31Z"
+  },
+  {
+   "id": "fb_1214835831232990",
+   "titulo": "Sesión Nro. 105-CEPDTSS-2025-2027",
+   "tipo": "Comision: Derecho al Trabajo (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1214835831232990",
+   "visto_at": "2026-12-19T16:32:29Z"
   }
  ],
  "avisado": {
