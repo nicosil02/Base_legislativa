@@ -16636,5 +16636,272 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=1468725388212896"
+  },
+  "fb_1196325866416011": {
+    "fecha": "2026-12-18",
+    "organo": "Comisión de Seguridad Integral",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Luigy Edu García Velázquez",
+        "cargo": "legislador",
+        "sobre": "reforma de la ley de fuerzas armadas",
+        "postura": "con observaciones",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Solicitó cambios en la ley de fuerzas armadas.",
+        "proyecto": "Ley de personal y disciplina de las fuerzas armadas",
+        "id": "EC:garcia velasquez"
+      },
+      {
+        "orador": "Andrés Castillo",
+        "cargo": "legislador",
+        "sobre": "aprobación del proyecto de ley",
+        "postura": "propone",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Propuso aprobar la ley de fuerzas armadas.",
+        "proyecto": "Ley de personal y disciplina de las fuerzas armadas",
+        "id": "EC:castillo maldonado"
+      },
+      {
+        "orador": "Augusta",
+        "cargo": "legislador",
+        "sobre": "aprobación del proyecto de ley",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Respaldó la aprobación de la ley de fuerzas armadas.",
+        "proyecto": "Ley de personal y disciplina de las fuerzas armadas",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1196325866416011"
+  },
+  "fb_2381472955962389": {
+    "fecha": "2026-12-18",
+    "organo": "Comisión de Régimen Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Soledad Gris",
+        "cargo": "invitado",
+        "sobre": "Reformas al Código Monetario y Financiero",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Comentó los detalles técnicos de las reformas propuestas.",
+        "proyecto": "Proyecto de Ley Orgánica Reformatoria al Código Orgánico Monetario y Financiero",
+        "id": null
+      },
+      {
+        "orador": "José Luis Vallejo Ayala",
+        "cargo": "legislador",
+        "sobre": "Relación de las reformas propuestas",
+        "postura": "en contra",
+        "tema": "Banca",
+        "dijo": "Cuestionó la relación temática entre las reformas propuestas.",
+        "proyecto": "Proyecto de Ley Orgánica Reformatoria al Código Orgánico Monetario y Financiero",
+        "id": "EC:vallejo ayala"
+      },
+      {
+        "orador": "Adrián Castro",
+        "cargo": "legislador",
+        "sobre": "Proyecto de reforma al Código Monetario",
+        "postura": "a favor",
+        "tema": "Banca",
+        "dijo": "Respaldó la prohibición del anatocismo en el proyecto.",
+        "proyecto": "Proyecto de Ley Orgánica Reformatoria al Código Orgánico Monetario y Financiero",
+        "id": "EC:castro piedra"
+      },
+      {
+        "orador": "Mónica Rocío LeMán",
+        "cargo": "legislador",
+        "sobre": "Constitucionalidad del proyecto de ley",
+        "postura": "en contra",
+        "tema": "Banca",
+        "dijo": "Denunció la falta de unidad de materia en el proyecto.",
+        "proyecto": "Proyecto de Ley Orgánica Reformatoria al Código Orgánico Monetario y Financiero",
+        "id": "EC:aleman marmol"
+      },
+      {
+        "orador": "Liliana Elizabeth Durán",
+        "cargo": "legislador",
+        "sobre": "Trámite del informe de la comisión",
+        "postura": "en contra",
+        "tema": "Banca",
+        "dijo": "Denunció la falta de debate en el informe presentado.",
+        "proyecto": "Proyecto de Ley Orgánica Reformatoria al Código Orgánico Monetario y Financiero",
+        "id": "EC:duran aguilar"
+      },
+      {
+        "orador": "María Cristina Cuñabaca",
+        "cargo": "legislador",
+        "sobre": "Protección de ahorros en cooperativas",
+        "postura": "con observaciones",
+        "tema": "Banca",
+        "dijo": "Pidió fortalecer la recuperación de ahorros en cooperativas.",
+        "proyecto": "Proyecto de Ley Orgánica Reformatoria al Código Orgánico Monetario y Financiero",
+        "id": "EC:acuna vaca"
+      },
+      {
+        "orador": "Estefanía Farinango Delgado",
+        "cargo": "legislador",
+        "sobre": "Proyecto de reforma al Código Monetario",
+        "postura": "a favor",
+        "tema": "Banca",
+        "dijo": "Defendió las reformas para proteger a los usuarios financieros.",
+        "proyecto": "Proyecto de Ley Orgánica Reformatoria al Código Orgánico Monetario y Financiero",
+        "id": "EC:farinango delgado"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=2381472955962389"
+  },
+  "fb_1485983273153002": {
+    "fecha": "2026-12-17",
+    "organo": "Comisión de Régimen Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Cristófer Manuel Jaramillo Gómez",
+        "cargo": "legislador",
+        "sobre": "Reforma al Código Monetario y Financiero",
+        "postura": "propone",
+        "tema": "Banca",
+        "dijo": "Propuso eliminar recargos por gestión de cobranza en el proyecto.",
+        "proyecto": "Código Orgánico Monetario y Financiero",
+        "id": "EC:jaramillo gomez"
+      },
+      {
+        "orador": "Natalia Farinango",
+        "cargo": "legislador",
+        "sobre": "Alcance de la prohibición de costos",
+        "postura": "pregunta",
+        "tema": "Banca",
+        "dijo": "Preguntó si la prohibición aplica solo a la banca privada.",
+        "proyecto": "Código Orgánico Monetario y Financiero",
+        "id": "EC:farinango delgado"
+      },
+      {
+        "orador": "Cristófer Manuel Jaramillo Gómez",
+        "cargo": "legislador",
+        "sobre": "Alcance de la prohibición de costos",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Defendió la redacción del proyecto para el sistema financiero.",
+        "proyecto": "Código Orgánico Monetario y Financiero",
+        "id": "EC:jaramillo gomez"
+      },
+      {
+        "orador": "Molín",
+        "cargo": "legislador",
+        "sobre": "Responsabilidad del deudor moroso",
+        "postura": "pregunta",
+        "tema": "Banca",
+        "dijo": "Preguntó por la responsabilidad de los deudores morosos.",
+        "proyecto": "Código Orgánico Monetario y Financiero",
+        "id": null
+      },
+      {
+        "orador": "Cristófer Manuel Jaramillo Gómez",
+        "cargo": "legislador",
+        "sobre": "Garantías de la deuda",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Defendió que las entidades financieras deben exigir garantías.",
+        "proyecto": "Código Orgánico Monetario y Financiero",
+        "id": "EC:jaramillo gomez"
+      },
+      {
+        "orador": "Duran",
+        "cargo": "legislador",
+        "sobre": "Utilidad de la reforma monetaria",
+        "postura": "pregunta",
+        "tema": "Banca",
+        "dijo": "Preguntó la utilidad del proyecto frente a la reforma.",
+        "proyecto": "Código Orgánico Monetario y Financiero",
+        "id": "EC:duran aguilar"
+      },
+      {
+        "orador": "Cristófer Manuel Jaramillo Gómez",
+        "cargo": "legislador",
+        "sobre": "Control de la gestión de cobranza",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Defendió la cobertura del proyecto hacia los terceros.",
+        "proyecto": "Código Orgánico Monetario y Financiero",
+        "id": "EC:jaramillo gomez"
+      },
+      {
+        "orador": "Pablo Fernando Villegas Landazuri",
+        "cargo": "invitado",
+        "sobre": "Costos de la cobranza extrajudicial",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Defendió que los bancos deben asumir los costos de cobranza.",
+        "proyecto": "Código Orgánico Monetario y Financiero",
+        "id": null
+      },
+      {
+        "orador": "Pablo Villegas",
+        "cargo": "invitado",
+        "sobre": "Regulación de gastos de cobranza",
+        "postura": "a favor",
+        "tema": "Banca",
+        "dijo": "Defendió la regulación de los costos de cobranza para proteger a los deudores.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "San Mista Malí",
+        "cargo": "legislador",
+        "sobre": "Efectos de la eliminación de cobros",
+        "postura": "pregunta",
+        "tema": "Banca",
+        "dijo": "Preguntó si eliminar cobros evitaría que las deudas crezcan.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Pablo Villegas",
+        "cargo": "invitado",
+        "sobre": "Efectos de la regulación de cobros",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Aclaró que los costos de cobranza se trasladarán al banco.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Pablo Villegas",
+        "cargo": "invitado",
+        "sobre": "Traslado de costos de cobranza",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Explicó que la reforma prohíbe trasladar costos de cobranza al deudor.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Pablo Villegas",
+        "cargo": "invitado",
+        "sobre": "Naturaleza de la cobranza coactiva",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Explicó que la cobranza extrajudicial y la coactiva tienen naturalezas distintas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Pablo Villegas",
+        "cargo": "invitado",
+        "sobre": "Diseño de autoridad para sanciones",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Señaló la dispersión de competencias para sancionar la cobranza.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1485983273153002"
   }
 }
