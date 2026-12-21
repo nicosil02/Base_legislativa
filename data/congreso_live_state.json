@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "ubmnWklg9n4",
   "lwiO_paYRPk",
   "Qnb9swCU3Jg",
   "EukhjZokzK8",
@@ -299,17 +298,10 @@
   "fb_1769108447520841",
   "fb_1836065577696676",
   "fb_1214835831232990",
-  "fb_1166810636126159"
+  "fb_1166810636126159",
+  "fb_2182917622316038"
  ],
  "sesiones": [
-  {
-   "id": "ubmnWklg9n4",
-   "titulo": "🔴EN VIVO: Sesión del Pleno de la Cámara de Diputados | 22 DE OCTUBRE DEL 2026",
-   "tipo": "Pleno: Diputados",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=ubmnWklg9n4",
-   "visto_at": "2026-10-22T15:01:49Z"
-  },
   {
    "id": "lwiO_paYRPk",
    "titulo": "Sesión No. 133-AN-2025-2029 del pleno de la Asamblea Nacional",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1166810636126159",
    "visto_at": "2026-12-21T14:02:28Z"
+  },
+  {
+   "id": "fb_2182917622316038",
+   "titulo": "Sesión Nro. 2025-2027-185 de la Comisión de Soberanía, Integración y Seguridad Integral",
+   "tipo": "Comision: Seguridad Integral (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=2182917622316038",
+   "visto_at": "2026-12-21T14:07:43Z"
   }
  ],
  "avisado": {
