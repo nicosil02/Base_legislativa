@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "lwiO_paYRPk",
   "Qnb9swCU3Jg",
   "EukhjZokzK8",
   "fb_1158120466564694",
@@ -299,17 +298,10 @@
   "fb_1836065577696676",
   "fb_1214835831232990",
   "fb_1166810636126159",
-  "fb_2182917622316038"
+  "fb_2182917622316038",
+  "CJu1RU_cegk"
  ],
  "sesiones": [
-  {
-   "id": "lwiO_paYRPk",
-   "titulo": "Sesión No. 133-AN-2025-2029 del pleno de la Asamblea Nacional",
-   "tipo": "Pleno: Asamblea Nacional (EC)",
-   "pais": "EC",
-   "url": "https://www.youtube.com/watch?v=lwiO_paYRPk",
-   "visto_at": "2026-10-22T15:22:22Z"
-  },
   {
    "id": "Qnb9swCU3Jg",
    "titulo": "🔴EN VIVO: Sesión descentralizada de la Comisión de Defensa Nacional del Senado | 22/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=2182917622316038",
    "visto_at": "2026-12-21T14:07:43Z"
+  },
+  {
+   "id": "CJu1RU_cegk",
+   "titulo": "Continuación de la Sesión No. 141-AN-2025-2029 del pleno de la Asamblea Nacional",
+   "tipo": "Pleno: Asamblea Nacional (EC)",
+   "pais": "EC",
+   "url": "https://www.youtube.com/watch?v=CJu1RU_cegk",
+   "visto_at": "2026-12-21T14:45:29Z"
   }
  ],
  "avisado": {
