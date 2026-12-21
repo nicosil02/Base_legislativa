@@ -17071,5 +17071,132 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=1214835831232990"
+  },
+  "fb_1166810636126159": {
+    "fecha": "2026-12-21",
+    "organo": "Comisión de Régimen Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Edmundo Jaramillo",
+        "cargo": "invitado",
+        "sobre": "la asegurabilidad de la culpa grave",
+        "postura": "comenta",
+        "tema": "Seguros",
+        "dijo": "Comentó el amparo patrimonial dentro del Código de Comercio.",
+        "proyecto": "Proyecto de Ley Reformatoria al Código de Comercio",
+        "id": null
+      },
+      {
+        "orador": "Edmundo Jaramillo",
+        "cargo": "invitado",
+        "sobre": "el plazo de respuesta ante siniestros",
+        "postura": "con observaciones",
+        "tema": "Seguros",
+        "dijo": "Cuestionó el plazo de treinta días para justificar siniestros.",
+        "proyecto": "Proyecto de Ley Reformatoria al Código de Comercio",
+        "id": null
+      },
+      {
+        "orador": "Edmundo Jaramillo",
+        "cargo": "invitado",
+        "sobre": "la terminación por falta de pago",
+        "postura": "propone",
+        "tema": "Seguros",
+        "dijo": "Propuso moderar la terminación por falta de pago de primas.",
+        "proyecto": "Proyecto de Ley Reformatoria al Código de Comercio",
+        "id": null
+      },
+      {
+        "orador": "Edmundo Jaramillo",
+        "cargo": "invitado",
+        "sobre": "los plazos de prescripción de seguros",
+        "postura": "propone",
+        "tema": "Seguros",
+        "dijo": "Pidió revisar los nuevos plazos de prescripción propuestos.",
+        "proyecto": "Proyecto de Ley Reformatoria al Código de Comercio",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1166810636126159"
+  },
+  "fb_2182917622316038": {
+    "fecha": "2026-12-21",
+    "organo": "Comisión de Seguridad Integral",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Daniel Fernando Mejía Terán",
+        "cargo": "invitado",
+        "sobre": "Prevención de lavado de activos virtuales",
+        "postura": "propone",
+        "tema": "Tecnología",
+        "dijo": "Propuso señales de alerta y trazabilidad para prevenir el lavado de activos virtuales.",
+        "proyecto": "Proyecto de Ley Orgánica de Activos Virtuales",
+        "id": null
+      },
+      {
+        "orador": "Juan Carlos Solines",
+        "cargo": "invitado",
+        "sobre": "Marco jurídico para la innovación digital",
+        "postura": "propone",
+        "tema": "Tecnología",
+        "dijo": "Propuso añadir categorías funcionales y protección patrimonial para los activos digitales.",
+        "proyecto": "Proyecto de Ley Orgánica de Activos Virtuales",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=2182917622316038"
+  },
+  "CJu1RU_cegk": {
+    "fecha": "2026-12-21",
+    "organo": "Pleno de la Asamblea",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Juan Gonzaga",
+        "cargo": "legislador",
+        "sobre": "Reforma a la Ley de Acuicultura y Pesca",
+        "postura": "comenta",
+        "tema": "Pesca",
+        "dijo": "Explicó las reformas para proteger las cuencas hídricas.",
+        "proyecto": "Ley de Acuicultura y Pesca",
+        "id": "EC:gonzaga salazar"
+      },
+      {
+        "orador": "Adrián Castro",
+        "cargo": "legislador",
+        "sobre": "Reforma al Código Monetario y Financiero",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Explicó la prohibición del cobro de intereses sobre intereses.",
+        "proyecto": "Ley Monetaria y Financiera",
+        "id": "EC:castro piedra"
+      },
+      {
+        "orador": "Natalia Farinango",
+        "cargo": "legislador",
+        "sobre": "Reforma al Código Monetario y Financiero",
+        "postura": "comenta",
+        "tema": "Banca",
+        "dijo": "Afirmó que la reforma garantiza transparencia en contratos.",
+        "proyecto": "Ley Monetaria y Financiera",
+        "id": "EC:farinango delgado"
+      },
+      {
+        "orador": "Janina Rizzo",
+        "cargo": "legislador",
+        "sobre": "Reforma a la Ley de Acuicultura y Pesca",
+        "postura": "propone",
+        "tema": "Pesca",
+        "dijo": "Presentó la moción de aprobación del texto final.",
+        "proyecto": "Ley de Acuicultura y Pesca",
+        "id": "EC:rizzo alvear"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=CJu1RU_cegk"
   }
 }
