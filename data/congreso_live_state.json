@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_2896164720761634",
   "ggJwf-DFHPU",
   "cc36Sgz0gH0",
   "MynXZyWG3CA",
@@ -299,17 +298,10 @@
   "CJu1RU_cegk",
   "OCyAO-2W_0w",
   "fb_28527012380308907",
-  "fb_1491270252338441"
+  "fb_1491270252338441",
+  "fb_29446165688358166"
  ],
  "sesiones": [
-  {
-   "id": "fb_2896164720761634",
-   "titulo": "SESIÓN No.136 COMISIÓN ESPECIALIZADA PERMANENTE DE BIODIVERSIDAD Y RECURSOS NATURALES",
-   "tipo": "Comision: Biodiversidad (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=2896164720761634",
-   "visto_at": "2026-10-22T20:13:15Z"
-  },
   {
    "id": "ggJwf-DFHPU",
    "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la República | 22/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1491270252338441",
    "visto_at": "2026-12-21T20:03:32Z"
+  },
+  {
+   "id": "fb_29446165688358166",
+   "titulo": "Sesión No. 217-2025-2027 Comisión de Desarrollo Económico, Productivo y la Microempresa.",
+   "tipo": "Comision: Desarrollo Económico (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=29446165688358166",
+   "visto_at": "2026-12-21T20:14:06Z"
   }
  ],
  "avisado": {
