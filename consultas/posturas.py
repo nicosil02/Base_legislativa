@@ -220,9 +220,18 @@ def _turno() -> None:
         _ultima[0] = time.time()
 
 
-def _gemma(prompt: str) -> str:
-    _turno()
-    return llm.generar(prompt, modelo=llm.GEMMA, json=True, schema=_ESQ, respaldo=False)
+def _gemma(prompt: str, schema=_ESQ) -> str:
+    """Una llamada por turno. Si Gemma falla de paso (503, 429 por minuto) se reintenta en el turno
+    siguiente, no a los segundos como llm.generar: repetir ~10 mil tokens en segundos pasa el limite
+    de tokens por minuto y la sesion entera se perdia (dic 2026: ~6 sesiones al dia, 245 atrasadas)."""
+    for intento in range(4):
+        _turno()
+        try:
+            return llm._llamar(llm.GEMMA, prompt, None, True, schema)
+        except Exception as e:
+            if intento == 3 or llm._tipo_error(e) != "pasajero":
+                raise
+            print(f"[gemma] {str(e)[:80]}; reintento en el proximo turno", flush=True)
 
 
 def trozos(texto: str) -> list[str]:
@@ -265,10 +274,12 @@ def leer(vid: str, tipo: str, titulo: str, fecha: str, texto: str, gente: list[d
             "url": url_video(vid) if pais == "EC" else f"https://www.youtube.com/watch?v={vid}"}
 
 
-def precalcular(db: str, gente: list[dict], hilos: int = 3, maximo: int | None = None) -> int:
-    """Lee las sesiones que faltan (o leidas con otra VERSION), de la mas nueva, y guarda de a 3.
-    Va lento a proposito (una llamada por minuto); el workflow lo corta por tiempo y la
-    proxima corrida sigue donde quedo."""
+def precalcular(db: str, gente: list[dict], hilos: int = 1, maximo: int | None = None) -> int:
+    """Lee las sesiones que faltan (o leidas con otra VERSION), de la mas nueva, y guarda cada una
+    al terminarla. Va lento a proposito (una llamada por minuto); el workflow lo corta por tiempo y
+    la proxima corrida sigue donde quedo. Un hilo: con 3, tres Plenos grandes (10 trozos cada uno)
+    se turnaban la llamada, ninguno terminaba antes del corte de 30 min y se volvian a empezar en
+    cada corrida (dic 2026: 245 sesiones atascadas detras de los Plenos del 18 y 19/11)."""
     from concurrent.futures import ThreadPoolExecutor
     ya = guardado()
     c = sqlite3.connect(db)
@@ -293,7 +304,7 @@ def precalcular(db: str, gente: list[dict], hilos: int = 3, maximo: int | None =
         for i, (vid, s) in enumerate(ex.map(una, faltan), 1):
             if s:
                 lote[vid] = s
-            if len(lote) >= 3 or (i == len(faltan) and lote):  # de a poco: si el timeout corta, lo leido queda
+            if lote:  # cada sesion al terminar: si el timeout corta, lo leido queda
                 _guardar(lote)
                 total += len(lote)
                 lote = {}
@@ -434,6 +445,10 @@ if __name__ == "__main__":
     assert m and m[0] == 65 and "Sabogal" in m[1], m
     assert momento(tt, "Yesica Benítez", "Denunció el desabastecimiento de medicamentos en el hospital Sabogal.") is None  # no es suyo
     assert momento(tt, "Marleny Arminta", "Pidió aprobar la ley de pesca artesanal.") is None  # no habla de eso
+    real, pausa, fallas = llm._llamar, PAUSA, [Exception("503 UNAVAILABLE")]  # un 503 se reintenta en el turno siguiente
+    llm._llamar, PAUSA = (lambda *a: (_ for _ in ()).throw(fallas.pop()) if fallas else "[]"), 0
+    assert _gemma("x") == "[]" and not fallas
+    llm._llamar, PAUSA = real, pausa
     if "precalcular" in sys.argv:
         from consultas.integrantes import integrantes
         from core.db import ROOT

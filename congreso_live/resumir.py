@@ -19,7 +19,7 @@ import time
 from datetime import datetime, timedelta, timezone
 
 from congreso_live.resumenes_store import _local_path, guardar_resumen
-from consultas.posturas import _turno, trozos
+from consultas.posturas import _gemma, trozos
 from core import llm
 
 DESDE = "2026-07-26"  # nada anterior al periodo actual queda pendiente
@@ -62,17 +62,6 @@ _ENTREVISTA = ("No es una sesion legislativa: es una entrevista o declaracion en
                "sobre proyectos o normas y compromisos con fecha.")
 
 
-def _gemma(prompt: str, schema) -> str:
-    """Una llamada por minuto como mucho (igual que posturas). La clave la comparten otros
-    procesos (cerebro, la app): si el cupo por minuto ya se fue, espera un minuto y reintenta."""
-    for intento in range(4):
-        _turno()
-        try:
-            return llm.generar(prompt, modelo=llm.GEMMA, json=True, schema=schema, respaldo=False)
-        except Exception as e:
-            if intento == 3 or llm._tipo_error(e) != "pasajero":
-                raise
-            time.sleep(60)
 
 
 def agenda(c: sqlite3.Connection, vid: str, tipo: str, fecha: str) -> list[str]:
