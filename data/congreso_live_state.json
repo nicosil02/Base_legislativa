@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "fb_28770012369326509",
   "LVnsorptGO4",
   "fb_1098786769592386",
   "l8UbrJtD6oQ",
@@ -299,17 +298,10 @@
   "fb_29446165688358166",
   "fb_1678169874045618",
   "fb_29355244030805281",
-  "fb_1061392170323709"
+  "fb_1061392170323709",
+  "fb_1562588275927754"
  ],
  "sesiones": [
-  {
-   "id": "fb_28770012369326509",
-   "titulo": "Sesión Nro. 2025-2027-165 de la Comisión de Soberanía, Integración y Seguridad Integral",
-   "tipo": "Comision: Seguridad Integral (EC)",
-   "pais": "EC",
-   "url": "https://www.facebook.com/watch/?v=28770012369326509",
-   "visto_at": "2026-10-23T15:03:23Z"
-  },
   {
    "id": "LVnsorptGO4",
    "titulo": "🔴EN VIVO: Comisión de Constitución y Reglamento y Relaciones Exteriores del Senado | 23/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1061392170323709",
    "visto_at": "2026-12-22T19:03:09Z"
+  },
+  {
+   "id": "fb_1562588275927754",
+   "titulo": "Sesión Nº133",
+   "tipo": "Comision: Transparencia y Participación Ciudadana (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1562588275927754",
+   "visto_at": "2026-12-22T19:08:28Z"
   }
  ],
  "avisado": {
