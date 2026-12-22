@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "LVnsorptGO4",
   "fb_1098786769592386",
   "l8UbrJtD6oQ",
   "-A7NPORWCx8",
@@ -299,17 +298,10 @@
   "fb_1678169874045618",
   "fb_29355244030805281",
   "fb_1061392170323709",
-  "fb_1562588275927754"
+  "fb_1562588275927754",
+  "fb_1164944496254151"
  ],
  "sesiones": [
-  {
-   "id": "LVnsorptGO4",
-   "titulo": "🔴EN VIVO: Comisión de Constitución y Reglamento y Relaciones Exteriores del Senado | 23/10/2026",
-   "tipo": "Comision: Constitucion",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=LVnsorptGO4",
-   "visto_at": "2026-10-23T15:07:25Z"
-  },
   {
    "id": "fb_1098786769592386",
    "titulo": "SESIÓN No.137 COMISIÓN ESPECIALIZADA PERMANENTE DE BIODIVERSIDAD Y RECURSOS NATURALES",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1562588275927754",
    "visto_at": "2026-12-22T19:08:28Z"
+  },
+  {
+   "id": "fb_1164944496254151",
+   "titulo": "SESIÓN No.142 COMISIÓN ESPECIALIZADA PERMANENTE DE RELACIONES INTERNACIONALES Y MOVILIDAD HUMANA",
+   "tipo": "Comision: Relaciones Internacionales (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1164944496254151",
+   "visto_at": "2026-12-22T19:35:04Z"
   }
  ],
  "avisado": {
