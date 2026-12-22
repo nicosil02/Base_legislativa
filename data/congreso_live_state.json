@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "l8UbrJtD6oQ",
   "-A7NPORWCx8",
   "bAnGPWSJmxY",
   "C9L24osaBhw",
@@ -299,17 +298,10 @@
   "fb_1061392170323709",
   "fb_1562588275927754",
   "fb_1164944496254151",
-  "n36eoeTZErE"
+  "n36eoeTZErE",
+  "SOx8_myxL-c"
  ],
  "sesiones": [
-  {
-   "id": "l8UbrJtD6oQ",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la Republica | 23/10/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=l8UbrJtD6oQ",
-   "visto_at": "2026-10-23T20:35:01Z"
-  },
   {
    "id": "-A7NPORWCx8",
    "titulo": "🔴EN VIVO: Mesa de trabajo con directores de Hospitales de Alta Complejidad en Tumbes l 23/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.youtube.com/watch?v=n36eoeTZErE",
    "visto_at": "2026-12-22T20:12:43Z"
+  },
+  {
+   "id": "SOx8_myxL-c",
+   "titulo": "🔴EN VIVO: Comisión de Ética Parlamentaria | 22/12/2026",
+   "tipo": "Comision: Etica Parlamentaria",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=SOx8_myxL-c",
+   "visto_at": "2026-12-22T21:37:42Z"
   }
  ],
  "avisado": {
