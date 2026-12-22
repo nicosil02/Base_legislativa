@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "cc36Sgz0gH0",
   "MynXZyWG3CA",
   "fb_28770012369326509",
   "LVnsorptGO4",
@@ -299,17 +298,10 @@
   "fb_28527012380308907",
   "fb_1491270252338441",
   "fb_29446165688358166",
-  "fb_1678169874045618"
+  "fb_1678169874045618",
+  "fb_29355244030805281"
  ],
  "sesiones": [
-  {
-   "id": "cc36Sgz0gH0",
-   "titulo": "🔴EN VIVO: Comisión Bicameral de Presupuesto y Cuenta General de la Republica | 23/10/2026",
-   "tipo": "Comision: Presupuesto",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=cc36Sgz0gH0",
-   "visto_at": "2026-10-23T14:07:23Z"
-  },
   {
    "id": "MynXZyWG3CA",
    "titulo": "🔴EN VIVO: Comisión de Infraestructura, Vivienda y Transportes de la Cámara de Diputados | 23/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=1678169874045618",
    "visto_at": "2026-12-22T15:10:26Z"
+  },
+  {
+   "id": "fb_29355244030805281",
+   "titulo": "Sesión Nro  2025-2027-186 de la Comisión de Soberanía, Integración y Seguridad Integral",
+   "tipo": "Comision: Seguridad Integral (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=29355244030805281",
+   "visto_at": "2026-12-22T17:43:30Z"
   }
  ],
  "avisado": {
