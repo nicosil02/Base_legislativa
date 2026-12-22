@@ -29,7 +29,7 @@ from alerts.chat import REVISION, contexto_relacionado, mensaje_inicial, respond
 from cerebro.ui import afinidad_claves, afinidad_noticias, afinidad_tema_noticias, conexion, historias_noticias, le_interesa
 from consultas import agenda_ec, agenda_pe, camara_pe, ecuador, hora_a_minutos, matriz_pls, peru
 from core import legislativo, store
-from core.db import connect_ro
+from core.db import connect_ro, db_path
 from noticias import pagina
 from noticias.feedback_store import deshacer_descarte, list_descartadas, registrar_combinadas, registrar_descarte
 from noticias.temas import clasificar, pais_por_contenido, todos_los_temas
@@ -712,7 +712,26 @@ def _docs_cerebro(pregunta: str, conn) -> list[dict]:
     textos = _textos_cerebro(docs)
     for d in docs:
         d["texto"] = textos.get(d["clave"], "")
-    return docs
+    # lo que el cerebro no tiene al dia (expediente en vivo, agenda, lo dicho en sesion) va
+    # primero: es lo mas exacto para la pregunta. El total no pasa de 18 documentos.
+    vivos = _docs_en_vivo(pregunta, p)
+    return (vivos + docs)[:max(18, len(vivos))]
+
+
+def _docs_en_vivo(pregunta: str, p: dict) -> list[dict]:
+    """consultas/congreso.docs_en_vivo con las bases de la app; [] si algo falla."""
+    from consultas.congreso import docs_en_vivo
+    pe = ec = None
+    try:
+        pe, ec = (connect_ro(n) if db_path(n).exists() else None for n in ("proyectos.db", "proyectos_ec.db"))
+        return docs_en_vivo(pregunta, p, pe, ec)
+    except Exception as e:
+        print(f"[front] datos en vivo del Congreso: {e}")
+        return []
+    finally:
+        for c in (pe, ec):
+            if c is not None:
+                c.close()
 
 
 def _por_raiz(consulta_fts: str, pais: str | None, conn, k: int = 25) -> list[dict]:

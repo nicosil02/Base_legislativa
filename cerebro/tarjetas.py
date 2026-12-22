@@ -181,7 +181,7 @@ _LARGO = {"alerta": 2500, "sesion": 900}
 def prompt(pregunta: str, docs: list[dict], hoy: str) -> str:
     """docs: [{tipo, pais, fecha, titulo, texto}] en el orden en que se citan ([1] es el primero)."""
     bloques = [f"[{i}] {ETIQUETA.get(d['tipo'], d['tipo'])} · {d.get('pais') or ''} · {d.get('fecha') or 's/f'} · {d.get('titulo') or ''}\n"
-               f"{(d.get('texto') or '')[:_LARGO.get(d['tipo'], 450)]}" for i, d in enumerate(docs, 1)]
+               f"{(d.get('texto') or '')[:d.get('largo') or _LARGO.get(d['tipo'], 450)]}" for i, d in enumerate(docs, 1)]
     return f"{FORMATO}\n\nHoy es {hoy}.\n\nPREGUNTA: {pregunta}\n\nDOCUMENTOS:\n\n" + "\n\n".join(bloques)
 
 

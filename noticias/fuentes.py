@@ -877,7 +877,8 @@ FUENTES_X_2026: list[dict] = [
 
 
 def all_fuentes() -> list[dict]:
-    fuentes = FUENTES_PE + FUENTES_EC + FUENTES_GOOGLE_NEWS + FUENTES_X_2026
+    from noticias.redes import fuentes_redes  # aqui: redes.py importa este modulo
+    fuentes = FUENTES_PE + FUENTES_EC + FUENTES_GOOGLE_NEWS + FUENTES_X_2026 + fuentes_redes()
     for f in fuentes:
         f.setdefault("clientes", _clientes_de(f))
     return fuentes
