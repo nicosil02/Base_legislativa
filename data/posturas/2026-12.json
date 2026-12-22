@@ -17475,5 +17475,112 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=1491270252338441"
+  },
+  "fb_1678169874045618": {
+    "fecha": "2026-12-22",
+    "organo": "Comisión de Derecho al Trabajo",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Cristófer Jaramillo",
+        "cargo": "legislador",
+        "sobre": "Aprobación informe seguridad social FF.AA.",
+        "postura": "propone",
+        "tema": "Pensiones",
+        "dijo": "Propuso la aprobación del informe de seguridad social de las Fuerzas Armadas.",
+        "proyecto": "Proyecto de Ley Orgánica de Régimen Especial de Seguridad Social de las Fuerzas Armadas",
+        "id": "EC:jaramillo gomez"
+      },
+      {
+        "orador": "Elizabeth Vega",
+        "cargo": "legislador",
+        "sobre": "Apoyo moción seguridad social FF.AA.",
+        "postura": "a favor",
+        "tema": "Pensiones",
+        "dijo": "Respaldó la moción de aprobación del informe de las Fuerzas Armadas.",
+        "proyecto": "Proyecto de Ley Orgánica de Régimen Especial de Seguridad Social de las Fuerzas Armadas",
+        "id": "EC:vega segura"
+      },
+      {
+        "orador": "Humberto Alvarado",
+        "cargo": "legislador",
+        "sobre": "Proyecto seguridad social Policía Nacional",
+        "postura": "en contra",
+        "tema": "Pensiones",
+        "dijo": "Cuestionó el impacto presupuestario del proyecto para la Policía Nacional.",
+        "proyecto": "Proyecto de Ley Orgánica de Régimen Especial de Seguridad Social de la Policía Nacional",
+        "id": "EC:alvarado espinel"
+      },
+      {
+        "orador": "Ester Recalde",
+        "cargo": "legislador",
+        "sobre": "Aprobación informe seguridad social Policía",
+        "postura": "propone",
+        "tema": "Pensiones",
+        "dijo": "Propuso la aprobación del informe de seguridad social de la Policía Nacional.",
+        "proyecto": "Proyecto de Ley Orgánica de Régimen Especial de Seguridad Social de la Policía Nacional",
+        "id": "EC:recalde alava"
+      },
+      {
+        "orador": "Egnery de Recalde Álago",
+        "cargo": "legislador",
+        "sobre": "Reconsideración votación informe policial",
+        "postura": "propone",
+        "tema": "Pensiones",
+        "dijo": "Pidió la reconsideración de la votación del informe de la Policía Nacional.",
+        "proyecto": "Proyecto de Ley Orgánica de Régimen Especial de Seguridad Social de la Policía Nacional",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1678169874045618"
+  },
+  "fb_1061392170323709": {
+    "fecha": "2026-12-22",
+    "organo": "Comisión de Relaciones Internacionales",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Lucía Jaramillo",
+        "cargo": "legislador",
+        "sobre": "Proyecto de Ley de Movilidad Humana",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Informó sobre la necesidad de mejorar la protección y coordinación para la población migrante.",
+        "proyecto": "Ley Orgánica de Movilidad Humana Unificado",
+        "id": "EC:jaramillo zurita lucia"
+      },
+      {
+        "orador": "Blanca Núñez Ortiz",
+        "cargo": "invitado",
+        "sobre": "Proyecto de Ley de Movilidad Humana",
+        "postura": "propone",
+        "tema": "Otros",
+        "dijo": "Propuso incluir el desplazamiento interno y el confinamiento forzado en la reforma normativa.",
+        "proyecto": "Ley Orgánica de Movilidad Humana Unificado",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1061392170323709"
+  },
+  "fb_1562588275927754": {
+    "fecha": "2026-12-22",
+    "organo": "Comisión de Transparencia y Participación Ciudadana",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Ineberreiro Moreira",
+        "cargo": "invitado",
+        "sobre": "Reformatoria de la Ley de Garantías Jurisdiccionales",
+        "postura": "con observaciones",
+        "tema": "Justicia",
+        "dijo": "Presentó observaciones técnicas para corregir el proyecto de ley de garantías jurisdiccionales.",
+        "proyecto": "Ley de Garantías Jurisdiccionales",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1562588275927754"
   }
 }
