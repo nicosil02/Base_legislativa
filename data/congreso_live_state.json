@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "MynXZyWG3CA",
   "fb_28770012369326509",
   "LVnsorptGO4",
   "fb_1098786769592386",
@@ -299,17 +298,10 @@
   "fb_1491270252338441",
   "fb_29446165688358166",
   "fb_1678169874045618",
-  "fb_29355244030805281"
+  "fb_29355244030805281",
+  "fb_1061392170323709"
  ],
  "sesiones": [
-  {
-   "id": "MynXZyWG3CA",
-   "titulo": "🔴EN VIVO: Comisión de Infraestructura, Vivienda y Transportes de la Cámara de Diputados | 23/10/2026",
-   "tipo": "Comision: Transportes",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=MynXZyWG3CA",
-   "visto_at": "2026-10-23T14:18:35Z"
-  },
   {
    "id": "fb_28770012369326509",
    "titulo": "Sesión Nro. 2025-2027-165 de la Comisión de Soberanía, Integración y Seguridad Integral",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.facebook.com/watch/?v=29355244030805281",
    "visto_at": "2026-12-22T17:43:30Z"
+  },
+  {
+   "id": "fb_1061392170323709",
+   "titulo": "SESIÓN No.141 COMISIÓN ESPECIALIZADA PERMANENTE DE RELACIONES INTERNACIONALES Y MOVILIDAD HUMANA",
+   "tipo": "Comision: Relaciones Internacionales (EC)",
+   "pais": "EC",
+   "url": "https://www.facebook.com/watch/?v=1061392170323709",
+   "visto_at": "2026-12-22T19:03:09Z"
   }
  ],
  "avisado": {
