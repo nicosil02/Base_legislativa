@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "-A7NPORWCx8",
   "bAnGPWSJmxY",
   "C9L24osaBhw",
   "K-XTVHHAWTI",
@@ -299,17 +298,10 @@
   "fb_1562588275927754",
   "fb_1164944496254151",
   "n36eoeTZErE",
-  "SOx8_myxL-c"
+  "SOx8_myxL-c",
+  "c8fnt43Iaps"
  ],
  "sesiones": [
-  {
-   "id": "-A7NPORWCx8",
-   "titulo": "🔴EN VIVO: Mesa de trabajo con directores de Hospitales de Alta Complejidad en Tumbes l 23/10/2026",
-   "tipo": "Comision: Mesa de trabajo Salud",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=-A7NPORWCx8",
-   "visto_at": "2026-10-23T20:35:01Z"
-  },
   {
    "id": "bAnGPWSJmxY",
    "titulo": "🔴EN VIVO: Comisión de Medio Ambiente y Sostenibilidad de la Cámara de Diputados | 26/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=SOx8_myxL-c",
    "visto_at": "2026-12-22T21:37:42Z"
+  },
+  {
+   "id": "c8fnt43Iaps",
+   "titulo": "Sesión No. 146-AN-2025-2029 del pleno de la Asamblea Nacional",
+   "tipo": "Pleno: Asamblea Nacional (EC)",
+   "pais": "EC",
+   "url": "https://www.youtube.com/watch?v=c8fnt43Iaps",
+   "visto_at": "2026-12-23T13:22:33Z"
   }
  ],
  "avisado": {
