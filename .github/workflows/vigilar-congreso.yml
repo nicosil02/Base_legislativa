@@ -70,6 +70,39 @@ jobs:
           [ "$a" -ge 55 ] && gh workflow run cerebro.yml && echo "disparada cerebro"
           true
 
+  # Plaguicidas suspendidos (Senasa): cada pulso, en job aparte para no esperar
+  # a que termine una sesion en vivo. Se apaga el 2027-06-30.
+  vigilar-senasa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: vigilar-senasa
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Recuperar lo ya avisado
+        uses: actions/cache/restore@v4
+        with:
+          path: vigilar_senasa.json
+          key: vigilar-senasa-${{ github.run_id }}
+          restore-keys: vigilar-senasa-
+      - name: Buscar novedades y avisar
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          pip install -q -c constraints.txt requests feedparser beautifulsoup4 lxml
+          python -X utf8 scripts/vigilar_senasa.py
+      - name: Guardar lo ya avisado
+        if: always() && hashFiles('vigilar_senasa.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: vigilar_senasa.json
+          key: vigilar-senasa-${{ github.run_id }}-${{ github.run_attempt }}
+
   vigilar:
     runs-on: ubuntu-latest
     timeout-minutes: 180
