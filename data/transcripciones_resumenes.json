@@ -11230,5 +11230,19 @@
     "generated_at": "2026-12-23T13:47:26Z",
     "duracion_seg": 255,
     "agenda_cumplida": null
+  },
+  {
+    "video_id": "YzdV20B8nOU",
+    "resumen": "La Comisión de Economía realizó una sesión informativa para abordar las interrupciones de servicio en Interbank y el Banco de la Nación. El subgerente de pagos del Banco Central de Reserva detalló la cronología de los incidentes ocurridos el 20 de diciembre y el marco regulatorio de ciberseguridad vigente. El regulador informó que se encuentra evaluando la información para determinar la posible aplicación de sanciones administrativas.",
+    "ideas_clave": [
+      "El subgerente de pagos e infraestructura del Banco Central de Reserva informó que Interbank presentó indisponibilidad en el sistema de transferencias inmediatas el 20 de diciembre.",
+      "El Banco Central de Reserva señaló que el incumplimiento del protocolo de reporte de incidentes puede acarrear multas de hasta cinco UIT.",
+      "El representante del Banco Central de Reserva indicó que la institución está evaluando la información provista para determinar la apertura de procesos administrativos sancionadores.",
+      "Se hizo referencia a la Circular 22 de 2025 como la normativa que establece los lineamientos para la gestión de riesgos y ciberseguridad en los servicios de pago.",
+      "El funcionario del Banco Central de Reserva aclaró que los incidentes en el Banco de la Nación fueron de carácter interno y no afectaron el sistema de transferencias inmediatas."
+    ],
+    "generated_at": "2026-12-23T15:18:49Z",
+    "duracion_seg": 2303,
+    "agenda_cumplida": null
   }
 ]
