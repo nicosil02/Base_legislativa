@@ -11233,16 +11233,17 @@
   },
   {
     "video_id": "YzdV20B8nOU",
-    "resumen": "La Comisión de Economía realizó una sesión informativa para abordar las interrupciones de servicio en Interbank y el Banco de la Nación. El subgerente de pagos del Banco Central de Reserva detalló la cronología de los incidentes ocurridos el 20 de diciembre y el marco regulatorio de ciberseguridad vigente. El regulador informó que se encuentra evaluando la información para determinar la posible aplicación de sanciones administrativas.",
+    "resumen": "La sesión se centró en analizar la interrupción de servicios de Interbank ocurrida el 20 de diciembre, la cual fue vinculada a un posible ciberataque y medidas de defensa tecnológica. Funcionarios del BCRP, Indecopi y la SBS expusieron sobre los protocolos de fiscalización, los riesgos de ciberseguridad y las sanciones aplicables. La comisión solicitó informes escritos sobre el detalle de las multas impuestas a la entidad desde 2021 y la efectividad de las mismas.",
     "ideas_clave": [
-      "El subgerente de pagos e infraestructura del Banco Central de Reserva informó que Interbank presentó indisponibilidad en el sistema de transferencias inmediatas el 20 de diciembre.",
-      "El Banco Central de Reserva señaló que el incumplimiento del protocolo de reporte de incidentes puede acarrear multas de hasta cinco UIT.",
-      "El representante del Banco Central de Reserva indicó que la institución está evaluando la información provista para determinar la apertura de procesos administrativos sancionadores.",
-      "Se hizo referencia a la Circular 22 de 2025 como la normativa que establece los lineamientos para la gestión de riesgos y ciberseguridad en los servicios de pago.",
-      "El funcionario del Banco Central de Reserva aclaró que los incidentes en el Banco de la Nación fueron de carácter interno y no afectaron el sistema de transferencias inmediatas."
+      "El BCRP detalló que las multas por incumplimiento de la calidad de servicio pueden llegar hasta las 65 UIT, equivalentes a 1,357,500 soles.",
+      "Indecopi informó que el 20 de diciembre inició una fiscalización de oficio contra Interbank para investigar la operatividad de su banca móvil, internet, cajeros y agentes.",
+      "La SBS anunció la emisión de un nuevo reglamento de riesgo tecnológico para el próximo año.",
+      "La SBS informó que exigió a Interbank una carga adicional de más de 200 millones de soles de capital por riesgo operacional.",
+      "La comisión solicitó por escrito un informe sobre el detalle de las multas impuestas a Interbank desde 2021 y por qué las sanciones no resultan disuasivas.",
+      "El representante de la SBS indicó que la multa máxima que puede imponer su institución es de 200 UIT."
     ],
-    "generated_at": "2026-12-23T15:18:49Z",
-    "duracion_seg": 2303,
+    "generated_at": "2026-12-23T17:51:14Z",
+    "duracion_seg": 7055,
     "agenda_cumplida": null
   }
 ]
