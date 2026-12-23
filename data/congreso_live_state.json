@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "bAnGPWSJmxY",
   "C9L24osaBhw",
   "K-XTVHHAWTI",
   "wQd0OUYZOeA",
@@ -299,17 +298,10 @@
   "fb_1164944496254151",
   "n36eoeTZErE",
   "SOx8_myxL-c",
-  "c8fnt43Iaps"
+  "c8fnt43Iaps",
+  "YzdV20B8nOU"
  ],
  "sesiones": [
-  {
-   "id": "bAnGPWSJmxY",
-   "titulo": "🔴EN VIVO: Comisión de Medio Ambiente y Sostenibilidad de la Cámara de Diputados | 26/10/2026",
-   "tipo": "Comision: Medio Ambiente",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=bAnGPWSJmxY",
-   "visto_at": "2026-10-26T14:46:28Z"
-  },
   {
    "id": "C9L24osaBhw",
    "titulo": "🔴EN VIVO: Comisión de Defensa del Consumidor y Regulación de los Servicios Públicos | 26/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "EC",
    "url": "https://www.youtube.com/watch?v=c8fnt43Iaps",
    "visto_at": "2026-12-23T13:22:33Z"
+  },
+  {
+   "id": "YzdV20B8nOU",
+   "titulo": "🔴EN VIVO: Comisión de Economía, Banca e Inteligencia Financiera de la Cámara de Diputados | 23/12/26",
+   "tipo": "Comision: Economia",
+   "pais": "PE",
+   "url": "https://www.youtube.com/watch?v=YzdV20B8nOU",
+   "visto_at": "2026-12-23T14:20:37Z"
   }
  ],
  "avisado": {
