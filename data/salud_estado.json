@@ -1,10 +1,6 @@
 {
-  "sin_correr:Actualizar Ecuador (CSV + documentos)": "Actualizar Ecuador (CSV + documentos): no corre desde 23/12 04:43 (tocaba 23/12 12:00)",
-  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 23/12 05:46 (tocaba 23/12 10:40)",
   "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "Posturas de congresistas (Gemma): corte por tiempo o error; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/51393917022)",
   "_desde": {
-    "sin_correr:Actualizar Ecuador (CSV + documentos)": "23/12",
-    "sin_correr:Quien habla (transcripciones por turnos)": "23/12",
     "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "15/12"
   },
   "_recordado": "2026-12-23"
