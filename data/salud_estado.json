@@ -1,9 +1,13 @@
 {
-  "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "Posturas de congresistas (Gemma): corte por tiempo o error; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/51448178229)",
-  "paso:Posturas de congresistas (Gemma):resumir corto; la proxima corrida sigue": "Posturas de congresistas (Gemma): resumir corto; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/51448178229)",
+  "sin_correr:Actualizar Ecuador (CSV + documentos)": "Actualizar Ecuador (CSV + documentos): no corre desde 24/12 04:58 (tocaba 24/12 12:00)",
+  "sin_correr:Quien habla (transcripciones por turnos)": "Quien habla (transcripciones por turnos): no corre desde 24/12 05:51 (tocaba 24/12 10:40)",
+  "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "Posturas de congresistas (Gemma): corte por tiempo o error; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/51625198992)",
+  "paso:Posturas de congresistas (Gemma):resumir corto; la proxima corrida sigue": "Posturas de congresistas (Gemma): resumir corto; la proxima corrida sigue (2 corridas seguidas, https://github.com/nicosil02/Base_legislativa/actions/runs/51625198992)",
   "_desde": {
+    "sin_correr:Actualizar Ecuador (CSV + documentos)": "24/12",
+    "sin_correr:Quien habla (transcripciones por turnos)": "24/12",
     "paso:Posturas de congresistas (Gemma):corte por tiempo o error; la proxima corrida sigue": "15/12",
     "paso:Posturas de congresistas (Gemma):resumir corto; la proxima corrida sigue": "23/12"
   },
-  "_recordado": "2026-12-23"
+  "_recordado": "2026-12-24"
 }
