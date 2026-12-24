@@ -6,10 +6,12 @@ copia fresca de la rama datos), salvo expediente_pe, que va en vivo al API
 del Congreso."""
 from __future__ import annotations
 
+import html
 import re
 import sqlite3
 import unicodedata
 from datetime import date, datetime, timedelta
+from urllib.parse import quote
 
 from scraper.api import ApiClient, pdf_url, portal_url
 from scraper.sync import PER_PAR_ID_ACTUAL
@@ -82,7 +84,177 @@ def proyecto_ec(conn: sqlite3.Connection, numero: str) -> dict:
     hist = [dict(r) for r in conn.execute(
         "SELECT changed_at, campo, valor_antes, valor_despues FROM historial_cambios "
         "WHERE n_tramite = ? ORDER BY changed_at DESC", (str(numero),))]
-    return {"proyecto": {k: p[k] for k in p.keys() if p[k] not in (None, "")}, "historial": hist}
+    docs = [dict(r) for r in conn.execute(
+        "SELECT fase, descripcion AS archivo, url, captured_at FROM documentos WHERE n_tramite = ? ORDER BY orden",
+        (str(numero),))]
+    grupo = [dict(r) for r in conn.execute(
+        "SELECT DISTINCT p.n_tramite AS numero, p.titulo FROM unificacion_pl a "
+        "JOIN unificacion_pl b ON b.grupo_id = a.grupo_id JOIN proyectos p ON p.n_tramite = b.n_tramite "
+        "WHERE a.n_tramite = ? AND b.n_tramite <> a.n_tramite", (str(numero),))]
+    return {"proyecto": {k: p[k] for k in p.keys() if p[k] not in (None, "")}, "historial": hist,
+            "documentos": docs, "unificado_con": grupo}
+
+
+_API_EC = "https://leyes.asambleanacional.gob.ec/apiconsulta/api"
+
+
+def expediente_ec(numero: str) -> list[dict]:
+    """Expediente EN VIVO del API publico del portal de la Asamblea (los sistemas 1.0 y 2.0).
+    Un tramite puede traer varios proyectos (el original y el unificado). [] si no existe."""
+    import requests
+
+    def pedir(ruta: str, **params):
+        r = requests.get(f"{_API_EC}/{ruta}", params=params, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+        r.raise_for_status()
+        return r.json() or []
+
+    out = []
+    for p in pedir("getProjectsByFilter", parPresentationDateFrom="1979-01-01",
+                   parPresentationDateTo=f"{date.today().year + 1}-12-31", parProcedure=numero, parDescription="",
+                   parFase="Todas", parCommission=0, parProposer="", parUnified="false"):
+        if str(p.get("procedure")) != str(numero):
+            continue
+        if p["system"] == "PPLESS_1":
+            docs = [{"fase": d.get("estado"), "archivo": d["nombreArchivo"],
+                     "url": "https://publico.asambleanacional.gob.ec/alfresco/d/d/workspace/SpacesStore/"
+                            f"{d['url']}/{quote(d['nombreArchivo'])}"}
+                    for d in pedir("getFilesListPpless1", parProcessInstanceId=p["idTracking"])]
+        else:
+            docs = [{"fase": d.get("phaseName"), "tipo": d.get("documentType"),
+                     "fecha": (d.get("filePresentationDate") or "")[:10], "archivo": d["fileName"],
+                     "url": "https://proyectosdeley.asambleanacional.gob.ec/fileservice/file/download?fileName="
+                            f"{quote(d['fileName'])}&system=ppless&subDirectory={d['url'].strip('/').split('/', 1)[-1]}"}
+                    for d in pedir("getFilesListPpless2", parIdProject=p["idProject"])]
+        out.append({"numero": str(numero), "titulo": p.get("description"), "fase": p.get("phaseName"), "comision": p.get("meetingGroupName"),
+                    "proponente": p.get("proposer"), "fecha": (p.get("datePresentation") or "")[:10],
+                    "retirado": bool(p.get("retired")), "documentos": docs})
+    return out
+
+
+# --------------------------------------------- noticias y sesiones de un tramite (EC)
+_ASAMBLEA_EC = ("Portal de la Asamblea Nacional", "Agenda de la Asamblea Nacional", "X - Asamblea Nacional",
+                "X - Mishel Mancheno (Pdta. Asamblea)")
+# palabras de cualquier titulo de ley: no distinguen un proyecto de otro
+_GENERICAS = set("proyecto proyectos organica organico reformatoria reformatorio reforma reformas codigo ecuador "
+                 "ecuatoriano ecuatoriana republica nacional para sobre entre desde general libro integral derecho "
+                 "derechos proteccion fortalecer fortalecimiento garantizar regular establecer personas mediante "
+                 "ley leyes".split())
+
+
+def url_video(video_id: str) -> str:
+    return (f"https://www.facebook.com/watch/?v={video_id[3:]}" if video_id.startswith("fb_")
+            else f"https://www.youtube.com/watch?v={video_id}")
+
+
+def _sin_html(t: str | None) -> str:
+    # el resumen viene cortado a 500: puede terminar a mitad de una etiqueta
+    return " ".join(html.unescape(re.sub(r"<[^>]*(?:>|$)", " ", t or "")).split())
+
+
+def noticias_ec(conn: sqlite3.Connection, texto: str = "", desde: str | None = None, hasta: str | None = None,
+                limite: int = 20) -> list[dict]:
+    """Noticias de Ecuador sobre la Asamblea (sus boletines y redes, y la prensa que la nombra)
+    con todas las palabras de `texto`, las mas recientes primero. `texto` puede ser un tramite."""
+    from noticias.avances_ec import _RE_ANCLA_ASAMBLEA
+    palabras, vistas, out = plano(texto).split(), set(), []
+    for r in conn.execute(
+            "SELECT n.titulo, n.resumen, COALESCE(n.fecha_pub, n.first_seen_at) AS fecha, n.url, f.nombre AS fuente "
+            "FROM noticias n JOIN noticias_fuentes f ON f.id = n.fuente_id WHERE f.pais = 'EC' "
+            "AND substr(COALESCE(n.fecha_pub, n.first_seen_at), 1, 10) BETWEEN ? AND ? ORDER BY fecha DESC",
+            (desde or "0000", hasta or "9999")):
+        resumen = _sin_html(r["resumen"])
+        todo = f"{r['titulo']} {resumen}"
+        llano = plano(todo)
+        # el mismo titular llega por el medio y por Google News ("... - El Comercio")
+        clave = plano(r["titulo"]).rsplit(" - ", 1)[0].strip()
+        if clave in vistas or not all(p in llano for p in palabras):
+            continue
+        if r["fuente"] not in _ASAMBLEA_EC and not _RE_ANCLA_ASAMBLEA.search(todo):
+            continue
+        vistas.add(clave)
+        out.append({"fecha": r["fecha"], "titulo": r["titulo"], "resumen": resumen[:400], "fuente": r["fuente"],
+                    "oficial": r["fuente"] in _ASAMBLEA_EC, "url": r["url"]})
+        if len(out) >= limite:
+            break
+    return out
+
+
+def _claves(titulo: str) -> list[str]:
+    return list(dict.fromkeys(w for w in re.findall(r"[a-zñ]{5,}", plano(titulo)) if w not in _GENERICAS))
+
+
+def vinculo(texto: str, p: dict) -> dict | None:
+    """Relacion de `texto` con el proyecto `p` (numero, titulo, proponente, comision). "seguro" solo
+    si nombra el tramite, o si trae el titulo entero y a su proponente. Las reformas a un mismo
+    codigo se llaman casi igual, asi que por parecido nunca pasa de "posible"."""
+    t = " ".join(plano(texto).split())
+    if re.search(rf"\b{re.escape(plano(p['numero']))}\b", t):
+        return {"vinculo": "seguro", "por": ["número de trámite"]}
+    titulo = " ".join(plano(p["titulo"]).split())
+    por, claves = [], _claves(titulo)
+    entero = len(titulo.split()) >= 8 and titulo.removeprefix("proyecto de ") in t
+    codigo = re.search(r"codigo (?:organico )?(?:de (?:la |el )?)?([a-zñ]{5,})", titulo)
+    hay = [c for c in claves if c in t]
+    if entero:
+        por.append("título completo")
+    elif len(claves) >= 2 and len(hay) >= max(2, 0.6 * len(claves)):
+        por.append("palabras del título: " + ", ".join(hay[:6]))
+    elif codigo and re.search(rf"codigo (?:organico )?(?:de (?:la |el )?)?{codigo[1]}\b", t):
+        por.append(f"nombra el código ({codigo[1]})")
+    else:
+        return None
+    nombre = plano(p.get("proponente")).split()  # "APELLIDO APELLIDO NOMBRE NOMBRE"
+    autor = len(nombre) >= 3 and nombre[0] in t and any(re.search(rf"\b{re.escape(n)}\b", t) for n in nombre[2:])
+    if autor:
+        por.append("proponente")
+    com = _claves((p.get("comision") or "").replace("No Asignada", ""))
+    if com and sum(c in t for c in com) >= min(2, len(com)):
+        por.append("comisión")
+    return {"vinculo": "seguro" if entero and autor else "posible", "por": por}
+
+
+def seguimiento_ec(conn_not: sqlite3.Connection, conn_tx: sqlite3.Connection, p: dict, limite: int = 8) -> dict:
+    """Noticias y sesiones transcritas ligadas a un proyecto de expediente_ec, y un aviso si son
+    posteriores a lo ultimo que muestra el portal. No cambia la fase."""
+    from noticias.avances_ec import _RE_TRAMITE
+    noticias = []
+    for n in noticias_ec(conn_not, desde=p["fecha"], limite=10**6):
+        v = vinculo(f"{n['titulo']} {n['resumen']}", p)
+        if v:
+            noticias.append({**v, **{k: n[k] for k in ("fecha", "titulo", "fuente", "oficial", "url")}})
+    noticias.sort(key=lambda n: (n["vinculo"] == "seguro", n["fecha"]), reverse=True)
+
+    sesiones, claves = [], sorted(_claves(p["titulo"]), key=len, reverse=True)
+    if claves:
+        # LIKE descarta rapido (son 70 MB de texto); "_" en las vocales cubre las tildes
+        como = "%" + re.sub(r"[aeioun]", "_", claves[0]) + "%"
+        for r in conn_tx.execute(
+                "SELECT video_id, tipo, titulo, fecha, texto FROM sesiones_transcripciones WHERE tipo LIKE '%(EC)' "
+                "AND fecha >= ? AND texto LIKE ? ORDER BY fecha DESC", (p["fecha"], como)):
+            mejor, puntos = None, 0
+            for e in extractos(r["texto"], claves[0], 200, ancho=250):
+                v = vinculo(e, p)
+                if v:
+                    puntaje = 10 * (v["vinculo"] == "seguro") + len(v["por"])
+                    if puntaje > puntos:
+                        mejor, puntos = {**v, "extracto": " ".join(e.split())}, puntaje
+            if mejor:
+                sesiones.append({**mejor, "fecha": r["fecha"], "sesion": r["tipo"], "titulo": r["titulo"],
+                                 "video_id": r["video_id"], "url": url_video(r["video_id"])})
+    sesiones.sort(key=lambda s: (s["vinculo"] == "seguro", s["fecha"]), reverse=True)
+
+    ultimo = max([p["fecha"]] + [d.get("fecha") or "" for d in p["documentos"]])
+    despues = ([n for n in noticias if n["fecha"][:10] > ultimo and _RE_TRAMITE.search(n["titulo"])]
+               + [s for s in sesiones if s["fecha"] > ultimo])
+    out = {"ultimo_movimiento_portal": ultimo, "noticias": noticias[:limite], "sesiones": sesiones[:limite],
+           "total_noticias": len(noticias), "total_sesiones": len(sesiones)}
+    if despues:
+        seguro = any(x["vinculo"] == "seguro" for x in despues)
+        out["aviso"] = (f"El portal {'está' if seguro else 'puede estar'} atrasado: su último movimiento es del {ultimo} "
+                        f"y hay {len(despues)} noticias o sesiones posteriores"
+                        f"{'' if seguro else ', con vínculo solo posible'}. La fase mostrada es la del portal; "
+                        "confirma la etapa en esas fuentes.")
+    return out
 
 
 def sesiones_transcritas(conn: sqlite3.Connection, desde: str, hasta: str | None = None,
@@ -207,8 +379,7 @@ def docs_en_vivo(pregunta: str, plan: dict, conn_pe, conn_ec, hoy: date | None =
                 out.append({"clave": f"vivo_tx_{s['video_id']}", "tipo": "sesion",
                             "pais": "EC" if s["tipo"].endswith("(EC)") else "PE", "fecha": s["fecha"],
                             "titulo": f"Transcripción: {s['tipo']} · {s['titulo']}",
-                            "url": f"https://www.facebook.com/watch/?v={s['video_id'][3:]}" if s["video_id"].startswith("fb_")
-                            else f"https://www.youtube.com/watch?v={s['video_id']}",
+                            "url": url_video(s["video_id"]),
                             "largo": 2500, "texto": " ".join(s["extractos"])})
     return out
 
@@ -218,6 +389,15 @@ if __name__ == "__main__":
     assert _NUM_PL.search("¿en qué va el PL 00498?")[1] == "498"
     assert _NUM_PL.search("estado del proyecto de ley 780 en Diputados")[1] == "780"
     assert not _NUM_PL.search("qué proyectos hay sobre biometría")
+    p = {"numero": "419069", "titulo": "PROYECTO DE LEY ORGÁNICA REFORMATORIA DEL CÓDIGO ORGÁNICO MONETARIO Y FINANCIERO",
+         "proponente": "ALAVA MOREIRA MARIA VANESSA", "comision": "Comisión de Régimen Económico y Tributario"}
+    assert vinculo("Trámite 419069 pasa al Pleno", p)["vinculo"] == "seguro"
+    assert vinculo("Trámite 4190691 pasa al Pleno", p) is None
+    assert vinculo("Asamblea aprueba reforma al Código Monetario", p)["vinculo"] == "posible"
+    assert vinculo("Ley Orgánica Reformatoria del Código Orgánico Monetario y Financiero", p)["vinculo"] == "posible"
+    assert vinculo("Vanessa Álava: Ley Orgánica Reformatoria del Código Orgánico Monetario y Financiero", p)["vinculo"] == "seguro"
+    assert vinculo("El Fondo Monetario Internacional visita Quito", p) is None
+    assert _sin_html('<a href="x">Hola</a> &amp; <img src="cort') == "Hola &"
     c = sqlite3.connect(":memory:")
     c.row_factory = sqlite3.Row
     c.execute("CREATE TABLE sesiones_transcripciones (video_id, tipo, titulo, fecha, duracion_seg, texto, fetched_at)")

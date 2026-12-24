@@ -11,12 +11,15 @@ renuevan si tienen más de 30 minutos. Solo lectura.
 from __future__ import annotations
 
 import gzip
+import os
 import shutil
 import sqlite3
 import sys
 import tempfile
 import threading
 import time
+import urllib.request
+from contextlib import contextmanager
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -26,7 +29,7 @@ sys.path.insert(0, str(ROOT))
 from mcp.server.mcpserver import MCPServer  # noqa: E402
 
 import core.db  # noqa: E402
-from consultas import congreso as q  # noqa: E402
+from consultas import congreso as q, documentos  # noqa: E402
 from core import legislativo  # noqa: E402
 from core.tiempo import LIMA  # noqa: E402
 from scraper.sync import PER_PAR_ID_ACTUAL  # noqa: E402
@@ -44,38 +47,53 @@ BASES = {
 _lock = threading.Lock()
 
 # Las funciones del repo que abren bases por nombre leen las de CACHE, no las locales viejas.
-core.db.db_path = lambda nombre="proyectos.db": CACHE / nombre
+_ruta: dict[str, Path] = {}  # la copia propia, si otra sesión tiene abierta la común
+core.db.db_path = lambda nombre="proyectos.db": _ruta.get(nombre, CACHE / nombre)
 
 mcp = MCPServer("congreso")
 
 
 def _bajar(nombre: str) -> Path:
-    import urllib.request
-    destino = CACHE / nombre
     with _lock:
+        destino = _ruta.get(nombre, CACHE / nombre)
         if destino.exists() and time.time() - destino.stat().st_mtime < FRESCO_MIN * 60:
             return destino
         CACHE.mkdir(exist_ok=True)
-        gz = destino.with_suffix(".gz")
+        # con el pid: puede haber varias sesiones de Claude renovando a la vez
+        gz = destino.with_suffix(f".{os.getpid()}.gz")
         for intento in range(3):
             urllib.request.urlretrieve(f"{RAW}/{BASES[nombre]}", gz)
             try:  # GitHub llegó a cortar descargas sin dar error
-                tmp = destino.with_suffix(".tmp")
+                tmp = destino.with_suffix(f".{os.getpid()}.tmp")
                 with gzip.open(gz) as f, open(tmp, "wb") as s:
                     shutil.copyfileobj(f, s)
-                tmp.replace(destino)
                 break
             except (OSError, EOFError):
                 if intento == 2:
                     raise
         gz.unlink(missing_ok=True)
+        try:
+            tmp.replace(destino)
+        except PermissionError:  # Windows no reemplaza un archivo que otra sesión tiene abierto
+            destino = _ruta[nombre] = CACHE / f"{os.getpid()}.{time.time_ns()}.{nombre}"
+            tmp.replace(destino)
+        for viejo in CACHE.iterdir():  # copias de sesiones que ya terminaron
+            if viejo.name not in BASES and time.time() - viejo.stat().st_mtime > 86400:
+                try:
+                    viejo.unlink()
+                except OSError:
+                    pass
         return destino
 
 
-def _db(nombre: str) -> sqlite3.Connection:
+@contextmanager
+def _db(nombre: str):
     c = sqlite3.connect(f"file:{_bajar(nombre).as_posix()}?mode=ro", uri=True)
     c.row_factory = sqlite3.Row
-    return c
+    try:
+        yield c
+    finally:
+        c.close()  # abierta, Windows no deja renovar el archivo
 
 
 def _hoy() -> date:
@@ -101,11 +119,55 @@ def expediente_pe(numero: int, camara: str = "D", periodo: int = PER_PAR_ID_ACTU
 
 @mcp.tool()
 def proyecto_ec(numero: str) -> dict:
-    """Ficha de un proyecto de la Asamblea de Ecuador (número de trámite) con su historial
-    de cambios. Ojo: el portal de la Asamblea se atrasa; la etapa real puede estar en
-    noticias o transcripciones."""
+    """Ficha de un proyecto de la Asamblea de Ecuador (número de trámite) con su historial,
+    los documentos guardados (se leen con leer_documento) y los proyectos unificados con él.
+    Ojo: el portal de la Asamblea se atrasa; la etapa real puede estar en noticias o
+    transcripciones. En vivo, expediente_ec."""
     with _db("proyectos_ec.db") as c:
-        return q.proyecto_ec(c, numero) or {"error": f"No encontré el trámite {numero}"}
+        r = q.proyecto_ec(c, numero)
+    if not r:
+        return {"error": f"No encontré el trámite {numero}"}
+    if r["proyecto"].get("estado") == "EXTERNO":
+        r["aviso"] = "Es anterior a 2025 y la base no tiene su ficha. Usa expediente_ec para verlo en el portal."
+    return r
+
+
+@mcp.tool()
+def expediente_ec(numero: str) -> dict:
+    """Ficha EN VIVO de un trámite de Ecuador, también de los anteriores a 2025. Junta la fase y los
+    documentos del portal de la Asamblea (se leen con leer_documento) con las noticias y las
+    sesiones transcritas del Pleno y comisiones que lo mencionan. Cada vínculo dice si es
+    "seguro" o "posible" y por qué: lo "posible" hay que comprobarlo antes de usarlo. `aviso`
+    señala si el portal va atrasado. Un mismo número puede traer varios proyectos, como el
+    original y el texto unificado."""
+    proyectos = q.expediente_ec(numero.strip()) if numero.strip() else []
+    if not proyectos:
+        return {"error": f"El portal no tiene el trámite {numero}"}
+    with _db("proyectos.db") as noticias, _db("transcripciones.db") as tx:
+        for p in proyectos:
+            p["seguimiento"] = q.seguimiento_ec(noticias, tx, p)
+    return {"numero": numero, "proyectos": proyectos}
+
+
+@mcp.tool()
+def noticias_ec(texto: str = "", desde: str | None = None, hasta: str | None = None, limite: int = 20) -> list[dict]:
+    """Noticias sobre la Asamblea de Ecuador que recoge el sistema: boletines y redes de la
+    Asamblea (oficial=true) y prensa que la nombra. `texto`: palabras del tema o número de
+    trámite (todas deben aparecer). Fechas AAAA-MM-DD. Los boletines no llegan todos: que no
+    haya uno no prueba que no exista."""
+    with _db("proyectos.db") as c:
+        return q.noticias_ec(c, texto, desde, hasta, limite)
+
+
+@mcp.tool()
+def leer_documento(url: str, buscar: str | None = None, archivo: str | None = None,
+                   desde_caracter: int = 0, largo: int = 20000) -> dict:
+    """Texto de un PDF o ZIP oficial de la Asamblea de Ecuador o del Congreso del Perú. Con
+    `buscar` devuelve extractos con su página; sin él, un tramo (pagina con desde_caracter).
+    Un ZIP sin más datos lista su contenido; con `archivo` lee ese PDF y con `buscar` busca en
+    todos. Las páginas escaneadas pasan por OCR: si salen `paginas_pendientes`, el OCR sigue
+    solo y hay que repetir la consulta para sumarlas."""
+    return documentos.leer(url, buscar, archivo, desde_caracter, largo)
 
 
 @mcp.tool()
@@ -161,6 +223,20 @@ def _prueba() -> None:
     print("sesiones ayer:", len(s))
     if s:
         assert transcripcion(s[0]["video_id"], largo=100)["texto"]
+    vivo = expediente_ec("419069")["proyectos"]
+    print("expediente_ec 419069:", [(p["fase"], len(p["documentos"])) for p in vivo])
+    assert any(p["documentos"] for p in vivo)
+    for p in vivo:
+        print("  ", p["fase"], "|", p["seguimiento"].get("aviso"))
+    assert "error" in expediente_ec("999999999")
+    print("noticias_ec:", len(noticias_ec("codigo monetario")))
+    ec = proyecto_ec("484173")
+    print("documentos EC 484173:", len(ec["documentos"]))
+    print("leer_documento:", leer_documento(ec["documentos"][0]["url"], largo=100))
+    assert "error" in leer_documento("https://example.com/a.pdf")
+    os.utime(CACHE / "proyectos_ec.db", (0, 0))  # vencida: tiene que poder renovarse tras usarla
+    assert proyecto_ec("484173")["proyecto"]
+    assert time.time() - (CACHE / "proyectos_ec.db").stat().st_mtime < 300, "no se renovó"
 
 
 if __name__ == "__main__":
