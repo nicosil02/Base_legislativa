@@ -17688,5 +17688,183 @@
     "v": 4,
     "dichos": [],
     "url": "https://www.youtube.com/watch?v=SOx8_myxL-c"
+  },
+  "fb_29355244030805281": {
+    "fecha": "2026-12-22",
+    "organo": "Comisión de Seguridad Integral",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Noriega",
+        "cargo": "legislador",
+        "sobre": "Reforma ley de personas desaparecidas",
+        "postura": "con observaciones",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Respaldó la reforma planteando observaciones sobre el acceso a la información.",
+        "proyecto": "Ley de personas desaparecidas",
+        "id": "EC:noriega donoso"
+      },
+      {
+        "orador": "Yung Bai",
+        "cargo": "legislador",
+        "sobre": "Acceso a la información",
+        "postura": "propone",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Propuso una redacción para blindar el acceso a la información.",
+        "proyecto": "Ley de personas desaparecidas",
+        "id": null
+      },
+      {
+        "orador": "Castillo",
+        "cargo": "legislador",
+        "sobre": "Derecho a la búsqueda",
+        "postura": "con observaciones",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Cuestionó la falta de definición técnica en el derecho a buscar.",
+        "proyecto": "Ley de personas desaparecidas",
+        "id": null
+      },
+      {
+        "orador": "Noriega",
+        "cargo": "legislador",
+        "sobre": "Derecho a la búsqueda",
+        "postura": "propone",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Propuso reconocer el derecho a buscar para las familias.",
+        "proyecto": "Ley de personas desaparecidas",
+        "id": "EC:noriega donoso"
+      },
+      {
+        "orador": "María Andallumbay",
+        "cargo": "legislador",
+        "sobre": "Protección de víctimas y bienes en la ley",
+        "postura": "con observaciones",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Propuso proteger los bienes y la información de las víctimas.",
+        "proyecto": "Ley de Personas Desaparecidas",
+        "id": null
+      },
+      {
+        "orador": "Camila Naico Evatoro",
+        "cargo": "legislador",
+        "sobre": "Aprobación del informe de primer debate",
+        "postura": "a favor",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Propuso la aprobación del informe para el primer debate.",
+        "proyecto": "Ley de Personas Desaparecidas",
+        "id": null
+      },
+      {
+        "orador": "Largo",
+        "cargo": "legislador",
+        "sobre": "Reserva de información en el proyecto",
+        "postura": "con observaciones",
+        "tema": "Seguridad y orden interno",
+        "dijo": "Pidió aclarar la reserva de información en la ley.",
+        "proyecto": "Ley de Personas Desaparecidas",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=29355244030805281"
+  },
+  "fb_28527012380308907": {
+    "fecha": "2026-12-21",
+    "organo": "Comisión de Niñez y Adolescencia",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Rebeca Viviana Velóz Ramírez",
+        "cargo": "legislador",
+        "sobre": "denuncia contra Liceo de las Américas",
+        "postura": "comenta",
+        "tema": "Educación",
+        "dijo": "Informó la denuncia contra la unidad educativa Liceo de las Américas.",
+        "proyecto": "",
+        "id": "EC:veloz ramirez"
+      },
+      {
+        "orador": "Cristian Andrés Rosero",
+        "cargo": "invitado",
+        "sobre": "vulneración de derechos en Liceo de las Américas",
+        "postura": "en contra",
+        "tema": "Educación",
+        "dijo": "Denunció la falta de seguridad en el Liceo de las Américas.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Alejandro Vanegas",
+        "cargo": "legislador",
+        "sobre": "impacto emocional del accidente",
+        "postura": "pregunta",
+        "tema": "Salud",
+        "dijo": "Preguntó por el impacto emocional del accidente en el niño.",
+        "proyecto": "",
+        "id": "EC:vanegas cortazar"
+      },
+      {
+        "orador": "Cristian Andrés Rosero",
+        "cargo": "invitado",
+        "sobre": "impacto emocional del accidente",
+        "postura": "comenta",
+        "tema": "Salud",
+        "dijo": "Detalló las secuelas psicológicas y físicas del menor.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Patiño",
+        "cargo": "legislador",
+        "sobre": "conducta de la institución educativa",
+        "postura": "en contra",
+        "tema": "Educación",
+        "dijo": "Rechazó la conducta de la unidad educativa particular.",
+        "proyecto": "",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Cristian Andrés Rosero",
+        "cargo": "invitado",
+        "sobre": "situación económica de la familia",
+        "postura": "comenta",
+        "tema": "Otros",
+        "dijo": "Explicó el fuerte impacto económico en su familia.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Ricardo Patiño",
+        "cargo": "legislador",
+        "sobre": "respuesta del Ministerio de Educación",
+        "postura": "pregunta",
+        "tema": "Educación",
+        "dijo": "Preguntó por la respuesta del Ministerio de Educación.",
+        "proyecto": "",
+        "id": "EC:patino aroca"
+      },
+      {
+        "orador": "Cristian Andrés Rosero",
+        "cargo": "invitado",
+        "sobre": "gestión del Ministerio de Educación",
+        "postura": "en contra",
+        "tema": "Educación",
+        "dijo": "Denunció la falta de respuesta del Ministerio de Educación.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Cristian Andrés Rosero",
+        "cargo": "invitado",
+        "sobre": "irregularidades de la unidad educativa",
+        "postura": "en contra",
+        "tema": "Educación",
+        "dijo": "Denunció la mala atención médica y el ocultamiento de sellos.",
+        "proyecto": "",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=28527012380308907"
   }
 }
