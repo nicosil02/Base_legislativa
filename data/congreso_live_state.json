@@ -1,6 +1,5 @@
 {
  "alertados": [
-  "C9L24osaBhw",
   "K-XTVHHAWTI",
   "wQd0OUYZOeA",
   "7kTc4kZQrxU",
@@ -299,17 +298,10 @@
   "n36eoeTZErE",
   "SOx8_myxL-c",
   "c8fnt43Iaps",
-  "YzdV20B8nOU"
+  "YzdV20B8nOU",
+  "0J7CSgBTZX8"
  ],
  "sesiones": [
-  {
-   "id": "C9L24osaBhw",
-   "titulo": "🔴EN VIVO: Comisión de Defensa del Consumidor y Regulación de los Servicios Públicos | 26/10/2026",
-   "tipo": "Comision: Defensa Del Consumidor",
-   "pais": "PE",
-   "url": "https://www.youtube.com/watch?v=C9L24osaBhw",
-   "visto_at": "2026-10-26T16:10:52Z"
-  },
   {
    "id": "K-XTVHHAWTI",
    "titulo": "🔴EN VIVO: Comisión en asuntos de Salud, Educación, Mujer y Desarrollo Social y Digital | 26/10/2026",
@@ -2701,6 +2693,14 @@
    "pais": "PE",
    "url": "https://www.youtube.com/watch?v=YzdV20B8nOU",
    "visto_at": "2026-12-23T14:20:37Z"
+  },
+  {
+   "id": "0J7CSgBTZX8",
+   "titulo": "Sesión No. 147-AN-2025-2029 del pleno de la Asamblea Nacional",
+   "tipo": "Pleno: Asamblea Nacional (EC)",
+   "pais": "EC",
+   "url": "https://www.youtube.com/watch?v=0J7CSgBTZX8",
+   "visto_at": "2026-12-24T17:12:14Z"
   }
  ],
  "avisado": {
