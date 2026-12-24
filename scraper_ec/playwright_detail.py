@@ -241,7 +241,9 @@ def _enrich_single(page, n_tramite: str, archives_buffer: list[dict],
     # "460570~a1b2c3" = segundo proyecto con el mismo tramite en el portal
     # (ver csv_importer.iter_rows): se busca por el numero real.
     page.locator(SEL_FILTER_TRAMITE).first.fill(str(n_tramite).split("~")[0])
-    page.click(SEL_BTN_BUSCAR)
+    # Hasta que responde el filtro sigue la lista entera, y la primera fila es de otro proyecto.
+    with page.expect_response(lambda r: "getReportCitizen" in r.url and "procedure=0&" not in r.url):
+        page.click(SEL_BTN_BUSCAR)
     page.wait_for_timeout(1500)
 
     icons = page.locator(SEL_FIND_IN_PAGE_ICON)
