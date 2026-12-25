@@ -17866,5 +17866,292 @@
       }
     ],
     "url": "https://www.facebook.com/watch/?v=28527012380308907"
+  },
+  "fb_1470828051880131": {
+    "fecha": "2026-12-24",
+    "organo": "Comisión de Desarrollo Económico",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Eduardo Rasimes",
+        "cargo": "ministro o autoridad",
+        "sobre": "contrato del bloque 45 Campo Puma",
+        "postura": "comenta",
+        "tema": "Energía",
+        "dijo": "Explicó el historial contractual del consorcio Pegaso en el campo Puma.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Sebastián Solórzano",
+        "cargo": "ministro o autoridad",
+        "sobre": "vigencia de la resolución de caducidad",
+        "postura": "comenta",
+        "tema": "Energía",
+        "dijo": "Informó que la resolución de caducidad está vigente tras levantarse una medida cautelar.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Alexander Mugrovejo",
+        "cargo": "ministro o autoridad",
+        "sobre": "proceso de caducidad del bloque Puma",
+        "postura": "comenta",
+        "tema": "Energía",
+        "dijo": "Detalló los incumplimientos del consorcio y el proceso de caducidad.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Alex Morán",
+        "cargo": "legislador",
+        "sobre": "administración del contrato de Pegaso",
+        "postura": "pregunta",
+        "tema": "Energía",
+        "dijo": "Preguntó sobre la gestión del contrato durante su vigencia.",
+        "proyecto": "",
+        "id": "EC:moran galarza"
+      },
+      {
+        "orador": "Adriana Guerrero",
+        "cargo": "ministro o autoridad",
+        "sobre": "incumplimientos del consorcio Pegaso",
+        "postura": "comenta",
+        "tema": "Energía",
+        "dijo": "Enumeró los incumplimientos detectados en la administración del bloque 45.",
+        "proyecto": "",
+        "id": null
+      },
+      {
+        "orador": "Estefanía López",
+        "cargo": "legislador",
+        "sobre": "causas de la caducidad del contrato",
+        "postura": "pregunta",
+        "tema": "Energía",
+        "dijo": "Preguntó sobre los incumplimientos que motivaron la caducidad.",
+        "proyecto": "",
+        "id": "EC:lopez pico"
+      },
+      {
+        "orador": "Sergio Peña",
+        "cargo": "legislador",
+        "sobre": "deuda de Pegaso con el Estado",
+        "postura": "pregunta",
+        "tema": "Energía",
+        "dijo": "Preguntó por el monto de la deuda de Pegaso con el Estado.",
+        "proyecto": "",
+        "id": "EC:pena veloz"
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1470828051880131"
+  },
+  "fb_1460177432550693": {
+    "fecha": "2026-12-24",
+    "organo": "Comisión de Educación",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Jessica Elizabeth Eras Navarrete",
+        "cargo": "invitado",
+        "sobre": "Reforma al Código de Economía Social",
+        "postura": "con observaciones",
+        "tema": "Mype",
+        "dijo": "Respaldó la iniciativa pero propuso cambios técnicos sustantivos.",
+        "proyecto": "Proyecto de Ley de Economía Social",
+        "id": null
+      },
+      {
+        "orador": "Cecilia Baltazar",
+        "cargo": "legislador",
+        "sobre": "Estándares internacionales de propiedad intelectual",
+        "postura": "pregunta",
+        "tema": "Tecnología",
+        "dijo": "Preguntó por estándares de derecho comparado en propiedad intelectual.",
+        "proyecto": "Proyecto de Ley de Economía Social",
+        "id": "EC:baltazar yucailla"
+      },
+      {
+        "orador": "Jessica Elizabeth Eras Navarrete",
+        "cargo": "invitado",
+        "sobre": "Entrega de observaciones por escrito",
+        "postura": "comenta",
+        "tema": "Tecnología",
+        "dijo": "Informó que entregará las reformas mediante una matriz escrita.",
+        "proyecto": "Proyecto de Ley de Economía Social",
+        "id": null
+      }
+    ],
+    "url": "https://www.facebook.com/watch/?v=1460177432550693"
+  },
+  "c8fnt43Iaps": {
+    "fecha": "2026-12-23",
+    "organo": "Pleno de la Asamblea",
+    "pais": "EC",
+    "v": 4,
+    "dichos": [
+      {
+        "orador": "Adrián Castro",
+        "cargo": "legislador",
+        "sobre": "proyecto de alivio financiero",
+        "postura": "con observaciones",
+        "tema": "Otros",
+        "dijo": "Cuestionó la suficiencia de la medida para el IESS.",
+        "proyecto": "Proyecto de ley de alivio financiero",
+        "id": "EC:castro piedra"
+      },
+      {
+        "orador": "Valentina Centeno",
+        "cargo": "legislador",
+        "sobre": "proyecto de alivio financiero",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Defendió el proyecto de alivio para los damnificados.",
+        "proyecto": "Proyecto de ley de alivio financiero",
+        "id": "EC:centeno arteaga"
+      },
+      {
+        "orador": "Fabiola San Martín",
+        "cargo": "legislador",
+        "sobre": "proyecto de alivio financiero",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Respaldó las medidas de alivio para los afectados.",
+        "proyecto": "Proyecto de ley de alivio financiero",
+        "id": "EC:sanmartin parra"
+      },
+      {
+        "orador": "Diego Salas",
+        "cargo": "legislador",
+        "sobre": "proyecto de alivio financiero",
+        "postura": "en contra",
+        "tema": "Otros",
+        "dijo": "Denunció el recorte de décimos en el proyecto.",
+        "proyecto": "Proyecto de ley de alivio financiero",
+        "id": "EC:salas barriga"
+      },
+      {
+        "orador": "Fabiola San Martín",
+        "cargo": "legislador",
+        "sobre": "Medidas de reactivación económica",
+        "postura": "a favor",
+        "tema": "Otros",
+        "dijo": "Defendió la ley por incluir medidas de reactivación económica.",
+        "proyecto": "Ley de alivio financiero",
+        "id": "EC:sanmartin parra"
+      },
+      {
+        "orador": "Diego Salas",
+        "cargo": "legislador",
+        "sobre": "Recorte de décimos en la ley",
+        "postura": "en contra",
+        "tema": "Trabajo",
+        "dijo": "Denunció que la ley busca recortar los décimos laborales.",
+        "proyecto": "Ley de alivio financiero",
+        "id": "EC:salas barriga"
+      },
+      {
+        "orador": "Alfredo Serrano",
+        "cargo": "legislador",
+        "sobre": "Unidad de materia en la ley",
+        "postura": "con observaciones",
+        "tema": "Otros",
+        "dijo": "Cuestionó la falta de unidad de materia en el proyecto.",
+        "proyecto": "Ley de alivio financiero",
+        "id": "EC:serrano valladares"
+      },
+      {
+        "orador": "Pablo Jurado",
+        "cargo": "legislador",
+        "sobre": "Desinformación sobre décimos y jubilación",
+        "postura": "comenta",
+        "tema": "Trabajo",
+        "dijo": "Aclaró que la ley no elimina los décimos de sueldo.",
+        "proyecto": "Ley de alivio financiero",
+        "id": "EC:jurado moreno"
+      },
+      {
+        "orador": "Diana Jacome",
+        "cargo": "legislador",
+        "sobre": "Inconstitucionalidad de la ley",
+        "postura": "en contra",
+        "tema": "Trabajo",
+        "dijo": "Rechazó el proyecto por ser regresivo e inconstitucional.",
+        "proyecto": "Ley de alivio financiero",
+        "id": "EC:jacome silva"
+      },
+      {
+        "orador": "Jorge Chamba",
+        "cargo": "legislador",
+        "sobre": "Gestión de recursos para emergencias",
+        "postura": "a favor",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Respaldó la asignación de fondos para la emergencia climática.",
+        "proyecto": "Ley de alivio financiero",
+        "id": "EC:chamba cabanilla"
+      },
+      {
+        "orador": "Yajaira Urresta",
+        "cargo": "legislador",
+        "sobre": "Proyecto económico por fenómeno del niño",
+        "postura": "a favor",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Respaldó el proyecto económico urgente.",
+        "proyecto": "Ley Orgánica de Alivio Financiero",
+        "id": "EC:urresta guzman"
+      },
+      {
+        "orador": "Inesa Alarcón",
+        "cargo": "legislador",
+        "sobre": "Ley de alivio financiero para damnificados",
+        "postura": "a favor",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Defendió el proyecto de alivio financiero.",
+        "proyecto": "Ley Orgánica de Alivio Financiero",
+        "id": "EC:alarcon bueno"
+      },
+      {
+        "orador": "Paola Cabezas",
+        "cargo": "legislador",
+        "sobre": "Ley de alivio financiero para damnificados",
+        "postura": "en contra",
+        "tema": "Trabajo",
+        "dijo": "Denunció la ley de alivio financiero.",
+        "proyecto": "Ley Orgánica de Alivio Financiero",
+        "id": "EC:cabezas castillo"
+      },
+      {
+        "orador": "Alex Morán",
+        "cargo": "legislador",
+        "sobre": "Obligaciones tributarias en la ley",
+        "postura": "a favor",
+        "tema": "Tributos",
+        "dijo": "Respaldó el beneficio para el SRI.",
+        "proyecto": "Ley Orgánica de Alivio Financiero",
+        "id": "EC:moran galarza"
+      },
+      {
+        "orador": "Sergio Peña",
+        "cargo": "legislador",
+        "sobre": "Seguridad financiera del IESS",
+        "postura": "a favor",
+        "tema": "Pensiones",
+        "dijo": "Respaldó el proyecto para el IESS.",
+        "proyecto": "Ley Orgánica de Alivio Financiero",
+        "id": "EC:pena veloz"
+      },
+      {
+        "orador": "Valentina Centeno",
+        "cargo": "legislador",
+        "sobre": "Aprobación del proyecto de ley",
+        "postura": "a favor",
+        "tema": "Presupuesto y gasto público",
+        "dijo": "Propuso la aprobación del proyecto económico.",
+        "proyecto": "Ley Orgánica de Alivio Financiero",
+        "id": "EC:centeno arteaga"
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=c8fnt43Iaps"
   }
 }
